@@ -1,0 +1,2831 @@
+{
+  "dataset": {
+    "title": "PBF-LB/M Processing Parameters and Micrographs of Ti-6Al-4V for Machine Learning",
+    "creators": [
+      "Mika León Altmann",
+      "Anastasiya Toenjes"
+    ],
+    "source_doi": "10.5281/zenodo.21030749",
+    "source_url": "https://zenodo.org/records/21030749",
+    "source_file_url": "https://zenodo.org/records/21030749/files/Processing_Parameters.csv",
+    "source_version": "v1",
+    "publication_date": "2026-06-29",
+    "source_license": "CC BY 4.0",
+    "source_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_file_md5_reported": "f60be24c71d65717036cbe92af2ceb36",
+    "source_file_md5_independently_verified": false,
+    "access_date": "2026-11-30",
+    "extraction_method": "Text extracted from source CSV via Exa; original bytes were not available for an independent checksum comparison.",
+    "modifications": "Normalized headers and delimiters; trimmed whitespace; parsed numeric values; retained all 400 distinct image IDs and their original numeric values.",
+    "limitation": "Only processing parameters are included here; source micrographs and defect or porosity labels are not included. The original dataset is a laboratory additive-manufacturing collection."
+  },
+  "columns": {
+    "image_id": "Original image identifier; use it to link to the source micrographs.",
+    "laser_power_w": "Laser power, W.",
+    "laser_scan_velocity_mm_s": "Laser scanning velocity, mm/s.",
+    "hatch_distance_mm": "Hatch distance, mm.",
+    "powder_layer_thickness_mm": "Powder layer thickness, mm."
+  },
+  "records": [
+    {
+      "image_id": 1,
+      "laser_power_w": 159,
+      "laser_scan_velocity_mm_s": 1366,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 2,
+      "laser_power_w": 215,
+      "laser_scan_velocity_mm_s": 1599,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 3,
+      "laser_power_w": 205,
+      "laser_scan_velocity_mm_s": 962,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 4,
+      "laser_power_w": 210,
+      "laser_scan_velocity_mm_s": 1348,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 5,
+      "laser_power_w": 192,
+      "laser_scan_velocity_mm_s": 1187,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 6,
+      "laser_power_w": 238,
+      "laser_scan_velocity_mm_s": 824,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 7,
+      "laser_power_w": 274,
+      "laser_scan_velocity_mm_s": 1019,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 8,
+      "laser_power_w": 260,
+      "laser_scan_velocity_mm_s": 1346,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 9,
+      "laser_power_w": 192,
+      "laser_scan_velocity_mm_s": 1447,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 10,
+      "laser_power_w": 266,
+      "laser_scan_velocity_mm_s": 807,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 11,
+      "laser_power_w": 280,
+      "laser_scan_velocity_mm_s": 908,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 12,
+      "laser_power_w": 291,
+      "laser_scan_velocity_mm_s": 1425,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 13,
+      "laser_power_w": 268,
+      "laser_scan_velocity_mm_s": 1579,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 14,
+      "laser_power_w": 199,
+      "laser_scan_velocity_mm_s": 1209,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 15,
+      "laser_power_w": 319,
+      "laser_scan_velocity_mm_s": 1547,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 16,
+      "laser_power_w": 313,
+      "laser_scan_velocity_mm_s": 1064,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 17,
+      "laser_power_w": 266,
+      "laser_scan_velocity_mm_s": 1000,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 18,
+      "laser_power_w": 311,
+      "laser_scan_velocity_mm_s": 1156,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 19,
+      "laser_power_w": 339,
+      "laser_scan_velocity_mm_s": 1289,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 20,
+      "laser_power_w": 170,
+      "laser_scan_velocity_mm_s": 1380,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 21,
+      "laser_power_w": 335,
+      "laser_scan_velocity_mm_s": 818,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 22,
+      "laser_power_w": 220,
+      "laser_scan_velocity_mm_s": 1550,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 23,
+      "laser_power_w": 268,
+      "laser_scan_velocity_mm_s": 1237,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 24,
+      "laser_power_w": 314,
+      "laser_scan_velocity_mm_s": 866,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 25,
+      "laser_power_w": 240,
+      "laser_scan_velocity_mm_s": 1343,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 26,
+      "laser_power_w": 333,
+      "laser_scan_velocity_mm_s": 1410,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 27,
+      "laser_power_w": 237,
+      "laser_scan_velocity_mm_s": 1060,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 28,
+      "laser_power_w": 323,
+      "laser_scan_velocity_mm_s": 1294,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 29,
+      "laser_power_w": 251,
+      "laser_scan_velocity_mm_s": 837,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 30,
+      "laser_power_w": 282,
+      "laser_scan_velocity_mm_s": 1442,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 31,
+      "laser_power_w": 302,
+      "laser_scan_velocity_mm_s": 1235,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 32,
+      "laser_power_w": 299,
+      "laser_scan_velocity_mm_s": 901,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 33,
+      "laser_power_w": 167,
+      "laser_scan_velocity_mm_s": 1442,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 34,
+      "laser_power_w": 307,
+      "laser_scan_velocity_mm_s": 1438,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 35,
+      "laser_power_w": 339,
+      "laser_scan_velocity_mm_s": 925,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 36,
+      "laser_power_w": 256,
+      "laser_scan_velocity_mm_s": 1128,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 37,
+      "laser_power_w": 226,
+      "laser_scan_velocity_mm_s": 858,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 38,
+      "laser_power_w": 335,
+      "laser_scan_velocity_mm_s": 1075,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 39,
+      "laser_power_w": 328,
+      "laser_scan_velocity_mm_s": 857,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 40,
+      "laser_power_w": 330,
+      "laser_scan_velocity_mm_s": 912,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 41,
+      "laser_power_w": 327,
+      "laser_scan_velocity_mm_s": 1367,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 42,
+      "laser_power_w": 172,
+      "laser_scan_velocity_mm_s": 1538,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 43,
+      "laser_power_w": 222,
+      "laser_scan_velocity_mm_s": 1182,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 44,
+      "laser_power_w": 255,
+      "laser_scan_velocity_mm_s": 1163,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 45,
+      "laser_power_w": 297,
+      "laser_scan_velocity_mm_s": 983,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 46,
+      "laser_power_w": 280,
+      "laser_scan_velocity_mm_s": 860,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 47,
+      "laser_power_w": 329,
+      "laser_scan_velocity_mm_s": 1102,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 48,
+      "laser_power_w": 256,
+      "laser_scan_velocity_mm_s": 1531,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 49,
+      "laser_power_w": 212,
+      "laser_scan_velocity_mm_s": 1337,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 50,
+      "laser_power_w": 191,
+      "laser_scan_velocity_mm_s": 1187,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 51,
+      "laser_power_w": 342,
+      "laser_scan_velocity_mm_s": 1090,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 52,
+      "laser_power_w": 336,
+      "laser_scan_velocity_mm_s": 1155,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 53,
+      "laser_power_w": 242,
+      "laser_scan_velocity_mm_s": 1344,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 54,
+      "laser_power_w": 298,
+      "laser_scan_velocity_mm_s": 936,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 55,
+      "laser_power_w": 258,
+      "laser_scan_velocity_mm_s": 819,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 56,
+      "laser_power_w": 220,
+      "laser_scan_velocity_mm_s": 1297,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 57,
+      "laser_power_w": 281,
+      "laser_scan_velocity_mm_s": 1265,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 58,
+      "laser_power_w": 317,
+      "laser_scan_velocity_mm_s": 1430,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 59,
+      "laser_power_w": 255,
+      "laser_scan_velocity_mm_s": 949,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 60,
+      "laser_power_w": 279,
+      "laser_scan_velocity_mm_s": 1059,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 61,
+      "laser_power_w": 345,
+      "laser_scan_velocity_mm_s": 1154,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 62,
+      "laser_power_w": 217,
+      "laser_scan_velocity_mm_s": 1161,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 63,
+      "laser_power_w": 237,
+      "laser_scan_velocity_mm_s": 988,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 64,
+      "laser_power_w": 278,
+      "laser_scan_velocity_mm_s": 1368,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 65,
+      "laser_power_w": 262,
+      "laser_scan_velocity_mm_s": 1074,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 66,
+      "laser_power_w": 253,
+      "laser_scan_velocity_mm_s": 1217,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 67,
+      "laser_power_w": 257,
+      "laser_scan_velocity_mm_s": 874,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 68,
+      "laser_power_w": 175,
+      "laser_scan_velocity_mm_s": 1428,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 69,
+      "laser_power_w": 289,
+      "laser_scan_velocity_mm_s": 984,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 70,
+      "laser_power_w": 299,
+      "laser_scan_velocity_mm_s": 1451,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 71,
+      "laser_power_w": 336,
+      "laser_scan_velocity_mm_s": 935,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 72,
+      "laser_power_w": 348,
+      "laser_scan_velocity_mm_s": 1121,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 73,
+      "laser_power_w": 209,
+      "laser_scan_velocity_mm_s": 1537,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 74,
+      "laser_power_w": 182,
+      "laser_scan_velocity_mm_s": 1345,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 75,
+      "laser_power_w": 226,
+      "laser_scan_velocity_mm_s": 905,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 76,
+      "laser_power_w": 229,
+      "laser_scan_velocity_mm_s": 1134,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 77,
+      "laser_power_w": 335,
+      "laser_scan_velocity_mm_s": 1161,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 78,
+      "laser_power_w": 200,
+      "laser_scan_velocity_mm_s": 1483,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 79,
+      "laser_power_w": 333,
+      "laser_scan_velocity_mm_s": 1069,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 80,
+      "laser_power_w": 200,
+      "laser_scan_velocity_mm_s": 1178,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 81,
+      "laser_power_w": 348,
+      "laser_scan_velocity_mm_s": 1201,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 82,
+      "laser_power_w": 154,
+      "laser_scan_velocity_mm_s": 944,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 83,
+      "laser_power_w": 222,
+      "laser_scan_velocity_mm_s": 806,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 84,
+      "laser_power_w": 210,
+      "laser_scan_velocity_mm_s": 1197,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 85,
+      "laser_power_w": 182,
+      "laser_scan_velocity_mm_s": 1415,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 86,
+      "laser_power_w": 207,
+      "laser_scan_velocity_mm_s": 811,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 87,
+      "laser_power_w": 314,
+      "laser_scan_velocity_mm_s": 1492,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 88,
+      "laser_power_w": 259,
+      "laser_scan_velocity_mm_s": 1311,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 89,
+      "laser_power_w": 220,
+      "laser_scan_velocity_mm_s": 903,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 90,
+      "laser_power_w": 204,
+      "laser_scan_velocity_mm_s": 1152,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 91,
+      "laser_power_w": 304,
+      "laser_scan_velocity_mm_s": 1375,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 92,
+      "laser_power_w": 343,
+      "laser_scan_velocity_mm_s": 1272,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 93,
+      "laser_power_w": 187,
+      "laser_scan_velocity_mm_s": 1034,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 94,
+      "laser_power_w": 243,
+      "laser_scan_velocity_mm_s": 1527,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 95,
+      "laser_power_w": 223,
+      "laser_scan_velocity_mm_s": 861,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 96,
+      "laser_power_w": 219,
+      "laser_scan_velocity_mm_s": 847,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 97,
+      "laser_power_w": 296,
+      "laser_scan_velocity_mm_s": 1220,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 98,
+      "laser_power_w": 322,
+      "laser_scan_velocity_mm_s": 917,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 99,
+      "laser_power_w": 273,
+      "laser_scan_velocity_mm_s": 812,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 100,
+      "laser_power_w": 191,
+      "laser_scan_velocity_mm_s": 1551,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 101,
+      "laser_power_w": 200,
+      "laser_scan_velocity_mm_s": 818,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 102,
+      "laser_power_w": 224,
+      "laser_scan_velocity_mm_s": 1016,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 103,
+      "laser_power_w": 214,
+      "laser_scan_velocity_mm_s": 1015,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 104,
+      "laser_power_w": 321,
+      "laser_scan_velocity_mm_s": 1328,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 105,
+      "laser_power_w": 347,
+      "laser_scan_velocity_mm_s": 984,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 106,
+      "laser_power_w": 310,
+      "laser_scan_velocity_mm_s": 1527,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 107,
+      "laser_power_w": 219,
+      "laser_scan_velocity_mm_s": 1011,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 108,
+      "laser_power_w": 165,
+      "laser_scan_velocity_mm_s": 890,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 109,
+      "laser_power_w": 213,
+      "laser_scan_velocity_mm_s": 807,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 110,
+      "laser_power_w": 312,
+      "laser_scan_velocity_mm_s": 1051,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 111,
+      "laser_power_w": 231,
+      "laser_scan_velocity_mm_s": 1475,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 112,
+      "laser_power_w": 198,
+      "laser_scan_velocity_mm_s": 894,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 113,
+      "laser_power_w": 331,
+      "laser_scan_velocity_mm_s": 1384,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 114,
+      "laser_power_w": 158,
+      "laser_scan_velocity_mm_s": 1193,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 115,
+      "laser_power_w": 278,
+      "laser_scan_velocity_mm_s": 1001,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 116,
+      "laser_power_w": 218,
+      "laser_scan_velocity_mm_s": 1072,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 117,
+      "laser_power_w": 190,
+      "laser_scan_velocity_mm_s": 1269,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 118,
+      "laser_power_w": 157,
+      "laser_scan_velocity_mm_s": 907,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 119,
+      "laser_power_w": 237,
+      "laser_scan_velocity_mm_s": 1046,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 120,
+      "laser_power_w": 329,
+      "laser_scan_velocity_mm_s": 1507,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 121,
+      "laser_power_w": 184,
+      "laser_scan_velocity_mm_s": 1341,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 122,
+      "laser_power_w": 216,
+      "laser_scan_velocity_mm_s": 1358,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 123,
+      "laser_power_w": 287,
+      "laser_scan_velocity_mm_s": 1002,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 124,
+      "laser_power_w": 241,
+      "laser_scan_velocity_mm_s": 862,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 125,
+      "laser_power_w": 319,
+      "laser_scan_velocity_mm_s": 1468,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 126,
+      "laser_power_w": 233,
+      "laser_scan_velocity_mm_s": 1524,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 127,
+      "laser_power_w": 162,
+      "laser_scan_velocity_mm_s": 903,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 128,
+      "laser_power_w": 309,
+      "laser_scan_velocity_mm_s": 1218,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 129,
+      "laser_power_w": 343,
+      "laser_scan_velocity_mm_s": 1456,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 130,
+      "laser_power_w": 258,
+      "laser_scan_velocity_mm_s": 1243,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 131,
+      "laser_power_w": 236,
+      "laser_scan_velocity_mm_s": 946,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 132,
+      "laser_power_w": 154,
+      "laser_scan_velocity_mm_s": 830,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 133,
+      "laser_power_w": 292,
+      "laser_scan_velocity_mm_s": 1363,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 134,
+      "laser_power_w": 336,
+      "laser_scan_velocity_mm_s": 1200,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 135,
+      "laser_power_w": 231,
+      "laser_scan_velocity_mm_s": 894,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 136,
+      "laser_power_w": 212,
+      "laser_scan_velocity_mm_s": 945,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 137,
+      "laser_power_w": 252,
+      "laser_scan_velocity_mm_s": 1000,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 138,
+      "laser_power_w": 195,
+      "laser_scan_velocity_mm_s": 1089,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 139,
+      "laser_power_w": 337,
+      "laser_scan_velocity_mm_s": 972,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 140,
+      "laser_power_w": 275,
+      "laser_scan_velocity_mm_s": 1453,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 141,
+      "laser_power_w": 158,
+      "laser_scan_velocity_mm_s": 881,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 142,
+      "laser_power_w": 249,
+      "laser_scan_velocity_mm_s": 1512,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 143,
+      "laser_power_w": 242,
+      "laser_scan_velocity_mm_s": 1112,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 144,
+      "laser_power_w": 292,
+      "laser_scan_velocity_mm_s": 860,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 145,
+      "laser_power_w": 198,
+      "laser_scan_velocity_mm_s": 1452,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 146,
+      "laser_power_w": 347,
+      "laser_scan_velocity_mm_s": 962,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 147,
+      "laser_power_w": 226,
+      "laser_scan_velocity_mm_s": 1524,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 148,
+      "laser_power_w": 315,
+      "laser_scan_velocity_mm_s": 1311,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 149,
+      "laser_power_w": 242,
+      "laser_scan_velocity_mm_s": 1448,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 150,
+      "laser_power_w": 224,
+      "laser_scan_velocity_mm_s": 1259,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 151,
+      "laser_power_w": 184,
+      "laser_scan_velocity_mm_s": 1520,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 152,
+      "laser_power_w": 208,
+      "laser_scan_velocity_mm_s": 1050,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 153,
+      "laser_power_w": 263,
+      "laser_scan_velocity_mm_s": 1490,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 154,
+      "laser_power_w": 180,
+      "laser_scan_velocity_mm_s": 1278,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 155,
+      "laser_power_w": 223,
+      "laser_scan_velocity_mm_s": 1331,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 156,
+      "laser_power_w": 343,
+      "laser_scan_velocity_mm_s": 1088,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 157,
+      "laser_power_w": 258,
+      "laser_scan_velocity_mm_s": 810,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 158,
+      "laser_power_w": 224,
+      "laser_scan_velocity_mm_s": 1251,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 159,
+      "laser_power_w": 300,
+      "laser_scan_velocity_mm_s": 1247,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 160,
+      "laser_power_w": 242,
+      "laser_scan_velocity_mm_s": 1395,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 161,
+      "laser_power_w": 298,
+      "laser_scan_velocity_mm_s": 1495,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 162,
+      "laser_power_w": 179,
+      "laser_scan_velocity_mm_s": 1292,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 163,
+      "laser_power_w": 311,
+      "laser_scan_velocity_mm_s": 1532,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 164,
+      "laser_power_w": 337,
+      "laser_scan_velocity_mm_s": 1441,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 165,
+      "laser_power_w": 315,
+      "laser_scan_velocity_mm_s": 1592,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 166,
+      "laser_power_w": 236,
+      "laser_scan_velocity_mm_s": 1091,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 167,
+      "laser_power_w": 232,
+      "laser_scan_velocity_mm_s": 868,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 168,
+      "laser_power_w": 260,
+      "laser_scan_velocity_mm_s": 803,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 169,
+      "laser_power_w": 231,
+      "laser_scan_velocity_mm_s": 1431,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 170,
+      "laser_power_w": 213,
+      "laser_scan_velocity_mm_s": 1343,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 171,
+      "laser_power_w": 221,
+      "laser_scan_velocity_mm_s": 1162,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 172,
+      "laser_power_w": 285,
+      "laser_scan_velocity_mm_s": 1528,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 173,
+      "laser_power_w": 228,
+      "laser_scan_velocity_mm_s": 1583,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 174,
+      "laser_power_w": 288,
+      "laser_scan_velocity_mm_s": 1442,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 175,
+      "laser_power_w": 258,
+      "laser_scan_velocity_mm_s": 1451,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 176,
+      "laser_power_w": 310,
+      "laser_scan_velocity_mm_s": 1104,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 177,
+      "laser_power_w": 192,
+      "laser_scan_velocity_mm_s": 878,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 178,
+      "laser_power_w": 312,
+      "laser_scan_velocity_mm_s": 1446,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 179,
+      "laser_power_w": 209,
+      "laser_scan_velocity_mm_s": 961,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 180,
+      "laser_power_w": 237,
+      "laser_scan_velocity_mm_s": 1527,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 181,
+      "laser_power_w": 288,
+      "laser_scan_velocity_mm_s": 1188,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 182,
+      "laser_power_w": 333,
+      "laser_scan_velocity_mm_s": 1523,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 183,
+      "laser_power_w": 213,
+      "laser_scan_velocity_mm_s": 1097,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 184,
+      "laser_power_w": 183,
+      "laser_scan_velocity_mm_s": 1065,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 185,
+      "laser_power_w": 223,
+      "laser_scan_velocity_mm_s": 1274,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 186,
+      "laser_power_w": 280,
+      "laser_scan_velocity_mm_s": 1077,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 187,
+      "laser_power_w": 183,
+      "laser_scan_velocity_mm_s": 993,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 188,
+      "laser_power_w": 229,
+      "laser_scan_velocity_mm_s": 1109,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 189,
+      "laser_power_w": 320,
+      "laser_scan_velocity_mm_s": 1051,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 190,
+      "laser_power_w": 278,
+      "laser_scan_velocity_mm_s": 1393,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 191,
+      "laser_power_w": 164,
+      "laser_scan_velocity_mm_s": 981,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 192,
+      "laser_power_w": 235,
+      "laser_scan_velocity_mm_s": 1463,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 193,
+      "laser_power_w": 326,
+      "laser_scan_velocity_mm_s": 1213,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 194,
+      "laser_power_w": 169,
+      "laser_scan_velocity_mm_s": 989,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 195,
+      "laser_power_w": 270,
+      "laser_scan_velocity_mm_s": 1347,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 196,
+      "laser_power_w": 262,
+      "laser_scan_velocity_mm_s": 1495,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 197,
+      "laser_power_w": 197,
+      "laser_scan_velocity_mm_s": 981,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 198,
+      "laser_power_w": 182,
+      "laser_scan_velocity_mm_s": 1319,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 199,
+      "laser_power_w": 224,
+      "laser_scan_velocity_mm_s": 902,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 200,
+      "laser_power_w": 204,
+      "laser_scan_velocity_mm_s": 1132,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 201,
+      "laser_power_w": 315,
+      "laser_scan_velocity_mm_s": 1325,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 202,
+      "laser_power_w": 232,
+      "laser_scan_velocity_mm_s": 1248,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 203,
+      "laser_power_w": 160,
+      "laser_scan_velocity_mm_s": 1463,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 204,
+      "laser_power_w": 171,
+      "laser_scan_velocity_mm_s": 1186,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 205,
+      "laser_power_w": 286,
+      "laser_scan_velocity_mm_s": 1327,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 206,
+      "laser_power_w": 287,
+      "laser_scan_velocity_mm_s": 940,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 207,
+      "laser_power_w": 347,
+      "laser_scan_velocity_mm_s": 1023,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 208,
+      "laser_power_w": 254,
+      "laser_scan_velocity_mm_s": 1449,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 209,
+      "laser_power_w": 241,
+      "laser_scan_velocity_mm_s": 1330,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 210,
+      "laser_power_w": 196,
+      "laser_scan_velocity_mm_s": 1470,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 211,
+      "laser_power_w": 339,
+      "laser_scan_velocity_mm_s": 1053,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 212,
+      "laser_power_w": 347,
+      "laser_scan_velocity_mm_s": 1493,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 213,
+      "laser_power_w": 332,
+      "laser_scan_velocity_mm_s": 1163,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 214,
+      "laser_power_w": 245,
+      "laser_scan_velocity_mm_s": 985,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 215,
+      "laser_power_w": 322,
+      "laser_scan_velocity_mm_s": 1474,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 216,
+      "laser_power_w": 277,
+      "laser_scan_velocity_mm_s": 1172,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 217,
+      "laser_power_w": 251,
+      "laser_scan_velocity_mm_s": 1274,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 218,
+      "laser_power_w": 210,
+      "laser_scan_velocity_mm_s": 1124,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 219,
+      "laser_power_w": 293,
+      "laser_scan_velocity_mm_s": 1393,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 220,
+      "laser_power_w": 297,
+      "laser_scan_velocity_mm_s": 1184,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 221,
+      "laser_power_w": 211,
+      "laser_scan_velocity_mm_s": 1041,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 222,
+      "laser_power_w": 339,
+      "laser_scan_velocity_mm_s": 1555,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 223,
+      "laser_power_w": 338,
+      "laser_scan_velocity_mm_s": 1420,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 224,
+      "laser_power_w": 341,
+      "laser_scan_velocity_mm_s": 1059,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 225,
+      "laser_power_w": 237,
+      "laser_scan_velocity_mm_s": 1143,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 226,
+      "laser_power_w": 201,
+      "laser_scan_velocity_mm_s": 1215,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 227,
+      "laser_power_w": 214,
+      "laser_scan_velocity_mm_s": 1200,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 228,
+      "laser_power_w": 281,
+      "laser_scan_velocity_mm_s": 937,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 229,
+      "laser_power_w": 236,
+      "laser_scan_velocity_mm_s": 1336,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 230,
+      "laser_power_w": 307,
+      "laser_scan_velocity_mm_s": 1512,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 231,
+      "laser_power_w": 281,
+      "laser_scan_velocity_mm_s": 1405,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 232,
+      "laser_power_w": 306,
+      "laser_scan_velocity_mm_s": 1323,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 233,
+      "laser_power_w": 321,
+      "laser_scan_velocity_mm_s": 935,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 234,
+      "laser_power_w": 178,
+      "laser_scan_velocity_mm_s": 819,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 235,
+      "laser_power_w": 269,
+      "laser_scan_velocity_mm_s": 1541,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 236,
+      "laser_power_w": 185,
+      "laser_scan_velocity_mm_s": 1566,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 237,
+      "laser_power_w": 237,
+      "laser_scan_velocity_mm_s": 848,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 238,
+      "laser_power_w": 299,
+      "laser_scan_velocity_mm_s": 978,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 239,
+      "laser_power_w": 290,
+      "laser_scan_velocity_mm_s": 1344,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 240,
+      "laser_power_w": 261,
+      "laser_scan_velocity_mm_s": 1548,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 241,
+      "laser_power_w": 292,
+      "laser_scan_velocity_mm_s": 859,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 242,
+      "laser_power_w": 256,
+      "laser_scan_velocity_mm_s": 923,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 243,
+      "laser_power_w": 278,
+      "laser_scan_velocity_mm_s": 1265,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 244,
+      "laser_power_w": 313,
+      "laser_scan_velocity_mm_s": 840,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 245,
+      "laser_power_w": 211,
+      "laser_scan_velocity_mm_s": 967,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 246,
+      "laser_power_w": 197,
+      "laser_scan_velocity_mm_s": 893,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 247,
+      "laser_power_w": 181,
+      "laser_scan_velocity_mm_s": 1347,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 248,
+      "laser_power_w": 255,
+      "laser_scan_velocity_mm_s": 1102,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 249,
+      "laser_power_w": 263,
+      "laser_scan_velocity_mm_s": 1560,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 250,
+      "laser_power_w": 164,
+      "laser_scan_velocity_mm_s": 1407,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 251,
+      "laser_power_w": 292,
+      "laser_scan_velocity_mm_s": 1471,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 252,
+      "laser_power_w": 290,
+      "laser_scan_velocity_mm_s": 1252,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 253,
+      "laser_power_w": 159,
+      "laser_scan_velocity_mm_s": 1392,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 254,
+      "laser_power_w": 325,
+      "laser_scan_velocity_mm_s": 1222,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 255,
+      "laser_power_w": 302,
+      "laser_scan_velocity_mm_s": 1077,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 256,
+      "laser_power_w": 267,
+      "laser_scan_velocity_mm_s": 1556,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 257,
+      "laser_power_w": 158,
+      "laser_scan_velocity_mm_s": 1077,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 258,
+      "laser_power_w": 334,
+      "laser_scan_velocity_mm_s": 1504,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 259,
+      "laser_power_w": 216,
+      "laser_scan_velocity_mm_s": 1084,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 260,
+      "laser_power_w": 178,
+      "laser_scan_velocity_mm_s": 1028,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 261,
+      "laser_power_w": 163,
+      "laser_scan_velocity_mm_s": 1510,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 262,
+      "laser_power_w": 203,
+      "laser_scan_velocity_mm_s": 1062,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 263,
+      "laser_power_w": 266,
+      "laser_scan_velocity_mm_s": 972,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 264,
+      "laser_power_w": 331,
+      "laser_scan_velocity_mm_s": 925,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 265,
+      "laser_power_w": 282,
+      "laser_scan_velocity_mm_s": 1400,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 266,
+      "laser_power_w": 318,
+      "laser_scan_velocity_mm_s": 1522,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 267,
+      "laser_power_w": 278,
+      "laser_scan_velocity_mm_s": 1306,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 268,
+      "laser_power_w": 249,
+      "laser_scan_velocity_mm_s": 829,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 269,
+      "laser_power_w": 264,
+      "laser_scan_velocity_mm_s": 963,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 270,
+      "laser_power_w": 272,
+      "laser_scan_velocity_mm_s": 1007,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 271,
+      "laser_power_w": 319,
+      "laser_scan_velocity_mm_s": 970,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 272,
+      "laser_power_w": 216,
+      "laser_scan_velocity_mm_s": 1018,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 273,
+      "laser_power_w": 277,
+      "laser_scan_velocity_mm_s": 1048,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 274,
+      "laser_power_w": 282,
+      "laser_scan_velocity_mm_s": 1416,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 275,
+      "laser_power_w": 296,
+      "laser_scan_velocity_mm_s": 1018,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 276,
+      "laser_power_w": 269,
+      "laser_scan_velocity_mm_s": 936,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 277,
+      "laser_power_w": 346,
+      "laser_scan_velocity_mm_s": 1488,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 278,
+      "laser_power_w": 193,
+      "laser_scan_velocity_mm_s": 1094,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 279,
+      "laser_power_w": 231,
+      "laser_scan_velocity_mm_s": 1197,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 280,
+      "laser_power_w": 163,
+      "laser_scan_velocity_mm_s": 1082,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 281,
+      "laser_power_w": 216,
+      "laser_scan_velocity_mm_s": 1417,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 282,
+      "laser_power_w": 206,
+      "laser_scan_velocity_mm_s": 1070,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 283,
+      "laser_power_w": 190,
+      "laser_scan_velocity_mm_s": 1535,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 284,
+      "laser_power_w": 296,
+      "laser_scan_velocity_mm_s": 1446,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 285,
+      "laser_power_w": 165,
+      "laser_scan_velocity_mm_s": 1391,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 286,
+      "laser_power_w": 164,
+      "laser_scan_velocity_mm_s": 815,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 287,
+      "laser_power_w": 251,
+      "laser_scan_velocity_mm_s": 987,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 288,
+      "laser_power_w": 216,
+      "laser_scan_velocity_mm_s": 1369,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 289,
+      "laser_power_w": 313,
+      "laser_scan_velocity_mm_s": 1411,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 290,
+      "laser_power_w": 245,
+      "laser_scan_velocity_mm_s": 1526,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 291,
+      "laser_power_w": 328,
+      "laser_scan_velocity_mm_s": 1226,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 292,
+      "laser_power_w": 340,
+      "laser_scan_velocity_mm_s": 1279,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 293,
+      "laser_power_w": 194,
+      "laser_scan_velocity_mm_s": 1470,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 294,
+      "laser_power_w": 296,
+      "laser_scan_velocity_mm_s": 1367,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 295,
+      "laser_power_w": 241,
+      "laser_scan_velocity_mm_s": 1305,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 296,
+      "laser_power_w": 204,
+      "laser_scan_velocity_mm_s": 1394,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 297,
+      "laser_power_w": 207,
+      "laser_scan_velocity_mm_s": 878,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 298,
+      "laser_power_w": 247,
+      "laser_scan_velocity_mm_s": 1144,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 299,
+      "laser_power_w": 255,
+      "laser_scan_velocity_mm_s": 1189,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 300,
+      "laser_power_w": 340,
+      "laser_scan_velocity_mm_s": 1176,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 301,
+      "laser_power_w": 222,
+      "laser_scan_velocity_mm_s": 963,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 302,
+      "laser_power_w": 345,
+      "laser_scan_velocity_mm_s": 998,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 303,
+      "laser_power_w": 257,
+      "laser_scan_velocity_mm_s": 815,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 304,
+      "laser_power_w": 319,
+      "laser_scan_velocity_mm_s": 1058,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 305,
+      "laser_power_w": 256,
+      "laser_scan_velocity_mm_s": 884,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 306,
+      "laser_power_w": 232,
+      "laser_scan_velocity_mm_s": 1512,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 307,
+      "laser_power_w": 273,
+      "laser_scan_velocity_mm_s": 1440,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 308,
+      "laser_power_w": 256,
+      "laser_scan_velocity_mm_s": 1215,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 309,
+      "laser_power_w": 220,
+      "laser_scan_velocity_mm_s": 1330,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 310,
+      "laser_power_w": 273,
+      "laser_scan_velocity_mm_s": 1435,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 311,
+      "laser_power_w": 272,
+      "laser_scan_velocity_mm_s": 1338,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 312,
+      "laser_power_w": 164,
+      "laser_scan_velocity_mm_s": 1330,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 313,
+      "laser_power_w": 247,
+      "laser_scan_velocity_mm_s": 1201,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 314,
+      "laser_power_w": 173,
+      "laser_scan_velocity_mm_s": 814,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 315,
+      "laser_power_w": 350,
+      "laser_scan_velocity_mm_s": 1373,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 316,
+      "laser_power_w": 316,
+      "laser_scan_velocity_mm_s": 996,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 317,
+      "laser_power_w": 241,
+      "laser_scan_velocity_mm_s": 1278,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 318,
+      "laser_power_w": 165,
+      "laser_scan_velocity_mm_s": 933,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 319,
+      "laser_power_w": 309,
+      "laser_scan_velocity_mm_s": 1233,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 320,
+      "laser_power_w": 310,
+      "laser_scan_velocity_mm_s": 1280,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 321,
+      "laser_power_w": 153,
+      "laser_scan_velocity_mm_s": 837,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 322,
+      "laser_power_w": 345,
+      "laser_scan_velocity_mm_s": 948,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 323,
+      "laser_power_w": 241,
+      "laser_scan_velocity_mm_s": 1471,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 324,
+      "laser_power_w": 286,
+      "laser_scan_velocity_mm_s": 869,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 325,
+      "laser_power_w": 346,
+      "laser_scan_velocity_mm_s": 1254,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 326,
+      "laser_power_w": 234,
+      "laser_scan_velocity_mm_s": 1042,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 327,
+      "laser_power_w": 229,
+      "laser_scan_velocity_mm_s": 1247,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 328,
+      "laser_power_w": 334,
+      "laser_scan_velocity_mm_s": 1013,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 329,
+      "laser_power_w": 229,
+      "laser_scan_velocity_mm_s": 1084,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 330,
+      "laser_power_w": 311,
+      "laser_scan_velocity_mm_s": 1008,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 331,
+      "laser_power_w": 225,
+      "laser_scan_velocity_mm_s": 1252,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 332,
+      "laser_power_w": 297,
+      "laser_scan_velocity_mm_s": 907,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 333,
+      "laser_power_w": 334,
+      "laser_scan_velocity_mm_s": 806,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 334,
+      "laser_power_w": 182,
+      "laser_scan_velocity_mm_s": 1049,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 335,
+      "laser_power_w": 309,
+      "laser_scan_velocity_mm_s": 813,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 336,
+      "laser_power_w": 226,
+      "laser_scan_velocity_mm_s": 990,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 337,
+      "laser_power_w": 323,
+      "laser_scan_velocity_mm_s": 1175,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 338,
+      "laser_power_w": 250,
+      "laser_scan_velocity_mm_s": 1220,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 339,
+      "laser_power_w": 289,
+      "laser_scan_velocity_mm_s": 1004,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 340,
+      "laser_power_w": 273,
+      "laser_scan_velocity_mm_s": 1430,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 341,
+      "laser_power_w": 280,
+      "laser_scan_velocity_mm_s": 1564,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 342,
+      "laser_power_w": 204,
+      "laser_scan_velocity_mm_s": 1018,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 343,
+      "laser_power_w": 298,
+      "laser_scan_velocity_mm_s": 1477,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 344,
+      "laser_power_w": 188,
+      "laser_scan_velocity_mm_s": 1103,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 345,
+      "laser_power_w": 209,
+      "laser_scan_velocity_mm_s": 826,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 346,
+      "laser_power_w": 233,
+      "laser_scan_velocity_mm_s": 929,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 347,
+      "laser_power_w": 196,
+      "laser_scan_velocity_mm_s": 1304,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 348,
+      "laser_power_w": 228,
+      "laser_scan_velocity_mm_s": 882,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 349,
+      "laser_power_w": 176,
+      "laser_scan_velocity_mm_s": 1037,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 350,
+      "laser_power_w": 218,
+      "laser_scan_velocity_mm_s": 1545,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 351,
+      "laser_power_w": 246,
+      "laser_scan_velocity_mm_s": 1119,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 352,
+      "laser_power_w": 299,
+      "laser_scan_velocity_mm_s": 975,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 353,
+      "laser_power_w": 171,
+      "laser_scan_velocity_mm_s": 816,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 354,
+      "laser_power_w": 245,
+      "laser_scan_velocity_mm_s": 1176,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 355,
+      "laser_power_w": 307,
+      "laser_scan_velocity_mm_s": 1324,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 356,
+      "laser_power_w": 332,
+      "laser_scan_velocity_mm_s": 1504,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 357,
+      "laser_power_w": 298,
+      "laser_scan_velocity_mm_s": 838,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 358,
+      "laser_power_w": 320,
+      "laser_scan_velocity_mm_s": 1340,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 359,
+      "laser_power_w": 155,
+      "laser_scan_velocity_mm_s": 1503,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 360,
+      "laser_power_w": 216,
+      "laser_scan_velocity_mm_s": 1131,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 361,
+      "laser_power_w": 167,
+      "laser_scan_velocity_mm_s": 1272,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 362,
+      "laser_power_w": 292,
+      "laser_scan_velocity_mm_s": 1490,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 363,
+      "laser_power_w": 325,
+      "laser_scan_velocity_mm_s": 860,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 364,
+      "laser_power_w": 218,
+      "laser_scan_velocity_mm_s": 855,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 365,
+      "laser_power_w": 310,
+      "laser_scan_velocity_mm_s": 1090,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 366,
+      "laser_power_w": 217,
+      "laser_scan_velocity_mm_s": 1293,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 367,
+      "laser_power_w": 337,
+      "laser_scan_velocity_mm_s": 823,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 368,
+      "laser_power_w": 347,
+      "laser_scan_velocity_mm_s": 1334,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 369,
+      "laser_power_w": 262,
+      "laser_scan_velocity_mm_s": 866,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 370,
+      "laser_power_w": 290,
+      "laser_scan_velocity_mm_s": 1578,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 371,
+      "laser_power_w": 321,
+      "laser_scan_velocity_mm_s": 1392,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 372,
+      "laser_power_w": 321,
+      "laser_scan_velocity_mm_s": 1007,
+      "hatch_distance_mm": 0.1,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 373,
+      "laser_power_w": 346,
+      "laser_scan_velocity_mm_s": 1342,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 374,
+      "laser_power_w": 247,
+      "laser_scan_velocity_mm_s": 1220,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 375,
+      "laser_power_w": 168,
+      "laser_scan_velocity_mm_s": 1153,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 376,
+      "laser_power_w": 174,
+      "laser_scan_velocity_mm_s": 1172,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 377,
+      "laser_power_w": 314,
+      "laser_scan_velocity_mm_s": 1210,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 378,
+      "laser_power_w": 265,
+      "laser_scan_velocity_mm_s": 978,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 379,
+      "laser_power_w": 325,
+      "laser_scan_velocity_mm_s": 860,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 380,
+      "laser_power_w": 341,
+      "laser_scan_velocity_mm_s": 1133,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 381,
+      "laser_power_w": 233,
+      "laser_scan_velocity_mm_s": 1114,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 382,
+      "laser_power_w": 203,
+      "laser_scan_velocity_mm_s": 1004,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 383,
+      "laser_power_w": 277,
+      "laser_scan_velocity_mm_s": 1029,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 384,
+      "laser_power_w": 177,
+      "laser_scan_velocity_mm_s": 1040,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 385,
+      "laser_power_w": 279,
+      "laser_scan_velocity_mm_s": 1149,
+      "hatch_distance_mm": 0.14,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 386,
+      "laser_power_w": 278,
+      "laser_scan_velocity_mm_s": 1563,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 387,
+      "laser_power_w": 285,
+      "laser_scan_velocity_mm_s": 1127,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 388,
+      "laser_power_w": 152,
+      "laser_scan_velocity_mm_s": 1252,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 389,
+      "laser_power_w": 312,
+      "laser_scan_velocity_mm_s": 1546,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 390,
+      "laser_power_w": 285,
+      "laser_scan_velocity_mm_s": 1419,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 391,
+      "laser_power_w": 280,
+      "laser_scan_velocity_mm_s": 857,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 392,
+      "laser_power_w": 167,
+      "laser_scan_velocity_mm_s": 1121,
+      "hatch_distance_mm": 0.08,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 393,
+      "laser_power_w": 311,
+      "laser_scan_velocity_mm_s": 867,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.1
+    },
+    {
+      "image_id": 394,
+      "laser_power_w": 332,
+      "laser_scan_velocity_mm_s": 980,
+      "hatch_distance_mm": 0.12,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 395,
+      "laser_power_w": 226,
+      "laser_scan_velocity_mm_s": 1207,
+      "hatch_distance_mm": 0.13,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 396,
+      "laser_power_w": 263,
+      "laser_scan_velocity_mm_s": 1496,
+      "hatch_distance_mm": 0.15,
+      "powder_layer_thickness_mm": 0.05
+    },
+    {
+      "image_id": 397,
+      "laser_power_w": 175,
+      "laser_scan_velocity_mm_s": 1253,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 398,
+      "laser_power_w": 317,
+      "laser_scan_velocity_mm_s": 1461,
+      "hatch_distance_mm": 0.07,
+      "powder_layer_thickness_mm": 0.075
+    },
+    {
+      "image_id": 399,
+      "laser_power_w": 224,
+      "laser_scan_velocity_mm_s": 1243,
+      "hatch_distance_mm": 0.09,
+      "powder_layer_thickness_mm": 0.025
+    },
+    {
+      "image_id": 400,
+      "laser_power_w": 316,
+      "laser_scan_velocity_mm_s": 1072,
+      "hatch_distance_mm": 0.11,
+      "powder_layer_thickness_mm": 0.05
+    }
+  ]
+}
