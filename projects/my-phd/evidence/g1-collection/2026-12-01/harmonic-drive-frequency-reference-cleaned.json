@@ -1,0 +1,121 @@
+{
+  "dataset": {
+    "title": "GD-HDD harmonic-drive vibration frequency reference values",
+    "source": "https://github.com/GDUT-YANGGUO/Harmonic-Drive-Dataset",
+    "source_revision": "b2c52d999551a124203dab518a4e0f13f0b97f71",
+    "source_file": "README.md",
+    "source_git_blob_sha1_verified": "ab3f3e44b88459f3c59488c1f52802f08129af6d",
+    "source_sha256": "5a6e44fce92129542734a9cc031b7bd61c8042e158da6069831cc155e43872f3",
+    "related_paper": "https://doi.org/10.1109/TMECH.2026.3699839",
+    "authors": [
+      "G. Yang",
+      "Z. Zhao",
+      "Y. Deng",
+      "R. Du",
+      "Y. Zhong"
+    ],
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "coverage": "Twelve reference frequency rows for three harmonic-drive models and four motor speeds, transcribed from the source Table I.",
+    "cleaning": "Parsed the source table, carried forward merged model labels, retained published numeric precision and checked motor speed to base-frequency consistency.",
+    "limitations": "This is a compact reference table, not the vibration/current waveform dataset or 12 separate fault recordings. The source does not specify here whether every frequency is a measured peak or theoretical value. Model-to-axis mapping is not inferred. The full sensor files are linked separately by the authors and are not included."
+  },
+  "records": [
+    {
+      "model": "Model A",
+      "motor_speed_rpm": 1247,
+      "motor_base_hz": 20.78,
+      "camshaft_base_hz": 13.94,
+      "flexspline_meshing_hz": 56.32,
+      "circular_spline_base_hz": 0.28
+    },
+    {
+      "model": "Model A",
+      "motor_speed_rpm": 2492,
+      "motor_base_hz": 41.53,
+      "camshaft_base_hz": 27.86,
+      "flexspline_meshing_hz": 112.56,
+      "circular_spline_base_hz": 0.56
+    },
+    {
+      "model": "Model A",
+      "motor_speed_rpm": 3739,
+      "motor_base_hz": 62.32,
+      "camshaft_base_hz": 41.8,
+      "flexspline_meshing_hz": 168.88,
+      "circular_spline_base_hz": 0.84
+    },
+    {
+      "model": "Model A",
+      "motor_speed_rpm": 4985,
+      "motor_base_hz": 83.08,
+      "camshaft_base_hz": 55.73,
+      "flexspline_meshing_hz": 225.16,
+      "circular_spline_base_hz": 1.11
+    },
+    {
+      "model": "Model B",
+      "motor_speed_rpm": 1247,
+      "motor_base_hz": 20.78,
+      "camshaft_base_hz": 24.69,
+      "flexspline_meshing_hz": 49.88,
+      "circular_spline_base_hz": 0.25
+    },
+    {
+      "model": "Model B",
+      "motor_speed_rpm": 2492,
+      "motor_base_hz": 41.53,
+      "camshaft_base_hz": 49.35,
+      "flexspline_meshing_hz": 99.68,
+      "circular_spline_base_hz": 0.49
+    },
+    {
+      "model": "Model B",
+      "motor_speed_rpm": 3739,
+      "motor_base_hz": 62.32,
+      "camshaft_base_hz": 74.04,
+      "flexspline_meshing_hz": 149.56,
+      "circular_spline_base_hz": 0.74
+    },
+    {
+      "model": "Model B",
+      "motor_speed_rpm": 4985,
+      "motor_base_hz": 83.08,
+      "camshaft_base_hz": 98.71,
+      "flexspline_meshing_hz": 199.4,
+      "circular_spline_base_hz": 0.99
+    },
+    {
+      "model": "Model C",
+      "motor_speed_rpm": 1247,
+      "motor_base_hz": 20.78,
+      "camshaft_base_hz": 20.78,
+      "flexspline_meshing_hz": 83.96,
+      "circular_spline_base_hz": 0.42
+    },
+    {
+      "model": "Model C",
+      "motor_speed_rpm": 2492,
+      "motor_base_hz": 41.53,
+      "camshaft_base_hz": 41.53,
+      "flexspline_meshing_hz": 167.79,
+      "circular_spline_base_hz": 0.83
+    },
+    {
+      "model": "Model C",
+      "motor_speed_rpm": 3739,
+      "motor_base_hz": 62.32,
+      "camshaft_base_hz": 62.32,
+      "flexspline_meshing_hz": 251.76,
+      "circular_spline_base_hz": 1.25
+    },
+    {
+      "model": "Model C",
+      "motor_speed_rpm": 4985,
+      "motor_base_hz": 83.08,
+      "camshaft_base_hz": 83.08,
+      "flexspline_meshing_hz": 335.66,
+      "circular_spline_base_hz": 1.66
+    }
+  ]
+}
