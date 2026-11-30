@@ -1,0 +1,621 @@
+{
+  "dataset": {
+    "dataset_title": "PromptFusionNet_dataset",
+    "dataset_doi": "10.5281/zenodo.19547312",
+    "source_url": "https://zenodo.org/records/19547312",
+    "publication_date": "2026-04-13",
+    "creators": [
+      "Xie, Yuzhen"
+    ],
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_archive": "glass.zip",
+    "source_archive_size_bytes": 3337743845,
+    "source_archive_reported_md5": "6bf14af83073b26e83507ae6c1ff252c",
+    "scope": "The glass category only, from one of 15 categories described in the source. There are 50 source folders, each with a tactile force.txt file. This is not the full dataset.",
+    "verification": "The complete ZIP central directory was inspected; all 50 selected tactile members and the category text member passed their ZIP CRC32 checks and were independently SHA-256 hashed. The 3.3 GB archive was not downloaded in full, so its reported MD5 was not independently verified. Output was read back and compared.",
+    "limitations": "Prompts are from the category-level text file, not individual trial labels; their correspondence to particular images or tactile rows and factual descriptions of objects have not been independently verified. The source record claims 100 unique prompts per category, whereas this file contains 98 unique nonempty lines after exact whitespace-trimmed deduplication.",
+    "content": "98 unique nonempty category-level natural-language prompts; whitespace at line edges was removed and six exact duplicate lines were merged, with all original line numbers retained.",
+    "source_text_path": "glass/text.txt",
+    "source_text_sha256": "f9e527d307b81198a4133eb400e4c6b584643928f8f05a2fa1095e3208637b2b",
+    "source_text_encoding": "utf-8-sig",
+    "source_nonempty_lines": 104,
+    "distinct_after_cleaning": 98
+  },
+  "records": [
+    {
+      "prompt": "Take the cup that has a pink ring that goes all the way around.",
+      "source_line_numbers_one_based": [
+        1
+      ]
+    },
+    {
+      "prompt": "I want the black glass with the pink accent.",
+      "source_line_numbers_one_based": [
+        2
+      ]
+    },
+    {
+      "prompt": "Get the black glass that has a pink stripe near the bottom.",
+      "source_line_numbers_one_based": [
+        3
+      ]
+    },
+    {
+      "prompt": "Move the glass carefully because the pink band is just paint.",
+      "source_line_numbers_one_based": [
+        4
+      ]
+    },
+    {
+      "prompt": "Lift the glass that is black except for a pink band.",
+      "source_line_numbers_one_based": [
+        5,
+        101
+      ]
+    },
+    {
+      "prompt": "Your task is to pick up the glass that has a pink ring.",
+      "source_line_numbers_one_based": [
+        6
+      ]
+    },
+    {
+      "prompt": "Pick up the glass by its base to avoid smudging the pink band.",
+      "source_line_numbers_one_based": [
+        7,
+        82
+      ]
+    },
+    {
+      "prompt": "Can you grasp the glass that has a pink decorative band near the top?",
+      "source_line_numbers_one_based": [
+        8
+      ]
+    },
+    {
+      "prompt": "Fetch the black drinking glass with a pink decoration.",
+      "source_line_numbers_one_based": [
+        9
+      ]
+    },
+    {
+      "prompt": "Grasp the black glass by its base.",
+      "source_line_numbers_one_based": [
+        10
+      ]
+    },
+    {
+      "prompt": "I need the glass that has a pink circle around the middle.",
+      "source_line_numbers_one_based": [
+        11
+      ]
+    },
+    {
+      "prompt": "Take the glass that has a pink circle just above the base.",
+      "source_line_numbers_one_based": [
+        12
+      ]
+    },
+    {
+      "prompt": "Move the glass that has a pink ring just below the lip.",
+      "source_line_numbers_one_based": [
+        13
+      ]
+    },
+    {
+      "prompt": "Handle the cup because the black glass is thin and the pink band is fragile.",
+      "source_line_numbers_one_based": [
+        14
+      ]
+    },
+    {
+      "prompt": "Lift the black glass with a pink band, holding it firmly but gently.",
+      "source_line_numbers_one_based": [
+        15
+      ]
+    },
+    {
+      "prompt": "Can you lift the glass that has a pink stripe in the middle?",
+      "source_line_numbers_one_based": [
+        16
+      ]
+    },
+    {
+      "prompt": "Get the black tumbler with a pink band near the bottom.",
+      "source_line_numbers_one_based": [
+        17
+      ]
+    },
+    {
+      "prompt": "Pick up the tumbler that has a pink band that is about half an inch wide.",
+      "source_line_numbers_one_based": [
+        18,
+        97
+      ]
+    },
+    {
+      "prompt": "I need you to retrieve the cup with a pink circle around its body.",
+      "source_line_numbers_one_based": [
+        19
+      ]
+    },
+    {
+      "prompt": "Your task is to grasp the tumbler with a pink circle that is smooth.",
+      "source_line_numbers_one_based": [
+        20
+      ]
+    },
+    {
+      "prompt": "Handle the black cup with the pink accent, do not drop it.",
+      "source_line_numbers_one_based": [
+        21
+      ]
+    },
+    {
+      "prompt": "Take the black cup with the pink decoration from the shelf.",
+      "source_line_numbers_one_based": [
+        22
+      ]
+    },
+    {
+      "prompt": "The black glass with pink accents should be lifted with care.",
+      "source_line_numbers_one_based": [
+        23
+      ]
+    },
+    {
+      "prompt": "Move the glass that has a pink decoration that is painted on.",
+      "source_line_numbers_one_based": [
+        24
+      ]
+    },
+    {
+      "prompt": "Fetch the cup with a small pink stripe near the rim.",
+      "source_line_numbers_one_based": [
+        25
+      ]
+    },
+    {
+      "prompt": "Grasp the glass that is black with a pink accent ring.",
+      "source_line_numbers_one_based": [
+        26
+      ]
+    },
+    {
+      "prompt": "The black cup with a pink ring is lightweight but breakable.",
+      "source_line_numbers_one_based": [
+        27
+      ]
+    },
+    {
+      "prompt": "Your job is to lift the glass that has a pink band at the middle.",
+      "source_line_numbers_one_based": [
+        28
+      ]
+    },
+    {
+      "prompt": "Can you take the tumbler that has a pink circle around the middle?",
+      "source_line_numbers_one_based": [
+        29
+      ]
+    },
+    {
+      "prompt": "Pick up the glass that has a pink band just below the middle.",
+      "source_line_numbers_one_based": [
+        30
+      ]
+    },
+    {
+      "prompt": "Move the black tumbler with the pink stripe to the right.",
+      "source_line_numbers_one_based": [
+        31
+      ]
+    },
+    {
+      "prompt": "Take the black glass that has a pink ring near the rim.",
+      "source_line_numbers_one_based": [
+        32
+      ]
+    },
+    {
+      "prompt": "Lift the black glass by its side, not by the rim.",
+      "source_line_numbers_one_based": [
+        33,
+        91
+      ]
+    },
+    {
+      "prompt": "Get the glass that has a pink ring around its waist.",
+      "source_line_numbers_one_based": [
+        34
+      ]
+    },
+    {
+      "prompt": "I need you to lift the glass that has a pink band near the bottom.",
+      "source_line_numbers_one_based": [
+        35
+      ]
+    },
+    {
+      "prompt": "Your task is to lift the black cup with a pink stripe.",
+      "source_line_numbers_one_based": [
+        36
+      ]
+    },
+    {
+      "prompt": "Grasp the black tumbler that has a pink decorative ring.",
+      "source_line_numbers_one_based": [
+        37
+      ]
+    },
+    {
+      "prompt": "Fetch the black glass that has a pink stripe near the bottom.",
+      "source_line_numbers_one_based": [
+        38
+      ]
+    },
+    {
+      "prompt": "Handle the glass by its side, not by the pink band.",
+      "source_line_numbers_one_based": [
+        39,
+        96
+      ]
+    },
+    {
+      "prompt": "Take the cup that has a pink band that is slightly recessed.",
+      "source_line_numbers_one_based": [
+        40
+      ]
+    },
+    {
+      "prompt": "Move the glass that has a pink ring that is slightly raised.",
+      "source_line_numbers_one_based": [
+        41
+      ]
+    },
+    {
+      "prompt": "I want the black glass that has a pink band around the middle.",
+      "source_line_numbers_one_based": [
+        42
+      ]
+    },
+    {
+      "prompt": "Pick up the black glass gently because the pink paint may scratch.",
+      "source_line_numbers_one_based": [
+        43
+      ]
+    },
+    {
+      "prompt": "Can you pick up the black cup with a pink circle around the outside?",
+      "source_line_numbers_one_based": [
+        44
+      ]
+    },
+    {
+      "prompt": "Your job is to grasp the glass with a pink stripe around it.",
+      "source_line_numbers_one_based": [
+        45
+      ]
+    },
+    {
+      "prompt": "Handle the glass gently because it is fragile.",
+      "source_line_numbers_one_based": [
+        46
+      ]
+    },
+    {
+      "prompt": "Lift the black drinking glass carefully.",
+      "source_line_numbers_one_based": [
+        47
+      ]
+    },
+    {
+      "prompt": "Grasp the tumbler that has a pink accent that is not slippery.",
+      "source_line_numbers_one_based": [
+        48
+      ]
+    },
+    {
+      "prompt": "Get the black glass cup.",
+      "source_line_numbers_one_based": [
+        49
+      ]
+    },
+    {
+      "prompt": "Take the glass that feels smooth and cold to the touch.",
+      "source_line_numbers_one_based": [
+        50
+      ]
+    },
+    {
+      "prompt": "I need you to pick up the black tumbler with a pink circle.",
+      "source_line_numbers_one_based": [
+        51
+      ]
+    },
+    {
+      "prompt": "Pick up the glass by its base to avoid smearing the pink ring.",
+      "source_line_numbers_one_based": [
+        52
+      ]
+    },
+    {
+      "prompt": "Your task is to pick up the glass with a pink stripe that is raised.",
+      "source_line_numbers_one_based": [
+        53
+      ]
+    },
+    {
+      "prompt": "Fetch the black tumbler with a pink stripe that goes all around.",
+      "source_line_numbers_one_based": [
+        54
+      ]
+    },
+    {
+      "prompt": "Take the glass that has a pink ring that is about a quarter inch thick.",
+      "source_line_numbers_one_based": [
+        55
+      ]
+    },
+    {
+      "prompt": "Move the glass with a pink decoration to the left side.",
+      "source_line_numbers_one_based": [
+        56
+      ]
+    },
+    {
+      "prompt": "Can you lift the black tumbler that has a pink ring near the top?",
+      "source_line_numbers_one_based": [
+        57
+      ]
+    },
+    {
+      "prompt": "Lift the cup with a pink band that stands out against the black.",
+      "source_line_numbers_one_based": [
+        58
+      ]
+    },
+    {
+      "prompt": "Get the black cup that has a pink band that feels smooth to the touch.",
+      "source_line_numbers_one_based": [
+        59
+      ]
+    },
+    {
+      "prompt": "Your job is to take the black cup with the pink circle.",
+      "source_line_numbers_one_based": [
+        60
+      ]
+    },
+    {
+      "prompt": "Grasp the black glass with a pink accent, avoiding the rim.",
+      "source_line_numbers_one_based": [
+        61,
+        99
+      ]
+    },
+    {
+      "prompt": "Take the cup that has a pink band that is a different shade of pink.",
+      "source_line_numbers_one_based": [
+        62
+      ]
+    },
+    {
+      "prompt": "Handle the cup because the glass is thin and could break.",
+      "source_line_numbers_one_based": [
+        63
+      ]
+    },
+    {
+      "prompt": "I need you to pick up the glass with a pink stripe that is near the rim.",
+      "source_line_numbers_one_based": [
+        64
+      ]
+    },
+    {
+      "prompt": "Fetch the glass that has a pink ring that feels smooth.",
+      "source_line_numbers_one_based": [
+        65
+      ]
+    },
+    {
+      "prompt": "Can you retrieve the glass with the pink stripe near the rim?",
+      "source_line_numbers_one_based": [
+        66
+      ]
+    },
+    {
+      "prompt": "Lift the tumbler with a pink accent, using two hands if needed.",
+      "source_line_numbers_one_based": [
+        67
+      ]
+    },
+    {
+      "prompt": "Pick up the glass that has a pink circle that is about one inch wide.",
+      "source_line_numbers_one_based": [
+        68
+      ]
+    },
+    {
+      "prompt": "Move the black cup that has a pink decoration that is chip-resistant.",
+      "source_line_numbers_one_based": [
+        69
+      ]
+    },
+    {
+      "prompt": "Take the black tumbler with a single pink line.",
+      "source_line_numbers_one_based": [
+        70
+      ]
+    },
+    {
+      "prompt": "Your task is to lift the cup with a pink stripe that is slightly glossy.",
+      "source_line_numbers_one_based": [
+        71
+      ]
+    },
+    {
+      "prompt": "Get the glass that has a pink ring that is flush with the surface.",
+      "source_line_numbers_one_based": [
+        72
+      ]
+    },
+    {
+      "prompt": "Handle the black tumbler with the pink decoration gently.",
+      "source_line_numbers_one_based": [
+        73
+      ]
+    },
+    {
+      "prompt": "Can you grab the black cup with the pink trim?",
+      "source_line_numbers_one_based": [
+        74
+      ]
+    },
+    {
+      "prompt": "Grasp the glass that has a single pink line around it.",
+      "source_line_numbers_one_based": [
+        75
+      ]
+    },
+    {
+      "prompt": "Fetch the cup with a pink stripe that is matte finish.",
+      "source_line_numbers_one_based": [
+        76
+      ]
+    },
+    {
+      "prompt": "Move the black glass tumbler from the table.",
+      "source_line_numbers_one_based": [
+        77
+      ]
+    },
+    {
+      "prompt": "Take the glass that has a pink band just above the base.",
+      "source_line_numbers_one_based": [
+        78
+      ]
+    },
+    {
+      "prompt": "I want the glass that has a pink ring that is slightly textured.",
+      "source_line_numbers_one_based": [
+        79
+      ]
+    },
+    {
+      "prompt": "Lift the tumbler carefully because the pink band is fragile.",
+      "source_line_numbers_one_based": [
+        80
+      ]
+    },
+    {
+      "prompt": "Get the black cup that has a pink ring that is not shiny.",
+      "source_line_numbers_one_based": [
+        81
+      ]
+    },
+    {
+      "prompt": "Your task is to take the black cup that has a pink ring.",
+      "source_line_numbers_one_based": [
+        83
+      ]
+    },
+    {
+      "prompt": "Move the glass carefully because the pink band is hand-painted.",
+      "source_line_numbers_one_based": [
+        84
+      ]
+    },
+    {
+      "prompt": "Fetch the black tumbler with a pink accent, supporting the bottom.",
+      "source_line_numbers_one_based": [
+        85
+      ]
+    },
+    {
+      "prompt": "Handle the glass by its bottom because the pink band may rub off.",
+      "source_line_numbers_one_based": [
+        86
+      ]
+    },
+    {
+      "prompt": "Grasp the black tumbler with the pink accent, supporting the bottom.",
+      "source_line_numbers_one_based": [
+        87
+      ]
+    },
+    {
+      "prompt": "I want the black glass with a pink ring that is near the bottom.",
+      "source_line_numbers_one_based": [
+        88
+      ]
+    },
+    {
+      "prompt": "Pick up the black glass with a pink accent, using a gentle grip.",
+      "source_line_numbers_one_based": [
+        89
+      ]
+    },
+    {
+      "prompt": "Take the cup that has a pink band that is slightly glossy.",
+      "source_line_numbers_one_based": [
+        90
+      ]
+    },
+    {
+      "prompt": "Can you lift the black cup that has a pink band in the middle?",
+      "source_line_numbers_one_based": [
+        92
+      ]
+    },
+    {
+      "prompt": "Move the glass that has a pink ring that matches the tablecloth.",
+      "source_line_numbers_one_based": [
+        93
+      ]
+    },
+    {
+      "prompt": "Get the black cup that has a pink stripe near the base.",
+      "source_line_numbers_one_based": [
+        94
+      ]
+    },
+    {
+      "prompt": "Your task is to grasp the glass with a pink stripe around it.",
+      "source_line_numbers_one_based": [
+        95
+      ]
+    },
+    {
+      "prompt": "Fetch the glass with a pink ring that is just above the base.",
+      "source_line_numbers_one_based": [
+        98
+      ]
+    },
+    {
+      "prompt": "Take the black tumbler that has a pink stripe that goes all around.",
+      "source_line_numbers_one_based": [
+        100
+      ]
+    },
+    {
+      "prompt": "The black glass with a pink band is for serving cold drinks.",
+      "source_line_numbers_one_based": [
+        102
+      ]
+    },
+    {
+      "prompt": "The black tumbler with a pink ring is elegant but delicate.",
+      "source_line_numbers_one_based": [
+        103
+      ]
+    },
+    {
+      "prompt": "Handle the cup carefully because the pink decoration is just enamel.",
+      "source_line_numbers_one_based": [
+        104
+      ]
+    }
+  ]
+}
