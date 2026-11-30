@@ -1,0 +1,1089 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing</title></head><body><p>Source: <a href="https://arxiv.org/abs/2608.17962v1">arXiv:2608.17962v1</a>, by Tengbo Yu, Jiahao Wu, Hanning Wang, Rui Chen, Chuanhou Liu, Chuang Sun, and Hangxin Liu. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Adapted by removing page scripts, styles and figure image files; article text, tables, formulas, captions and references are retained. Source HTML SHA-256: 9a5d4fe6ab67de734ca4dd24e774182451037612b9156f6a58de9011c5eb46cd.</p><article class="ltx_document ltx_authors_1line">
+<h1 class="ltx_title ltx_font_bold ltx_title_document">PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing
+</h1>
+<div class="ltx_authors">
+<span class="ltx_creator ltx_role_author">
+<span class="ltx_personname">Tengbo Yu
+</span><span class="ltx_author_notes"><span class="ltx_author_notes_content">
+<span class="ltx_contact ltx_role_affiliation"><span class="ltx_contact_name">Affiliation: </span> State Key Laboratory of General Artificial Intelligence, School of Intelligence Science and Technology, Peking University, Emails: <span class="ltx_text ltx_font_typewriter" id="id1">yutengbo26@stu.pku.edu.cn</span>.
+</span>
+<span class="ltx_contact ltx_role_affiliation"><span class="ltx_contact_name">Affiliation: </span> Delta Intelligence.
+</span></span></span></span>
+<span class="ltx_author_before">  </span><span class="ltx_creator ltx_role_author">
+<span class="ltx_personname">Jiahao Wu
+</span><span class="ltx_author_notes"><span class="ltx_author_notes_content">
+<span class="ltx_contact ltx_role_affiliation"><span class="ltx_contact_name">Affiliation: </span> Delta Intelligence.
+</span></span></span></span>
+<span class="ltx_author_before">  </span><span class="ltx_creator ltx_role_author">
+<span class="ltx_personname">Hanning Wang
+</span><span class="ltx_author_notes"><span class="ltx_author_notes_content">
+<span class="ltx_contact ltx_role_affiliation"><span class="ltx_contact_name">Affiliation: </span> State Key Laboratory of General Artificial Intelligence, School of Intelligence Science and Technology, Peking University, Emails: <span class="ltx_text ltx_font_typewriter" id="id2">yutengbo26@stu.pku.edu.cn</span>.
+</span></span></span></span>
+<span class="ltx_author_before">  </span><span class="ltx_creator ltx_role_author">
+<span class="ltx_personname">Rui Chen
+</span><span class="ltx_author_notes"><span class="ltx_author_notes_content">
+<span class="ltx_contact ltx_role_affiliation"><span class="ltx_contact_name">Affiliation: </span> PKU-Wuhan Institute for Artificial Intelligence.
+</span></span></span></span>
+<span class="ltx_author_before">  </span><span class="ltx_creator ltx_role_author">
+<span class="ltx_personname">Chuanhou Liu
+</span><span class="ltx_author_notes"><span class="ltx_author_notes_content">
+<span class="ltx_contact ltx_role_affiliation"><span class="ltx_contact_name">Affiliation: </span> Hubei Humanoid Robot Innovation Center Co., Ltd.
+</span></span></span></span>
+<span class="ltx_author_before">  </span><span class="ltx_creator ltx_role_author">
+<span class="ltx_personname">Chuang Sun
+</span><span class="ltx_author_notes"><span class="ltx_author_notes_content">
+<span class="ltx_contact ltx_role_affiliation"><span class="ltx_contact_name">Affiliation: </span> China Academy of Information and Communications Technology.
+</span></span></span></span>
+<span class="ltx_author_before">  </span><span class="ltx_creator ltx_role_author">
+<span class="ltx_personname">Hangxin Liu
+</span><span class="ltx_note ltx_note_frontmatter ltx_thanks_correspondence ltx_role_thanks" id="id3"><sup class="ltx_note_mark">†</sup><span class="ltx_note_outer"><span class="ltx_note_content"><sup class="ltx_note_mark">†</sup><span class="ltx_note_type">thanks: </span><sup class="ltx_sup" id="id3.1">†</sup> Corresponding author. Email: <span class="ltx_text ltx_font_typewriter" id="id3.2">hx.liu@pku.edu.cn.</span></span></span></span></span></div>
+<div class="ltx_abstract" id="abstract1"><h6 class="ltx_title ltx_title_abstract">Abstract</h6>
+<p class="ltx_p" id="abstract1.1">Recent progress in robotic learning has been fueled by large-scale datasets collected in everyday environments. However, most existing datasets emphasize short-horizon, low-contact tasks such as pick-and-place, and therefore do not capture the precision control, force/torque or tactile regulation, and multimodal feedback required for industrial assembly. To address this gap, we introduce <span class="ltx_text" id="abstract1.1.1">PRISM</span>, a large-scale multimodal dataset for contact-rich industrial operations. The dataset spans more than 25 manipulation tasks (e.g., <span class="ltx_text ltx_font_italic" id="abstract1.1.2">electronic components plug/unplug, conveyor-based sorting</span>) and covers diverse mechanical constraints. <span class="ltx_text" id="abstract1.1.3">PRISM</span> includes more than 5,000 trajectories totaling 45 hours of teleoperated demonstrations, recorded using synchronized multi-view RGB-D, force/torque, tactile, and robot-state measurements. In contrast to datasets collected in household or laboratory settings, <span class="ltx_text" id="abstract1.1.4">PRISM</span> provides a realistic benchmark for multimodal perception and control under high-precision industrial constraints, and serves as a foundation for contact-rich, generalizable manipulation in real-world manufacturing environments. The dataset is open-sourced at: <a class="ltx_ref ltx_url ltx_font_typewriter" href="https://tengbo-yu.github.io/PRISM/" title="">https://tengbo-yu.github.io/PRISM/</a></p>
+</div>
+<section class="ltx_section" id="S1">
+<h2 class="ltx_title ltx_title_section"><span class="ltx_tag ltx_tag_section">I </span><span class="ltx_text ltx_font_smallcaps" id="S1.2">Introduction</span></h2>
+<figure class="ltx_figure" id="S1.F1">
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S1.F1.4">Fig. 1</span>: </span><span class="ltx_text" id="S1.F1.5"> <span class="ltx_text ltx_font_bold" id="S1.F1.5.1">Overview of <span class="ltx_text" id="S1.F1.5.1.1">PRISM</span> dataset.</span> We collect data using multiple robot platforms in diverse environments. Each manipulation episode includes synchronized multimodal observations, including visual, force, and proprioceptive signals, with tactile signals available for a subset of episodes.. For each episode, the full manipulation process is captured with well-calibrated multi-view cameras. The dataset spans a wide range of manipulation skills, and each episode is paired with a corresponding language description. In total, we provide more than 5,000 robot trajectories and 5,000 paired human demonstrations, covering over 45 hours of interaction across more than 25 tasks.
+</span></figcaption>
+</figure>
+<div class="ltx_para" id="S1.p1">
+<p class="ltx_p" id="S1.p1.1">Robotic learning has recently undergone a paradigm shift driven by large-scale datasets collected in diverse everyday environments <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib32" title="">1</a>]</cite>. By leveraging broad visual coverage and imitation learning at scale, robots have demonstrated encouraging generalization for short-horizon, low-contact manipulation skills <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib9" title="">2</a>, <a class="ltx_ref" href="#bib.bib10" title="">3</a>, <a class="ltx_ref" href="#bib.bib26" title="">4</a>, <a class="ltx_ref" href="#bib.bib28" title="">5</a>]</cite>. Such datasets have powered substantial advances in modern robotics, allowing learning-based methods to perform strongly on a wide range of problems, from motion planning <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib25" title="">6</a>, <a class="ltx_ref" href="#bib.bib13" title="">7</a>, <a class="ltx_ref" href="#bib.bib15" title="">8</a>, <a class="ltx_ref" href="#bib.bib33" title="">9</a>]</cite> and task planning <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib34" title="">10</a>, <a class="ltx_ref" href="#bib.bib14" title="">11</a>, <a class="ltx_ref" href="#bib.bib35" title="">12</a>, <a class="ltx_ref" href="#bib.bib36" title="">13</a>]</cite> to locomotion <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib37" title="">14</a>, <a class="ltx_ref" href="#bib.bib8" title="">15</a>]</cite> and anomaly detection <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib34" title="">10</a>, <a class="ltx_ref" href="#bib.bib38" title="">16</a>, <a class="ltx_ref" href="#bib.bib5" title="">17</a>]</cite>. However, this progress has not yet translated to industrial assembly, where task success depends on tight tolerance, persistent contact, and precise force/torque or tactile regulation. In such settings, vision alone is often insufficient: minute misalignments, frictional sticking, compliance, and insertion jamming can be visually ambiguous but are immediately expressed through force/torque or tactile signals and other contact cues <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib20" title="">18</a>, <a class="ltx_ref" href="#bib.bib22" title="">19</a>, <a class="ltx_ref" href="#bib.bib21" title="">20</a>]</cite>. Consequently, industrial manipulation demands learning not only from perception, but also how to control interaction reliably throughout long-horizon procedures.</p>
+</div>
+<div class="ltx_para" id="S1.p2">
+<p class="ltx_p" id="S1.p2.1">A key bottleneck is the mismatch between existing robot learning datasets and the requirements of industrial operations. Many widely used datasets emphasize primitive skills (e.g., pick-and-place, in-hand manipulation, lifting, and stacking) <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib11" title="">21</a>, <a class="ltx_ref" href="#bib.bib31" title="">22</a>, <a class="ltx_ref" href="#bib.bib17" title="">23</a>]</cite> that are typically short-horizon and weakly contact-dependent <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib7" title="">24</a>, <a class="ltx_ref" href="#bib.bib17" title="">23</a>, <a class="ltx_ref" href="#bib.bib11" title="">21</a>]</cite>, and therefore do not provide the high-resolution contact information needed for precision assembly. As highlighted in prior work, such primitive-focused datasets "failed to provide the critical data necessary for precise, contact-rich manipulation," while long-horizon assembly and disassembly require accurate contact measurements—especially force/torque and tactile—that visual sensing alone cannot reliably capture <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib30" title="">25</a>, <a class="ltx_ref" href="#bib.bib39" title="">26</a>, <a class="ltx_ref" href="#bib.bib40" title="">27</a>, <a class="ltx_ref" href="#bib.bib41" title="">28</a>]</cite>. Recent efforts, such as REASSEMBLE, begin to address long-horizon and contact-rich scenarios by incorporating richer sensing streams such as multi-view cameras and six-axis force/torque measurements, demonstrating the importance of multimodal supervision for tight-tolerance manipulation <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib6" title="">29</a>, <a class="ltx_ref" href="#bib.bib23" title="">30</a>]</cite>. However, the remaining gap is not only dataset scale. Existing resources rarely combine multi-embodiment robot platforms, synchronized multimodal sensing, industrial contact-rich procedures, and diverse teleoperation interfaces within one unified dataset. This combination is essential for learning policies that must transfer across robot bodies, sensing modalities, operators, and contact conditions in production-like settings.</p>
+</div>
+<div class="ltx_para" id="S1.p3">
+<p class="ltx_p" id="S1.p3.1">To bridge this gap, we present <span class="ltx_text" id="S1.p3.1.1">PRISM</span>, a large-scale multimodal dataset for contact-rich industrial operations. <span class="ltx_text" id="S1.p3.1.2">PRISM</span> covers 25 manipulation tasks, including <span class="ltx_text ltx_font_typewriter" id="S1.p3.1.3">installing bearings, automotive material sorting</span> and so on, spanning diverse mechanical constraints representative of real industrial processes. We collect over 5,000 teleoperated trajectories totaling more than 45 hours, recorded with synchronized multi-view RGB-D, six-axis force/torque, and robot state streams, with tactile sensing included for a subset of episodes. We provide a comparison of commonly used robot learning datasets and their properties in Table <a class="ltx_ref" href="#S2.T1" title="TABLE I ‣ II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">I</span></a>. Compared with existing datasets collected in household or laboratory environments, <span class="ltx_text" id="S1.p3.1.4">PRISM</span> offers a realistic benchmark for learning multimodal policies under high-precision industrial constraints, emphasizing contact-rich interactions and stringent tolerances. Crucially, <span class="ltx_text" id="S1.p3.1.5">PRISM</span> is designed around three dataset principles aligned with industrial requirements: higher capture standards, broader multimodal coverage, and large-scale diversity. First, we emphasize high-fidelity sensing, accurate calibration, and strict temporal synchronization to ensure that subtle contact events and force/torque transitions, as well as tactile transitions when available, are captured reliably. Second, we provide comprehensive multimodal observations that support learning contact-rich representations and controllers beyond purely visual policies. Third, we scale demonstrations across multiple tasks, robots, data collection platforms, and constraint structures to encourage generalization across industrial operation families. By offering a rich, multimodal dataset, <span class="ltx_text" id="S1.p3.1.6">PRISM</span> fosters the development of adaptive and versatile robotic systems capable of tackling the challenges of long-horizon, contact-rich manipulation. To summarize, our contributions are as follows:</p>
+<ol class="ltx_enumerate" id="S1.I1">
+<li class="ltx_item" id="S1.I1.i1"><span class="ltx_tag ltx_tag_item">1.</span>
+<div class="ltx_para" id="S1.I1.i1.p1">
+<p class="ltx_p" id="S1.I1.i1.p1.1"><span class="ltx_text ltx_font_bold" id="S1.I1.i1.p1.1.1">Industrial realism with contact-rich constraints.</span> We introduce <span class="ltx_text" id="S1.I1.i1.p1.1.2">PRISM</span>, a multimodal dataset centered on high-precision industrial operations with diverse mechanical constraints.</p>
+</div></li>
+<li class="ltx_item" id="S1.I1.i2"><span class="ltx_tag ltx_tag_item">2.</span>
+<div class="ltx_para" id="S1.I1.i2.p1">
+<p class="ltx_p" id="S1.I1.i2.p1.1"><span class="ltx_text ltx_font_bold" id="S1.I1.i2.p1.1.1">High-fidelity synchronized multimodal data.</span> <span class="ltx_text" id="S1.I1.i2.p1.1.2">PRISM</span> provides time-aligned multi-view RGB-D, six-axis force/torque, robot state streams, and tactile signals for a subset of episodes for contact-rich learning.</p>
+</div></li>
+<li class="ltx_item" id="S1.I1.i3"><span class="ltx_tag ltx_tag_item">3.</span>
+<div class="ltx_para" id="S1.I1.i3.p1">
+<p class="ltx_p" id="S1.I1.i3.p1.1"><span class="ltx_text ltx_font_bold" id="S1.I1.i3.p1.1.1">Scale for generalizable industrial manipulation.</span> <span class="ltx_text" id="S1.I1.i3.p1.1.2">PRISM</span> contains more than 5,000 trajectories and more than 45 hours of demonstrations, enabling systematic training and evaluation of multimodal perception and control under industrial constraints.</p>
+</div></li>
+</ol>
+</div>
+</section>
+<section class="ltx_section" id="S2">
+<h2 class="ltx_title ltx_title_section"><span class="ltx_tag ltx_tag_section">II </span><span class="ltx_text ltx_font_smallcaps" id="S2.2">Related Work</span></h2>
+<figure class="ltx_table" id="S2.T1">
+<table class="ltx_tabular ltx_centering ltx_guessed_headers ltx_align_middle" id="S2.T1.3">
+<thead class="ltx_thead">
+<tr class="ltx_tr" id="S2.T1.3.1">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_column ltx_border_tt" id="S2.T1.3.1.1">Dataset</th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_tt" id="S2.T1.3.1.2"># Demos</th>
+<th class="ltx_td ltx_align_left ltx_align_top ltx_th ltx_th_column ltx_border_tt" id="S2.T1.3.1.3">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.1.3.1">
+<span class="ltx_p" id="S2.T1.3.1.3.1.1">Sensors</span>
+</span></th>
+<th class="ltx_td ltx_align_left ltx_align_top ltx_th ltx_th_column ltx_border_tt" id="S2.T1.3.1.4">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.1.4.1">
+<span class="ltx_p" id="S2.T1.3.1.4.1.1">Robot</span>
+</span></th>
+<th class="ltx_td ltx_align_left ltx_align_top ltx_th ltx_th_column ltx_border_tt" id="S2.T1.3.1.5">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.1.5.1">
+<span class="ltx_p" id="S2.T1.3.1.5.1.1">Collection Method</span>
+</span></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_tt" id="S2.T1.3.1.6">Contact Rich</th></tr>
+</thead>
+<tbody class="ltx_tbody">
+<tr class="ltx_tr" id="S2.T1.3.2">
+<td class="ltx_td ltx_align_left ltx_border_t" id="S2.T1.3.2.1">BC-Z <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib12" title="">31</a>]</cite></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S2.T1.3.2.2">263k</td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S2.T1.3.2.3">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.2.3.1">
+<span class="ltx_p" id="S2.T1.3.2.3.1.1">1 RGB Camera, Robot Proprioception</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S2.T1.3.2.4">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.2.4.1">
+<span class="ltx_p" id="S2.T1.3.2.4.1.1">Everyday Robots</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S2.T1.3.2.5">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.2.5.1">
+<span class="ltx_p" id="S2.T1.3.2.5.1.1">VR teleoperation</span>
+</span></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S2.T1.3.2.6"><span class="ltx_text" id="S2.T1.3.2.6.1">✗</span></td></tr>
+<tr class="ltx_tr" id="S2.T1.3.3">
+<td class="ltx_td ltx_align_left" id="S2.T1.3.3.1">RT-1 <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib15" title="">8</a>]</cite></td>
+<td class="ltx_td ltx_align_center" id="S2.T1.3.3.2">130k</td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.3.3">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.3.3.1">
+<span class="ltx_p" id="S2.T1.3.3.3.1.1">1 RGB Camera, Robot Proprioception</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.3.4">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.3.4.1">
+<span class="ltx_p" id="S2.T1.3.3.4.1.1">Everyday Robots</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.3.5">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.3.5.1">
+<span class="ltx_p" id="S2.T1.3.3.5.1.1">VR teleoperation</span>
+</span></td>
+<td class="ltx_td ltx_align_center" id="S2.T1.3.3.6"><span class="ltx_text" id="S2.T1.3.3.6.1">✗</span></td></tr>
+<tr class="ltx_tr" id="S2.T1.3.4">
+<td class="ltx_td ltx_align_left" id="S2.T1.3.4.1">BridgeDatav2 <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib1" title="">32</a>]</cite></td>
+<td class="ltx_td ltx_align_center" id="S2.T1.3.4.2">60.1k</td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.4.3">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.4.3.1">
+<span class="ltx_p" id="S2.T1.3.4.3.1.1">4 RGB Cameras, 1 Depth Camera, Robot Proprioception</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.4.4">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.4.4.1">
+<span class="ltx_p" id="S2.T1.3.4.4.1.1">WidowX</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.4.5">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.4.5.1">
+<span class="ltx_p" id="S2.T1.3.4.5.1.1">VR teleoperation</span>
+</span></td>
+<td class="ltx_td ltx_align_center" id="S2.T1.3.4.6"><span class="ltx_text" id="S2.T1.3.4.6.1">✗</span></td></tr>
+<tr class="ltx_tr" id="S2.T1.3.5">
+<td class="ltx_td ltx_align_left" id="S2.T1.3.5.1">FurnitureBench <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib16" title="">33</a>]</cite></td>
+<td class="ltx_td ltx_align_center" id="S2.T1.3.5.2">5.1k</td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.5.3">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.5.3.1">
+<span class="ltx_p" id="S2.T1.3.5.3.1.1">2 RGB Cameras, Robot Proprioception</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.5.4">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.5.4.1">
+<span class="ltx_p" id="S2.T1.3.5.4.1.1">Franka</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.5.5">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.5.5.1">
+<span class="ltx_p" id="S2.T1.3.5.5.1.1">VR teleoperation</span>
+</span></td>
+<td class="ltx_td ltx_align_center" id="S2.T1.3.5.6"><span class="ltx_text" id="S2.T1.3.5.6.1">✓</span></td></tr>
+<tr class="ltx_tr" id="S2.T1.3.6">
+<td class="ltx_td ltx_align_left" id="S2.T1.3.6.1">DROID <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib17" title="">23</a>]</cite></td>
+<td class="ltx_td ltx_align_center" id="S2.T1.3.6.2">76k</td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.6.3">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.6.3.1">
+<span class="ltx_p" id="S2.T1.3.6.3.1.1">3 RGBD Cameras, Robot Proprioception</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.6.4">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.6.4.1">
+<span class="ltx_p" id="S2.T1.3.6.4.1.1">Franka Emika Panda Research 3</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.6.5">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.6.5.1">
+<span class="ltx_p" id="S2.T1.3.6.5.1.1">VR teleoperation</span>
+</span></td>
+<td class="ltx_td ltx_align_center" id="S2.T1.3.6.6"><span class="ltx_text" id="S2.T1.3.6.6.1">✓</span></td></tr>
+<tr class="ltx_tr" id="S2.T1.3.7">
+<td class="ltx_td ltx_align_left" id="S2.T1.3.7.1">RH20T <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib7" title="">24</a>]</cite></td>
+<td class="ltx_td ltx_align_center" id="S2.T1.3.7.2">110k</td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.7.3">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.7.3.1">
+<span class="ltx_p" id="S2.T1.3.7.3.1.1">8-10 RGBD Cameras, 1 Microphone, F/T Sensor</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.7.4">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.7.4.1">
+<span class="ltx_p" id="S2.T1.3.7.4.1.1">Multiple</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.7.5">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.7.5.1">
+<span class="ltx_p" id="S2.T1.3.7.5.1.1">haptic teleoperation</span>
+</span></td>
+<td class="ltx_td ltx_align_center" id="S2.T1.3.7.6"><span class="ltx_text" id="S2.T1.3.7.6.1">✓</span></td></tr>
+<tr class="ltx_tr" id="S2.T1.3.8">
+<td class="ltx_td ltx_align_left" id="S2.T1.3.8.1">Assembly101 <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib18" title="">34</a>]</cite></td>
+<td class="ltx_td ltx_align_center" id="S2.T1.3.8.2">4.3k</td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.8.3">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.8.3.1">
+<span class="ltx_p" id="S2.T1.3.8.3.1.1">8 RGB Cameras, 4 Mono Cameras</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.8.4">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.8.4.1">
+<span class="ltx_p" id="S2.T1.3.8.4.1.1">N/A</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.8.5">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.8.5.1">
+<span class="ltx_p" id="S2.T1.3.8.5.1.1">Human demonstration</span>
+</span></td>
+<td class="ltx_td ltx_align_center" id="S2.T1.3.8.6"><span class="ltx_text" id="S2.T1.3.8.6.1">✓</span></td></tr>
+<tr class="ltx_tr" id="S2.T1.3.9">
+<td class="ltx_td ltx_align_left" id="S2.T1.3.9.1">FAILURE <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib19" title="">35</a>]</cite></td>
+<td class="ltx_td ltx_align_center" id="S2.T1.3.9.2">229</td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.9.3">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.9.3.1">
+<span class="ltx_p" id="S2.T1.3.9.3.1.1">1 RGBD Camera, 1 Microphone</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.9.4">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.9.4.1">
+<span class="ltx_p" id="S2.T1.3.9.4.1.1">Baxter</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.9.5">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.9.5.1">
+<span class="ltx_p" id="S2.T1.3.9.5.1.1">Scripted</span>
+</span></td>
+<td class="ltx_td ltx_align_center" id="S2.T1.3.9.6"><span class="ltx_text" id="S2.T1.3.9.6.1">✗</span></td></tr>
+<tr class="ltx_tr" id="S2.T1.3.10">
+<td class="ltx_td ltx_align_left" id="S2.T1.3.10.1">REASSEMBLE <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib6" title="">29</a>]</cite></td>
+<td class="ltx_td ltx_align_center" id="S2.T1.3.10.2">4k</td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.10.3">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.10.3.1">
+<span class="ltx_p" id="S2.T1.3.10.3.1.1">3 RGB cameras, Robot Proprioception, 1 Event camera, 3 Microphones, F/T Sensor</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.10.4">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.10.4.1">
+<span class="ltx_p" id="S2.T1.3.10.4.1.1">Franka Emika Panda Research 3</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S2.T1.3.10.5">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.10.5.1">
+<span class="ltx_p" id="S2.T1.3.10.5.1.1">Haptic teleoperation</span>
+</span></td>
+<td class="ltx_td ltx_align_center" id="S2.T1.3.10.6"><span class="ltx_text" id="S2.T1.3.10.6.1">✓</span></td></tr>
+<tr class="ltx_tr" id="S2.T1.3.11">
+<td class="ltx_td ltx_align_left ltx_border_bb ltx_border_t" id="S2.T1.3.11.1"><span class="ltx_text ltx_font_bold" id="S2.T1.3.11.1.1">PRISM</span></td>
+<td class="ltx_td ltx_align_center ltx_border_bb ltx_border_t" id="S2.T1.3.11.2">5k</td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_bb ltx_border_t" id="S2.T1.3.11.3">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.11.3.1">
+<span class="ltx_p" id="S2.T1.3.11.3.1.1">2-4 RGBD Cameras, Robot Proprioception, F/T Sensors, <span class="ltx_text ltx_font_bold" id="S2.T1.3.11.3.1.1.1">Tactile Sensors</span></span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_bb ltx_border_t" id="S2.T1.3.11.4">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.11.4.1">
+<span class="ltx_p" id="S2.T1.3.11.4.1.1">Multiple robots with <span class="ltx_text ltx_font_bold" id="S2.T1.3.11.4.1.1.1">3 different types end-effector</span></span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_bb ltx_border_t" id="S2.T1.3.11.5">
+<span class="ltx_inline-block ltx_align_top" id="S2.T1.3.11.5.1">
+<span class="ltx_p" id="S2.T1.3.11.5.1.1"><span class="ltx_text ltx_font_bold" id="S2.T1.3.11.5.1.1.1">Exoskeleton, Tracker, VR teleoperation</span></span>
+</span></td>
+<td class="ltx_td ltx_align_center ltx_border_bb ltx_border_t" id="S2.T1.3.11.6"><span class="ltx_text" id="S2.T1.3.11.6.1">✓</span></td></tr>
+</tbody>
+</table>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_table"><span class="ltx_text" id="S2.T1.5">TABLE I</span>: </span><span class="ltx_text ltx_font_bold" id="S2.T1.6">Datasets comparison.<span class="ltx_text ltx_font_medium" id="S2.T1.6.1"> We compare several commonly used datasets based on the number of demonstrations, the sensors used during data collection, the robotic platform, the data collection method, and whether the dataset contains contact-rich tasks.</span></span></figcaption>
+</figure>
+<section class="ltx_subsection" id="S2.SS1">
+<h3 class="ltx_title ltx_title_subsection"><span class="ltx_tag ltx_tag_subsection"><span class="ltx_text" id="S2.SS1.6">II-A</span> </span><span class="ltx_text ltx_font_italic" id="S2.SS1.7">Large-Scale Datasets in Robotic Manipulation</span></h3>
+<div class="ltx_para" id="S2.SS1.p1">
+<p class="ltx_p" id="S2.SS1.p1.1">In recent years, the field of robot learning has undergone a significant paradigm shift, moving from small-scale, task-specific datasets <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib3" title="">36</a>, <a class="ltx_ref" href="#bib.bib4" title="">37</a>]</cite> toward large-scale, cross-embodiment data <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib2" title="">38</a>, <a class="ltx_ref" href="#bib.bib15" title="">8</a>, <a class="ltx_ref" href="#bib.bib1" title="">32</a>]</cite>. To achieve stronger generalization and train universal robot foundation models, the community has introduced several milestone datasets by integrating data from various robotic platforms.</p>
+</div>
+<div class="ltx_para" id="S2.SS1.p2">
+<p class="ltx_p" id="S2.SS1.p2.1">For instance, Open X-Embodiment <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib11" title="">21</a>]</cite> aggregates hundreds of thousands of demonstration trajectories, aiming to cover diverse environments and tasks through sheer data volume. Research such as RT-1 <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib15" title="">8</a>]</cite> and BridgeData V2 <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib1" title="">32</a>]</cite> has further demonstrated that models trained on massive datasets can exhibit impressive zero-shot transfer capabilities, adapting to unseen instructions and scenarios. The success of these datasets is primarily attributed to their scale, which enables models to learn general visuomotor priors. This allows them to perform object manipulation and relocation tasks within unstructured, real-world settings.</p>
+</div>
+</section>
+<section class="ltx_subsection" id="S2.SS2">
+<h3 class="ltx_title ltx_title_subsection"><span class="ltx_tag ltx_tag_subsection"><span class="ltx_text" id="S2.SS2.6">II-B</span> </span><span class="ltx_text ltx_font_italic" id="S2.SS2.7">High-Precision Datasets for Industrial Manipulation</span></h3>
+<div class="ltx_para" id="S2.SS2.p1">
+<p class="ltx_p" id="S2.SS2.p1.1">Recent advancements in robot learning have been driven by the emergence of large-scale datasets collected across diverse environments. Foundation initiatives such as Open X-Embodiment <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib11" title="">21</a>]</cite>, RT-1 <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib15" title="">8</a>]</cite>, and BridgeData V2 <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib1" title="">32</a>]</cite> have aggregated extensive demonstrations to enable general-purpose robotic control. These datasets typically focus on unstructured settings, such as household or kitchen environments, where robots perform fundamental, short-horizon tasks like picking, placing, and object rearrangement.</p>
+</div>
+<div class="ltx_para" id="S2.SS2.p2">
+<p class="ltx_p" id="S2.SS2.p2.1">To address the limitations of primitive skills, research has shifted towards long-horizon and contact-rich manipulation tasks. FurnitureBench <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib16" title="">33</a>]</cite> has made progress in addressing long-horizon tasks. However, despite the extended temporal horizon, furniture assembly generally involves loose mating parts, lacking the tight tolerances of precision manufacturing.</p>
+</div>
+<div class="ltx_para" id="S2.SS2.p3">
+<p class="ltx_p" id="S2.SS2.p3.1">To tackle high-precision challenges, recent benchmarks like REASSEMBLE <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib6" title="">29</a>]</cite> and RH20T <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib7" title="">24</a>]</cite> have adopted standardized industrial protocols, such as the NIST Task Board. These works emphasize that visual sensing alone is often insufficient for tasks like gear meshing or connector insertion, necessitating the use of high-frequency force-torque sensors and proprioception. While incorporating such modalities improves physical feedback, it introduces hardware dependencies and complicates data collection, often limiting dataset scale (e.g., REASSEMBLE contains approximately 4,000 demonstrations).</p>
+</div>
+<div class="ltx_para" id="S2.SS2.p4">
+<p class="ltx_p" id="S2.SS2.p4.1">In contrast, our work bridges the gap between large-scale generalist datasets and high-precision industrial needs. We posit that vision-based policies can implicitly learn the contact dynamics required for tight-tolerance assembly when supported by substantial data scale and hardware diversity. To this end, we introduce a dataset comprising 5,000 trajectories covering a wide range of industrial task scenarios, collected across multiple robotic platforms including Franka, Realman, and LEJU. Furthermore, to enable rigorous evaluation of interaction quality, we incorporate a subset of data equipped with tactile sensors, serving as a high-fidelity benchmark for fine-grained testing and validation.</p>
+</div>
+<figure class="ltx_table" id="S2.T2">
+<table class="ltx_tabular ltx_centering ltx_guessed_headers ltx_align_middle" id="S2.T2.3">
+<thead class="ltx_thead">
+<tr class="ltx_tr" id="S2.T2.3.1">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_column ltx_border_t" id="S2.T2.3.1.1">Conf.</th>
+<th class="ltx_td ltx_align_left ltx_th ltx_th_column ltx_border_t" id="S2.T2.3.1.2">Robot</th>
+<th class="ltx_td ltx_align_left ltx_th ltx_th_column ltx_border_t" id="S2.T2.3.1.3">Gripper</th>
+<th class="ltx_td ltx_align_left ltx_th ltx_th_column ltx_border_t" id="S2.T2.3.1.4">Teleoperation</th></tr>
+</thead>
+<tbody class="ltx_tbody">
+<tr class="ltx_tr" id="S2.T2.3.2">
+<td class="ltx_td ltx_align_left ltx_border_t" id="S2.T2.3.2.1">Cfg 1</td>
+<td class="ltx_td ltx_align_left ltx_border_t" id="S2.T2.3.2.2">Franka</td>
+<td class="ltx_td ltx_align_left ltx_border_t" id="S2.T2.3.2.3">3D Printed</td>
+<td class="ltx_td ltx_align_left ltx_border_t" id="S2.T2.3.2.4">Tracker</td></tr>
+<tr class="ltx_tr" id="S2.T2.3.3">
+<td class="ltx_td ltx_align_left" id="S2.T2.3.3.1">Cfg 2</td>
+<td class="ltx_td ltx_align_left" id="S2.T2.3.3.2">Franka</td>
+<td class="ltx_td ltx_align_left" id="S2.T2.3.3.3">Visuotactile Gripper</td>
+<td class="ltx_td ltx_align_left" id="S2.T2.3.3.4">Tracker</td></tr>
+<tr class="ltx_tr" id="S2.T2.3.4">
+<td class="ltx_td ltx_align_left" id="S2.T2.3.4.1">Cfg 3</td>
+<td class="ltx_td ltx_align_left" id="S2.T2.3.4.2">Franka</td>
+<td class="ltx_td ltx_align_left" id="S2.T2.3.4.3">Visuotactile Dexterous Hand</td>
+<td class="ltx_td ltx_align_left" id="S2.T2.3.4.4">Tracker</td></tr>
+<tr class="ltx_tr" id="S2.T2.3.5">
+<td class="ltx_td ltx_align_left" id="S2.T2.3.5.1">Cfg 4</td>
+<td class="ltx_td ltx_align_left" id="S2.T2.3.5.2">Franka</td>
+<td class="ltx_td ltx_align_left" id="S2.T2.3.5.3">3D Printed</td>
+<td class="ltx_td ltx_align_left" id="S2.T2.3.5.4">Exoskeleton</td></tr>
+<tr class="ltx_tr" id="S2.T2.3.6">
+<td class="ltx_td ltx_align_left" id="S2.T2.3.6.1">Cfg 5</td>
+<td class="ltx_td ltx_align_left" id="S2.T2.3.6.2">Realman</td>
+<td class="ltx_td ltx_align_left" id="S2.T2.3.6.3">3D Printed</td>
+<td class="ltx_td ltx_align_left" id="S2.T2.3.6.4">Exoskeleton</td></tr>
+<tr class="ltx_tr" id="S2.T2.3.7">
+<td class="ltx_td ltx_align_left" id="S2.T2.3.7.1">Cfg 6</td>
+<td class="ltx_td ltx_align_left" id="S2.T2.3.7.2">Realman</td>
+<td class="ltx_td ltx_align_left" id="S2.T2.3.7.3">3D Printed</td>
+<td class="ltx_td ltx_align_left" id="S2.T2.3.7.4">VR</td></tr>
+<tr class="ltx_tr" id="S2.T2.3.8">
+<td class="ltx_td ltx_align_left ltx_border_b" id="S2.T2.3.8.1">Cfg 7</td>
+<td class="ltx_td ltx_align_left ltx_border_b" id="S2.T2.3.8.2">LEJU</td>
+<td class="ltx_td ltx_align_left ltx_border_b" id="S2.T2.3.8.3">Robotiq-85</td>
+<td class="ltx_td ltx_align_left ltx_border_b" id="S2.T2.3.8.4">VR</td></tr>
+</tbody>
+</table>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_table"><span class="ltx_text" id="S2.T2.4">TABLE II</span>: </span><span class="ltx_text" id="S2.T2.5">Hardware specification of different configurations.</span></figcaption>
+</figure>
+</section>
+</section>
+<section class="ltx_section" id="S3">
+<h2 class="ltx_title ltx_title_section"><span class="ltx_tag ltx_tag_section">III </span><span class="ltx_text ltx_font_smallcaps" id="S3.2">DATASETS</span></h2>
+<div class="ltx_para" id="S3.p1">
+<p class="ltx_p" id="S3.p1.1">We introduce Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing (PRISM), a dataset for contact-rich industrial manipulation. Fig. <a class="ltx_ref" href="#S1.F1" title="Fig. 1 ‣ I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">1</span></a> shows an overview, and Table <a class="ltx_ref" href="#S2.T1" title="TABLE I ‣ II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">I</span></a> compares <span class="ltx_text" id="S3.p1.1.1">PRISM</span> with representative public datasets.</p>
+</div>
+<section class="ltx_subsection" id="S3.SS1">
+<h3 class="ltx_title ltx_title_subsection"><span class="ltx_tag ltx_tag_subsection"><span class="ltx_text" id="S3.SS1.6">III-A</span> </span><span class="ltx_text ltx_font_italic" id="S3.SS1.7">Properties of <span class="ltx_text" id="S3.SS1.7.1">PRISM</span></span></h3>
+<div class="ltx_para" id="S3.SS1.p1">
+<p class="ltx_p" id="S3.SS1.p1.1"><span class="ltx_text" id="S3.SS1.p1.1.1">PRISM</span> is designed for general contact-rich industrial manipulation under high-precision constraints. We emphasize diversity, multimodal sensing, scale, and compositional task structure.</p>
+</div>
+<figure class="ltx_table" id="S3.T3">
+<table class="ltx_tabular ltx_centering ltx_guessed_headers ltx_align_middle" id="S3.T3.3">
+<thead class="ltx_thead">
+<tr class="ltx_tr" id="S3.T3.3.1">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_column ltx_th_row ltx_border_tt" id="S3.T3.3.1.1">Modal</th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_tt" id="S3.T3.3.1.2">Size</th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_tt" id="S3.T3.3.1.3">Frequency</th></tr>
+</thead>
+<tbody class="ltx_tbody">
+<tr class="ltx_tr" id="S3.T3.3.2">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row ltx_border_t" id="S3.T3.3.2.1">RGB image</th>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S3.T3.3.2.2"><math alttext="540\times 960\times 3" class="ltx_Math" display="inline" id="S3.T3.m1" intent=":literal"><semantics><mrow><mn>540</mn><mo lspace="0.222em" rspace="0.222em">×</mo><mn>960</mn><mo lspace="0.222em" rspace="0.222em">×</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">540\times 960\times 3</annotation></semantics></math></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S3.T3.3.2.3">15 Hz</td></tr>
+<tr class="ltx_tr" id="S3.T3.3.3">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row" id="S3.T3.3.3.1">Depth image</th>
+<td class="ltx_td ltx_align_center" id="S3.T3.3.3.2"><math alttext="540\times 960" class="ltx_Math" display="inline" id="S3.T3.m2" intent=":literal"><semantics><mrow><mn>540</mn><mo lspace="0.222em" rspace="0.222em">×</mo><mn>960</mn></mrow><annotation encoding="application/x-tex">540\times 960</annotation></semantics></math></td>
+<td class="ltx_td ltx_align_center" id="S3.T3.3.3.3">15 Hz</td></tr>
+<tr class="ltx_tr" id="S3.T3.3.4">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row" id="S3.T3.3.4.1">Visuotactile image</th>
+<td class="ltx_td ltx_align_center" id="S3.T3.3.4.2"><math alttext="256\times 256" class="ltx_Math" display="inline" id="S3.T3.m3" intent=":literal"><semantics><mrow><mn>256</mn><mo lspace="0.222em" rspace="0.222em">×</mo><mn>256</mn></mrow><annotation encoding="application/x-tex">256\times 256</annotation></semantics></math></td>
+<td class="ltx_td ltx_align_center" id="S3.T3.3.4.3">30 Hz</td></tr>
+<tr class="ltx_tr" id="S3.T3.3.5">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row" id="S3.T3.3.5.1">Robot joint angle</th>
+<td class="ltx_td ltx_align_center" id="S3.T3.3.5.2">6 / 7</td>
+<td class="ltx_td ltx_align_center" id="S3.T3.3.5.3">15 Hz</td></tr>
+<tr class="ltx_tr" id="S3.T3.3.6">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row" id="S3.T3.3.6.1">Robot joint torque</th>
+<td class="ltx_td ltx_align_center" id="S3.T3.3.6.2">6 / 7</td>
+<td class="ltx_td ltx_align_center" id="S3.T3.3.6.3">15 Hz</td></tr>
+<tr class="ltx_tr" id="S3.T3.3.7">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row" id="S3.T3.3.7.1">Gripper Cartesian pose</th>
+<td class="ltx_td ltx_align_center" id="S3.T3.3.7.2">6 / 7</td>
+<td class="ltx_td ltx_align_center" id="S3.T3.3.7.3">15 Hz</td></tr>
+<tr class="ltx_tr" id="S3.T3.3.8">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row" id="S3.T3.3.8.1">Gripper width</th>
+<td class="ltx_td ltx_align_center" id="S3.T3.3.8.2">1</td>
+<td class="ltx_td ltx_align_center" id="S3.T3.3.8.3">15 Hz</td></tr>
+<tr class="ltx_tr" id="S3.T3.3.9">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row ltx_border_bb" id="S3.T3.3.9.1">6DoF F/T</th>
+<td class="ltx_td ltx_align_center ltx_border_bb" id="S3.T3.3.9.2">6</td>
+<td class="ltx_td ltx_align_center ltx_border_bb" id="S3.T3.3.9.3">100 Hz</td></tr>
+</tbody>
+</table>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_table"><span class="ltx_text" id="S3.T3.4">TABLE III</span>: </span><span class="ltx_text" id="S3.T3.5">Data information of different modals.</span></figcaption>
+</figure>
+<figure class="ltx_figure" id="S3.F2">
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S3.F2.4">Fig. 2</span>: </span><span class="ltx_text ltx_font_bold" id="S3.F2.5">Illustration of our data collection platform.<span class="ltx_text ltx_font_medium" id="S3.F2.5.1"> Including three different teleoperation platforms with multi-view RGB-D cameras.</span></span></figcaption>
+</figure>
+<div class="ltx_para" id="S3.SS1.p2">
+<p class="ltx_p" id="S3.SS1.p2.1"><span class="ltx_text ltx_font_italic" id="S3.SS1.p2.1.1">a) Diversity:</span> <span class="ltx_text" id="S3.SS1.p2.1.2">PRISM</span> spans contact-rich tasks on the NIST Assembly Task Board <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib29" title="">39</a>]</cite> and production-oriented tasks such as packaging, installation, and conveyor-based sorting. These tasks cover different mechanical constraints in industrial manipulation. We collect data with 3 robot platforms and 3 gripper types, allowing similar task families to appear under different kinematics, grasping affordances, and contact patterns. Hardware details are shown in Table <a class="ltx_ref" href="#S2.T2" title="TABLE II ‣ II-B High-Precision Datasets for Industrial Manipulation ‣ II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">II</span></a>.</p>
+</div>
+<div class="ltx_para" id="S3.SS1.p3">
+<p class="ltx_p" id="S3.SS1.p3.1">We further vary teleoperation interfaces, environments, and trajectories. Demonstrations are collected with 3 teleoperation modalities—exoskeleton, tracker, and VR-based control—as shown in Fig. <a class="ltx_ref" href="#S3.F2" title="Fig. 2 ‣ III-A Properties of PRISM ‣ III DATASETS ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">2</span></a>. We change tabletop surfaces, backgrounds, lighting, object placements, and object poses across sessions. Data are collected by 8 volunteers, adding natural variation in motion style, contact timing, and corrective behaviors. We also include episodes with intentional human perturbations during manipulation to improve robustness to non-ideal contact events.</p>
+</div>
+<div class="ltx_para" id="S3.SS1.p4">
+<p class="ltx_p" id="S3.SS1.p4.1"><span class="ltx_text ltx_font_italic" id="S3.SS1.p4.1.1">b) Multi-Modal:</span>  Each trajectory in <span class="ltx_text" id="S3.SS1.p4.1.2">PRISM</span> is recorded with synchronized multimodal observations to capture both geometric perception and contact interaction signals that are critical for contact-rich industrial manipulation. Specifically, we log RGB-D images from the vision system to provide scene appearance and depth geometry, and visuotactile images from tactile sensors/end-effectors to directly observe local contact patterns, deformation, and slip cues. To characterize interaction dynamics, we record the 6-axis end-effector force/torque wrench as well as joint torques, enabling learning of force- and contact-sensitive control policies. In addition, we provide proprioception, which encompasses joint angles/torques, end-effector cartesian pose, and gripper states, offering a complete description of the robot’s internal state for state-feedback control and multimodal sensor fusion. All information is collected at the highest frequency supported by our data collection platform and saved with corresponding timestamps, and the details are given in Table <a class="ltx_ref" href="#S3.T3" title="TABLE III ‣ III-A Properties of PRISM ‣ III DATASETS ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">III</span></a></p>
+</div>
+<div class="ltx_para" id="S3.SS1.p5">
+<p class="ltx_p" id="S3.SS1.p5.1"><span class="ltx_text ltx_font_italic" id="S3.SS1.p5.1.1">c) Scale:</span> <span class="ltx_text" id="S3.SS1.p5.1.2">PRISM</span> is collected at a substantial scale to support data-hungry multimodal learning. The dataset contains over 5,000 robot trajectories, together with an equal number of paired human demonstrations, totaling approximately 27 million images across vision and visuotactile streams. Fig. <a class="ltx_ref" href="#S3.F3" title="Fig. 3 ‣ III-B Data Collection and Processing ‣ III DATASETS ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">3</span></a> summarizes the dataset statistics on the manipulation time for each episode in our dataset. Most episodes have durations ranging from 25 to 35 seconds, reflecting the sustained contact and multi-step nature of industrial operations. With its combination of large trajectory count, high-volume multimodal visual data and coverage across multiple industrial settings and robot embodiments, <span class="ltx_text" id="S3.SS1.p5.1.3">PRISM</span> constitutes one of the most comprehensive multimodal datasets available for contact-rich manipulation in real-world industrial scenarios.</p>
+</div>
+<div class="ltx_para" id="S3.SS1.p6">
+<p class="ltx_p" id="S3.SS1.p6.1"><span class="ltx_text ltx_font_italic" id="S3.SS1.p6.1.1">d) Compositionality:</span> <span class="ltx_text" id="S3.SS1.p6.1.2">PRISM</span> is organized to support learning at multiple stages by treating complex industrial procedures as compositions of reusable sub-tasks. Many real-world operations are naturally multi-step, where each step is meaningful on its own yet also contributes to a larger goal. For example, during the assembly of an autonomous patrol vehicle, installing the wheels, mounting the hubs, plugging the camera and installing the radar can be considered a single end-to-end task when viewed as the complete assembly process; at the same time, each step can be treated as an individual task with its own objectives, constraints and success criteria. This compositional structure allows users to (i) train models on fine-grained skills and evaluate them in isolation, (ii) study how performance scales with increasing procedural length, and (iii) combine learned components to solve longer-horizon industrial workflows under consistent sensing and annotation.</p>
+</div>
+</section>
+<section class="ltx_subsection" id="S3.SS2">
+<h3 class="ltx_title ltx_title_subsection"><span class="ltx_tag ltx_tag_subsection"><span class="ltx_text" id="S3.SS2.6">III-B</span> </span><span class="ltx_text ltx_font_italic" id="S3.SS2.7">Data Collection and Processing</span></h3>
+<div class="ltx_para" id="S3.SS2.p1">
+<p class="ltx_p" id="S3.SS2.p1.1">Unlike most existing datasets that rely on a single teleoperation interface, we collect demonstrations using three complementary teleoperation methods (Exoskeleton-, Tracker-, and VR-based). This design not only broadens the coverage of human control styles and interaction behaviors, but also enables a controlled comparison of how the same task, collected under different teleoperation modalities, differ in data quality (e.g., smoothness, precision, contact stability and failure rates) and how these differences translate into downstream learning performance. We further detail the hardware configurations, multimodal synchronization and calibration, and post-processing steps that ensure consistent, high-fidelity multimodal records across robots, end-effectors and collection sessions.</p>
+</div>
+<div class="ltx_para" id="S3.SS2.p2">
+<p class="ltx_p" id="S3.SS2.p2.1"><span class="ltx_text ltx_font_italic" id="S3.SS2.p2.1.1">a) Collection:</span>  Fig. <a class="ltx_ref" href="#S3.F2" title="Fig. 2 ‣ III-A Properties of PRISM ‣ III DATASETS ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">2</span></a> illustrates the three teleoperation platforms used to collect <span class="ltx_text" id="S3.SS2.p2.1.2">PRISM</span>. (a) Exoskeleton teleoperation platform. This platform is a bimanual robot built with two Realman RM75-6F arms mounted on a torso with 3 waist DoFs, resulting in 17 DoFs for the full body, leading to a wider operation space. The system is equipped with 6-axis and end-effector force/torque sensors, two parallel-jaw grippers, a first-person head-mounted camera, and two wrist cameras. During data collection, we simultaneously record both the robot states and the exoskeleton joint angles, enabling paired human-robot motion traces for the same execution. (b) Tracker-based teleoperation platform. This platform consists of two Franka Emika Panda arms (14 DoFs total) with access to joint torque signals. Visual sensing includes two wrist cameras, a third-person camera, and an overhead camera. The end-effector is modular: the standard parallel jaw grippers can be replaced with either a visuotactile gripper or a visuotactile dexterous hand to capture contact-rich interactions with tactile images. (c) VR teleoperation platform. This platform uses a LEJU upper-body humanoid robot, instrumented with a wrist camera and a first-person head camera, and is controlled through a VR interface to collect demonstrations in scenarios that benefit from immersive first-person manipulation. We recruited 8 data-collection volunteers. Each volunteer underwent standardized training before collecting demonstrations. After collection, the same volunteers perform episode filtering, annotation, and scoring, providing structured quality control signals for downstream use.</p>
+</div>
+<div class="ltx_para" id="S3.SS2.p3">
+<p class="ltx_p" id="S3.SS2.p3.1"><span class="ltx_text ltx_font_italic" id="S3.SS2.p3.1.1">b) Processing:</span>  After data collection, we process raw logs into episode files with clean timestamps, calibrated sensor parameters, and metadata suitable for multimodal learning. Since different sensors run at different native rates, we keep original timestamps for all streams and provide per-episode indexing so that modalities can be aligned by timestamp during training (e.g., nearest-neighbor matching or interpolation). We remove incomplete episodes and trim leading/trailing idle segments based on task start/end markers and operator annotations.</p>
+</div>
+<div class="ltx_para" id="S3.SS2.p4">
+<p class="ltx_p" id="S3.SS2.p4.1"><span class="ltx_text ltx_font_bold" id="S3.SS2.p4.1.1">Calibration and frame unification.</span> For each platform, we compute and store the full transformation graph needed to express all observations in consistent coordinate frames. For the Realman exoskeleton-controlled bimanual platform (Fig. <a class="ltx_ref" href="#S3.F2" title="Fig. 2 ‣ III-A Properties of PRISM ‣ III DATASETS ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">2</span></a>-a), we unify the two arms, waist, head camera, and wrist cameras under a shared world frame; end-effector wrench measurements are expressed in a clearly defined sensor frame and optionally transformed to the end-effector or base frame. We also synchronize and align exoskeleton joint trajectories with the corresponding robot joint trajectories, storing both streams with consistent joint ordering and metadata so that paired human–robot kinematics can be directly compared. For the Panda tracker-based platform (Fig. <a class="ltx_ref" href="#S3.F2" title="Fig. 2 ‣ III-A Properties of PRISM ‣ III DATASETS ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">2</span></a>-b), we calibrate the wrist cameras, third-person camera, and top-down camera w.r.t. the robot base/world frame, and standardize joint torque conventions. When the end-effector is replaced by a visuotactile gripper or a visuotactile dexterous hand, we additionally calibrate the tactile camera(s) and record their intrinsics/extrinsics relative to the end-effector frame. For the LEJU VR platform (Fig. <a class="ltx_ref" href="#S3.F2" title="Fig. 2 ‣ III-A Properties of PRISM ‣ III DATASETS ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">2</span></a>-c), we calibrate the head and wrist cameras and align VR control signals with robot kinematics, yielding a consistent representation of end-effector motion and camera observations.</p>
+</div>
+<div class="ltx_para" id="S3.SS2.p5">
+<p class="ltx_p" id="S3.SS2.p5.1"><span class="ltx_text ltx_font_bold" id="S3.SS2.p5.1.1">Unified episode packaging.</span> Finally, we serialize all processed data into a common schema shared across the three platforms: robot states/actions (including joint angles/torques, end-effector pose, gripper states), end-effector wrench (when available), multi-view RGB-D, visuotactile imagery (when available), calibration parameters, timestamps, platform identifiers, task identifiers, outcome labels, and volunteer-provided ratings. This standardized composition enables training and evaluation across heterogeneous robots, end-effectors, and teleoperation interfaces while maintaining consistent multimodal alignment.</p>
+</div>
+<figure class="ltx_figure" id="S3.F3">
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S3.F3.3">Fig. 3</span>: </span><span class="ltx_text" id="S3.F3.4">Statistics on the execution time of different robotic manipulations in our dataset.</span></figcaption>
+</figure>
+</section>
+</section>
+<section class="ltx_section" id="S4">
+<h2 class="ltx_title ltx_title_section"><span class="ltx_tag ltx_tag_section">IV </span><span class="ltx_text ltx_font_smallcaps" id="S4.2">EXPERIMENTS</span></h2>
+<div class="ltx_para" id="S4.p1">
+<p class="ltx_p" id="S4.p1.1">In this section, we evaluate <span class="ltx_text" id="S4.p1.1.1">PRISM</span> as a training and benchmarking resource for contact-rich industrial manipulation. Our experiments are designed to (i) quantify how well state-of-the-art imitation learning policies leverage the dataset’s multimodal signals under high-precision constraints, and (ii) examine how demonstration collection choices affect downstream performance, particularly when the same task is collected via different teleoperation interfaces. Concretely, we train and compare three representative behavior-cloning baselines—ACT <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib24" title="">40</a>]</cite>, Diffusion Policy (DP) <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib25" title="">6</a>]</cite>, and <math alttext="\pi_{0}" class="ltx_Math" display="inline" id="S4.p1.m1" intent=":literal"><semantics><msub><mi>π</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\pi_{0}</annotation></semantics></math> <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib26" title="">4</a>]</cite> —under consistent training protocols, and report performance using task-relevant metrics such as success rate.</p>
+</div>
+<section class="ltx_subsection" id="S4.SS1">
+<h3 class="ltx_title ltx_title_subsection"><span class="ltx_tag ltx_tag_subsection"><span class="ltx_text" id="S4.SS1.6">IV-A</span> </span><span class="ltx_text ltx_font_italic" id="S4.SS1.7">Experimental Setup</span></h3>
+<div class="ltx_para" id="S4.SS1.p1">
+<p class="ltx_p" id="S4.SS1.p1.1"><span class="ltx_text ltx_font_italic" id="S4.SS1.p1.1.1">a) Platform:</span>  Experiments are conducted on a bimanual Realman robot with a 3 DoFs waist, matching the embodiment used during data collection. Each arm is equipped with a 3D-printed parallel-jaw gripper, and visual observations are captured using Intel RealSense D515 RGB-D cameras. The workspace layout, background and tabletop settings are kept consistent with the data collection environment to ensure that evaluation reflects the same sensing configuration and physical constraints encountered in the dataset. Fig. <a class="ltx_ref" href="#S4.F4" title="Fig. 4 ‣ IV-A Experimental Setup ‣ IV EXPERIMENTS ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">4</span></a> illustrates our robot platform.</p>
+</div>
+<div class="ltx_para" id="S4.SS1.p2">
+<p class="ltx_p" id="S4.SS1.p2.1"><span class="ltx_text ltx_font_italic" id="S4.SS1.p2.1.1">b) Procedure:</span>  We evaluate policies on three representative tasks collected in our industrial workcell: <span class="ltx_text ltx_font_typewriter" id="S4.SS1.p2.1.2">electronic component plug/unplug</span>, <span class="ltx_text ltx_font_typewriter" id="S4.SS1.p2.1.3">packaging a vernier caliper</span> and <span class="ltx_text ltx_font_typewriter" id="S4.SS1.p2.1.4">conveyor-based sorting</span>. These tasks reflect three common categories in industrial manipulation: precise contact-rich operations, product packaging and dynamic object sorting, respectively. For each task, we collect 200 demonstrations, each containing synchronized RGB-D observations, action sequences and 6-axis end-effector force/torque.</p>
+</div>
+<div class="ltx_para" id="S4.SS1.p3">
+<p class="ltx_p" id="S4.SS1.p3.1">Our training follows a two-stage protocol. We first pretrain each model on the full <span class="ltx_text" id="S4.SS1.p3.1.1">PRISM</span> dataset (5,000 demonstrations) to learn general multimodal representations and contact-rich control priors. We then fine-tune on the task-specific subset corresponding to the target task. To study data efficiency and the effect of large-scale pretraining, we evaluate: (i) training with 100 vs. 200 task demonstrations, and (ii) with vs. without dataset-level pretraining (e.g., training from scratch using only the task-specific data). All evaluations are performed on the real robot platform and repeated 20 times for each configuration. For the two static tasks (<span class="ltx_text ltx_font_typewriter" id="S4.SS1.p3.1.2">electronic component plug/unplug</span> and <span class="ltx_text ltx_font_typewriter" id="S4.SS1.p3.1.3">caliper packaging</span>), each trial has a 30-second limit, and it is marked successful if the task-specific completion criteria are satisfied within this budget.</p>
+</div>
+<div class="ltx_para" id="S4.SS1.p4">
+<p class="ltx_p" id="S4.SS1.p4.1"><span class="ltx_text ltx_font_italic" id="S4.SS1.p4.1.1">c) Implementation Details:</span>  We convert all collected demonstrations into the LeRobot v3.0 <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib27" title="">41</a>]</cite> dataset format and train policies using the official configuration provided in the LeRobot repository for the three baselines. For each policy, training is split into two stages with a fixed step budget: we allocate <math alttext="10\%" class="ltx_Math" display="inline" id="S4.SS1.p4.m1" intent=":literal"><semantics><mrow><mn>10</mn><mo>%</mo></mrow><annotation encoding="application/x-tex">10\%</annotation></semantics></math> of the total optimization steps to pretraining on the full dataset and the remaining <math alttext="90\%" class="ltx_Math" display="inline" id="S4.SS1.p4.m2" intent=":literal"><semantics><mrow><mn>90</mn><mo>%</mo></mrow><annotation encoding="application/x-tex">90\%</annotation></semantics></math> to task-specific fine-tuning (e.g., for <math alttext="\pi_{0}" class="ltx_Math" display="inline" id="S4.SS1.p4.m3" intent=":literal"><semantics><msub><mi>π</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\pi_{0}</annotation></semantics></math> we use 30,000 total steps, with 3,000 steps for pretraining and 27,000 steps for fine-tuning). We set the chunk size to 15, which corresponds to 1 second at 15 Hz. The RGB-D images are scaled to 540 <math alttext="\times" class="ltx_Math" display="inline" id="S4.SS1.p4.m4" intent=":literal"><semantics><mo>×</mo><annotation encoding="application/x-tex">\times</annotation></semantics></math> 960 during training and testing.</p>
+</div>
+<figure class="ltx_figure" id="S4.F4">
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S4.F4.4">Fig. 4</span>: </span><span class="ltx_text ltx_font_bold" id="S4.F4.5">Real-World Experiments<span class="ltx_text ltx_font_medium" id="S4.F4.5.1"> with two Realman manipulators.</span></span></figcaption>
+</figure>
+</section>
+<section class="ltx_subsection" id="S4.SS2">
+<h3 class="ltx_title ltx_title_subsection"><span class="ltx_tag ltx_tag_subsection"><span class="ltx_text" id="S4.SS2.6">IV-B</span> </span><span class="ltx_text ltx_font_italic" id="S4.SS2.7">Experimental Results</span></h3>
+<div class="ltx_para" id="S4.SS2.p1">
+<p class="ltx_p" id="S4.SS2.p1.1">We present the model’s success rates under different numbers of training demonstrations in Table <a class="ltx_ref" href="#S4.T4" title="TABLE IV ‣ IV-B Experimental Results ‣ IV EXPERIMENTS ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">IV</span></a>. Increasing the amount of task-specific data from 100 to 200 demonstrations leads to a clear and consistent performance improvement. This trend is most pronounced for the two static, contact-rich tasks—electronic component plug/unplug and vernier caliper packaging—where additional demonstrations provide better coverage over initial condition variations and, critically, a richer distribution of contact transitions and corrective behaviors. With more demonstrations, policies exhibit (i) higher success rates, (ii) fewer early failures caused by misalignment or premature contact, and (iii) more stable execution trajectories with reduced oscillatory corrections. These findings indicate that even within a fixed task definition, contact-rich industrial manipulation remains data-intensive: collecting a larger set of demonstrations substantially improves the learner’s ability to handle small geometric deviations and the long tail of interaction outcomes. For conveyor-based sorting, additional demonstrations also improve performance, but the gains are smaller. This is because sorting on a moving conveyor couples perception latency, prediction error, and time-critical actuation. While more data helps the policy see a broader range of object poses and motion states, success still depends on precise temporal coordination and robust tracking, which are harder to recover purely through behavioral cloning under limited coverage of motion patterns.</p>
+</div>
+<figure class="ltx_table" id="S4.T4">
+<table class="ltx_tabular ltx_centering ltx_guessed_headers ltx_align_middle" id="S4.T4.3">
+<tbody class="ltx_tbody">
+<tr class="ltx_tr" id="S4.T4.3.1">
+<th class="ltx_td ltx_th ltx_th_row ltx_border_tt" id="S4.T4.3.1.1"></th>
+<td class="ltx_td ltx_align_center ltx_border_tt" colspan="2" id="S4.T4.3.1.2">
+<table class="ltx_tabular ltx_align_middle" id="S4.T4.3.1.2.1">
+<tr class="ltx_tr" id="S4.T4.3.1.2.1.1">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T4.3.1.2.1.1.1"><span class="ltx_text ltx_font_typewriter" id="S4.T4.3.1.2.1.1.1.1">Electronic</span></td></tr>
+<tr class="ltx_tr" id="S4.T4.3.1.2.1.2">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T4.3.1.2.1.2.1"><span class="ltx_text ltx_font_typewriter" id="S4.T4.3.1.2.1.2.1.1">plug/unplug</span></td></tr>
+</table></td>
+<td class="ltx_td ltx_align_center ltx_border_tt" colspan="2" id="S4.T4.3.1.3">
+<table class="ltx_tabular ltx_align_middle" id="S4.T4.3.1.3.1">
+<tr class="ltx_tr" id="S4.T4.3.1.3.1.1">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T4.3.1.3.1.1.1"><span class="ltx_text ltx_font_typewriter" id="S4.T4.3.1.3.1.1.1.1">Calipers</span></td></tr>
+<tr class="ltx_tr" id="S4.T4.3.1.3.1.2">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T4.3.1.3.1.2.1"><span class="ltx_text ltx_font_typewriter" id="S4.T4.3.1.3.1.2.1.1">packaging</span></td></tr>
+</table></td>
+<td class="ltx_td ltx_align_center ltx_border_tt" colspan="2" id="S4.T4.3.1.4">
+<table class="ltx_tabular ltx_align_middle" id="S4.T4.3.1.4.1">
+<tr class="ltx_tr" id="S4.T4.3.1.4.1.1">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T4.3.1.4.1.1.1"><span class="ltx_text ltx_font_typewriter" id="S4.T4.3.1.4.1.1.1.1">Conveyor</span></td></tr>
+<tr class="ltx_tr" id="S4.T4.3.1.4.1.2">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T4.3.1.4.1.2.1"><span class="ltx_text ltx_font_typewriter" id="S4.T4.3.1.4.1.2.1.1">sorting</span></td></tr>
+</table></td></tr>
+<tr class="ltx_tr" id="S4.T4.3.2">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row" id="S4.T4.3.2.1"><span class="ltx_text ltx_font_bold" id="S4.T4.3.2.1.1">Method</span></th>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.2.2"><span class="ltx_text" id="S4.T4.3.2.2.1">100</span></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.2.3"><span class="ltx_text" id="S4.T4.3.2.3.1">200</span></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.2.4"><span class="ltx_text" id="S4.T4.3.2.4.1">100</span></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.2.5"><span class="ltx_text" id="S4.T4.3.2.5.1">200</span></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.2.6"><span class="ltx_text" id="S4.T4.3.2.6.1">100</span></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.2.7"><span class="ltx_text" id="S4.T4.3.2.7.1">200</span></td></tr>
+<tr class="ltx_tr" id="S4.T4.3.3">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_t" id="S4.T4.3.3.1"><span class="ltx_text" id="S4.T4.3.3.1.1">ACT</span></th>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.3.2"><span class="ltx_text" id="S4.T4.3.3.2.1">5</span></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.3.3"><span class="ltx_text" id="S4.T4.3.3.3.1">10</span></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.3.4"><span class="ltx_text" id="S4.T4.3.3.4.1">30</span></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.3.5"><span class="ltx_text" id="S4.T4.3.3.5.1">45</span></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.3.6"><span class="ltx_text" id="S4.T4.3.3.6.1">15</span></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.3.7"><span class="ltx_text" id="S4.T4.3.3.7.1">25</span></td></tr>
+<tr class="ltx_tr" id="S4.T4.3.4">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_t" id="S4.T4.3.4.1"><span class="ltx_text" id="S4.T4.3.4.1.1">DP</span></th>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.4.2"><span class="ltx_text" id="S4.T4.3.4.2.1">0</span></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.4.3"><span class="ltx_text" id="S4.T4.3.4.3.1">5</span></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.4.4"><span class="ltx_text" id="S4.T4.3.4.4.1">25</span></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.4.5"><span class="ltx_text" id="S4.T4.3.4.5.1">50</span></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.4.6"><span class="ltx_text" id="S4.T4.3.4.6.1">10</span></td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T4.3.4.7"><span class="ltx_text" id="S4.T4.3.4.7.1">25</span></td></tr>
+<tr class="ltx_tr" id="S4.T4.3.5">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_bb ltx_border_t" id="S4.T4.3.5.1"><math alttext="\pi_{0}" class="ltx_Math" display="inline" id="S4.T4.m1" intent=":literal"><semantics><msub><mi mathsize="0.900em">π</mi><mn mathsize="0.900em">0</mn></msub><annotation encoding="application/x-tex">\pi_{0}</annotation></semantics></math></th>
+<td class="ltx_td ltx_align_center ltx_border_bb ltx_border_t" id="S4.T4.3.5.2"><span class="ltx_text" id="S4.T4.3.5.2.1">10</span></td>
+<td class="ltx_td ltx_align_center ltx_border_bb ltx_border_t" id="S4.T4.3.5.3"><span class="ltx_text ltx_font_bold" id="S4.T4.3.5.3.1">20</span></td>
+<td class="ltx_td ltx_align_center ltx_border_bb ltx_border_t" id="S4.T4.3.5.4"><span class="ltx_text" id="S4.T4.3.5.4.1">65</span></td>
+<td class="ltx_td ltx_align_center ltx_border_bb ltx_border_t" id="S4.T4.3.5.5"><span class="ltx_text ltx_font_bold" id="S4.T4.3.5.5.1">80</span></td>
+<td class="ltx_td ltx_align_center ltx_border_bb ltx_border_t" id="S4.T4.3.5.6"><span class="ltx_text" id="S4.T4.3.5.6.1">50</span></td>
+<td class="ltx_td ltx_align_center ltx_border_bb ltx_border_t" id="S4.T4.3.5.7"><span class="ltx_text ltx_font_bold" id="S4.T4.3.5.7.1">75</span></td></tr>
+</tbody>
+</table>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_table">TABLE IV: </span>Average success rates (%) of three different policies trained with 100 or 200 demonstrations per task and evaluated over 20 episodes.</figcaption>
+</figure>
+<figure class="ltx_table" id="S4.T5">
+<div class="ltx_inline-block ltx_align_center ltx_transformed_outer" id="S4.T5.3"><span class="ltx_transformed_inner">
+<table class="ltx_tabular ltx_guessed_headers ltx_align_middle" id="S4.T5.3.1">
+<tbody class="ltx_tbody">
+<tr class="ltx_tr" id="S4.T5.3.1.1">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_tt" id="S4.T5.3.1.1.1"><span class="ltx_text ltx_font_bold" id="S4.T5.3.1.1.1.1">Method</span></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_tt" id="S4.T5.3.1.1.2"><span class="ltx_text ltx_font_bold" id="S4.T5.3.1.1.2.1">Pretrain</span></th>
+<td class="ltx_td ltx_align_center ltx_border_tt" id="S4.T5.3.1.1.3">
+<table class="ltx_tabular ltx_align_middle" id="S4.T5.3.1.1.3.1">
+<tr class="ltx_tr" id="S4.T5.3.1.1.3.1.1">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T5.3.1.1.3.1.1.1"><span class="ltx_text ltx_font_typewriter" id="S4.T5.3.1.1.3.1.1.1.1">Electronic</span></td></tr>
+<tr class="ltx_tr" id="S4.T5.3.1.1.3.1.2">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T5.3.1.1.3.1.2.1"><span class="ltx_text ltx_font_typewriter" id="S4.T5.3.1.1.3.1.2.1.1">plug/unplug</span></td></tr>
+</table></td>
+<td class="ltx_td ltx_align_center ltx_border_tt" id="S4.T5.3.1.1.4">
+<table class="ltx_tabular ltx_align_middle" id="S4.T5.3.1.1.4.1">
+<tr class="ltx_tr" id="S4.T5.3.1.1.4.1.1">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T5.3.1.1.4.1.1.1"><span class="ltx_text ltx_font_typewriter" id="S4.T5.3.1.1.4.1.1.1.1">Calipers</span></td></tr>
+<tr class="ltx_tr" id="S4.T5.3.1.1.4.1.2">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T5.3.1.1.4.1.2.1"><span class="ltx_text ltx_font_typewriter" id="S4.T5.3.1.1.4.1.2.1.1">packaging</span></td></tr>
+</table></td>
+<td class="ltx_td ltx_align_center ltx_border_tt" id="S4.T5.3.1.1.5">
+<table class="ltx_tabular ltx_align_middle" id="S4.T5.3.1.1.5.1">
+<tr class="ltx_tr" id="S4.T5.3.1.1.5.1.1">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T5.3.1.1.5.1.1.1"><span class="ltx_text ltx_font_typewriter" id="S4.T5.3.1.1.5.1.1.1.1">Conveyor</span></td></tr>
+<tr class="ltx_tr" id="S4.T5.3.1.1.5.1.2">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T5.3.1.1.5.1.2.1"><span class="ltx_text ltx_font_typewriter" id="S4.T5.3.1.1.5.1.2.1.1">sorting</span></td></tr>
+</table></td></tr>
+<tr class="ltx_tr" id="S4.T5.3.1.2">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_t" id="S4.T5.3.1.2.1" rowspan="2"><span class="ltx_text" id="S4.T5.3.1.2.1.1">ACT</span></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_t" id="S4.T5.3.1.2.2"><span class="ltx_text" id="S4.T5.3.1.2.2.1">✗</span></th>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T5.3.1.2.3">10</td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T5.3.1.2.4">45</td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T5.3.1.2.5">25</td></tr>
+<tr class="ltx_tr" id="S4.T5.3.1.3">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row" id="S4.T5.3.1.3.1"><span class="ltx_text" id="S4.T5.3.1.3.1.1">✓</span></th>
+<td class="ltx_td ltx_align_center" id="S4.T5.3.1.3.2">10</td>
+<td class="ltx_td ltx_align_center" id="S4.T5.3.1.3.3">55</td>
+<td class="ltx_td ltx_align_center" id="S4.T5.3.1.3.4">30</td></tr>
+<tr class="ltx_tr" id="S4.T5.3.1.4">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_t" id="S4.T5.3.1.4.1" rowspan="2"><span class="ltx_text" id="S4.T5.3.1.4.1.1">DP</span></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_t" id="S4.T5.3.1.4.2"><span class="ltx_text" id="S4.T5.3.1.4.2.1">✗</span></th>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T5.3.1.4.3">5</td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T5.3.1.4.4">50</td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T5.3.1.4.5">25</td></tr>
+<tr class="ltx_tr" id="S4.T5.3.1.5">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row" id="S4.T5.3.1.5.1"><span class="ltx_text" id="S4.T5.3.1.5.1.1">✓</span></th>
+<td class="ltx_td ltx_align_center" id="S4.T5.3.1.5.2">10</td>
+<td class="ltx_td ltx_align_center" id="S4.T5.3.1.5.3">55</td>
+<td class="ltx_td ltx_align_center" id="S4.T5.3.1.5.4">20</td></tr>
+<tr class="ltx_tr" id="S4.T5.3.1.6">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_bb ltx_border_t" id="S4.T5.3.1.6.1" rowspan="2"><span class="ltx_text" id="S4.T5.3.1.6.1.1"><math alttext="\pi_{0}" class="ltx_Math" display="inline" id="S4.T5.m1" intent=":literal"><semantics><msub><mi>π</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\pi_{0}</annotation></semantics></math></span></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_t" id="S4.T5.3.1.6.2"><span class="ltx_text" id="S4.T5.3.1.6.2.1">✗</span></th>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T5.3.1.6.3">20</td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T5.3.1.6.4">80</td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T5.3.1.6.5">75</td></tr>
+<tr class="ltx_tr" id="S4.T5.3.1.7">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_bb" id="S4.T5.3.1.7.1"><span class="ltx_text" id="S4.T5.3.1.7.1.1">✓</span></th>
+<td class="ltx_td ltx_align_center ltx_border_bb" id="S4.T5.3.1.7.2"><span class="ltx_text ltx_font_bold" id="S4.T5.3.1.7.2.1">25</span></td>
+<td class="ltx_td ltx_align_center ltx_border_bb" id="S4.T5.3.1.7.3"><span class="ltx_text ltx_font_bold" id="S4.T5.3.1.7.3.1">85</span></td>
+<td class="ltx_td ltx_align_center ltx_border_bb" id="S4.T5.3.1.7.4"><span class="ltx_text ltx_font_bold" id="S4.T5.3.1.7.4.1">85</span></td></tr>
+</tbody>
+</table>
+</span></div>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_table"><span class="ltx_text" id="S4.T5.4">TABLE V</span>: </span><span class="ltx_text" id="S4.T5.5">Average success rates (%) of three different policies w/ and w/o pretraining, trained using 200 demonstrations per task and evaluated over 20 episodes.</span></figcaption>
+</figure>
+<figure class="ltx_table" id="S4.T6">
+<div class="ltx_inline-block ltx_align_center ltx_transformed_outer" id="S4.T6.3"><span class="ltx_transformed_inner">
+<table class="ltx_tabular ltx_guessed_headers ltx_align_middle" id="S4.T6.3.1">
+<thead class="ltx_thead">
+<tr class="ltx_tr" id="S4.T6.3.1.1">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_th_row ltx_border_tt" id="S4.T6.3.1.1.1"><span class="ltx_text ltx_font_bold" id="S4.T6.3.1.1.1.1">Method</span></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_th_row ltx_border_tt" id="S4.T6.3.1.1.2"><span class="ltx_text ltx_font_bold" id="S4.T6.3.1.1.2.1">Collection</span></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_tt" id="S4.T6.3.1.1.3">
+<table class="ltx_tabular ltx_align_middle" id="S4.T6.3.1.1.3.1">
+<tr class="ltx_tr" id="S4.T6.3.1.1.3.1.1">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T6.3.1.1.3.1.1.1"><span class="ltx_text ltx_font_typewriter" id="S4.T6.3.1.1.3.1.1.1.1">Electronic</span></td></tr>
+<tr class="ltx_tr" id="S4.T6.3.1.1.3.1.2">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T6.3.1.1.3.1.2.1"><span class="ltx_text ltx_font_typewriter" id="S4.T6.3.1.1.3.1.2.1.1">plug/unplug</span></td></tr>
+</table></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_tt" id="S4.T6.3.1.1.4">
+<table class="ltx_tabular ltx_align_middle" id="S4.T6.3.1.1.4.1">
+<tr class="ltx_tr" id="S4.T6.3.1.1.4.1.1">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T6.3.1.1.4.1.1.1"><span class="ltx_text ltx_font_typewriter" id="S4.T6.3.1.1.4.1.1.1.1">Calipers</span></td></tr>
+<tr class="ltx_tr" id="S4.T6.3.1.1.4.1.2">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T6.3.1.1.4.1.2.1"><span class="ltx_text ltx_font_typewriter" id="S4.T6.3.1.1.4.1.2.1.1">packaging</span></td></tr>
+</table></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_tt" id="S4.T6.3.1.1.5">
+<table class="ltx_tabular ltx_align_middle" id="S4.T6.3.1.1.5.1">
+<tr class="ltx_tr" id="S4.T6.3.1.1.5.1.1">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T6.3.1.1.5.1.1.1"><span class="ltx_text ltx_font_typewriter" id="S4.T6.3.1.1.5.1.1.1.1">Conveyor</span></td></tr>
+<tr class="ltx_tr" id="S4.T6.3.1.1.5.1.2">
+<td class="ltx_td ltx_nopad_r ltx_align_center" id="S4.T6.3.1.1.5.1.2.1"><span class="ltx_text ltx_font_typewriter" id="S4.T6.3.1.1.5.1.2.1.1">sorting</span></td></tr>
+</table></th></tr>
+</thead>
+<tbody class="ltx_tbody">
+<tr class="ltx_tr" id="S4.T6.3.1.2">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_t" id="S4.T6.3.1.2.1" rowspan="2"><span class="ltx_text" id="S4.T6.3.1.2.1.1">ACT</span></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_t" id="S4.T6.3.1.2.2">VR</th>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T6.3.1.2.3">5</td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T6.3.1.2.4">20</td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T6.3.1.2.5">10</td></tr>
+<tr class="ltx_tr" id="S4.T6.3.1.3">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row" id="S4.T6.3.1.3.1">Exoskeleton</th>
+<td class="ltx_td ltx_align_center" id="S4.T6.3.1.3.2">10</td>
+<td class="ltx_td ltx_align_center" id="S4.T6.3.1.3.3">45</td>
+<td class="ltx_td ltx_align_center" id="S4.T6.3.1.3.4">25</td></tr>
+<tr class="ltx_tr" id="S4.T6.3.1.4">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_t" id="S4.T6.3.1.4.1" rowspan="2"><span class="ltx_text" id="S4.T6.3.1.4.1.1">DP</span></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_t" id="S4.T6.3.1.4.2">VR</th>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T6.3.1.4.3">0</td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T6.3.1.4.4">15</td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T6.3.1.4.5">20</td></tr>
+<tr class="ltx_tr" id="S4.T6.3.1.5">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row" id="S4.T6.3.1.5.1">Exoskeleton</th>
+<td class="ltx_td ltx_align_center" id="S4.T6.3.1.5.2">5</td>
+<td class="ltx_td ltx_align_center" id="S4.T6.3.1.5.3">50</td>
+<td class="ltx_td ltx_align_center" id="S4.T6.3.1.5.4">25</td></tr>
+<tr class="ltx_tr" id="S4.T6.3.1.6">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_bb ltx_border_t" id="S4.T6.3.1.6.1" rowspan="2"><span class="ltx_text" id="S4.T6.3.1.6.1.1"><math alttext="\pi_{0}" class="ltx_Math" display="inline" id="S4.T6.m1" intent=":literal"><semantics><msub><mi>π</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\pi_{0}</annotation></semantics></math></span></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_t" id="S4.T6.3.1.6.2">VR</th>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T6.3.1.6.3">5</td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T6.3.1.6.4">35</td>
+<td class="ltx_td ltx_align_center ltx_border_t" id="S4.T6.3.1.6.5">40</td></tr>
+<tr class="ltx_tr" id="S4.T6.3.1.7">
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_bb" id="S4.T6.3.1.7.1">Exoskeleton</th>
+<td class="ltx_td ltx_align_center ltx_border_bb" id="S4.T6.3.1.7.2"><span class="ltx_text ltx_font_bold" id="S4.T6.3.1.7.2.1">20</span></td>
+<td class="ltx_td ltx_align_center ltx_border_bb" id="S4.T6.3.1.7.3"><span class="ltx_text ltx_font_bold" id="S4.T6.3.1.7.3.1">80</span></td>
+<td class="ltx_td ltx_align_center ltx_border_bb" id="S4.T6.3.1.7.4"><span class="ltx_text ltx_font_bold" id="S4.T6.3.1.7.4.1">75</span></td></tr>
+</tbody>
+</table>
+</span></div>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_table"><span class="ltx_text" id="S4.T6.4">TABLE VI</span>: </span><span class="ltx_text" id="S4.T6.5">Average success rates (%) of three different policies trained on 200 demonstrations per task collected via VR vs. Exoskeleton teleoperation, evaluated over 20 episodes.</span></figcaption>
+</figure>
+<div class="ltx_para" id="S4.SS2.p2">
+<p class="ltx_p" id="S4.SS2.p2.1">We also illustrate the model’s success rate under different training processes in Table <a class="ltx_ref" href="#S4.T5" title="TABLE V ‣ IV-B Experimental Results ‣ IV EXPERIMENTS ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">V</span></a>. Pretraining on the full 5,000-trajectory dataset consistently improves downstream performance after fine-tuning on task-specific data. Beyond higher average success rates, pretrained models tend to be more robust: they fail less catastrophically and more often exhibit partial progress or recovery-like behaviors (e.g., re-approach after a minor misalignment, delayed grasp adjustment, or conservative contact engagement). This suggests that large-scale pretraining provides useful priors for (i) multimodal feature extraction, (ii) common motion motifs in industrial workcells, and (iii) contact-rich stabilization strategies that transfer across tasks. In contrast, models trained from scratch on only 100–200 demonstrations are more brittle: they often overfit to dominant trajectories, show less tolerance to perturbations in object pose, and degrade noticeably under minor distribution shifts. The benefit of pretraining is particularly visible when the evaluation involves unexpected disturbances or slight changes in scene configuration. Pretrained policies are more likely to maintain stable behavior under small deviations (e.g., slight object pose shifts, transient occlusions, or contact-induced pose drift). In contrast, policies trained without pretraining often collapse once their execution deviates from the trajectory distribution observed during data collection, leading to error accumulation and task failure.</p>
+</div>
+<div class="ltx_para" id="S4.SS2.p3">
+<p class="ltx_p" id="S4.SS2.p3.1">Despite these improvements, overall performance remains far from satisfactory, especially on the two hardest aspects of our benchmark: dynamic manipulation and precise force-aware operations. For conveyor sorting, failures are often caused by imperfect timing and state estimation under late grasps, unstable grasps due to relative motion at contact, or missed intercepts when object speed/pose deviates from training patterns. For electronic component plug/unplug, failures commonly stem from force-control limitations: slight misalignments lead to jamming, excessive contact forces, or repeated micro-corrections that do not converge within the time limit. These observations indicate that current imitation-learning policies—even with multimodal inputs and large-scale pretraining—still struggle to (i) reason about fast-changing task state in dynamic scenes and (ii) regulate contact forces reliably under tight tolerances.</p>
+</div>
+<div class="ltx_para" id="S4.SS2.p4">
+<p class="ltx_p" id="S4.SS2.p4.1">The above results highlight that more demonstrations and larger scale pretraining help improve coverage and robustness, but they do not fully resolve the underlying difficulty of industrial contact-rich manipulation. It still requires stronger interaction modeling (e.g., explicit contact state estimation), better incorporation of force/visuotactile feedback into closed-loop control, and learning objectives or architectures tailored to time-critical dynamic and precision force regulation.</p>
+</div>
+<div class="ltx_para" id="S4.SS2.p5">
+<p class="ltx_p" id="S4.SS2.p5.1">Beyond the training protocol variations described above, we also study how teleoperation modality influences downstream policy learning. Specifically, we collect demonstrations for the same tasks using VR and an exoskeleton-based platform, with 200 demonstrations per task under each modality, and train policies from scratch under identical model configurations and optimization budgets. The results show that policies trained on VR-collected data consistently achieve lower success rates than those trained on exoskeleton-collected data, and they also exhibit reduced execution efficiency (e.g., longer completion times and more corrective motions). We attribute this gap primarily to differences in perceptual feedback during data collection: in our VR setup, operators observe the scene largely through 2D rendered views, which provide weaker depth and spatial cues than natural 3D perception. Moreover, the exoskeleton platform induces operator motions that more closely match the robot’s joint-space kinematics, rather than purely tracking end-effector controller positions as in VR. These limitations can induce systematic imprecision during demonstration—such as suboptimal approach trajectories, noisier alignment behaviors, and less stable contact engagement—thereby degrading demonstration quality and lowering data collection efficiency. These findings suggest that, for high-precision contact-rich industrial manipulation, the choice of teleoperation platform is a critical factor that shapes demonstration fidelity and can materially impact the performance of policies.</p>
+</div>
+</section>
+</section>
+<section class="ltx_section" id="S5">
+<h2 class="ltx_title ltx_title_section"><span class="ltx_tag ltx_tag_section">V </span><span class="ltx_text ltx_font_smallcaps" id="S5.2">Conclusion</span></h2>
+<div class="ltx_para" id="S5.p1">
+<p class="ltx_p" id="S5.p1.1">In this paper, we present <span class="ltx_text" id="S5.p1.1.1">PRISM</span>, a large-scale multimodal dataset for contact-rich industrial manipulation under high-precision constraints, covering both NIST Assembly Task Board operations and production-oriented workflows such as packaging and conveyor-based sorting, collected across multiple robot embodiments and end-effectors. The collected data include synchronized RGB-D, visuotactile, joint torques, and proprioception, enabling research on multimodal perception and contact-rich control in realistic industrial settings. We further validate <span class="ltx_text" id="S5.p1.1.2">PRISM</span> by training and evaluating representative imitation-learning baselines on real robots, showing that existing policies’ overall performance remains limited for dynamic object manipulation and contact-rich precision operations, highlighting important opportunities for future work on stronger multimodal fusion, interaction-state estimation, and closed-loop contact regulation for generalizable industrial manipulation.</p>
+<div class="ltx_pagination ltx_role_newpage"></div>
+</div>
+</section>
+<section class="ltx_bibliography" id="bib">
+<h2 class="ltx_title ltx_title_bibliography">References</h2>
+<ul class="ltx_biblist" id="bib.L1">
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib32"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[1]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">M. Yapıcı, A. Tekerek, and N. Topaloglu</span><span class="ltx_text ltx_bib_year"> (2019)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Literature review of deep learning research areas</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">Gazi Journal of Engineering Sciences</span> <span class="ltx_text ltx_bib_volume">5</span>, <span class="ltx_text ltx_bib_pages">pp. 188–215</span>.
+</span>
+<span class="ltx_bibblock">External Links: <span class="ltx_text ltx_bib_links"><a class="ltx_ref doi ltx_bib_external" href="https://dx.doi.org/10.30855/gmbd.2019.03.01" title="">Document</a></span>
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_inproceedings" id="bib.bib9"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[2]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">G. Lu, T. Yu, H. Deng, S. S. Chen, Y. Tang, and Z. Wang</span><span class="ltx_text ltx_bib_year"> (2025)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Anybimanual: transferring unimanual policy for general bimanual manipulation</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Proceedings of the IEEE/CVF International Conference on Computer Vision</span>,
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_pages">pp. 13662–13672</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_inproceedings" id="bib.bib10"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[3]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">T. Yu, G. Lu, Z. Yang, H. Deng, S. S. Chen, J. Lu, W. Ding, G. Hu, Y. Tang, and Z. Wang</span><span class="ltx_text ltx_bib_year"> (2025)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">ManiGaussian++: general robotic bimanual manipulation with hierarchical gaussian world model</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</span>,
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_pages">pp. 12232–12239</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_misc" id="bib.bib26"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[4]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">K. Black, N. Brown, D. Driess, A. Esmail, M. Equi, C. Finn, N. Fusai, L. Groom, K. Hausman, B. Ichter, S. Jakubczak, T. Jones, L. Ke, S. Levine, A. Li-Bell, M. Mothukuri, S. Nair, K. Pertsch, L. X. Shi, J. Tanner, Q. Vuong, A. Walling, H. Wang, and U. Zhilinsky</span><span class="ltx_text ltx_bib_year"> (2026)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title"><math alttext="\pi_{0}" class="ltx_Math" display="inline" id="bib.bib26.m1" intent=":literal"><semantics><msub><mi>π</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\pi_{0}</annotation></semantics></math>: A vision-language-action flow model for general robot control</span>.
+</span>
+<span class="ltx_bibblock">External Links: <span class="ltx_text ltx_bib_links"><span class="ltx_text ltx_bib_external">2410.24164</span>,
+<a class="ltx_ref ltx_bib_external" href="https://arxiv.org/abs/2410.24164" title="">Link</a></span>
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>,
+<a class="ltx_ref" href="#S4.p1.1" title="IV EXPERIMENTS ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§IV</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib28"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[5]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">M. J. Kim, C. Finn, and P. Liang</span><span class="ltx_text ltx_bib_year"> (2025)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Fine-tuning vision-language-action models: optimizing speed and success</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2502.19645</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib25"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[6]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">C. Chi, Z. Xu, S. Feng, E. Cousineau, Y. Du, B. Burchfiel, R. Tedrake, and S. Song</span><span class="ltx_text ltx_bib_year"> (2024)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Diffusion policy: visuomotor policy learning via action diffusion</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">The International Journal of Robotics Research</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>,
+<a class="ltx_ref" href="#S4.p1.1" title="IV EXPERIMENTS ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§IV</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib13"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[7]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">M. J. Kim, K. Pertsch, S. Karamcheti, T. Xiao, A. Balakrishna, S. Nair, R. Rafailov, E. Foster, G. Lam, P. Sanketi, <span class="ltx_text ltx_bib_etal">et al.</span></span><span class="ltx_text ltx_bib_year"> (2024)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Openvla: an open-source vision-language-action model</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2406.09246</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib15"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[8]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">A. Brohan, N. Brown, J. Carbajal, Y. Chebotar, J. Dabis, C. Finn, K. Gopalakrishnan, K. Hausman, A. Herzog, J. Hsu, <span class="ltx_text ltx_bib_etal">et al.</span></span><span class="ltx_text ltx_bib_year"> (2022)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Rt-1: robotics transformer for real-world control at scale</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2212.06817</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>,
+<a class="ltx_ref" href="#S2.SS1.p1.1" title="II-A Large-Scale Datasets in Robotic Manipulation ‣ II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§II-A</span></a>,
+<a class="ltx_ref" href="#S2.SS1.p2.1" title="II-A Large-Scale Datasets in Robotic Manipulation ‣ II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§II-A</span></a>,
+<a class="ltx_ref" href="#S2.SS2.p1.1" title="II-B High-Precision Datasets for Industrial Manipulation ‣ II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§II-B</span></a>,
+<a class="ltx_ref" href="#S2.T1.3.3.1" title="In II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">TABLE I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_inproceedings" id="bib.bib33"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[9]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">B. Zitkovich et al.</span><span class="ltx_text ltx_bib_year"> (2023)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">RT-2: vision-language-action models transfer web knowledge to robotic control</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">7th Annual Conference on Robot Learning</span>,
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib34"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[10]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">M. Ahn, A. Brohan, N. Brown, Y. Chebotar, O. Cortes, B. David, C. Finn, C. Fu, K. Gopalakrishnan, K. Hausman, <span class="ltx_text ltx_bib_etal">et al.</span></span><span class="ltx_text ltx_bib_year"> (2022)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Do as i can, not as i say: grounding language in robotic affordances</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2204.01691</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib14"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[11]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">W. Huang, F. Xia, T. Xiao, H. Chan, J. Liang, P. Florence, A. Zeng, J. Tompson, I. Mordatch, Y. Chebotar, <span class="ltx_text ltx_bib_etal">et al.</span></span><span class="ltx_text ltx_bib_year"> (2022)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Inner monologue: embodied reasoning through planning with language models</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2207.05608</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib35"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[12]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">K. Rana, J. Haviland, S. Garg, J. Abou-Chakra, I. D. Reid, and N. Suenderhauf</span><span class="ltx_text ltx_bib_year"> (2023)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Sayplan: grounding large language models using 3d scene graphs for scalable task planning</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">CoRR</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib36"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[13]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">D. Driess, F. Xia, M. S. Sajjadi, C. Lynch, A. Chowdhery, B. Ichter, A. Wahid, J. Tompson, Q. Vuong, T. Yu, <span class="ltx_text ltx_bib_etal">et al.</span></span><span class="ltx_text ltx_bib_year"> (2023)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">PaLM-e: an embodied multimodal language model</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_pages">pp. 8469–8488</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_inproceedings" id="bib.bib37"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[14]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">X. B. Peng, E. Coumans, T. Zhang, T. E. Lee, J. Tan, and S. Levine</span><span class="ltx_text ltx_bib_year"> (2020)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Learning agile robotic locomotion skills by imitating animals</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Robotics: Science and Systems</span>,
+</span>
+<span class="ltx_bibblock">External Links: <span class="ltx_text ltx_bib_links"><a class="ltx_ref doi ltx_bib_external" href="https://dx.doi.org/10.15607/RSS.2020.XVI.064" title="">Document</a></span>
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib8"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[15]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">I. Radosavovic, T. Xiao, B. Zhang, T. Darrell, J. Malik, and K. Sreenath</span><span class="ltx_text ltx_bib_year"> (2024)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Real-world humanoid locomotion with reinforcement learning</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">Science Robotics</span> <span class="ltx_text ltx_bib_volume">9</span> (<span class="ltx_text ltx_bib_number">89</span>), <span class="ltx_text ltx_bib_pages">pp. eadi9579</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_inproceedings" id="bib.bib38"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[16]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">R. Sinha, A. Elhafsi, C. Agia, M. Foutter, E. Schmerling, and M. Pavone</span><span class="ltx_text ltx_bib_year"> (2024)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Real-Time Anomaly Detection and Reactive Planning with Large Language Models</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Proceedings of Robotics: Science and Systems</span>,
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_place">Delft, Netherlands</span>.
+</span>
+<span class="ltx_bibblock">External Links: <span class="ltx_text ltx_bib_links"><a class="ltx_ref doi ltx_bib_external" href="https://dx.doi.org/10.15607/RSS.2024.XX.114" title="">Document</a></span>
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib5"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[17]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">Z. Liu, A. Bahety, and S. Song</span><span class="ltx_text ltx_bib_year"> (2023)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Reflect: summarizing robot experiences for failure explanation and correction</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2306.15724</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib20"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[18]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">A. S. Morgan, B. Wen, J. Liang, A. Boularias, A. M. Dollar, and K. Bekris</span><span class="ltx_text ltx_bib_year"> (2021)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Vision-driven compliant manipulation for reliable, high-precision assembly tasks</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2106.14070</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib22"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[19]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">Z. Zhao, Y. Li, W. Li, Z. Qi, L. Ruan, Y. Zhu, and K. Althoefer</span><span class="ltx_text ltx_bib_year"> (2024)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Tac-man: tactile-informed prior-free manipulation of articulated objects</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">IEEE Transactions on Robotics</span> <span class="ltx_text ltx_bib_volume">41</span>, <span class="ltx_text ltx_bib_pages">pp. 538–557</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib21"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[20]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">G. J. Garcia, J. A. Corrales, J. Pomares, and F. Torres</span><span class="ltx_text ltx_bib_year"> (2009)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Survey of visual and force/tactile control of robots for physical interaction in spain</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">Sensors</span> <span class="ltx_text ltx_bib_volume">9</span> (<span class="ltx_text ltx_bib_number">12</span>), <span class="ltx_text ltx_bib_pages">pp. 9689–9733</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p1.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_inproceedings" id="bib.bib11"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[21]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">A. O’Neill, A. Rehman, A. Maddukuri, A. Gupta, A. Padalkar, A. Lee, A. Pooley, A. Gupta, A. Mandlekar, A. Jain, <span class="ltx_text ltx_bib_etal">et al.</span></span><span class="ltx_text ltx_bib_year"> (2024)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Open x-embodiment: robotic learning datasets and rt-x models: open x-embodiment collaboration 0</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">2024 IEEE International Conference on Robotics and Automation (ICRA)</span>,
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_pages">pp. 6892–6903</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p2.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>,
+<a class="ltx_ref" href="#S2.SS1.p2.1" title="II-A Large-Scale Datasets in Robotic Manipulation ‣ II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§II-A</span></a>,
+<a class="ltx_ref" href="#S2.SS2.p1.1" title="II-B High-Precision Datasets for Industrial Manipulation ‣ II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§II-B</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib31"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[22]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">N. Muhammad, A. Rai, H. Etukuru, Y. Liu, I. Misra, S. Chintala, and L. Pinto</span><span class="ltx_text ltx_bib_year"> (2023)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">On bringing robots home.</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">CoRR</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p2.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib17"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[23]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">A. Khazatsky, K. Pertsch, S. Nair, A. Balakrishna, S. Dasari, S. Karamcheti, S. Nasiriany, M. K. Srirama, L. Y. Chen, K. Ellis, <span class="ltx_text ltx_bib_etal">et al.</span></span><span class="ltx_text ltx_bib_year"> (2024)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Droid: a large-scale in-the-wild robot manipulation dataset</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2403.12945</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p2.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>,
+<a class="ltx_ref" href="#S2.T1.3.6.1" title="In II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">TABLE I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib7"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[24]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">H. Fang, H. Fang, Z. Tang, J. Liu, C. Wang, J. Wang, H. Zhu, and C. Lu</span><span class="ltx_text ltx_bib_year"> (2023)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Rh20t: a comprehensive robotic dataset for learning diverse skills in one-shot</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2307.00595</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p2.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>,
+<a class="ltx_ref" href="#S2.SS2.p3.1" title="II-B High-Precision Datasets for Industrial Manipulation ‣ II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§II-B</span></a>,
+<a class="ltx_ref" href="#S2.T1.3.7.1" title="In II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">TABLE I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib30"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[25]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">Y. Wu, Z. Chen, F. Wu, L. Chen, L. Zhang, Z. Bing, A. Swikir, A. Knoll, and S. Haddadin</span><span class="ltx_text ltx_bib_year"> (2024)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">TacDiffusion: force-domain diffusion policy for precise tactile manipulation</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2409.11047</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p2.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib39"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[26]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">J. Huang, S. Wang, F. Lin, Y. Hu, C. Wen, and Y. Gao</span><span class="ltx_text ltx_bib_year"> (2025)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Tactile-vla: unlocking vision-language-action model’s physical knowledge for tactile generalization</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2507.09160</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p2.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib40"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[27]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">C. Zhang, P. Hao, X. Cao, X. Hao, S. Cui, and S. Wang</span><span class="ltx_text ltx_bib_year"> (2025)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Vtla: vision-tactile-language-action model with preference learning for insertion manipulation</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2505.09577</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p2.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib41"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[28]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">Y. Zhang, Y. Wang, X. Sun, K. Huang, Z. Xu, J. Ji, Z. Che, J. Tang, and J. Sun</span><span class="ltx_text ltx_bib_year"> (2026)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">CRAFT: adapting vla models to contact-rich manipulation via force-aware curriculum fine-tuning</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2602.12532</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p2.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib6"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[29]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">D. Sliwowski, S. Jadav, S. Stanovcic, J. Orbik, J. Heidersberger, and D. Lee</span><span class="ltx_text ltx_bib_year"> (2025)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Reassemble: a multimodal dataset for contact-rich robotic assembly and disassembly</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2502.05086</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p2.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>,
+<a class="ltx_ref" href="#S2.SS2.p3.1" title="II-B High-Precision Datasets for Industrial Manipulation ‣ II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§II-B</span></a>,
+<a class="ltx_ref" href="#S2.T1.3.10.1" title="In II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">TABLE I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib23"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[30]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">J. Yu, H. Liu, Q. Yu, J. Ren, C. Hao, H. Ding, G. Huang, G. Huang, Y. Song, P. Cai, <span class="ltx_text ltx_bib_etal">et al.</span></span><span class="ltx_text ltx_bib_year"> (2025)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Forcevla: enhancing vla models with a force-aware moe for contact-rich manipulation</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2505.22159</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S1.p2.1" title="I Introduction ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_inproceedings" id="bib.bib12"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[31]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">E. Jang, A. Irpan, M. Khansari, D. Kappler, F. Ebert, C. Lynch, S. Levine, and C. Finn</span><span class="ltx_text ltx_bib_year"> (2022)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Bc-z: zero-shot task generalization with robotic imitation learning</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">corl</span>,
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_pages">pp. 991–1002</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S2.T1.3.2.1" title="In II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">TABLE I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_inproceedings" id="bib.bib1"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[32]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">H. R. Walke, K. Black, T. Z. Zhao, Q. Vuong, C. Zheng, P. Hansen-Estruch, A. W. He, V. Myers, M. J. Kim, M. Du, <span class="ltx_text ltx_bib_etal">et al.</span></span><span class="ltx_text ltx_bib_year"> (2023)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Bridgedata v2: a dataset for robot learning at scale</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Conference on Robot Learning</span>,
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_pages">pp. 1723–1736</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S2.SS1.p1.1" title="II-A Large-Scale Datasets in Robotic Manipulation ‣ II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§II-A</span></a>,
+<a class="ltx_ref" href="#S2.SS1.p2.1" title="II-A Large-Scale Datasets in Robotic Manipulation ‣ II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§II-A</span></a>,
+<a class="ltx_ref" href="#S2.SS2.p1.1" title="II-B High-Precision Datasets for Industrial Manipulation ‣ II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§II-B</span></a>,
+<a class="ltx_ref" href="#S2.T1.3.4.1" title="In II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">TABLE I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib16"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[33]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">M. Heo, Y. Lee, D. Lee, and J. J. Lim</span><span class="ltx_text ltx_bib_year"> (2025)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Furniturebench: reproducible real-world benchmark for long-horizon complex manipulation</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">The International Journal of Robotics Research</span> <span class="ltx_text ltx_bib_volume">44</span> (<span class="ltx_text ltx_bib_number">10-11</span>), <span class="ltx_text ltx_bib_pages">pp. 1863–1891</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S2.SS2.p2.1" title="II-B High-Precision Datasets for Industrial Manipulation ‣ II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§II-B</span></a>,
+<a class="ltx_ref" href="#S2.T1.3.5.1" title="In II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">TABLE I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_inproceedings" id="bib.bib18"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[34]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">F. Sener, D. Chatterjee, D. Shelepov, K. He, D. Singhania, R. Wang, and A. Yao</span><span class="ltx_text ltx_bib_year"> (2022)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Assembly101: a large-scale multi-view video dataset for understanding procedural activities</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition</span>,
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_pages">pp. 21096–21106</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S2.T1.3.8.1" title="In II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">TABLE I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_inproceedings" id="bib.bib19"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[35]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">A. Inceoglu, E. E. Aksoy, A. C. Ak, and S. Sariel</span><span class="ltx_text ltx_bib_year"> (2021)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Fino-net: a deep multimodal sensor fusion framework for manipulation failure detection</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">2021 IEEE/RSJ international conference on intelligent robots and systems (IROS)</span>,
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_pages">pp. 6841–6847</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S2.T1.3.9.1" title="In II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">TABLE I</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib3"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[36]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">I. Lenz, H. Lee, and A. Saxena</span><span class="ltx_text ltx_bib_year"> (2015)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Deep learning for detecting robotic grasps</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">The International Journal of Robotics Research</span> <span class="ltx_text ltx_bib_volume">34</span> (<span class="ltx_text ltx_bib_number">4-5</span>), <span class="ltx_text ltx_bib_pages">pp. 705–724</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S2.SS1.p1.1" title="II-A Large-Scale Datasets in Robotic Manipulation ‣ II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§II-A</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib4"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[37]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">J. Mahler, J. Liang, S. Niyaz, M. Laskey, R. Doan, X. Liu, J. A. Ojea, and K. Goldberg</span><span class="ltx_text ltx_bib_year"> (2017)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Dex-net 2.0: deep learning to plan robust grasps with synthetic point clouds and analytic grasp metrics</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:1703.09312</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S2.SS1.p1.1" title="II-A Large-Scale Datasets in Robotic Manipulation ‣ II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§II-A</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib2"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[38]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">S. Dasari, F. Ebert, S. Tian, S. Nair, B. Bucher, K. Schmeckpeper, S. Singh, S. Levine, and C. Finn</span><span class="ltx_text ltx_bib_year"> (2019)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Robonet: large-scale multi-robot learning</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:1910.11215</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S2.SS1.p1.1" title="II-A Large-Scale Datasets in Robotic Manipulation ‣ II Related Work ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§II-A</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib29"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[39]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">K. Kimble, J. Albrecht, M. Zimmerman, and J. Falco</span><span class="ltx_text ltx_bib_year"> (2022)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Performance measures to benchmark the grasping, manipulation, and assembly of deformable objects typical to manufacturing applications</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">Frontiers in Robotics and AI</span> <span class="ltx_text ltx_bib_volume">9</span>, <span class="ltx_text ltx_bib_pages">pp. 999348</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S3.SS1.p2.1" title="III-A Properties of PRISM ‣ III DATASETS ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§III-A</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_article" id="bib.bib24"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[40]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">T. Z. Zhao, V. Kumar, S. Levine, and C. Finn</span><span class="ltx_text ltx_bib_year"> (2023)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Learning fine-grained bimanual manipulation with low-cost hardware</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2304.13705</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S4.p1.1" title="IV EXPERIMENTS ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§IV</span></a>.
+</span></li>
+<li class="ltx_bibitem ltx_bib_misc" id="bib.bib27"><span class="ltx_tag ltx_bib_key ltx_role_refnum ltx_tag_bibitem">[41]</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_author">R. Cadene, S. Alibert, A. Soare, Q. Gallouedec, A. Zouitine, S. Palma, P. Kooijmans, M. Aractingi, M. Shukor, D. Aubakirova, M. Russi, F. Capuano, C. Pascal, J. Choghari, J. Moss, and T. Wolf</span><span class="ltx_text ltx_bib_year"> (2024)</span>
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">LeRobot: state-of-the-art machine learning for real-world robotics in pytorch</span>.
+</span>
+<span class="ltx_bibblock">Note: <span class="ltx_text ltx_bib_note"><a class="ltx_ref ltx_url ltx_font_typewriter" href="https://github.com/huggingface/lerobot" title="">https://github.com/huggingface/lerobot</a></span>
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a class="ltx_ref" href="#S4.SS1.p4.1" title="IV-A Experimental Setup ‣ IV EXPERIMENTS ‣ PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing"><span class="ltx_text ltx_ref_tag">§IV-A</span></a>.
+</span></li>
+</ul>
+</section>
+</article></body></html>
