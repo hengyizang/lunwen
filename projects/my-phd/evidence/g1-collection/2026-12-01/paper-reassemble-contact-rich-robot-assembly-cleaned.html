@@ -1,0 +1,1174 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly</title></head><body><p>Source: <a href="https://arxiv.org/abs/2502.05086v2">arXiv:2502.05086v2</a>, 28 April 2025; authors: Daniel Sliwowski, Shail Jadav, Sergej Stanovcic, Jedrzej Orbik, Johannes Heidersberger and Dongheui Lee. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. This is the author preprint; the corresponding dataset record notes acceptance at Robotics: Science and Systems 2025. Adapted by removing executable scripts and page styling while preserving article text, MathML, tables, captions and references. All 26 original image objects remain as links to arXiv and require network access; SVG objects were converted to image links. Source HTML SHA-256: caec72fb124662a68e1f26b9151542bb943a72d432382494a062fb6cf10912dc.</p><article class="ltx_document ltx_authors_1line">
+<h1 class="ltx_title ltx_title_document">REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly</h1>
+<div class="ltx_authors">
+<span class="ltx_creator ltx_role_author">
+<span class="ltx_personname">Daniel Sliwowski<sup class="ltx_sup" id="id1">1</sup>,
+Shail Jadav<sup class="ltx_sup" id="id2">1</sup>,
+Sergej Stanovcic<sup class="ltx_sup" id="id3">1</sup>,
+Jędrzej Orbik<sup class="ltx_sup" id="id4">1</sup>,
+Johannes Heidersberger<sup class="ltx_sup" id="id5">1</sup>,
+Dongheui Lee<sup class="ltx_sup" id="id6">1</sup><sup class="ltx_sup" id="id7">2</sup>
+</span><span class="ltx_author_notes"><span class="ltx_author_notes_content">
+<span class="ltx_contact ltx_role_affiliation"><span class="ltx_contact_name">Affiliation: </span><sup class="ltx_sup" id="id8">1</sup>Autonomous Systems Lab, Institute of Computer Technology, TU Wien, Vienna, Austria.
+</span>
+<span class="ltx_contact ltx_role_affiliation"><span class="ltx_contact_name">Affiliation: </span><sup class="ltx_sup" id="id9">2</sup>Institute of Robotics and Mechatronics (DLR), German Aerospace Center, Wessling, Germany.
+</span>
+<span class="ltx_contact ltx_role_affiliation"><span class="ltx_contact_name">Affiliation: </span>
+Email: <span class="ltx_text ltx_font_typewriter" id="id10">{<a class="ltx_ref ltx_href" href="mailto:daniel.sliwowski@tuwien.ac.at" title="">daniel.sliwowski</a>,
+<a class="ltx_ref ltx_href" href="mailto:shail.jadav@tuwien.ac.at" title="">shail.jadav</a>,
+<a class="ltx_ref ltx_href" href="mailto:sergej.stanovcic@tuwien.ac.at" title="">sergej.stanovcic</a>,</span>
+<br class="ltx_break"/><span class="ltx_text ltx_font_typewriter" id="id11">
+<a class="ltx_ref ltx_href" href="mailto:jedrzej.orbik@tuwien.ac.at" title="">jedrzej.orbik</a>,
+<a class="ltx_ref ltx_href" href="mailto:johannes.heidersberger@tuwien.ac.at" title="">johannes.heidersberger</a>,
+<a class="ltx_ref ltx_href" href="mailto:dongheui.lee@tuwien.ac.at" title="">dongheui.lee</a>}@tuwien.ac.at</span>
+</span></span></span></span></div>
+<div class="ltx_abstract" id="abstract1"><h6 class="ltx_title ltx_title_abstract">Abstract</h6>
+<p class="ltx_p" id="abstract1.1">Robotic manipulation remains a core challenge in robotics, particularly for contact-rich tasks such as industrial assembly and disassembly. Existing datasets have significantly advanced learning in manipulation but are primarily focused on simpler tasks like object rearrangement, falling short of capturing the complexity and physical dynamics involved in assembly and disassembly. To bridge this gap, we present REASSEMBLE (Robotic assEmbly disASSEMBLy datasEt), a new dataset designed specifically for contact-rich manipulation tasks. Built around the NIST Assembly Task Board 1 benchmark, REASSEMBLE includes four actions (pick, insert, remove, and place) involving 17 objects. The dataset contains 4,551 demonstrations, of which 4,035 were successful, spanning a total of 781 minutes. Our dataset features multi-modal sensor data, including event cameras, force-torque sensors, microphones, and multi-view RGB cameras. This diverse dataset supports research in areas such as learning contact-rich manipulation, task condition identification, action segmentation, and task inversion learning. The REASSEMBLE will be a valuable resource for advancing robotic manipulation in complex, real-world scenarios. The dataset is publicly available on our <a class="ltx_ref ltx_href" href="https://tuwien-asl.github.io/REASSEMBLE_page/" title="">project website<span class="ltx_note ltx_role_footnote"><sup class="ltx_note_mark">1</sup><span class="ltx_note_outer"><span class="ltx_note_content"><sup class="ltx_note_mark">1</sup>
+<span class="ltx_tag ltx_tag_note">1</span>
+            
+            
+            
+          https://tuwien-asl.github.io/REASSEMBLE_page/</span></span></span></a>.</p>
+</div>
+<div class="ltx_logical-block" id="id12">
+<div class="ltx_para" id="p1"><img alt="[Uncaptioned image]" class="ltx_graphics ltx_centering ltx_img_landscape" height="234" id="g1" src="https://arxiv.org/html/2502.05086v2/teaser4.png" style="max-width:100%;height:auto" width="476"/>
+</div>
+<figure class="ltx_figure ltx_align_center" id="S0.F1">
+<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S0.F1.4">Fig. 1</span>: </span><span class="ltx_text ltx_font_bold" id="S0.F1.5">Overview of the REASSEMBLE dataset.<span class="ltx_text ltx_font_medium" id="S0.F1.5.1"> In REASSEMBLE, we focus on creating a dataset for contact-rich manipulation tasks. We leverage the well-established NIST Assembly Task Board #1 <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib1" title="">1</a>]</cite> to facilitate deployment of learned algorithms across different research institutes. The dataset includes data from various modalities, such as RGB cameras and robot proprioception, which are common in other works. Additionally, we incorporate event cameras, a force and torque sensor, and microphones, which are less common in manipulation datasets, and which will be beneficial for the community. We annotate the data for three different tasks: Hierarchical Temporal Action Segmentation (high-level actions and low-level skills), Motion Policy Learning, and Success/Anomaly Detection.</span></span></figcaption>
+</figure>
+</div>
+<section class="ltx_section" id="S1">
+<h2 class="ltx_title ltx_title_section"><span class="ltx_tag ltx_tag_section">I </span><span class="ltx_text ltx_font_smallcaps" id="S1.2">Introduction</span></h2>
+<div class="ltx_para" id="S1.p1">
+<p class="ltx_p" id="S1.p1.1">Robot learning, and deep learning more broadly, has made remarkable progress in recent years, driven by the increasing availability of high-quality, large-scale datasets <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib2" title="">2</a>]</cite>. These datasets have enabled state-of-the-art algorithms to achieve impressive performance across diverse tasks, including motion planning <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib3" title="">3</a>, <a class="ltx_ref" href="#bib.bib4" title="">4</a>, <a class="ltx_ref" href="#bib.bib5" title="">5</a>]</cite>, task planning <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib6" title="">6</a>, <a class="ltx_ref" href="#bib.bib7" title="">7</a>, <a class="ltx_ref" href="#bib.bib8" title="">8</a>]</cite>, locomotion <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib9" title="">9</a>]</cite>, and anomaly detection <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib6" title="">6</a>, <a class="ltx_ref" href="#bib.bib10" title="">10</a>]</cite>.</p>
+</div>
+<div class="ltx_para" id="S1.p2">
+<p class="ltx_p" id="S1.p2.1">Most previous work in robot learning has focused on relatively simple manipulation tasks, such as object rearrangement, picking, and placing, which typically involve short horizons and limited interaction. In contrast, long-horizon, contact-rich manipulation tasks, such as object assembly and disassembly, remain underexplored. These tasks demand a deeper understanding of interaction dynamics and the ability to plan and execute precise, goal-oriented sequences. Recent work <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib11" title="">11</a>]</cite> has shown that current algorithms struggle with such tasks, largely due to the lack of datasets tailored for long-horizon, contact-rich scenarios. Without suitable data, models fail to generalize effectively in these challenging settings.</p>
+</div>
+<div class="ltx_para" id="S1.p3">
+<p class="ltx_p" id="S1.p3.1">While industrial environments mitigate these challenges through specialized tooling and structure, robots in homes or unstructured settings face greater complexity. Tasks often involve diverse objects, irregular conditions, and unexpected events. For example, a household robot assembling furniture must handle uncertainties in alignment, material tolerances, and force application, without the aid of precise jigs or fixtures. In such cases, small deviations can easily lead to task failure. <span class="ltx_text" id="S1.p3.1.1">Many approaches tackle these challenges by decomposing complex actions into simpler skills that can be sequenced to perform long-horizon tasks <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib12" title="">12</a>, <a class="ltx_ref" href="#bib.bib13" title="">13</a>]</cite>. For instance, fastening a screw can be broken down into approaching the socket, aligning the screw, and twisting it until secured. This hierarchical learning improves generalization, enabling the reuse of previously learned skills to solve new, unseen tasks <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib13" title="">13</a>]</cite>.</span></p>
+</div>
+<div class="ltx_para" id="S1.p4">
+<p class="ltx_p" id="S1.p4.1">Although much of the focus has traditionally been on enabling robots to assemble products, there exists an equally critical need to develop robots capable of disassembling objects. Disassembly is a cornerstone of sustainability, particularly in advancing the circular economy. According to the United Nations Sustainable Development Goal 12, global demand for natural resources is projected to triple by 2050, far exceeding what the planet can sustainably provide under current consumption patterns. This underscores the urgent need for innovative solutions to improve resource efficiency and increase recycling rates. Robots capable of disassembling objects can play a transformative role in this effort. For instance, they could be deployed to efficiently disassemble complex objects such as cars, electronic devices, or EV batteries, which are currently dismantled manually in labor-intensive and hazardous processes. Despite the critical importance of disassembly in recycling, automation in this sector remains limited. <span class="ltx_text" id="S1.p4.1.1">Additionally, this disassembly can be facilitated through task inversion learning (TIL) using assembly demonstrations.</span> Developing robust, adaptive agents capable of safely and efficiently disassembling products could drastically reduce waste, conserve resources, and mitigate the environmental impact of human consumption.</p>
+</div>
+<div class="ltx_para" id="S1.p5">
+<p class="ltx_p" id="S1.p5.1">To bridge the gap between these pressing challenges, we introduce REASSEMBLE, a comprehensive dataset tailored to long-horizon and contact-rich manipulation tasks. While it draws inspiration from industrial assembly and disassembly, REASSEMBLE’s impact extends beyond industrial settings, offering opportunities to advance robotic capabilities for unstructured and everyday environments. Built upon the standardized NIST Assembly Task Boards <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib1" title="">1</a>]</cite>, specifically Task Board #1, REASSEMBLE provides benchmarks for tasks such as gear meshing, peg insertions, electrical connector assemblies, and fastening nuts, as shown in Figure <a class="ltx_ref" href="#S0.F1" title="Fig. 1 ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">1</span></a>. These tasks mimic the intricate manipulation challenges that robots face in real-world applications. What sets REASSEMBLE apart from other robot manipulation datasets is its focus on multimodal data for holistic learning frameworks. We provide a comparison of commonly used robot learning datasets and their properties in Table <a class="ltx_ref" href="#S1.T1" title="TABLE I ‣ I Introduction ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">I</span></a>. The REASSEMBLE dataset includes multi-view RGB images and robot proprioceptive data, such as joint states, gripper states, and end-effector poses. Additionally, it incorporates less commonly utilized sensory modalities, such as audio recordings from external and wrist-mounted microphones, as well as six-axis force-torque measurements. Importantly, REASSEMBLE also includes event camera data. Unlike standard RGB cameras, event cameras capture changes in light intensity at each pixel rather than recording entire frames. This low-latency, high-precision information provides critical insights into object movement, enabling models to focus attention effectively and improving robustness in dynamic environments. Furthermore, REASSEMBLE distinguishes itself by providing multi-task annotations, enabling applications across diverse fields such as <span class="ltx_text" id="S1.p5.1.1">hierarchical</span> temporal action segmentation, motion policy learning, and anomaly detection. By offering a rich, multi-modal dataset, REASSEMBLE fosters the development of adaptive and versatile robotic systems capable of tackling the challenges of long-horizon, contact-rich manipulation. To summarize, our contributions are as follows:</p>
+<ol class="ltx_enumerate" id="S1.I1">
+<li class="ltx_item" id="S1.I1.i1"><span class="ltx_tag ltx_tag_item">1.</span>
+<div class="ltx_para" id="S1.I1.i1.p1">
+<p class="ltx_p" id="S1.I1.i1.p1.1">A multi-modal dataset designed for long-horizon, high-precision, contact-rich assembly and disassembly tasks.</p>
+</div></li>
+<li class="ltx_item" id="S1.I1.i2"><span class="ltx_tag ltx_tag_item">2.</span>
+<div class="ltx_para" id="S1.I1.i2.p1">
+<p class="ltx_p" id="S1.I1.i2.p1.1">A dataset with multi-task labels to support algorithm development in various robot learning fields, like <span class="ltx_text" id="S1.I1.i2.p1.1.1">hierarchical</span> temporal action segmentation, motion policy learning, and anomaly detection.</p>
+</div></li>
+<li class="ltx_item" id="S1.I1.i3"><span class="ltx_tag ltx_tag_item">3.</span>
+<div class="ltx_para" id="S1.I1.i3.p1">
+<p class="ltx_p" id="S1.I1.i3.p1.1">Data and annotations supporting both forward and inverse manipulation task learning.</p>
+</div></li>
+<li class="ltx_item" id="S1.I1.i4"><span class="ltx_tag ltx_tag_item">4.</span>
+<div class="ltx_para" id="S1.I1.i4.p1">
+<p class="ltx_p" id="S1.I1.i4.p1.1">Introduction of the, to the best of our knowledge, first manipulation-focused dataset to include event camera data, providing low-latency and precise object and robot motion information.</p>
+</div></li>
+</ol>
+</div>
+<figure class="ltx_table" id="S1.T1">
+<table class="ltx_tabular ltx_centering ltx_guessed_headers ltx_align_middle" id="S1.T1.3">
+<tbody class="ltx_tbody">
+<tr class="ltx_tr" id="S1.T1.3.1">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row ltx_border_tt" id="S1.T1.3.1.1">Dataset</th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_tt" id="S1.T1.3.1.2"># Demos</th>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_tt" id="S1.T1.3.1.3">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.1.3.1">
+<span class="ltx_p" id="S1.T1.3.1.3.1.1"># Verbs</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_tt" id="S1.T1.3.1.4">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.1.4.1">
+<span class="ltx_p" id="S1.T1.3.1.4.1.1">Sensors</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_tt" id="S1.T1.3.1.5">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.1.5.1">
+<span class="ltx_p" id="S1.T1.3.1.5.1.1">Robot</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_tt" id="S1.T1.3.1.6">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.1.6.1">
+<span class="ltx_p" id="S1.T1.3.1.6.1.1">Collection method</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_tt" id="S1.T1.3.1.7">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.1.7.1">
+<span class="ltx_p" id="S1.T1.3.1.7.1.1">Tasks</span>
+</span></td></tr>
+<tr class="ltx_tr" id="S1.T1.3.2">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row ltx_border_t" id="S1.T1.3.2.1">BC-Z <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib14" title="">14</a>]</cite></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_t" id="S1.T1.3.2.2">263k</th>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S1.T1.3.2.3">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.2.3.1">
+<span class="ltx_p" id="S1.T1.3.2.3.1.1">8</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S1.T1.3.2.4">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.2.4.1">
+<span class="ltx_p" id="S1.T1.3.2.4.1.1">1 RGB Camera, Robot Proprioception</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S1.T1.3.2.5">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.2.5.1">
+<span class="ltx_p" id="S1.T1.3.2.5.1.1">Everyday Robots</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S1.T1.3.2.6">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.2.6.1">
+<span class="ltx_p" id="S1.T1.3.2.6.1.1">VR teleoperation</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S1.T1.3.2.7">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.2.7.1">
+<span class="ltx_p" id="S1.T1.3.2.7.1.1">MPL</span>
+</span></td></tr>
+<tr class="ltx_tr" id="S1.T1.3.3">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row" id="S1.T1.3.3.1">RT-1 <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib4" title="">4</a>]</cite></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row" id="S1.T1.3.3.2">130k</th>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.3.3">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.3.3.1">
+<span class="ltx_p" id="S1.T1.3.3.3.1.1">8</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.3.4">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.3.4.1">
+<span class="ltx_p" id="S1.T1.3.3.4.1.1">1 RGB Camera, Robot Proprioception</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.3.5">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.3.5.1">
+<span class="ltx_p" id="S1.T1.3.3.5.1.1">Everyday Robots</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.3.6">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.3.6.1">
+<span class="ltx_p" id="S1.T1.3.3.6.1.1">VR teleoperation</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.3.7">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.3.7.1">
+<span class="ltx_p" id="S1.T1.3.3.7.1.1">MPL</span>
+</span></td></tr>
+<tr class="ltx_tr" id="S1.T1.3.4">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row" id="S1.T1.3.4.1">Language Table</th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row" id="S1.T1.3.4.2">594k</th>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.4.3">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.4.3.1">
+<span class="ltx_p" id="S1.T1.3.4.3.1.1">n/r</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.4.4">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.4.4.1">
+<span class="ltx_p" id="S1.T1.3.4.4.1.1">1 RGB Camera, Robot Proprioception</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.4.5">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.4.5.1">
+<span class="ltx_p" id="S1.T1.3.4.5.1.1">XArm</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.4.6">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.4.6.1">
+<span class="ltx_p" id="S1.T1.3.4.6.1.1">VR teleoperation</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.4.7">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.4.7.1">
+<span class="ltx_p" id="S1.T1.3.4.7.1.1">MPL</span>
+</span></td></tr>
+<tr class="ltx_tr" id="S1.T1.3.5">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row" id="S1.T1.3.5.1">BridgeDatav2 <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib15" title="">15</a>]</cite></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row" id="S1.T1.3.5.2">60.1k</th>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.5.3">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.5.3.1">
+<span class="ltx_p" id="S1.T1.3.5.3.1.1">14</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.5.4">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.5.4.1">
+<span class="ltx_p" id="S1.T1.3.5.4.1.1">4 RGB Cameras, 1 Depth Camera, Robot Proprioception</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.5.5">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.5.5.1">
+<span class="ltx_p" id="S1.T1.3.5.5.1.1">WidowX</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.5.6">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.5.6.1">
+<span class="ltx_p" id="S1.T1.3.5.6.1.1">VR teleoperation</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.5.7">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.5.7.1">
+<span class="ltx_p" id="S1.T1.3.5.7.1.1">MPL</span>
+</span></td></tr>
+<tr class="ltx_tr" id="S1.T1.3.6">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row" id="S1.T1.3.6.1">RoboSet</th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row" id="S1.T1.3.6.2">98.5k</th>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.6.3">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.6.3.1">
+<span class="ltx_p" id="S1.T1.3.6.3.1.1">14</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.6.4">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.6.4.1">
+<span class="ltx_p" id="S1.T1.3.6.4.1.1">4 RGBD Cameras, Robot Proprioception</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.6.5">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.6.5.1">
+<span class="ltx_p" id="S1.T1.3.6.5.1.1">Franka Emika Panda Reaserach 3</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.6.6">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.6.6.1">
+<span class="ltx_p" id="S1.T1.3.6.6.1.1">Kinesthetic, VR teleoperation, Autonomous</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.6.7">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.6.7.1">
+<span class="ltx_p" id="S1.T1.3.6.7.1.1">MPL</span>
+</span></td></tr>
+<tr class="ltx_tr" id="S1.T1.3.7">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row" id="S1.T1.3.7.1">FurnitureBench <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib16" title="">16</a>]</cite></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row" id="S1.T1.3.7.2">5.1k</th>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.7.3">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.7.3.1">
+<span class="ltx_p" id="S1.T1.3.7.3.1.1">9</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.7.4">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.7.4.1">
+<span class="ltx_p" id="S1.T1.3.7.4.1.1">2 RGB Cameras, Robot Proprioception</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.7.5">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.7.5.1">
+<span class="ltx_p" id="S1.T1.3.7.5.1.1">Franka</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.7.6">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.7.6.1">
+<span class="ltx_p" id="S1.T1.3.7.6.1.1">VR teleoperation</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.7.7">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.7.7.1">
+<span class="ltx_p" id="S1.T1.3.7.7.1.1">MPL</span>
+</span></td></tr>
+<tr class="ltx_tr" id="S1.T1.3.8">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row" id="S1.T1.3.8.1">DROID <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib17" title="">17</a>]</cite></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row" id="S1.T1.3.8.2">76k</th>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.8.3">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.8.3.1">
+<span class="ltx_p" id="S1.T1.3.8.3.1.1">86</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.8.4">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.8.4.1">
+<span class="ltx_p" id="S1.T1.3.8.4.1.1">3 RGBD CAmeras, Robot Proprioception</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.8.5">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.8.5.1">
+<span class="ltx_p" id="S1.T1.3.8.5.1.1">Franka Emika Panda Reaserach 3</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.8.6">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.8.6.1">
+<span class="ltx_p" id="S1.T1.3.8.6.1.1">VR teleoperation</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.8.7">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.8.7.1">
+<span class="ltx_p" id="S1.T1.3.8.7.1.1">MPL</span>
+</span></td></tr>
+<tr class="ltx_tr" id="S1.T1.3.9">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row" id="S1.T1.3.9.1">RH20T <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib18" title="">18</a>]</cite></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row" id="S1.T1.3.9.2">110k</th>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.9.3">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.9.3.1">
+<span class="ltx_p" id="S1.T1.3.9.3.1.1">42</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.9.4">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.9.4.1">
+<span class="ltx_p" id="S1.T1.3.9.4.1.1">8-10 RGBD Cameras, 1 Microphone, F/T Sensor</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.9.5">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.9.5.1">
+<span class="ltx_p" id="S1.T1.3.9.5.1.1">Multiple</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.9.6">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.9.6.1">
+<span class="ltx_p" id="S1.T1.3.9.6.1.1">haptic teleoperation</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.9.7">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.9.7.1">
+<span class="ltx_p" id="S1.T1.3.9.7.1.1">MPL</span>
+</span></td></tr>
+<tr class="ltx_tr" id="S1.T1.3.10">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row ltx_border_t" id="S1.T1.3.10.1">JIGSAWS <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib19" title="">19</a>]</cite></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_t" id="S1.T1.3.10.2">103</th>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S1.T1.3.10.3">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.10.3.1">
+<span class="ltx_p" id="S1.T1.3.10.3.1.1">11</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S1.T1.3.10.4">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.10.4.1">
+<span class="ltx_p" id="S1.T1.3.10.4.1.1">1 RGB Camera, Robot Proprioception</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S1.T1.3.10.5">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.10.5.1">
+<span class="ltx_p" id="S1.T1.3.10.5.1.1">DaVinci</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S1.T1.3.10.6">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.10.6.1">
+<span class="ltx_p" id="S1.T1.3.10.6.1.1">Haptic Teleoperation</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S1.T1.3.10.7">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.10.7.1">
+<span class="ltx_p" id="S1.T1.3.10.7.1.1">TAS</span>
+</span></td></tr>
+<tr class="ltx_tr" id="S1.T1.3.11">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row" id="S1.T1.3.11.1">50SALADS <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib20" title="">20</a>]</cite></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row" id="S1.T1.3.11.2">50</th>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.11.3">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.11.3.1">
+<span class="ltx_p" id="S1.T1.3.11.3.1.1">6</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.11.4">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.11.4.1">
+<span class="ltx_p" id="S1.T1.3.11.4.1.1">1 RGBD Camera, accelerometers</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.11.5">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.11.5.1">
+<span class="ltx_p" id="S1.T1.3.11.5.1.1">N/A</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.11.6">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.11.6.1">
+<span class="ltx_p" id="S1.T1.3.11.6.1.1">Human demonstration</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.11.7">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.11.7.1">
+<span class="ltx_p" id="S1.T1.3.11.7.1.1">TAS</span>
+</span></td></tr>
+<tr class="ltx_tr" id="S1.T1.3.12">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row" id="S1.T1.3.12.1">Assembly101 <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib21" title="">21</a>]</cite></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row" id="S1.T1.3.12.2">4.3k</th>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.12.3">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.12.3.1">
+<span class="ltx_p" id="S1.T1.3.12.3.1.1">24</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.12.4">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.12.4.1">
+<span class="ltx_p" id="S1.T1.3.12.4.1.1">8 RGB Cameras, 4 Mono Cameras</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.12.5">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.12.5.1">
+<span class="ltx_p" id="S1.T1.3.12.5.1.1">N/A</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.12.6">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.12.6.1">
+<span class="ltx_p" id="S1.T1.3.12.6.1.1">Human demonstration</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.12.7">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.12.7.1">
+<span class="ltx_p" id="S1.T1.3.12.7.1.1">TAS</span>
+</span></td></tr>
+<tr class="ltx_tr" id="S1.T1.3.13">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row ltx_border_t" id="S1.T1.3.13.1">FALIURE <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib22" title="">22</a>]</cite></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_t" id="S1.T1.3.13.2">229</th>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S1.T1.3.13.3">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.13.3.1">
+<span class="ltx_p" id="S1.T1.3.13.3.1.1">6</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S1.T1.3.13.4">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.13.4.1">
+<span class="ltx_p" id="S1.T1.3.13.4.1.1">1 RGBD Camera, 1 Microphone</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S1.T1.3.13.5">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.13.5.1">
+<span class="ltx_p" id="S1.T1.3.13.5.1.1">Baxter</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S1.T1.3.13.6">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.13.6.1">
+<span class="ltx_p" id="S1.T1.3.13.6.1.1">Scripted</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_t" id="S1.T1.3.13.7">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.13.7.1">
+<span class="ltx_p" id="S1.T1.3.13.7.1.1">AD</span>
+</span></td></tr>
+<tr class="ltx_tr" id="S1.T1.3.14">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row" id="S1.T1.3.14.1">(Im)PerfectPour <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib23" title="">23</a>]</cite></th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row" id="S1.T1.3.14.2">554</th>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.14.3">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.14.3.1">
+<span class="ltx_p" id="S1.T1.3.14.3.1.1">4</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.14.4">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.14.4.1">
+<span class="ltx_p" id="S1.T1.3.14.4.1.1">2 RGB Cameras</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.14.5">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.14.5.1">
+<span class="ltx_p" id="S1.T1.3.14.5.1.1">Franka Emika Panda Reaserach 3</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.14.6">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.14.6.1">
+<span class="ltx_p" id="S1.T1.3.14.6.1.1">VR teleoperation</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top" id="S1.T1.3.14.7">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.14.7.1">
+<span class="ltx_p" id="S1.T1.3.14.7.1.1">AD</span>
+</span></td></tr>
+<tr class="ltx_tr" id="S1.T1.3.15">
+<th class="ltx_td ltx_align_left ltx_th ltx_th_row ltx_border_bb ltx_border_t" id="S1.T1.3.15.1">REASSEMBLE</th>
+<th class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_bb ltx_border_t" id="S1.T1.3.15.2">4k</th>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_bb ltx_border_t" id="S1.T1.3.15.3">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.15.3.1">
+<span class="ltx_p" id="S1.T1.3.15.3.1.1"><span class="ltx_text" id="S1.T1.3.15.3.1.1.1">4 actions and 9 skills</span></span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_bb ltx_border_t" id="S1.T1.3.15.4">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.15.4.1">
+<span class="ltx_p" id="S1.T1.3.15.4.1.1">3 RGB cameras, Robot Proprioception, <span class="ltx_text ltx_font_bold" id="S1.T1.3.15.4.1.1.1">1 DAVIS Event camera</span>, <span class="ltx_text ltx_font_bold" id="S1.T1.3.15.4.1.1.2">3 Microphones</span>, <span class="ltx_text ltx_font_bold" id="S1.T1.3.15.4.1.1.3">F/T Sensor</span></span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_bb ltx_border_t" id="S1.T1.3.15.5">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.15.5.1">
+<span class="ltx_p" id="S1.T1.3.15.5.1.1">Franka Emika Panda Reaserach 3</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_bb ltx_border_t" id="S1.T1.3.15.6">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.15.6.1">
+<span class="ltx_p" id="S1.T1.3.15.6.1.1">Haptic teleoperation</span>
+</span></td>
+<td class="ltx_td ltx_align_left ltx_align_top ltx_border_bb ltx_border_t" id="S1.T1.3.15.7">
+<span class="ltx_inline-block ltx_align_top" id="S1.T1.3.15.7.1">
+<span class="ltx_p" id="S1.T1.3.15.7.1.1"><span class="ltx_text ltx_font_bold" id="S1.T1.3.15.7.1.1.1">TAS, MPL, AD, TIL</span></span>
+</span></td></tr>
+</tbody>
+</table>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_table"><span class="ltx_text" id="S1.T1.5">TABLE I</span>: </span><span class="ltx_text ltx_font_bold" id="S1.T1.6">Datasets comparison.<span class="ltx_text ltx_font_medium" id="S1.T1.6.1"> We compare several commonly used datasets based on the number of demonstrations, the number of verbs they contain, the sensors used during data collection, the robotic platform, the data collection method, and the tasks that can be learned from the dataset. The tasks include TAS (Temporal Action Segmentation), MPL (Motion Policy Learning), AD (Anomaly Detection), and TIL (Task Inversion Learning). We use "n/r" to denote information that is not reported by the works and "N/A" for cases where the category is not applicable.</span></span></figcaption>
+</figure>
+</section>
+<section class="ltx_section" id="S2">
+<h2 class="ltx_title ltx_title_section"><span class="ltx_tag ltx_tag_section">II </span><span class="ltx_text ltx_font_smallcaps" id="S2.2">Related Works</span></h2>
+<div class="ltx_para" id="S2.p1">
+<p class="ltx_p" id="S2.p1.1">In robotic manipulation, most simulated environments and datasets primarily focus on fundamental tasks such as picking, placing, in-hand manipulation, lifting, and stacking <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib24" title="">24</a>, <a class="ltx_ref" href="#bib.bib17" title="">17</a>, <a class="ltx_ref" href="#bib.bib25" title="">25</a>, <a class="ltx_ref" href="#bib.bib15" title="">15</a>]</cite>, as shown in Table <a class="ltx_ref" href="#S1.T1" title="TABLE I ‣ I Introduction ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">I</span></a>. While these tasks are essential for understanding basic robotic capabilities, they are typically limited to short-horizon primitive skills and fail to provide the critical data necessary for precise, contact-rich manipulation. In contrast, complex long-horizon tasks such as assembly and disassembly, which require stringent tolerances, demand accurate and high-resolution contact information, including force-torque data, that visual sensing alone cannot reliably capture. For instance, force-torque sensing plays a pivotal role in assembly tasks involving a NIST assembly board, where precise measurements are essential to detect and respond to contact events with higher accuracy.</p>
+</div>
+<div class="ltx_para" id="S2.p2">
+<p class="ltx_p" id="S2.p2.1">Existing datasets, such as the Furniture Benchmark <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib16" title="">16</a>]</cite>, have made progress in addressing long-horizon tasks like furniture assembly. However, they lack the high-quality force-torque data required for the tight tolerances demanded in these applications. Similarly, while datasets like RH20T include manipulation data with audio and force-torque sensor information, they do not address the long-horizon task sequences needed for complex assemblies <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib18" title="">18</a>]</cite>. Vision-based tactile datasets, such as SPARSH, provide valuable insights into contact-rich manipulation, but they too fall short in capturing the extended temporal dynamics and multi-modal sensing required for precise assembly and disassembly tasks <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib26" title="">26</a>]</cite>. To address these limitations, REASSEMBLE introduces a novel dataset incorporating high-resolution force-torque sensing specifically tailored for tight-tolerance, high-precision, and long-horizon tasks.</p>
+</div>
+<div class="ltx_para" id="S2.p3">
+<p class="ltx_p" id="S2.p3.1">The increasing prevalence of automation in robotic manipulation tasks highlights the necessity of effective skill assessment, task monitoring, and summarization to enhance system performance and reliability. Temporal action segmentation (TAS) plays a critical role in achieving these objectives by identifying and classifying distinct actions within continuous temporal sequences. Numerous datasets have been developed to support temporal action segmentation <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib20" title="">20</a>, <a class="ltx_ref" href="#bib.bib27" title="">27</a>, <a class="ltx_ref" href="#bib.bib28" title="">28</a>]</cite>. For example, the 50Salads dataset is a widely used benchmark where humans perform salad preparation tasks <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib20" title="">20</a>]</cite>. This dataset provides temporally labelled actions for long-duration videos, facilitating the training and evaluation of models for action segmentation. These models can learn to segment complex temporal sequences into meaningful sub-tasks. However, such datasets primarily focus on human activity and often lack relevance to robotic manipulation tasks. Robotics-specific datasets, such as RT-1, Bridge V2, and RoboSet, offer data tailored to specific robotic tasks <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib29" title="">29</a>, <a class="ltx_ref" href="#bib.bib15" title="">15</a>]</cite>. While these datasets are valuable for advancing task-specific learning, they are not designed for comprehensive temporal action segmentation across diverse manipulation contexts. Moreover, conventional action segmentation datasets like 50Salads predominantly rely on visual and temporal information, often overlooking critical multimodal data, such as force-torque measurements, which are essential for understanding robotic actions. Therefore, REASSEMBLE also addresses robotic action segmentation and incorporates multimodal data, including visual, force-torque, and temporal streams.</p>
+</div>
+<div class="ltx_para" id="S2.p4">
+<p class="ltx_p" id="S2.p4.1">Advancements in large vision-language models (LVLMs), such as PaLM-E, LLaVa, have shown impressive capabilities in reasoning about task conditions by leveraging visual information during robotic task execution <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib8" title="">8</a>, <a class="ltx_ref" href="#bib.bib30" title="">30</a>]</cite>. These models provide robust insights into system states, enabling robots to monitor and adapt to dynamic conditions. However, their significant computational requirements make them impractical for real-time applications, where lightweight and efficient models are essential for rapid decision-making. To address these challenges, ConditionNet was introduced as a focused resource for condition monitoring in robotic systems <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib23" title="">23</a>]</cite>. While ConditionNet dataset ((Im)PerfectPour) is not aimed at contact-rich manipulation and long-horizon task. Building on these limitations, REASSEMBLE is designed to address the gaps in existing resources. It includes conditioned labeled multi-modal data such as visual, force-torque, and temporal streams, enabling more comprehensive condition monitoring. Crucially, it incorporates failure data to train models that can effectively learn to detect, understand, and respond to failures in real time.</p>
+</div>
+</section>
+<section class="ltx_section" id="S3">
+<h2 class="ltx_title ltx_title_section"><span class="ltx_tag ltx_tag_section">III </span><span class="ltx_text ltx_font_smallcaps" id="S3.2">Methodology</span></h2>
+<section class="ltx_subsection" id="S3.SS1">
+<h3 class="ltx_title ltx_title_subsection"><span class="ltx_tag ltx_tag_subsection"><span class="ltx_text" id="S3.SS1.6">III-A</span> </span><span class="ltx_text ltx_font_italic" id="S3.SS1.7">REASSEMBLE Tasks</span></h3>
+<div class="ltx_para" id="S3.SS1.p1">
+<p class="ltx_p" id="S3.SS1.p1.1">The REASSEMBLE dataset is designed to address long-horizon and contact-rich robotic manipulation tasks. Instead of creating custom tasks, we leverage the well-established NIST Assembly Task Board benchmark <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib1" title="">1</a>]</cite>, using it as the basis for our dataset. This benchmark includes four distinct task boards: (1) peg and connector insertion tasks, (2) manipulation of flexible belts and chains, and (3–4) cable routing tasks. For the REASSEMBLE dataset, we focus on Assembly Task Board 1, as it is the most feasible for single-arm robotic systems. In future expansions we plan to incorporate data from the remaining boards.</p>
+</div>
+<div class="ltx_para" id="S3.SS1.p2">
+<p class="ltx_p" id="S3.SS1.p2.1">The assembly instructions for these task boards are available on the official NIST Assembly Task Boards <a class="ltx_ref ltx_href" href="https://www.nist.gov/el/intelligent-systems-division-73500/robotic-grasping-and-manipulation-assembly/assembly" title="">website</a>. For this work, we made minor modifications to the board design to enhance compatibility with our experimental setup. Specifically, we replaced the acrylic base plate with matte white PVC, a more cost-effective alternative. We also redesigned the Ethernet and USB holders to better accommodate the plugs used in our experiments, ensuring the plugs remain within the original tolerances specified by the benchmark. To facilitate object manipulation, we 3D-printed custom holders for pegs, Ethernet connectors, and USB plugs, allowing these connectors to remain vertical when not inserted into the board. This modification simplifies the picking and insertion tasks, aligning better with the kinematics of the Franka robot, which is more suited for top-down operations than lateral manipulations. The 3D models for these modified components are made publicly available on the project website. Furthermore, reflective markers were attached to the board’s corners to enable accurate localization using a motion capture system. Figure <a class="ltx_ref" href="#S0.F1" title="Fig. 1 ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">1</span></a> illustrates both the assembled and disassembled configurations of the task boards.</p>
+</div>
+<div class="ltx_para" id="S3.SS1.p3">
+<p class="ltx_p" id="S3.SS1.p3.1">The REASSEMBLE dataset encompasses both assembly and disassembly processes, with the associated actions defined as follows: for assembly, the actions are <span class="ltx_text ltx_font_italic" id="S3.SS1.p3.1.1">picking </span>and <span class="ltx_text ltx_font_italic" id="S3.SS1.p3.1.2">inserting</span>, whereas for disassembly, the actions are <span class="ltx_text ltx_font_italic" id="S3.SS1.p3.1.3">removing</span> and <span class="ltx_text ltx_font_italic" id="S3.SS1.p3.1.4">placing</span>. These four actions represent the minimal set required to comprehensively describe the assembly and disassembly tasks. The manual labelling of demonstrations by human operators necessitated limiting the action set to these four categories, thereby reducing cognitive load during annotation. The assembly board contains a total of 20 objects; however, due to constraints in the robot and teleoperation setup, the three nuts were excluded from the dataset (M12, M8, and M4). As a result, the dataset comprises 17 objects. A detailed breakdown of the objects included in the dataset is provided in <span class="ltx_text" id="S3.SS1.p3.1.5">the Appendix in Figure <a class="ltx_ref" href="#A2.F14" title="Fig. 14 ‣ Appendix B Dataset structure ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">14</span></a></span>.</p>
+</div>
+</section>
+<section class="ltx_subsection" id="S3.SS2">
+<h3 class="ltx_title ltx_title_subsection"><span class="ltx_tag ltx_tag_subsection"><span class="ltx_text" id="S3.SS2.6">III-B</span> </span><span class="ltx_text ltx_font_italic" id="S3.SS2.7">Sensors</span></h3>
+<div class="ltx_para" id="S3.SS2.p1">
+<p class="ltx_p" id="S3.SS2.p1.1">We focus on collecting a comprehensive range of sensory information during task demonstrations to create a robust dataset. Consistent with prior works, we capture multi-view RGB video using two external cameras and one wrist-mounted camera. The external cameras are HAMA C-600 Pro webcams, while the wrist-mounted camera is an Intel RealSense D435i. In addition, we record proprioceptive data from the robot, including joint positions, velocities, efforts, end-effector position and orientation (relative to the robot’s base frame), and gripper width.</p>
+</div>
+<div class="ltx_para" id="S3.SS2.p2">
+<p class="ltx_p" id="S3.SS2.p2.1">To capture audio data, we utilize three microphones: two mounted on the external cameras and one attached to the robot’s gripper. The gripper microphone is an OSA K1T wireless microphone. Interaction forces and torques are measured using a wrist-mounted 6-axis force-torque (FT) sensor (AIDIN ROBOTICS AFT200-D80-C), as shown in Figure <a class="ltx_ref" href="#S3.F1" title="Fig. 1 ‣ III-B Sensors ‣ III Methodology ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">1</span></a>. For accurate FT readings in the robot’s base frame, we perform a calibration procedure. This involves sampling 6 unique orientations uniformly distributed over a unit sphere, moving the robot to these orientations, and recording FT measurements. Using the sensor pose and these measurements, we calibrate the gripper’s mass, center-of-mass pose, and sensor bias, following the methodology in <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib31" title="">31</a>]</cite>. The calibration process is implemented using the <math alttext="{\tt force-torque-tools}" class="ltx_Math" display="inline" id="S3.SS2.p2.m1" intent=":literal"><semantics><mrow><mi>𝚏𝚘𝚛𝚌𝚎</mi><mo>−</mo><mi>𝚝𝚘𝚛𝚚𝚞𝚎</mi><mo>−</mo><mi>𝚝𝚘𝚘𝚕𝚜</mi></mrow><annotation encoding="application/x-tex">{\tt force-torque-tools}</annotation></semantics></math> ROS package.</p>
+</div>
+<div class="ltx_para" id="S3.SS2.p3">
+<p class="ltx_p" id="S3.SS2.p3.1">In addition to the aforementioned sensors, the dataset includes an event camera. The sensor is mounted externally on a tripod in front of the robot. Due to its limited resolution and field-of-view, it is positioned at a distance that allows it to capture the majority of the workspace of the robot while still being able to perceive the smaller objects, such as small gears or pegs.</p>
+</div>
+<div class="ltx_para" id="S3.SS2.p4">
+<p class="ltx_p" id="S3.SS2.p4.1">To estimate the position and orientation of the cameras relative to the robot’s base frame, we employ a motion capture system. Custom 3D-printed brackets with attached reflective markers are mounted on each camera, ensuring precise localization. Reflective markers are also attached to the robot’s base frame to simplify the computation of relative poses. An overview of the complete sensor setup is presented in Figure <a class="ltx_ref" href="#S3.F1" title="Fig. 1 ‣ III-B Sensors ‣ III Methodology ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">1</span></a>.</p>
+</div>
+<figure class="ltx_figure" id="S3.F1"><img alt="Refer to caption" class="ltx_graphics ltx_centering ltx_img_landscape" height="224" id="S3.F1.g1" src="https://arxiv.org/html/2502.05086v2/sesor_v2.png" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S3.F1.4">Fig. 1</span>: </span><span class="ltx_text ltx_font_bold" id="S3.F1.5">Overview of the sensor placement.<span class="ltx_text ltx_font_medium" id="S3.F1.5.1"> We use two external and one wrist-mounted RGB cameras (marked in orange). Additionally, we use an externally mounted event camera (in blue), three microphones (in yellow), and one wrist-mounted force/torque (F/T) sensor (in red). The omega.6 haptic teleoperation device is also visible.</span></span></figcaption>
+</figure>
+<div class="ltx_para" id="S3.SS2.p5">
+<p class="ltx_p" id="S3.SS2.p5.1">Event cameras are emerging as critical sensors in robotics, providing a fundamentally different data acquisition paradigm compared to traditional RGB cameras <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib32" title="">32</a>]</cite>. Unlike frame-based cameras that capture static images at fixed intervals, event cameras asynchronously record changes in pixel intensity, resulting in high temporal resolution and low latency. Event cameras can provide valuable information for robotic manipulation by capturing motion events with exceptional precision. For instance, during manipulation tasks, event cameras can highlight fine-grained movements, such as the subtle shifts of objects in the environment. <span class="ltx_text" id="S3.SS2.p5.1.1">An example of this is shown in Figure <a class="ltx_ref" href="#S3.F2" title="Fig. 2 ‣ III-B Sensors ‣ III Methodology ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">2</span></a>, where the robot nudges a stuck peg. Once dislodged, the peg’s movement is clearly captured in the event data. Event camera information has also been successfully used in tasks such as slip detection <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib33" title="">33</a>]</cite>, and has shown improved performance in human action recognition compared to using only RGB images <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib34" title="">34</a>]</cite>. Motivated by these findings, we incorporated event camera data into REASSEMBLE’s multi-modal framework.</span></p>
+</div>
+<figure class="ltx_figure" id="S3.F2">
+<div class="ltx_flex_figure">
+<div class="ltx_flex_cell ltx_flex_size_2">
+<figure class="ltx_figure ltx_figure_panel ltx_align_center" id="S3.F2.sf1"><img alt="Refer to caption" class="ltx_graphics ltx_centering ltx_img_landscape" height="380" id="S3.F2.sf1.g1" src="https://arxiv.org/html/2502.05086v2/images/before.png" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S3.F2.sf1.4">(a)</span> </span><span class="ltx_text" id="S3.F2.sf1.5">Before nudge.</span></figcaption>
+</figure></div><div class="ltx_flex_cell ltx_flex_size_2">
+<figure class="ltx_figure ltx_figure_panel ltx_align_center" id="S3.F2.sf2"><img alt="Refer to caption" class="ltx_graphics ltx_centering ltx_img_landscape" height="380" id="S3.F2.sf2.g1" src="https://arxiv.org/html/2502.05086v2/images/after.png" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S3.F2.sf2.4">(b)</span> </span><span class="ltx_text" id="S3.F2.sf2.5">After nudge.</span></figcaption>
+</figure></div></div>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S3.F2.4">Fig. 2</span>: </span><span class="ltx_text" id="S3.F2.5">Visualization of event camera data. In this example, a peg becomes stuck after insertion, and the robot applies a nudge to properly insert it. (a) shows a snapshot of the event stream before the nudge, and (b) after. The motion of the peg is clearly visible in the event camera stream.</span></figcaption>
+</figure>
+</section>
+<section class="ltx_subsection" id="S3.SS3">
+<h3 class="ltx_title ltx_title_subsection"><span class="ltx_tag ltx_tag_subsection"><span class="ltx_text" id="S3.SS3.6">III-C</span> </span><span class="ltx_text ltx_font_italic" id="S3.SS3.7">Teleoperation Setup</span></h3>
+<div class="ltx_para" id="S3.SS3.p1">
+<p class="ltx_p" id="S3.SS3.p1.1">During data collection, the operator controls the system via a haptic device. Haptic feedback is especially important for demonstrating contact-rich manipulation tasks, as the forces perceived at the end effector are critical. The haptic device allows the operator to feel the interaction forces with the environment and adjust the demonstrated motion accordingly. Without this feedback, the demonstrated forces could be incorrect; for example, pulling a plug too hard might cause the entire board to move, or exceeding the robot’s force thresholds could damage the connectors during insertion. Haptic feedback also provides cues to the operator about the success of the tasks, such as correctly aligning a peg with a hole or properly attaching a nut to a bolt. The teleoperation system consists of a haptic device (omega.6 from Force Dimension) as the master and a Franka Emika FR3 robotic arm as the remote device. The system operates bidirectionally, allowing the master device to control the robot’s end-effector pose while relaying force feedback from the robot back to the master device <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib35" title="">35</a>]</cite>, see Figure <a class="ltx_ref" href="#S3.F3" title="Fig. 3 ‣ III-C Teleoperation Setup ‣ III Methodology ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">3</span></a>. The haptic feedback allows the operator to perceive the robot’s interaction forces with the environment, enabling them to adjust the motion accordingly.</p>
+</div>
+<figure class="ltx_figure" id="S3.F3"><img alt="Refer to caption" class="ltx_graphics ltx_centering ltx_img_landscape" height="268" id="S3.F3.g1" src="https://arxiv.org/html/2502.05086v2/teleop_setup.png" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S3.F3.3">Fig. 3</span>: </span><span class="ltx_text" id="S3.F3.4">Overview of the teleoperation control system. The operator controls the robot’s motion through the haptic device, which simultaneously feeds back forces measured at the robot’s end effector.</span></figcaption>
+</figure>
+<div class="ltx_para" id="S3.SS3.p2">
+<p class="ltx_p" id="S3.SS3.p2.1">To allow for intuitive user control and effectively utilize the robot’s workspace, the haptic device’s position <math alttext="\mathbf{x}_{m}\in\mathbb{R}^{3}" class="ltx_Math" display="inline" id="S3.SS3.p2.m1" intent=":literal"><semantics><mrow><msub><mi>𝐱</mi><mi>m</mi></msub><mo>∈</mo><msup><mi>ℝ</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">\mathbf{x}_{m}\in\mathbb{R}^{3}</annotation></semantics></math> must be aligned with the robot’s base frame and its motion appropriately scaled. This transformation is achieved through an affine operation that combines uniform scaling, represented by the diagonal matrix <math alttext="\mathbf{S}=\text{diag}(4.5,4.5,4.5)\in\mathbb{R}^{3\times 3}" class="ltx_Math" display="inline" id="S3.SS3.p2.m2" intent=":literal"><semantics><mrow><mi>𝐒</mi><mo>=</mo><mrow><mtext>diag</mtext><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mn>4.5</mn><mo>,</mo><mn>4.5</mn><mo>,</mo><mn>4.5</mn><mo stretchy="false">)</mo></mrow></mrow><mo>∈</mo><msup><mi>ℝ</mi><mrow><mn>3</mn><mo lspace="0.222em" rspace="0.222em">×</mo><mn>3</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\mathbf{S}=\text{diag}(4.5,4.5,4.5)\in\mathbb{R}^{3\times 3}</annotation></semantics></math>, and rotation alignment between the remote’s and master’s base frames using the rotation matrix <math alttext="\mathbf{R}_{\mathrm{m0}}^{\mathrm{r0}}\in\mathbb{R}^{3\times 3}" class="ltx_Math" display="inline" id="S3.SS3.p2.m3" intent=":literal"><semantics><mrow><msubsup><mi>𝐑</mi><mi>m0</mi><mi>r0</mi></msubsup><mo>∈</mo><msup><mi>ℝ</mi><mrow><mn>3</mn><mo lspace="0.222em" rspace="0.222em">×</mo><mn>3</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\mathbf{R}_{\mathrm{m0}}^{\mathrm{r0}}\in\mathbb{R}^{3\times 3}</annotation></semantics></math>.
+The transformed master device position is then used to compute the command position for the robot’s end effector:</p>
+<table class="ltx_equationgroup ltx_eqn_align ltx_eqn_table" id="S3.EGx1">
+<tbody id="S3.E1"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_td ltx_align_right ltx_eqn_cell"><math alttext="\displaystyle\mathbf{x}_{\mathrm{r,cmd}}" class="ltx_Math" display="inline" id="S3.E1.m1" intent=":literal"><semantics><msub><mi>𝐱</mi><mrow><mi>r</mi><mo>,</mo><mi>cmd</mi></mrow></msub><annotation encoding="application/x-tex">\displaystyle\mathbf{x}_{\mathrm{r,cmd}}</annotation></semantics></math></td>
+<td class="ltx_td ltx_align_left ltx_eqn_cell"><math alttext="\displaystyle=\mathbf{x}_{r}^{\text{init}}+\mathbf{R}_{\mathrm{m0}}^{\mathrm{r0}}\mathbf{S}(\mathbf{x}_{m}-\mathbf{x}_{m}^{\text{init}})," class="ltx_Math" display="inline" id="S3.E1.m2" intent=":literal"><semantics><mrow><mrow><mphantom></mphantom><mo>=</mo><mrow><msubsup><mi>𝐱</mi><mi>r</mi><mtext>init</mtext></msubsup><mo>+</mo><mrow><msubsup><mi>𝐑</mi><mi>m0</mi><mi>r0</mi></msubsup><mo lspace="0em" rspace="0em">​</mo><mi>𝐒</mi><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mrow><msub><mi>𝐱</mi><mi>m</mi></msub><mo>−</mo><msubsup><mi>𝐱</mi><mi>m</mi><mtext>init</mtext></msubsup></mrow><mo stretchy="false">)</mo></mrow></mrow></mrow></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\displaystyle=\mathbf{x}_{r}^{\text{init}}+\mathbf{R}_{\mathrm{m0}}^{\mathrm{r0}}\mathbf{S}(\mathbf{x}_{m}-\mathbf{x}_{m}^{\text{init}}),</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right" rowspan="1"><span class="ltx_tag ltx_tag_equation ltx_align_right">(1)</span></td></tr></tbody>
+</table>
+<p class="ltx_p" id="S3.SS3.p2.2">where <math alttext="\mathbf{x}_{r}^{\text{init}}\in\mathbb{R}^{3}" class="ltx_Math" display="inline" id="S3.SS3.p2.m4" intent=":literal"><semantics><mrow><msubsup><mi>𝐱</mi><mi>r</mi><mtext>init</mtext></msubsup><mo>∈</mo><msup><mi>ℝ</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">\mathbf{x}_{r}^{\text{init}}\in\mathbb{R}^{3}</annotation></semantics></math> is the initial position of the robot’s end effector. The relative orientation change between the master’s orientation <math alttext="\mathbf{q}_{m}=[w_{m},\mathbf{v}_{m}^{T}]\in\mathbb{R}^{4}" class="ltx_Math" display="inline" id="S3.SS3.p2.m5" intent=":literal"><semantics><mrow><msub><mi>𝐪</mi><mi>m</mi></msub><mo>=</mo><mrow><mo stretchy="false">[</mo><mrow><msub><mi>w</mi><mi>m</mi></msub><mo>,</mo><msubsup><mi>𝐯</mi><mi>m</mi><mi>T</mi></msubsup></mrow><mo stretchy="false">]</mo></mrow><mo>∈</mo><msup><mi>ℝ</mi><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">\mathbf{q}_{m}=[w_{m},\mathbf{v}_{m}^{T}]\in\mathbb{R}^{4}</annotation></semantics></math> and its initial orientation <math alttext="\mathbf{q}_{m}^{\text{init}}\in\mathbb{R}^{4}" class="ltx_Math" display="inline" id="S3.SS3.p2.m6" intent=":literal"><semantics><mrow><msubsup><mi>𝐪</mi><mi>m</mi><mtext>init</mtext></msubsup><mo>∈</mo><msup><mi>ℝ</mi><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">\mathbf{q}_{m}^{\text{init}}\in\mathbb{R}^{4}</annotation></semantics></math> is calculated as</p>
+<table class="ltx_equationgroup ltx_eqn_align ltx_eqn_table" id="S3.EGx2">
+<tbody id="S3.E2"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_td ltx_align_right ltx_eqn_cell"><math alttext="\displaystyle\Delta\mathbf{q}_{m}=\mathbf{q}_{m}\otimes\mathbf{q}_{m}^{\text{init}^{-1}}," class="ltx_Math" display="inline" id="S3.E2.m1" intent=":literal"><semantics><mrow><mrow><mrow><mi mathvariant="normal">Δ</mi><mo lspace="0em" rspace="0em">​</mo><msub><mi>𝐪</mi><mi>m</mi></msub></mrow><mo>=</mo><mrow><msub><mi>𝐪</mi><mi>m</mi></msub><mo lspace="0.222em" rspace="0.222em">⊗</mo><msubsup><mi>𝐪</mi><mi>m</mi><msup><mtext>init</mtext><mrow><mo>−</mo><mn>1</mn></mrow></msup></msubsup></mrow></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\displaystyle\Delta\mathbf{q}_{m}=\mathbf{q}_{m}\otimes\mathbf{q}_{m}^{\text{init}^{-1}},</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right" rowspan="1"><span class="ltx_tag ltx_tag_equation ltx_align_right">(2)</span></td></tr></tbody>
+</table>
+<p class="ltx_p" id="S3.SS3.p2.3">where <math alttext="\otimes" class="ltx_Math" display="inline" id="S3.SS3.p2.m7" intent=":literal"><semantics><mo>⊗</mo><annotation encoding="application/x-tex">\otimes</annotation></semantics></math> denotes the quaternion product defined as</p>
+<table class="ltx_equationgroup ltx_eqn_align ltx_eqn_table" id="S3.EGx3">
+<tbody id="S3.E3"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_td ltx_align_right ltx_eqn_cell"><math alttext="\displaystyle\mathbf{q}_{1}\otimes\mathbf{q}_{2}\triangleq\begin{bmatrix}w_{1}+w_{2}-\mathbf{v}_{1}^{T}\mathbf{v}_{2}\\
+w_{2}\mathbf{v}_{2}+w_{2}\mathbf{v}_{1}+\mathbf{v}_{1}\times\mathbf{v}_{2}\end{bmatrix}." class="ltx_Math" display="inline" id="S3.E3.m1" intent=":literal"><semantics><mrow><mrow><mrow><msub><mi>𝐪</mi><mn>1</mn></msub><mo lspace="0.222em" rspace="0.222em">⊗</mo><msub><mi>𝐪</mi><mn>2</mn></msub></mrow><mo>≜</mo><mrow><mo>[</mo><mtable rowspacing="0pt"><mtr><mtd><mrow><mrow><msub><mi>w</mi><mn>1</mn></msub><mo>+</mo><msub><mi>w</mi><mn>2</mn></msub></mrow><mo>−</mo><mrow><msubsup><mi>𝐯</mi><mn>1</mn><mi>T</mi></msubsup><mo lspace="0em" rspace="0em">​</mo><msub><mi>𝐯</mi><mn>2</mn></msub></mrow></mrow></mtd></mtr><mtr><mtd><mrow><mrow><msub><mi>w</mi><mn>2</mn></msub><mo lspace="0em" rspace="0em">​</mo><msub><mi>𝐯</mi><mn>2</mn></msub></mrow><mo>+</mo><mrow><msub><mi>w</mi><mn>2</mn></msub><mo lspace="0em" rspace="0em">​</mo><msub><mi>𝐯</mi><mn>1</mn></msub></mrow><mo>+</mo><mrow><msub><mi>𝐯</mi><mn>1</mn></msub><mo lspace="0.222em" rspace="0.222em">×</mo><msub><mi>𝐯</mi><mn>2</mn></msub></mrow></mrow></mtd></mtr></mtable><mo>]</mo></mrow></mrow><mo lspace="0em">.</mo></mrow><annotation encoding="application/x-tex">\displaystyle\mathbf{q}_{1}\otimes\mathbf{q}_{2}\triangleq\begin{bmatrix}w_{1}+w_{2}-\mathbf{v}_{1}^{T}\mathbf{v}_{2}\\
+w_{2}\mathbf{v}_{2}+w_{2}\mathbf{v}_{1}+\mathbf{v}_{1}\times\mathbf{v}_{2}\end{bmatrix}.</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right" rowspan="1"><span class="ltx_tag ltx_tag_equation ltx_align_right">(3)</span></td></tr></tbody>
+</table>
+<p class="ltx_p" id="S3.SS3.p2.4">Given this quaternion difference <math alttext="\Delta\mathbf{q}_{m}" class="ltx_Math" display="inline" id="S3.SS3.p2.m8" intent=":literal"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo lspace="0em" rspace="0em">​</mo><msub><mi>𝐪</mi><mi>m</mi></msub></mrow><annotation encoding="application/x-tex">\Delta\mathbf{q}_{m}</annotation></semantics></math> and the robot’s initial orientation <math alttext="\mathbf{q}_{s}^{\text{init}}" class="ltx_Math" display="inline" id="S3.SS3.p2.m9" intent=":literal"><semantics><msubsup><mi>𝐪</mi><mi>s</mi><mtext>init</mtext></msubsup><annotation encoding="application/x-tex">\mathbf{q}_{s}^{\text{init}}</annotation></semantics></math>, the target orientation of the robot end effector is computed as:</p>
+<table class="ltx_equationgroup ltx_eqn_align ltx_eqn_table" id="S3.EGx4">
+<tbody id="S3.E4"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_td ltx_align_right ltx_eqn_cell"><math alttext="\displaystyle\mathbf{q}_{\mathrm{r,cmd}}" class="ltx_Math" display="inline" id="S3.E4.m1" intent=":literal"><semantics><msub><mi>𝐪</mi><mrow><mi>r</mi><mo>,</mo><mi>cmd</mi></mrow></msub><annotation encoding="application/x-tex">\displaystyle\mathbf{q}_{\mathrm{r,cmd}}</annotation></semantics></math></td>
+<td class="ltx_td ltx_align_left ltx_eqn_cell"><math alttext="\displaystyle=\mathbf{q}_{s}^{\text{init}}\otimes\Delta\mathbf{q}_{m}." class="ltx_Math" display="inline" id="S3.E4.m2" intent=":literal"><semantics><mrow><mrow><mphantom></mphantom><mo>=</mo><mrow><mrow><msubsup><mi>𝐪</mi><mi>s</mi><mtext>init</mtext></msubsup><mo lspace="0.222em" rspace="0.222em">⊗</mo><mi mathvariant="normal">Δ</mi></mrow><mo lspace="0em" rspace="0em">​</mo><msub><mi>𝐪</mi><mi>m</mi></msub></mrow></mrow><mo lspace="0em">.</mo></mrow><annotation encoding="application/x-tex">\displaystyle=\mathbf{q}_{s}^{\text{init}}\otimes\Delta\mathbf{q}_{m}.</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right" rowspan="1"><span class="ltx_tag ltx_tag_equation ltx_align_right">(4)</span></td></tr></tbody>
+</table>
+<p class="ltx_p" id="S3.SS3.p2.5"><span class="ltx_text" id="S3.SS3.p2.5.1">The control input <math alttext="\tau_{\rm{imp}}\in\mathbb{R}^{7}" class="ltx_Math" display="inline" id="S3.SS3.p2.m10" intent=":literal"><semantics><mrow><msub><mi mathcolor="#000000">τ</mi><mi mathcolor="#000000">imp</mi></msub><mo mathcolor="#000000">∈</mo><msup><mi mathcolor="#000000">ℝ</mi><mn mathcolor="#000000">7</mn></msup></mrow><annotation encoding="application/x-tex">\tau_{\rm{imp}}\in\mathbb{R}^{7}</annotation></semantics></math> for the robot’s Cartesian impedance controller is expressed as</span></p>
+<table class="ltx_equationgroup ltx_eqn_align ltx_eqn_table" id="S3.EGx5">
+<tbody id="S3.E5"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_td ltx_align_right ltx_eqn_cell"><math alttext="\displaystyle\tau_{\rm{imp}}=\mathbf{J}^{\top}(\mathbf{K}_{x}\mathbf{e}_{\xi}+\mathbf{D}\mathbf{e}_{\dot{\xi}})," class="ltx_Math" display="inline" id="S3.E5.m1" intent=":literal"><semantics><mrow><mrow><msub><mi mathcolor="#000000">τ</mi><mi mathcolor="#000000">imp</mi></msub><mo mathcolor="#000000">=</mo><mrow><msup><mi mathcolor="#000000">𝐉</mi><mo mathcolor="#000000">⊤</mo></msup><mo lspace="0em" rspace="0em">​</mo><mrow><mo mathcolor="#000000" stretchy="false">(</mo><mrow><mrow><msub><mi mathcolor="#000000">𝐊</mi><mi mathcolor="#000000">x</mi></msub><mo lspace="0em" rspace="0em">​</mo><msub><mi mathcolor="#000000">𝐞</mi><mi mathcolor="#000000">ξ</mi></msub></mrow><mo mathcolor="#000000">+</mo><msub><mi mathcolor="#000000">𝐃𝐞</mi><mover accent="true"><mi mathcolor="#000000">ξ</mi><mo mathcolor="#000000">˙</mo></mover></msub></mrow><mo mathcolor="#000000" stretchy="false">)</mo></mrow></mrow></mrow><mo mathcolor="#000000">,</mo></mrow><annotation encoding="application/x-tex">\displaystyle\tau_{\rm{imp}}=\mathbf{J}^{\top}(\mathbf{K}_{x}\mathbf{e}_{\xi}+\mathbf{D}\mathbf{e}_{\dot{\xi}}),</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right" rowspan="1"><span class="ltx_tag ltx_tag_equation ltx_align_right">(5)</span></td></tr></tbody>
+</table>
+<p class="ltx_p" id="S3.SS3.p2.6"><span class="ltx_text" id="S3.SS3.p2.6.1">where <math alttext="\mathbf{e}_{\xi}\in\mathbb{R}^{6}" class="ltx_Math" display="inline" id="S3.SS3.p2.m11" intent=":literal"><semantics><mrow><msub><mi mathcolor="#000000">𝐞</mi><mi mathcolor="#000000">ξ</mi></msub><mo mathcolor="#000000">∈</mo><msup><mi mathcolor="#000000">ℝ</mi><mn mathcolor="#000000">6</mn></msup></mrow><annotation encoding="application/x-tex">\mathbf{e}_{\xi}\in\mathbb{R}^{6}</annotation></semantics></math> is the pose error vector derived from <math alttext="\boldsymbol{\xi}_{\mathrm{r,cmd}}-\boldsymbol{\xi}_{\mathrm{r}}" class="ltx_Math" display="inline" id="S3.SS3.p2.m12" intent=":literal"><semantics><mrow><msub><mi mathcolor="#000000">𝝃</mi><mrow><mi mathcolor="#000000">r</mi><mo mathcolor="#000000">,</mo><mi mathcolor="#000000">cmd</mi></mrow></msub><mo mathcolor="#000000">−</mo><msub><mi mathcolor="#000000">𝝃</mi><mi mathcolor="#000000">r</mi></msub></mrow><annotation encoding="application/x-tex">\boldsymbol{\xi}_{\mathrm{r,cmd}}-\boldsymbol{\xi}_{\mathrm{r}}</annotation></semantics></math>, and <math alttext="\mathbf{e}_{\dot{\xi}}=\dot{\boldsymbol{\xi}}_{\mathrm{r,cmd}}-\dot{\boldsymbol{\xi}}_{\mathrm{r}}\in\mathbb{R}^{6}" class="ltx_Math" display="inline" id="S3.SS3.p2.m13" intent=":literal"><semantics><mrow><msub><mi mathcolor="#000000">𝐞</mi><mover accent="true"><mi mathcolor="#000000">ξ</mi><mo mathcolor="#000000">˙</mo></mover></msub><mo mathcolor="#000000">=</mo><mrow><msub><mover accent="true"><mi mathcolor="#000000">𝝃</mi><mo mathcolor="#000000">˙</mo></mover><mrow><mi mathcolor="#000000">r</mi><mo mathcolor="#000000">,</mo><mi mathcolor="#000000">cmd</mi></mrow></msub><mo mathcolor="#000000">−</mo><msub><mover accent="true"><mi mathcolor="#000000">𝝃</mi><mo mathcolor="#000000">˙</mo></mover><mi mathcolor="#000000">r</mi></msub></mrow><mo mathcolor="#000000">∈</mo><msup><mi mathcolor="#000000">ℝ</mi><mn mathcolor="#000000">6</mn></msup></mrow><annotation encoding="application/x-tex">\mathbf{e}_{\dot{\xi}}=\dot{\boldsymbol{\xi}}_{\mathrm{r,cmd}}-\dot{\boldsymbol{\xi}}_{\mathrm{r}}\in\mathbb{R}^{6}</annotation></semantics></math> is the twist error.
+Note that while <math alttext="\boldsymbol{\xi}_{\mathrm{r}}\in\mathbb{R}^{7}" class="ltx_Math" display="inline" id="S3.SS3.p2.m14" intent=":literal"><semantics><mrow><msub><mi mathcolor="#000000">𝝃</mi><mi mathcolor="#000000">r</mi></msub><mo mathcolor="#000000">∈</mo><msup><mi mathcolor="#000000">ℝ</mi><mn mathcolor="#000000">7</mn></msup></mrow><annotation encoding="application/x-tex">\boldsymbol{\xi}_{\mathrm{r}}\in\mathbb{R}^{7}</annotation></semantics></math> and <math alttext="\boldsymbol{\xi}_{\mathrm{r,cmd}}\in\mathbb{R}^{7}" class="ltx_Math" display="inline" id="S3.SS3.p2.m15" intent=":literal"><semantics><mrow><msub><mi mathcolor="#000000">𝝃</mi><mrow><mi mathcolor="#000000">r</mi><mo mathcolor="#000000">,</mo><mi mathcolor="#000000">cmd</mi></mrow></msub><mo mathcolor="#000000">∈</mo><msup><mi mathcolor="#000000">ℝ</mi><mn mathcolor="#000000">7</mn></msup></mrow><annotation encoding="application/x-tex">\boldsymbol{\xi}_{\mathrm{r,cmd}}\in\mathbb{R}^{7}</annotation></semantics></math> are the current and commanded Cartesian poses (with position <math alttext="\mathbf{x}_{\mathrm{r}}\in\mathbb{R}^{3}" class="ltx_Math" display="inline" id="S3.SS3.p2.m16" intent=":literal"><semantics><mrow><msub><mi mathcolor="#000000">𝐱</mi><mi mathcolor="#000000">r</mi></msub><mo mathcolor="#000000">∈</mo><msup><mi mathcolor="#000000">ℝ</mi><mn mathcolor="#000000">3</mn></msup></mrow><annotation encoding="application/x-tex">\mathbf{x}_{\mathrm{r}}\in\mathbb{R}^{3}</annotation></semantics></math> and quaternion orientation <math alttext="\mathbf{q}_{\mathrm{r}}\in\mathbb{R}^{4}" class="ltx_Math" display="inline" id="S3.SS3.p2.m17" intent=":literal"><semantics><mrow><msub><mi mathcolor="#000000">𝐪</mi><mi mathcolor="#000000">r</mi></msub><mo mathcolor="#000000">∈</mo><msup><mi mathcolor="#000000">ℝ</mi><mn mathcolor="#000000">4</mn></msup></mrow><annotation encoding="application/x-tex">\mathbf{q}_{\mathrm{r}}\in\mathbb{R}^{4}</annotation></semantics></math>), the pose error <math alttext="\mathbf{e}_{\xi}" class="ltx_Math" display="inline" id="S3.SS3.p2.m18" intent=":literal"><semantics><msub><mi mathcolor="#000000">𝐞</mi><mi mathcolor="#000000">ξ</mi></msub><annotation encoding="application/x-tex">\mathbf{e}_{\xi}</annotation></semantics></math> is computed as a 6D vector by appropriate transformation of the orientation difference. The matrices <math alttext="\mathbf{K}_{x}\in\mathbb{R}^{6\times 6}" class="ltx_Math" display="inline" id="S3.SS3.p2.m19" intent=":literal"><semantics><mrow><msub><mi mathcolor="#000000">𝐊</mi><mi mathcolor="#000000">x</mi></msub><mo mathcolor="#000000">∈</mo><msup><mi mathcolor="#000000">ℝ</mi><mrow><mn mathcolor="#000000">6</mn><mo lspace="0.222em" mathcolor="#000000" rspace="0.222em">×</mo><mn mathcolor="#000000">6</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\mathbf{K}_{x}\in\mathbb{R}^{6\times 6}</annotation></semantics></math> and <math alttext="\mathbf{D}\in\mathbb{R}^{6\times 6}" class="ltx_Math" display="inline" id="S3.SS3.p2.m20" intent=":literal"><semantics><mrow><mi mathcolor="#000000">𝐃</mi><mo mathcolor="#000000">∈</mo><msup><mi mathcolor="#000000">ℝ</mi><mrow><mn mathcolor="#000000">6</mn><mo lspace="0.222em" mathcolor="#000000" rspace="0.222em">×</mo><mn mathcolor="#000000">6</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\mathbf{D}\in\mathbb{R}^{6\times 6}</annotation></semantics></math> represent the stiffness and damping coefficients, respectively.</span></p>
+</div>
+<div class="ltx_para" id="S3.SS3.p3">
+<p class="ltx_p" id="S3.SS3.p3.1">To provide the operator with haptic feedback, a six-axis force-torque sensor mounted on the robot’s flange measures the external force <math alttext="\mathbf{f}_{r}\in\mathbb{R}^{3}" class="ltx_Math" display="inline" id="S3.SS3.p3.m1" intent=":literal"><semantics><mrow><msub><mi>𝐟</mi><mi>r</mi></msub><mo>∈</mo><msup><mi>ℝ</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">\mathbf{f}_{r}\in\mathbb{R}^{3}</annotation></semantics></math>, which is transformed from the sensor frame to the base frame of the haptic device</p>
+<table class="ltx_equationgroup ltx_eqn_align ltx_eqn_table" id="S3.EGx6">
+<tbody id="S3.E6"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_td ltx_align_right ltx_eqn_cell"><math alttext="\displaystyle\mathbf{f}_{r}^{\mathrm{m0}}=\mathbf{R}_{\mathrm{m0}}^{\mathrm{r0}^{-1}}\mathbf{R}_{\mathrm{r,Sensor}}^{\mathrm{r0}}\mathbf{f}_{r}," class="ltx_Math" display="inline" id="S3.E6.m1" intent=":literal"><semantics><mrow><mrow><msubsup><mi>𝐟</mi><mi>r</mi><mi>m0</mi></msubsup><mo>=</mo><mrow><msubsup><mi>𝐑</mi><mi>m0</mi><msup><mi>r0</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></msubsup><mo lspace="0em" rspace="0em">​</mo><msubsup><mi>𝐑</mi><mrow><mi>r</mi><mo>,</mo><mi>Sensor</mi></mrow><mi>r0</mi></msubsup><mo lspace="0em" rspace="0em">​</mo><msub><mi>𝐟</mi><mi>r</mi></msub></mrow></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\displaystyle\mathbf{f}_{r}^{\mathrm{m0}}=\mathbf{R}_{\mathrm{m0}}^{\mathrm{r0}^{-1}}\mathbf{R}_{\mathrm{r,Sensor}}^{\mathrm{r0}}\mathbf{f}_{r},</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right" rowspan="1"><span class="ltx_tag ltx_tag_equation ltx_align_right">(6)</span></td></tr></tbody>
+</table>
+<p class="ltx_p" id="S3.SS3.p3.2">where <math alttext="\mathbf{R}_{\mathrm{r,Sensor}}^{\mathrm{r0}}" class="ltx_Math" display="inline" id="S3.SS3.p3.m2" intent=":literal"><semantics><msubsup><mi>𝐑</mi><mrow><mi>r</mi><mo>,</mo><mi>Sensor</mi></mrow><mi>r0</mi></msubsup><annotation encoding="application/x-tex">\mathbf{R}_{\mathrm{r,Sensor}}^{\mathrm{r0}}</annotation></semantics></math> is the rotation matrix aligning the sensor’s frame with the robot’s base frame.
+The force applied to the haptic device, denoted as <math alttext="\mathbf{f}_{m}\in\mathbb{R}^{3}" class="ltx_Math" display="inline" id="S3.SS3.p3.m3" intent=":literal"><semantics><mrow><msub><mi>𝐟</mi><mi>m</mi></msub><mo>∈</mo><msup><mi>ℝ</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">\mathbf{f}_{m}\in\mathbb{R}^{3}</annotation></semantics></math>, is computed as:</p>
+<table class="ltx_equationgroup ltx_eqn_align ltx_eqn_table" id="S3.EGx7">
+<tbody id="S3.E7"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_td ltx_align_right ltx_eqn_cell"><math alttext="\displaystyle\mathbf{f}_{m}=-\mathbf{B}_{m}\dot{\mathbf{x}}_{m}+0.35\mathbf{f}_{r}^{\mathrm{r0}}," class="ltx_Math" display="inline" id="S3.E7.m1" intent=":literal"><semantics><mrow><mrow><msub><mi>𝐟</mi><mi>m</mi></msub><mo>=</mo><mrow><mrow><mo>−</mo><mrow><msub><mi>𝐁</mi><mi>m</mi></msub><mo lspace="0em" rspace="0em">​</mo><msub><mover accent="true"><mi>𝐱</mi><mo>˙</mo></mover><mi>m</mi></msub></mrow></mrow><mo>+</mo><mrow><mn>0.35</mn><mo lspace="0em" rspace="0em">​</mo><msubsup><mi>𝐟</mi><mi>r</mi><mi>r0</mi></msubsup></mrow></mrow></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\displaystyle\mathbf{f}_{m}=-\mathbf{B}_{m}\dot{\mathbf{x}}_{m}+0.35\mathbf{f}_{r}^{\mathrm{r0}},</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right" rowspan="1"><span class="ltx_tag ltx_tag_equation ltx_align_right">(7)</span></td></tr></tbody>
+</table>
+<p class="ltx_p" id="S3.SS3.p3.3">where <math alttext="\mathbf{B}_{m}=\text{diag}(40,40,40)\,\text{N}/(\text{m/s})" class="ltx_Math" display="inline" id="S3.SS3.p3.m4" intent=":literal"><semantics><mrow><msub><mi>𝐁</mi><mi>m</mi></msub><mo>=</mo><mrow><mrow><mtext>diag</mtext><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mn>40</mn><mo>,</mo><mn>40</mn><mo>,</mo><mn>40</mn><mo stretchy="false">)</mo></mrow><mo lspace="0.170em" rspace="0em">​</mo><mtext>N</mtext></mrow><mo>/</mo><mrow><mo stretchy="false">(</mo><mtext>m/s</mtext><mo stretchy="false">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">\mathbf{B}_{m}=\text{diag}(40,40,40)\,\text{N}/(\text{m/s})</annotation></semantics></math> is the viscous damping matrix, and <math alttext="\dot{\mathbf{x}}_{m}" class="ltx_Math" display="inline" id="S3.SS3.p3.m5" intent=":literal"><semantics><msub><mover accent="true"><mi>𝐱</mi><mo>˙</mo></mover><mi>m</mi></msub><annotation encoding="application/x-tex">\dot{\mathbf{x}}_{m}</annotation></semantics></math> is the velocity of the haptic device. The first term, <math alttext="-\mathbf{B}_{m}\dot{\mathbf{x}}_{m}" class="ltx_Math" display="inline" id="S3.SS3.p3.m6" intent=":literal"><semantics><mrow><mo>−</mo><mrow><msub><mi>𝐁</mi><mi>m</mi></msub><mo lspace="0em" rspace="0em">​</mo><msub><mover accent="true"><mi>𝐱</mi><mo>˙</mo></mover><mi>m</mi></msub></mrow></mrow><annotation encoding="application/x-tex">-\mathbf{B}_{m}\dot{\mathbf{x}}_{m}</annotation></semantics></math>, provides stabilizing damping to suppress oscillations, while the second term scales and applies the processed force feedback, which allows the operator to perceive the interaction forces experienced by the robot’s end effector in the remote environment.</p>
+</div>
+<div class="ltx_para" id="S3.SS3.p4">
+<p class="ltx_p" id="S3.SS3.p4.1">For higher-DOF robots such as the FR3 robot, neglecting nullspace optimization can lead to undesirable configurations and complicate teleoperation. This is particularly problematic near kinematic singularities or when approaching joint limits. To address these issues, nullspace optimization is performed to ensure smooth operation. The optimization leads to joint torques <math alttext="\mathbf{\tau}_{\mathrm{null}}" class="ltx_Math" display="inline" id="S3.SS3.p4.m1" intent=":literal"><semantics><msub><mi>τ</mi><mi>null</mi></msub><annotation encoding="application/x-tex">\mathbf{\tau}_{\mathrm{null}}</annotation></semantics></math> that do not affect the end-effector pose but optimize the nullspace configuration. These torques are computed to achieve two objectives: avoiding kinematic singularities and maintaining joint positions within safe limits. The nullspace torque, denoted by <math alttext="\boldsymbol{\tau}_{\mathrm{n}}\in\mathbb{R}^{7}" class="ltx_Math" display="inline" id="S3.SS3.p4.m2" intent=":literal"><semantics><mrow><msub><mi>𝝉</mi><mi>n</mi></msub><mo>∈</mo><msup><mi>ℝ</mi><mn>7</mn></msup></mrow><annotation encoding="application/x-tex">\boldsymbol{\tau}_{\mathrm{n}}\in\mathbb{R}^{7}</annotation></semantics></math>, is computed as</p>
+<table class="ltx_equationgroup ltx_eqn_align ltx_eqn_table" id="S3.EGx8">
+<tbody id="S3.E8"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_td ltx_align_right ltx_eqn_cell"><math alttext="\displaystyle\boldsymbol{\tau}_{\mathrm{n}}=\left(\mathbf{I}-\mathbf{J}^{\top}(\boldsymbol{\theta})\left[\mathbf{J}(\boldsymbol{\theta})\mathbf{J}^{\top}(\boldsymbol{\theta})\right]^{-1}\mathbf{J}(\boldsymbol{\theta})\right)\frac{\partial V(\boldsymbol{\theta})}{\partial\boldsymbol{\theta}}," class="ltx_Math" display="inline" id="S3.E8.m1" intent=":literal"><semantics><mrow><mrow><msub><mi>𝝉</mi><mi>n</mi></msub><mo>=</mo><mrow><mrow><mo>(</mo><mrow><mi>𝐈</mi><mo>−</mo><mrow><msup><mi>𝐉</mi><mo>⊤</mo></msup><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>𝜽</mi><mo stretchy="false">)</mo></mrow><mo lspace="0em" rspace="0em">​</mo><msup><mrow><mo>[</mo><mrow><mrow><mi>𝐉</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>𝜽</mi><mo stretchy="false">)</mo></mrow></mrow><mo lspace="0em" rspace="0em">​</mo><msup><mi>𝐉</mi><mo>⊤</mo></msup><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>𝜽</mi><mo stretchy="false">)</mo></mrow></mrow><mo>]</mo></mrow><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo lspace="0em" rspace="0em">​</mo><mi>𝐉</mi><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>𝜽</mi><mo stretchy="false">)</mo></mrow></mrow></mrow><mo>)</mo></mrow><mo lspace="0em" rspace="0em">​</mo><mstyle displaystyle="true"><mfrac><mrow><mo>∂</mo><mrow><mi>V</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>𝜽</mi><mo stretchy="false">)</mo></mrow></mrow></mrow><mrow><mo>∂</mo><mi>𝜽</mi></mrow></mfrac></mstyle></mrow></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\displaystyle\boldsymbol{\tau}_{\mathrm{n}}=\left(\mathbf{I}-\mathbf{J}^{\top}(\boldsymbol{\theta})\left[\mathbf{J}(\boldsymbol{\theta})\mathbf{J}^{\top}(\boldsymbol{\theta})\right]^{-1}\mathbf{J}(\boldsymbol{\theta})\right)\frac{\partial V(\boldsymbol{\theta})}{\partial\boldsymbol{\theta}},</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right" rowspan="1"><span class="ltx_tag ltx_tag_equation ltx_align_right">(8)</span></td></tr></tbody>
+</table>
+<p class="ltx_p" id="S3.SS3.p4.2">where <math alttext="\mathbf{J}(\boldsymbol{\theta})\in\mathbb{R}^{6\times 7}" class="ltx_Math" display="inline" id="S3.SS3.p4.m3" intent=":literal"><semantics><mrow><mrow><mi>𝐉</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>𝜽</mi><mo stretchy="false">)</mo></mrow></mrow><mo>∈</mo><msup><mi>ℝ</mi><mrow><mn>6</mn><mo lspace="0.222em" rspace="0.222em">×</mo><mn>7</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\mathbf{J}(\boldsymbol{\theta})\in\mathbb{R}^{6\times 7}</annotation></semantics></math> represents the robot’s Jacobian matrix, and <math alttext="V(\boldsymbol{\theta})\in\mathbb{R}" class="ltx_Math" display="inline" id="S3.SS3.p4.m4" intent=":literal"><semantics><mrow><mrow><mi>V</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>𝜽</mi><mo stretchy="false">)</mo></mrow></mrow><mo>∈</mo><mi>ℝ</mi></mrow><annotation encoding="application/x-tex">V(\boldsymbol{\theta})\in\mathbb{R}</annotation></semantics></math> is a potential function designed to incorporate multiple objectives. The objective function <math alttext="V(\boldsymbol{\theta})" class="ltx_Math" display="inline" id="S3.SS3.p4.m5" intent=":literal"><semantics><mrow><mi>V</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>𝜽</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">V(\boldsymbol{\theta})</annotation></semantics></math> is defined as</p>
+<table class="ltx_equationgroup ltx_eqn_align ltx_eqn_table" id="S3.EGx9">
+<tbody id="S3.E9"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_td ltx_align_right ltx_eqn_cell"><math alttext="\displaystyle V(\boldsymbol{\theta})=\alpha\det\left(\mathbf{J}(\boldsymbol{\theta})\mathbf{J}^{\top}(\boldsymbol{\theta})\right)+\beta\mathrm{J_{\rm L}}(\boldsymbol{\theta})+\gamma\dot{\boldsymbol{\theta}}," class="ltx_Math" display="inline" id="S3.E9.m1" intent=":literal"><semantics><mrow><mrow><mrow><mi>V</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>𝜽</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mrow><mi>α</mi><mo lspace="0.167em" rspace="0em">​</mo><mrow><mo movablelimits="false" rspace="0em">det</mo><mrow><mo>(</mo><mrow><mrow><mi>𝐉</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>𝜽</mi><mo stretchy="false">)</mo></mrow></mrow><mo lspace="0em" rspace="0em">​</mo><msup><mi>𝐉</mi><mo>⊤</mo></msup><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>𝜽</mi><mo stretchy="false">)</mo></mrow></mrow><mo>)</mo></mrow></mrow></mrow><mo>+</mo><mrow><mi>β</mi><mo lspace="0em" rspace="0em">​</mo><msub><mi>J</mi><mi>L</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>𝜽</mi><mo stretchy="false">)</mo></mrow></mrow><mo>+</mo><mrow><mi>γ</mi><mo lspace="0em" rspace="0em">​</mo><mover accent="true"><mi>𝜽</mi><mo>˙</mo></mover></mrow></mrow></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\displaystyle V(\boldsymbol{\theta})=\alpha\det\left(\mathbf{J}(\boldsymbol{\theta})\mathbf{J}^{\top}(\boldsymbol{\theta})\right)+\beta\mathrm{J_{\rm L}}(\boldsymbol{\theta})+\gamma\dot{\boldsymbol{\theta}},</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right" rowspan="1"><span class="ltx_tag ltx_tag_equation ltx_align_right">(9)</span></td></tr></tbody>
+</table>
+<p class="ltx_p" id="S3.SS3.p4.3">where <math alttext="\alpha,\beta,\gamma\in\mathbb{R}" class="ltx_Math" display="inline" id="S3.SS3.p4.m6" intent=":literal"><semantics><mrow><mi>α</mi><mo>,</mo><mi>β</mi><mo>,</mo><mrow><mi>γ</mi><mo>∈</mo><mi>ℝ</mi></mrow></mrow><annotation encoding="application/x-tex">\alpha,\beta,\gamma\in\mathbb{R}</annotation></semantics></math> are weighting coefficients. The determinant term <math alttext="\det\left(\mathbf{J}(\boldsymbol{\theta})\mathbf{J}^{\top}(\boldsymbol{\theta})\right)" class="ltx_Math" display="inline" id="S3.SS3.p4.m7" intent=":literal"><semantics><mrow><mo rspace="0em">det</mo><mrow><mo>(</mo><mrow><mrow><mi>𝐉</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>𝜽</mi><mo stretchy="false">)</mo></mrow></mrow><mo lspace="0em" rspace="0em">​</mo><msup><mi>𝐉</mi><mo>⊤</mo></msup><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>𝜽</mi><mo stretchy="false">)</mo></mrow></mrow><mo>)</mo></mrow></mrow><annotation encoding="application/x-tex">\det\left(\mathbf{J}(\boldsymbol{\theta})\mathbf{J}^{\top}(\boldsymbol{\theta})\right)</annotation></semantics></math> promotes the avoidance of singularities by maximizing the manipulability measure. The joint limit avoidance term <math alttext="\mathrm{J_{\rm L}}(\boldsymbol{\theta})" class="ltx_Math" display="inline" id="S3.SS3.p4.m8" intent=":literal"><semantics><mrow><msub><mi>J</mi><mi>L</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>𝜽</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\mathrm{J_{\rm L}}(\boldsymbol{\theta})</annotation></semantics></math> is expressed as</p>
+<table class="ltx_equationgroup ltx_eqn_align ltx_eqn_table" id="S3.EGx10">
+<tbody id="S3.E10"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_td ltx_align_right ltx_eqn_cell"><math alttext="\displaystyle\mathrm{J_{\rm L}}(\boldsymbol{\theta})=\tanh\left(a(\boldsymbol{\theta}-\mathbf{c})+b\right)+\tanh\left(-a(\boldsymbol{\theta}-\mathbf{c})+b\right)+2," class="ltx_Math" display="inline" id="S3.E10.m1" intent=":literal"><semantics><mrow><mrow><mrow><msub><mi>J</mi><mi>L</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>𝜽</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mrow><mi>tanh</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mrow><mi>a</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><mi>𝜽</mi><mo>−</mo><mi>𝐜</mi></mrow><mo stretchy="false">)</mo></mrow></mrow><mo>+</mo><mi>b</mi></mrow><mo>)</mo></mrow></mrow><mo>+</mo><mrow><mi>tanh</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mrow><mo>−</mo><mrow><mi>a</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><mi>𝜽</mi><mo>−</mo><mi>𝐜</mi></mrow><mo stretchy="false">)</mo></mrow></mrow></mrow><mo>+</mo><mi>b</mi></mrow><mo>)</mo></mrow></mrow><mo>+</mo><mn>2</mn></mrow></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\displaystyle\mathrm{J_{\rm L}}(\boldsymbol{\theta})=\tanh\left(a(\boldsymbol{\theta}-\mathbf{c})+b\right)+\tanh\left(-a(\boldsymbol{\theta}-\mathbf{c})+b\right)+2,</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right" rowspan="1"><span class="ltx_tag ltx_tag_equation ltx_align_right">(10)</span></td></tr></tbody>
+</table>
+<p class="ltx_p" id="S3.SS3.p4.4">where <math alttext="a,b&lt;0\in\mathbb{R}" class="ltx_Math" display="inline" id="S3.SS3.p4.m9" intent=":literal"><semantics><mrow><mi>a</mi><mo>,</mo><mrow><mi>b</mi><mo>&lt;</mo><mn>0</mn><mo>∈</mo><mi>ℝ</mi></mrow></mrow><annotation encoding="application/x-tex">a,b&lt;0\in\mathbb{R}</annotation></semantics></math> and <math alttext="\mathbf{c}\in\mathbb{R}^{7}" class="ltx_Math" display="inline" id="S3.SS3.p4.m10" intent=":literal"><semantics><mrow><mi>𝐜</mi><mo>∈</mo><msup><mi>ℝ</mi><mn>7</mn></msup></mrow><annotation encoding="application/x-tex">\mathbf{c}\in\mathbb{R}^{7}</annotation></semantics></math> are parameters that define the joint limit boundaries and scaling. The velocity damping term <math alttext="\gamma\dot{\boldsymbol{\theta}}\in\mathbb{R}^{7}" class="ltx_Math" display="inline" id="S3.SS3.p4.m11" intent=":literal"><semantics><mrow><mrow><mi>γ</mi><mo lspace="0em" rspace="0em">​</mo><mover accent="true"><mi>𝜽</mi><mo>˙</mo></mover></mrow><mo>∈</mo><msup><mi>ℝ</mi><mn>7</mn></msup></mrow><annotation encoding="application/x-tex">\gamma\dot{\boldsymbol{\theta}}\in\mathbb{R}^{7}</annotation></semantics></math> penalizes high joint velocities, thereby ensuring smooth motion. By integrating the nullspace optimization torque <math alttext="\boldsymbol{\tau}_{\mathrm{n}}" class="ltx_Math" display="inline" id="S3.SS3.p4.m12" intent=":literal"><semantics><msub><mi>𝝉</mi><mi>n</mi></msub><annotation encoding="application/x-tex">\boldsymbol{\tau}_{\mathrm{n}}</annotation></semantics></math>, the teleoperation system effectively avoids undesirable configurations, respects joint limits, and maintains high levels of manipulability. These enhancements collectively provide the operator with a more intuitive and reliable teleoperation experience.</p>
+</div>
+</section>
+<section class="ltx_subsection" id="S3.SS4">
+<h3 class="ltx_title ltx_title_subsection"><span class="ltx_tag ltx_tag_subsection"><span class="ltx_text" id="S3.SS4.6">III-D</span> </span><span class="ltx_text ltx_font_italic" id="S3.SS4.7">Data Collection</span></h3>
+<div class="ltx_para" id="S3.SS4.p1">
+<p class="ltx_p" id="S3.SS4.p1.1">Each demonstration begins by randomizing the position and orientation of the board and objects within the robot’s workspace. The operator is then instructed to assemble and disassemble the board by teleoperating the robot. During data collection, the operator simultaneously labels the actions by verbally narrating their activity and marks the temporal boundaries of task segments by pressing the appropriate key on the keyboard. To convert the audio file containing the narrated action descriptions, we use the Whisper <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib36" title="">36</a>]</cite> automatic speech recognition algorithm. At the beginning of each demonstration, we measure the poses of the board and cameras using the motion capture system. We do not continuously track the board’s pose because the event camera erroneously reports events when the motion capture system’s illumination is turned on.</p>
+</div>
+<div class="ltx_para" id="S3.SS4.p2">
+<p class="ltx_p" id="S3.SS4.p2.1">During teleoperation, all sensory information is recorded using the <span class="ltx_text ltx_font_typewriter" id="S3.SS4.p2.1.1">rosbag</span> tool. Subsequently, the raw recordings are post-processed into HDF5 files, <span class="ltx_text" id="S3.SS4.p2.1.2">whose structure can be found in the Appendix.</span> We do not downsample or synchronize any sensory data during postprocessing; instead, we save the raw data along with timestamps. This approach allows for later adjustments in synchronization or data downsampling for specific downstream tasks. To optimize memory usage, all video and audio recordings are stored as encoded MP4 and MP3 files, respectively, which reduces the dataset size significantly, by a factor of six compared to the unprocessed rosbag recordings.</p>
+</div>
+<div class="ltx_para" id="S3.SS4.p3">
+<p class="ltx_p" id="S3.SS4.p3.1">The accuracy of the predicted text for action narration depends on how clearly the operator spoke during data collection. We observed that some errors occur in the transcriptions; for example, "D-SUB" is often recognized as "the sub." Such errors can be easily corrected automatically by substituting incorrect phrases with the correct ones. Additionally, we manually validate the data stored in the recordings and the action segment and success annotations. For this, we develop and leverage a data visualization tool <span class="ltx_text" id="S3.SS4.p3.1.1">which we describe in more detail in the Appendix</span>. We verify that all data sources cover the entire recording, are synchronized, and that the action and success labels accurately reflect the events in the videos. If any labelling errors are identified, we correct them. Additionally, if any data is missing, we record the corresponding file name. Finally, based on the known sets of objects and actions, we can compute all valid annotations. We leverage this information to validate whether all action annotations are correct and ensure that no transcription mistakes remain in the dataset.</p>
+</div>
+<div class="ltx_para" id="S3.SS4.p4">
+<p class="ltx_p" id="S3.SS4.p4.1"><span class="ltx_text" id="S3.SS4.p4.1.1">The skill annotations were manually added after recording all demonstrations. We identified nine commonly shared skills across high-level actions. <span class="ltx_text ltx_font_bold" id="S3.SS4.p4.1.1.1">Grasp</span> refers to free-space movement of the empty gripper until it closes on the object, followed by <span class="ltx_text ltx_font_bold" id="S3.SS4.p4.1.1.2">Lift</span>, which involves moving the object upward. <span class="ltx_text ltx_font_bold" id="S3.SS4.p4.1.1.3">Approach</span> denotes the free-space movement with an object inside of the gripper until the object makes contact with the socket, while <span class="ltx_text ltx_font_bold" id="S3.SS4.p4.1.1.4">Align</span> describes a search motion to correctly position the object with respect to the socket. <span class="ltx_text ltx_font_bold" id="S3.SS4.p4.1.1.5">Release</span> involves letting go of the object, either after alignment or when placing it on the table. <span class="ltx_text ltx_font_bold" id="S3.SS4.p4.1.1.6">Twist</span> is used when rotating a BNC connector or nut, regardless of direction. <span class="ltx_text ltx_font_bold" id="S3.SS4.p4.1.1.7">Push</span> refers to inserting the object into a socket, commonly seen with gears and waterproof connectors, and <span class="ltx_text ltx_font_bold" id="S3.SS4.p4.1.1.8">Pull</span> denotes extracting the object from a socket. Finally, <span class="ltx_text ltx_font_bold" id="S3.SS4.p4.1.1.9">Nudge</span> captures a gentle push to dislodge a peg that may be stuck after release. After completing the annotations, we verified that all skill names were free of typos and manually reviewed infrequent skill-action combinations to ensure they were correctly labeled and not erroneous.
+</span></p>
+</div>
+<figure class="ltx_figure" id="S3.F4"><img alt="Refer to caption" class="ltx_graphics ltx_centering ltx_img_square" height="460" id="S3.F4.g1" src="https://arxiv.org/html/2502.05086v2/images/Sankey_hier.png" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S3.F4.3">Fig. 4</span>: </span><span class="ltx_text" id="S3.F4.4">Sankey diagram showing the hierarchical structure and how skills are distributed within actions. The REASSEMBLE dataset contains 121 unique skill-object pairs.</span></figcaption>
+</figure>
+<figure class="ltx_figure" id="S3.F5">
+<div class="ltx_flex_figure">
+<div class="ltx_flex_cell ltx_flex_size_2">
+<figure class="ltx_figure ltx_figure_panel ltx_align_center" id="S3.F5.fig1"><img alt="Original SVG figure" id="S3.F5.g1" src="https://arxiv.org/html/2502.05086v2/donaught.svg" style="max-width:100%;height:auto"/>
+</figure></div><div class="ltx_flex_cell ltx_flex_size_2">
+<figure class="ltx_figure ltx_figure_panel ltx_align_center" id="S3.F5.fig2"><img alt="Original SVG figure" id="S3.F5.g2" src="https://arxiv.org/html/2502.05086v2/legend.svg" style="max-width:100%;height:auto"/>
+</figure></div></div>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S3.F5.4">Fig. 5</span>: </span><span class="ltx_text ltx_font_bold" id="S3.F5.5">Number of demonstrations of each action-object pair.<span class="ltx_text ltx_font_medium" id="S3.F5.5.1"> In REASSEMBLE, we have 4 actions: pick, insert, remove, and place, and 17 objects, resulting in 68 unique action-object pairs. The number of executions of each unique action is almost equal, making it a balanced dataset.</span></span></figcaption>
+</figure>
+<figure class="ltx_figure" id="S3.F6"><img alt="Original SVG figure" id="S3.F6.g1" src="https://arxiv.org/html/2502.05086v2/dataset_s_vs_us_new.svg" style="max-width:100%;height:auto"/>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S3.F6.4">Fig. 6</span>: </span><span class="ltx_text ltx_font_bold" id="S3.F6.5">Number of successful and unsuccessful demonstrations for each action-object pair.<span class="ltx_text ltx_font_medium" id="S3.F6.5.1"> In REASSEMBLE, we also annotate the success of each action demonstration. This can serve as a proxy for the action difficulty. The insert action is the most difficult, as it requires the highest precision and longest horizon of all actions, followed by the remove, pick, and place actions.</span></span></figcaption>
+</figure>
+</section>
+</section>
+<section class="ltx_section" id="S4">
+<h2 class="ltx_title ltx_title_section"><span class="ltx_tag ltx_tag_section">IV </span><span class="ltx_text ltx_font_smallcaps" id="S4.2">Dataset Statistics</span></h2>
+<div class="ltx_para" id="S4.p1">
+<p class="ltx_p" id="S4.p1.1">In this section, we conduct data analysis on the demonstrations contained within the REASSEMBLE dataset. We focus on four key aspects of the data: the number and distribution of action occurrences, the amount of successful and unsuccessful action demonstrations for each action, the diversity of positions where the robot interacts with the objects, and the patterns in the demonstrated force-torque profiles.</p>
+</div>
+<section class="ltx_subsection" id="S4.SS1">
+<h3 class="ltx_title ltx_title_subsection"><span class="ltx_tag ltx_tag_subsection"><span class="ltx_text" id="S4.SS1.6">IV-A</span> </span><span class="ltx_text ltx_font_italic" id="S4.SS1.7">Action distribution</span></h3>
+<div class="ltx_para" id="S4.SS1.p1">
+<p class="ltx_p" id="S4.SS1.p1.1">The number of demonstrations for each action-object pair and their distribution provide insights into the diversity and balance of the REASSEMBLE dataset. To achieve the best performance across all actions, it is crucial that the dataset contains a large and relatively equal number of demonstrations for each action. This ensures that downstream models observe each unique action an equal number of times, reducing performance bias toward more frequently occurring actions. The REASSEMBLE dataset includes four actions and 17 different objects, resulting in a total of 68 unique action-object pairs, or 69 when including the "Idle" action. Figure <a class="ltx_ref" href="#S3.F5" title="Fig. 5 ‣ III-D Data Collection ‣ III Methodology ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">5</span></a> shows the number of occurrences for each unique action. For clarity, we present one plot per verb in the REASSEMBLE dataset.</p>
+</div>
+<div class="ltx_para" id="S4.SS1.p2">
+<p class="ltx_p" id="S4.SS1.p2.1">The REASSEMBLE dataset contains a minimum of 55 demonstrations for the "Remove square peg 2" action and a maximum of 86 demonstrations for the "Pick USB" and "Insert BNC" actions. This demonstrates that the dataset is balanced.</p>
+</div>
+<div class="ltx_para" id="S4.SS1.p3">
+<p class="ltx_p" id="S4.SS1.p3.1"><span class="ltx_text" id="S4.SS1.p3.1.1">Figure <a class="ltx_ref" href="#S3.F4" title="Fig. 4 ‣ III-D Data Collection ‣ III Methodology ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">4</span></a> illustrates the skill composition of each action. The dataset contains a total of 4,551 actions, decomposed into 10,195 skills with an average of 2.2 skills per action. On average, the <span class="ltx_text ltx_font_italic" id="S4.SS1.p3.1.1.1">Pick</span> action consists of three skills, while most other actions typically involve two. The <span class="ltx_text ltx_font_italic" id="S4.SS1.p3.1.1.2">Insert</span> action, which is the most challenging in the REASSEMBLE dataset, shows the greatest variability, with some demonstrations requiring up to ten steps. Insertion sequences with more than three skills often involve objects like the BNC connector or the nut. For instance, screwing the nut requires releasing it, rotating the gripper back, and re-grasping it, due to the limited rotational range of the robot’s final joint. Uncommon action-skill combinations typically occur during failure recovery. For example, a <span class="ltx_text ltx_font_italic" id="S4.SS1.p3.1.1.3">Push</span> during the <span class="ltx_text ltx_font_italic" id="S4.SS1.p3.1.1.4">Place</span> action appears once, when the Ethernet connector gets stuck in the gripper. Similarly, an <span class="ltx_text ltx_font_italic" id="S4.SS1.p3.1.1.5">Align</span> skill appears during <span class="ltx_text ltx_font_italic" id="S4.SS1.p3.1.1.6">Place</span> when a peg needed to be reinserted into its holder.
+</span></p>
+</div>
+</section>
+<section class="ltx_subsection" id="S4.SS2">
+<h3 class="ltx_title ltx_title_subsection"><span class="ltx_tag ltx_tag_subsection"><span class="ltx_text" id="S4.SS2.6">IV-B</span> </span><span class="ltx_text ltx_font_italic" id="S4.SS2.7">Action difficulty and failure modes</span></h3>
+<div class="ltx_para" id="S4.SS2.p1">
+<p class="ltx_p" id="S4.SS2.p1.1">The number of failed demonstrations per action can serve as a metric for task difficulty, as operators are more likely to fail when the motion is complex. Figure <a class="ltx_ref" href="#S3.F6" title="Fig. 6 ‣ III-D Data Collection ‣ III Methodology ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">6</span></a> shows the relationship between successful and unsuccessful demonstrations for each unique action. From the figure, we observe that the most difficult action in the dataset is the "Insert" action, which has the highest number of total failures (Figure <a class="ltx_ref" href="#S3.F6" title="Fig. 6 ‣ III-D Data Collection ‣ III Methodology ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">6</span></a>, top right). This is due to the complexity of the insertion motion, which typically involves multiple steps: approaching the target, executing a search pattern to align the object with its socket, and finally applying downward force to insert the object.</p>
+</div>
+<div class="ltx_para" id="S4.SS2.p2">
+<p class="ltx_p" id="S4.SS2.p2.1">Among all insertion tasks, inserting the BNC and nut 4 are the most difficult. These tasks not only require aligning the object with the socket but also rotating it around the normal axis to the board to secure the object. The higher failure rate for inserting objects like the Ethernet cable or USB cable arises for two reasons: first, both plugs are directional and must have a specific orientation relative to the socket; second, the plugs are located on the edge of Task Board #1, increasing the likelihood of being beyond the robot’s workspace.</p>
+</div>
+<div class="ltx_para" id="S4.SS2.p3">
+<p class="ltx_p" id="S4.SS2.p3.1">The majority of failures in the "Pick" action (Figure <a class="ltx_ref" href="#S3.F6" title="Fig. 6 ‣ III-D Data Collection ‣ III Methodology ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">6</span></a>, top left) occur because the gripper either misses the object or the object slips out of the gripper while it is closing. Failures in the "Remove" action (Figure <a class="ltx_ref" href="#S3.F6" title="Fig. 6 ‣ III-D Data Collection ‣ III Methodology ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">6</span></a>, bottom left) often result from improper alignment of the gripper with the object during removal, causing the object to "jam" in the socket and not be released.</p>
+</div>
+<div class="ltx_para" id="S4.SS2.p4">
+<p class="ltx_p" id="S4.SS2.p4.1">In contrast, we observe the fewest failures for the "Place" action (Figure <a class="ltx_ref" href="#S3.F6" title="Fig. 6 ‣ III-D Data Collection ‣ III Methodology ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">6</span></a>, bottom right). The only requirement is that the object remains on the table after the action. However, failures in this action do occur if the object slips prematurely from the gripper and lands on the task board, which we classify as a failure in this work, as an object on the board might obstruct the sockets of other objects.</p>
+</div>
+<figure class="ltx_figure" id="S4.F7"><img alt="Refer to caption" class="ltx_graphics ltx_centering ltx_img_square" height="446" id="S4.F7.g1" src="https://arxiv.org/html/2502.05086v2/positions2.png" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S4.F7.4">Fig. 7</span>: </span><span class="ltx_text ltx_font_bold" id="S4.F7.5">Approximate interaction point for each of the actions.<span class="ltx_text ltx_font_medium" id="S4.F7.5.1"> The robot is placed at the point (0,0), facing the positive x-direction. REASSEMBLE has a large variety in the interaction points for each action.</span></span></figcaption>
+</figure>
+</section>
+<section class="ltx_subsection" id="S4.SS3">
+<h3 class="ltx_title ltx_title_subsection"><span class="ltx_tag ltx_tag_subsection"><span class="ltx_text" id="S4.SS3.6">IV-C</span> </span><span class="ltx_text ltx_font_italic" id="S4.SS3.7">Interaction point diversity</span></h3>
+<div class="ltx_para" id="S4.SS3.p1">
+<p class="ltx_p" id="S4.SS3.p1.1">Prior works have shown that diversity in the interaction points of actions within a dataset improves generalization and performance on downstream tasks <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib17" title="">17</a>]</cite>. To ensure high diversity in the collected data, we instructed the operator to randomize the board and object poses for each trial during data collection. Figure <a class="ltx_ref" href="#S4.F7" title="Fig. 7 ‣ IV-B Action difficulty and failure modes ‣ IV Dataset Statistics ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">7</span></a> shows the approximate interaction point of all 4,551 demonstrations, obtained by sampling the final end-effector position of each demonstration. <span class="ltx_text" id="S4.SS3.p1.1.1">The interaction points approximately show the positions of the objects and the board within the robot’s workspace during data collection.</span> The robot is positioned at the origin and faces the positive x-axis direction. In most trials, the objects and the board were placed in front of the robot, within its workspace.</p>
+</div>
+<figure class="ltx_figure" id="S4.F8">
+<div class="ltx_flex_figure">
+<div class="ltx_flex_cell ltx_flex_size_1">
+<figure class="ltx_figure ltx_figure_panel ltx_align_center" id="S4.F8.fig1"><img alt="Refer to caption" class="ltx_graphics ltx_img_landscape" height="77" id="S4.F8.g1" src="https://arxiv.org/html/2502.05086v2/images/Insert_WP_new.png" style="max-width:100%;height:auto" width="476"/>
+</figure></div><div class="ltx_flex_break"></div><div class="ltx_flex_cell ltx_flex_size_1">
+<figure class="ltx_figure ltx_figure_panel ltx_align_center" id="S4.F8.fig2"><img alt="Refer to caption" class="ltx_graphics ltx_img_landscape" height="77" id="S4.F8.g2" src="https://arxiv.org/html/2502.05086v2/images/Place_RP4_new.png" style="max-width:100%;height:auto" width="476"/>
+</figure></div><div class="ltx_flex_break"></div><div class="ltx_flex_cell ltx_flex_size_1">
+<figure class="ltx_figure ltx_figure_panel ltx_align_center" id="S4.F8.fig3"><img alt="Refer to caption" class="ltx_graphics ltx_img_landscape" height="77" id="S4.F8.g3" src="https://arxiv.org/html/2502.05086v2/images/Remove_SG_new.png" style="max-width:100%;height:auto" width="476"/>
+</figure></div></div>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S4.F8.4">Fig. 8</span>: </span><span class="ltx_text ltx_font_bold" id="S4.F8.5">Mean and standard deviation of force and torque measurements for selected actions.<span class="ltx_text ltx_font_medium" id="S4.F8.5.1"> To analyze the temporal evolution of each action, we normalize all demonstrations by their duration and compute the average wrench profile over the action progress. Distinct patterns emerge in the force and torque signals across actions, and similar trends are observed in other actions throughout the dataset.</span></span></figcaption>
+</figure>
+</section>
+<section class="ltx_subsection" id="S4.SS4">
+<h3 class="ltx_title ltx_title_subsection"><span class="ltx_tag ltx_tag_subsection"><span class="ltx_text" id="S4.SS4.6">IV-D</span> </span><span class="ltx_text ltx_font_italic" id="S4.SS4.7">Force and Torque patterns</span></h3>
+<div class="ltx_para" id="S4.SS4.p1">
+<p class="ltx_p" id="S4.SS4.p1.1">We analyze whether any patterns occur in the demonstrated force and torque profiles of the actions. Since the demonstrations of each action have different durations, for visualization it is necessary to unify the number of the force and torque measurements to identify patterns across all demonstrations of a specific action. To achieve this, we normalize each demonstration by its duration, converting the demonstrations from the time domain to the "progress domain." A progress of 100% indicates the action has finished. Next, we resample each demonstration to a common number of samples (500 in our case) by linearly interpolating the data. Finally, we plot the mean force and torque values along with their standard deviations for each action and visually search for meaningful patterns. The most interesting findings are presented in Figure <a class="ltx_ref" href="#S4.F8" title="Fig. 8 ‣ IV-C Interaction point diversity ‣ IV Dataset Statistics ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">8</span></a>.</p>
+</div>
+<div class="ltx_para" id="S4.SS4.p2">
+<p class="ltx_p" id="S4.SS4.p2.1"><span class="ltx_text" id="S4.SS4.p2.1.1">Figure <a class="ltx_ref" href="#S4.F8" title="Fig. 8 ‣ IV-C Interaction point diversity ‣ IV Dataset Statistics ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">8</span></a>A shows the Z-component of the measured force for the <span class="ltx_text ltx_font_italic" id="S4.SS4.p2.1.1.1">Insert waterproof</span> action. Three distinct phases of the motion are visible: free-space movement from 0% to 20%, initial contact and alignment between 20% and 75%, and the pushing phase starting around 75%. Around this point, the force briefly drops as the plug aligns with the socket and is released. From that moment until the end of the motion, the gripper continues to apply downward force until the connector snaps into place.
+Figure <a class="ltx_ref" href="#S4.F8" title="Fig. 8 ‣ IV-C Interaction point diversity ‣ IV Dataset Statistics ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">8</span></a>B shows the Z-component of the measured force for the <span class="ltx_text ltx_font_italic" id="S4.SS4.p2.1.1.2">Place round peg 4</span> action. Here, the effect of the object’s weight is clearly observed. Around the 80% mark, the gripper opens and releases the peg, which results in the force reading returning to nearly zero.
+Figure <a class="ltx_ref" href="#S4.F8" title="Fig. 8 ‣ IV-C Interaction point diversity ‣ IV Dataset Statistics ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">8</span></a>C shows the torque around the Z-axis for the <span class="ltx_text ltx_font_italic" id="S4.SS4.p2.1.1.3">Remove small gear</span> action. Periodic changes in torque are observed, which correspond to the operator twisting the gear back and forth while pulling it, in order to loosen and remove it.
+</span></p>
+</div>
+</section>
+</section>
+<section class="ltx_section" id="S5">
+<h2 class="ltx_title ltx_title_section"><span class="ltx_tag ltx_tag_section">V </span><span class="ltx_text ltx_font_smallcaps" id="S5.2">Benchmarks</span></h2>
+<section class="ltx_subsection" id="S5.SS1">
+<h3 class="ltx_title ltx_title_subsection"><span class="ltx_tag ltx_tag_subsection"><span class="ltx_text" id="S5.SS1.6">V-A</span> </span><span class="ltx_text ltx_font_italic" id="S5.SS1.7">Temporal Action Segmentation</span></h3>
+<div class="ltx_para" id="S5.SS1.p1">
+<p class="ltx_p" id="S5.SS1.p1.1">One of our goals when developing the REASSEMBLE dataset was to include multi-task annotations to enable the development of robotic algorithms for addressing challenges encountered at various stages of robotic system development. One such challenge, typically faced early in robot learning pipelines, is temporal action segmentation (TAS). The goal of TAS is to determine temporal boundaries between actions and label them in an untrimmed recording of a task demonstration. By segmenting a long-horizon demonstration into shorter, simpler actions, TAS simplifies policy learning for individual actions. Instead of learning one complex policy from the entire demonstration, more primitive policies can be learned and chained together.</p>
+</div>
+<div class="ltx_para" id="S5.SS1.p2">
+<p class="ltx_p" id="S5.SS1.p2.1">More formally, TAS can be defined as follows: given a dataset of <math alttext="N" class="ltx_Math" display="inline" id="S5.SS1.p2.m1" intent=":literal"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> untrimmed task demonstrations <math alttext="\mathcal{D}=\{d_{i},s_{i}\}_{i=0}^{N}" class="ltx_Math" display="inline" id="S5.SS1.p2.m2" intent=":literal"><semantics><mrow><mi class="ltx_font_mathcaligraphic">𝒟</mi><mo>=</mo><msubsup><mrow><mo stretchy="false">{</mo><msub><mi>d</mi><mi>i</mi></msub><mo>,</mo><msub><mi>s</mi><mi>i</mi></msub><mo stretchy="false">}</mo></mrow><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow><mi>N</mi></msubsup></mrow><annotation encoding="application/x-tex">\mathcal{D}=\{d_{i},s_{i}\}_{i=0}^{N}</annotation></semantics></math>, where <math alttext="d_{i}" class="ltx_Math" display="inline" id="S5.SS1.p2.m3" intent=":literal"><semantics><msub><mi>d</mi><mi>i</mi></msub><annotation encoding="application/x-tex">d_{i}</annotation></semantics></math> represents a demonstration of varying length containing modalities such as vision, force, and/or robot proprioception information, and <math alttext="s_{i}" class="ltx_Math" display="inline" id="S5.SS1.p2.m4" intent=":literal"><semantics><msub><mi>s</mi><mi>i</mi></msub><annotation encoding="application/x-tex">s_{i}</annotation></semantics></math> represents the ground truth segmentation, the goal is to learn a segmentation model <math alttext="\mathcal{M}_{\theta}(d_{i})" class="ltx_Math" display="inline" id="S5.SS1.p2.m5" intent=":literal"><semantics><mrow><msub><mi class="ltx_font_mathcaligraphic">ℳ</mi><mi>θ</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><msub><mi>d</mi><mi>i</mi></msub><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\mathcal{M}_{\theta}(d_{i})</annotation></semantics></math> such that <math alttext="\mathcal{M}_{\theta}(d_{i})=s_{i}" class="ltx_Math" display="inline" id="S5.SS1.p2.m6" intent=":literal"><semantics><mrow><mrow><msub><mi class="ltx_font_mathcaligraphic">ℳ</mi><mi>θ</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><msub><mi>d</mi><mi>i</mi></msub><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><msub><mi>s</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\mathcal{M}_{\theta}(d_{i})=s_{i}</annotation></semantics></math>. In the computer vision community, TAS is typically posed as a supervised learning problem <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib37" title="">37</a>]</cite>, where the model is trained using both data and ground truth action segments. In contrast, the robotics community often approaches TAS as an unsupervised problem <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib38" title="">38</a>, <a class="ltx_ref" href="#bib.bib39" title="">39</a>]</cite>, where patterns are learned only from demonstrations.</p>
+</div>
+<div class="ltx_para" id="S5.SS1.p3">
+<p class="ltx_p" id="S5.SS1.p3.1">For benchmarking purposes, we evaluate the performance of a state-of-the-art visual TAS model, DiffAct <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib37" title="">37</a>]</cite>. DiffAct leverages diffusion processes <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib40" title="">40</a>]</cite> to model and learn action boundaries. Diffusion processes work by progressively adding noise to the ground truth information and learning how to iteratively remove this noise. In conditional diffusion processes <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib41" title="">41</a>]</cite>, the denoising process is guided using additional information. For DiffAct, video visual features serve as the conditioning information. We follow the original DiffAct paper and use I3D video features <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib42" title="">42</a>]</cite>.</p>
+</div>
+<div class="ltx_para" id="S5.SS1.p4">
+<p class="ltx_p" id="S5.SS1.p4.1">To extract I3D features, we preprocess RGB videos and optical flow data estimated using the RAFT <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib43" title="">43</a>]</cite> model. We use only the wrist camera, as it provides the best perspective for distinguishing manipulated objects, being the closest camera to them during demonstrations. The video is downsampled from 30 to 10 frames per second to reduce computational time. We extract the visual features in windows of 21 frames, and with a stride of 1, resulting in one feature for each corresponding frame in the video.</p>
+</div>
+<div class="ltx_para" id="S5.SS1.p5">
+<p class="ltx_p" id="S5.SS1.p5.1">In the TAS domain, five metrics are commonly used to evaluate and compare model performance:</p>
+<ul class="ltx_itemize" id="S5.I1">
+<li class="ltx_item" id="S5.I1.i1"><span class="ltx_tag ltx_tag_item">•</span>
+<div class="ltx_para" id="S5.I1.i1.p1">
+<p class="ltx_p" id="S5.I1.i1.p1.1"><span class="ltx_text ltx_font_bold" id="S5.I1.i1.p1.1.1">Frame-level accuracy:</span> Measures the proportion of correctly annotated frames relative to the total number of frames.</p>
+</div></li>
+<li class="ltx_item" id="S5.I1.i2"><span class="ltx_tag ltx_tag_item">•</span>
+<div class="ltx_para" id="S5.I1.i2.p1">
+<p class="ltx_p" id="S5.I1.i2.p1.1"><span class="ltx_text ltx_font_bold" id="S5.I1.i2.p1.1.1">EDIT score:</span> Quantifies the number of label changes needed to convert the predicted segmentation into the ground truth.</p>
+</div></li>
+<li class="ltx_item" id="S5.I1.i3"><span class="ltx_tag ltx_tag_item">•</span>
+<div class="ltx_para" id="S5.I1.i3.p1">
+<p class="ltx_p" id="S5.I1.i3.p1.1"><span class="ltx_text ltx_font_bold" id="S5.I1.i3.p1.1.1">F1 scores at 10%, 25%, and 50% overlap:</span> Measure the precision and recall of action segments, with the overlap indicating the required temporal overlap between predicted and ground truth segments for them to be considered correct.</p>
+</div></li>
+</ul>
+<p class="ltx_p" id="S5.SS1.p5.2">Among these, F1@50 is the most commonly used metric as it is the most stringent.</p>
+</div>
+<figure class="ltx_figure" id="S5.F9"><img alt="Refer to caption" class="ltx_graphics ltx_centering ltx_img_landscape" height="62" id="S5.F9.g1" src="https://arxiv.org/html/2502.05086v2/images/tas.png" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S5.F9.4">Fig. 9</span>: </span><span class="ltx_text ltx_font_bold" id="S5.F9.5">Temporal action segmentation results.<span class="ltx_text ltx_font_medium" id="S5.F9.5.1"> In red, we highlight instances where the "Pick" action was not predicted by DiffAct. In blue, we mark areas where similar objects were confused. In this case, DiffAct confused "round peg 1" with "square peg 1" and "square peg 2."</span></span></figcaption>
+</figure>
+<div class="ltx_para" id="S5.SS1.p6">
+<p class="ltx_p" id="S5.SS1.p6.1">We use the default hyperparameter settings provided for the 50Salads dataset <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib20" title="">20</a>]</cite>. The performance of DiffAct on the REASSEMBLE dataset is as follows: Accuracy 61.5%, EDIT 47.8%, F1@10 63.3%, F1@25 58.4%, and F1@50 44.1%. For comparison, DiffAct achieves significantly higher performance on the 50Salads dataset: Accuracy 88.9%, EDIT 85.0%, F1@10 90.1%, F1@25 89.2%, and F1@50 83.7%.</p>
+</div>
+<div class="ltx_para" id="S5.SS1.p7">
+<p class="ltx_p" id="S5.SS1.p7.1">We hypothesize that the lower performance of DiffAct on the REASSEMBLE dataset is due to the increased challenges it presents. Firstly, the REASSEMBLE dataset contains a significantly higher number of unique actions (69 compared to 19 in 50Salads), and many of the objects are less visually distinguishable from each other, such as gears and pegs. Additionally, the REASSEMBLE dataset has almost twice the median number of actions per video (36 compared to 19 in 50Salads). Furthermore, REASSEMBLE often includes sequences where very long actions (e.g., Insert and Remove) are separated by very short actions (e.g., Pick and Place). DiffAct frequently misses these short actions, as illustrated in Figure <a class="ltx_ref" href="#S5.F9" title="Fig. 9 ‣ V-A Temporal Action Segmentation ‣ V Benchmarks ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">9</span></a>.</p>
+</div>
+<div class="ltx_para" id="S5.SS1.p8">
+<p class="ltx_p" id="S5.SS1.p8.1"><span class="ltx_text" id="S5.SS1.p8.1.1">One area that remains relatively unexplored is the effective fusion of multimodal data within TAS models, which has been limited partly due to a lack of suitable datasets. In that regard, the REASSEMBLE dataset opens up new possibilities to explore various strategies for integrating multiple data modalities. We further investigated strategies for fusing multimodal data for robotic TAS models <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib44" title="">44</a>]</cite>. Preliminary results demonstrate improved performance through the integration of visual, auditory, force-torque (wrench), gripper, and pose information. These findings are promising, and we plan to conduct a more comprehensive analysis in future work to further validate and refine our approach.</span></p>
+</div>
+<div class="ltx_para" id="S5.SS1.p9">
+<p class="ltx_p" id="S5.SS1.p9.1">The REASSEMBLE dataset presents new opportunities for advancing temporal action segmentation (TAS) in robotics. One underexplored area is the proper fusion of multimodal data in TAS models, which has been limited partly due to a lack of suitable datasets. Additionally, the challenging nature of REASSEMBLE could facilitate research into embedding common-sense reasoning and hierarchical understanding within TAS models. For example, enabling models to learn that before inserting an object, it must first be picked up.</p>
+</div>
+<figure class="ltx_figure" id="S5.F10"><img alt="Refer to caption" class="ltx_graphics ltx_centering ltx_img_landscape" height="191" id="S5.F10.g1" src="https://arxiv.org/html/2502.05086v2/images/MLP_ecperiments_new.png" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S5.F10.4">Fig. 10</span>: </span><span class="ltx_text ltx_font_bold" id="S5.F10.5">Large Gear assembly &amp; disassembly<span class="ltx_text ltx_font_medium" id="S5.F10.5.1"> The figure illustrates the trajectories generated by the DMP framework for robotic assembly and disassembly of the large gear, including Pick, Insert, Remove, and Place motions. These trajectories are executed using an impedance controller. Key points such as the start, end, and toggle positions for gripper actions (specifically opening and closing) are highlighted, demonstrating the framework’s ability to adapt trajectories based on updated object poses and task requirements.</span></span></figcaption>
+</figure>
+</section>
+<section class="ltx_subsection" id="S5.SS2">
+<h3 class="ltx_title ltx_title_subsection"><span class="ltx_tag ltx_tag_subsection"><span class="ltx_text" id="S5.SS2.6">V-B</span> </span><span class="ltx_text ltx_font_italic" id="S5.SS2.7">Motion Policy Learning</span></h3>
+<div class="ltx_para" id="S5.SS2.p1">
+<p class="ltx_p" id="S5.SS2.p1.1">The primary objective of this study is to introduce a novel robot manipulation dataset specifically designed for contact-rich manipulation tasks, rather than to develop a new policy learning methodology. <span class="ltx_text" id="S5.SS2.p1.1.1">We train and evaluate a language- and goal-conditioned diffusion model for MPL using the REASSEMBLE dataset. The model successfully captures motion profiles for gear assembly and disassembly, achieving a goal-point error of <math alttext="\approx" class="ltx_Math" display="inline" id="S5.SS2.p1.m1" intent=":literal"><semantics><mo mathcolor="#000000">≈</mo><annotation encoding="application/x-tex">\approx</annotation></semantics></math>1.3 cm, comparable to the SOTA method <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib45" title="">45</a>]</cite>. While this error is sufficient for tasks like pick and place, it presents challenges for high-precision tasks such as insertion.</span> <span class="ltx_text" id="S5.SS2.p1.1.2">The contemporary models such as diffusion policies and action chunking transformers have shown promising results across various tasks, they have yet to be optimized for high-precision applications such as assembly tasks involving the NIST board <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib3" title="">3</a>, <a class="ltx_ref" href="#bib.bib46" title="">46</a>]</cite>.</span> Therefore, for the complete experimental evaluations, we adopt a well-established state-of-the-art approach by integrating Dynamic Movement Primitives (DMPs) into our framework <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib47" title="">47</a>, <a class="ltx_ref" href="#bib.bib48" title="">48</a>]</cite>. DMPs have been extensively researched over several decades, providing a robust mathematical foundation for learning and reproducing complex motion trajectories.
+In our approach, DMPs are utilized to learn the weights corresponding to specific motion conditions, particularly we focus on Cartesian positions. The formulation of the DMPs in our system is governed by the following set of differential equations</p>
+<table class="ltx_equationgroup ltx_eqn_align ltx_eqn_table" id="S5.EGx11">
+<tbody id="S5.E11"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_td ltx_align_right ltx_eqn_cell"><math alttext="\displaystyle\tau_{\ddot{z}}" class="ltx_Math" display="inline" id="S5.E11.m1" intent=":literal"><semantics><msub><mi>τ</mi><mover accent="true"><mi>z</mi><mo>¨</mo></mover></msub><annotation encoding="application/x-tex">\displaystyle\tau_{\ddot{z}}</annotation></semantics></math></td>
+<td class="ltx_td ltx_align_left ltx_eqn_cell"><math alttext="\displaystyle=\alpha_{z}\left(\beta_{z}(\mathbf{g}-\mathbf{y})-\mathbf{z}\right)+\hat{\mathbf{f}}(\mathbf{x})," class="ltx_Math" display="inline" id="S5.E11.m2" intent=":literal"><semantics><mrow><mrow><mphantom></mphantom><mo>=</mo><mrow><mrow><msub><mi>α</mi><mi>z</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo>(</mo><mrow><mrow><msub><mi>β</mi><mi>z</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mrow><mi>𝐠</mi><mo>−</mo><mi>𝐲</mi></mrow><mo stretchy="false">)</mo></mrow></mrow><mo>−</mo><mi>𝐳</mi></mrow><mo>)</mo></mrow></mrow><mo>+</mo><mrow><mover accent="true"><mi>𝐟</mi><mo>^</mo></mover><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>𝐱</mi><mo stretchy="false">)</mo></mrow></mrow></mrow></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\displaystyle=\alpha_{z}\left(\beta_{z}(\mathbf{g}-\mathbf{y})-\mathbf{z}\right)+\hat{\mathbf{f}}(\mathbf{x}),</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right" rowspan="1"><span class="ltx_tag ltx_tag_equation ltx_align_right">(11)</span></td></tr></tbody>
+<tbody id="S5.E12"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_td ltx_align_right ltx_eqn_cell"><math alttext="\displaystyle\tau_{\dot{\mathbf{y}}}" class="ltx_Math" display="inline" id="S5.E12.m1" intent=":literal"><semantics><msub><mi>τ</mi><mover accent="true"><mi>𝐲</mi><mo>˙</mo></mover></msub><annotation encoding="application/x-tex">\displaystyle\tau_{\dot{\mathbf{y}}}</annotation></semantics></math></td>
+<td class="ltx_td ltx_align_left ltx_eqn_cell"><math alttext="\displaystyle=\mathbf{z}," class="ltx_Math" display="inline" id="S5.E12.m2" intent=":literal"><semantics><mrow><mrow><mphantom></mphantom><mo>=</mo><mi>𝐳</mi></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\displaystyle=\mathbf{z},</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right" rowspan="1"><span class="ltx_tag ltx_tag_equation ltx_align_right">(12)</span></td></tr></tbody>
+<tbody id="S5.E13"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_td ltx_align_right ltx_eqn_cell"><math alttext="\displaystyle\tau_{\dot{\mathbf{x}}}" class="ltx_Math" display="inline" id="S5.E13.m1" intent=":literal"><semantics><msub><mi>τ</mi><mover accent="true"><mi>𝐱</mi><mo>˙</mo></mover></msub><annotation encoding="application/x-tex">\displaystyle\tau_{\dot{\mathbf{x}}}</annotation></semantics></math></td>
+<td class="ltx_td ltx_align_left ltx_eqn_cell"><math alttext="\displaystyle=\alpha_{x}\mathbf{x}," class="ltx_Math" display="inline" id="S5.E13.m2" intent=":literal"><semantics><mrow><mrow><mphantom></mphantom><mo>=</mo><mrow><msub><mi>α</mi><mi>x</mi></msub><mo lspace="0em" rspace="0em">​</mo><mi>𝐱</mi></mrow></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\displaystyle=\alpha_{x}\mathbf{x},</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right" rowspan="1"><span class="ltx_tag ltx_tag_equation ltx_align_right">(13)</span></td></tr></tbody>
+</table>
+<p class="ltx_p" id="S5.SS2.p1.2">where <math alttext="\mathbf{y}\in\mathbb{R}^{n}" class="ltx_Math" display="inline" id="S5.SS2.p1.m2" intent=":literal"><semantics><mrow><mi>𝐲</mi><mo>∈</mo><msup><mi>ℝ</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">\mathbf{y}\in\mathbb{R}^{n}</annotation></semantics></math> represents the position, <math alttext="\mathbf{z}\in\mathbb{R}^{n}" class="ltx_Math" display="inline" id="S5.SS2.p1.m3" intent=":literal"><semantics><mrow><mi>𝐳</mi><mo>∈</mo><msup><mi>ℝ</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">\mathbf{z}\in\mathbb{R}^{n}</annotation></semantics></math> is the velocity, <math alttext="\mathbf{x}\in\mathbb{R}^{n}" class="ltx_Math" display="inline" id="S5.SS2.p1.m4" intent=":literal"><semantics><mrow><mi>𝐱</mi><mo>∈</mo><msup><mi>ℝ</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">\mathbf{x}\in\mathbb{R}^{n}</annotation></semantics></math> is the canonical system state, <math alttext="\mathbf{g}\in\mathbb{R}^{n}" class="ltx_Math" display="inline" id="S5.SS2.p1.m5" intent=":literal"><semantics><mrow><mi>𝐠</mi><mo>∈</mo><msup><mi>ℝ</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">\mathbf{g}\in\mathbb{R}^{n}</annotation></semantics></math> denotes the goal position, and <math alttext="\alpha_{z},\beta_{z},\alpha_{x}\in\mathbb{R}" class="ltx_Math" display="inline" id="S5.SS2.p1.m6" intent=":literal"><semantics><mrow><msub><mi>α</mi><mi>z</mi></msub><mo>,</mo><msub><mi>β</mi><mi>z</mi></msub><mo>,</mo><mrow><msub><mi>α</mi><mi>x</mi></msub><mo>∈</mo><mi>ℝ</mi></mrow></mrow><annotation encoding="application/x-tex">\alpha_{z},\beta_{z},\alpha_{x}\in\mathbb{R}</annotation></semantics></math> are gain coefficients that govern the system’s convergence and stability properties. The nonlinear forcing term <math alttext="\hat{\mathbf{f}}(\mathbf{x})" class="ltx_Math" display="inline" id="S5.SS2.p1.m7" intent=":literal"><semantics><mrow><mover accent="true"><mi>𝐟</mi><mo>^</mo></mover><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>𝐱</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\hat{\mathbf{f}}(\mathbf{x})</annotation></semantics></math> is critical for learning complex trajectories and is defined as</p>
+<table class="ltx_equationgroup ltx_eqn_align ltx_eqn_table" id="S5.EGx12">
+<tbody id="S5.E14"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_td ltx_align_right ltx_eqn_cell"><math alttext="\displaystyle\mathbf{f}(\mathbf{x})=\frac{\sum_{i=1}^{N}\mathbf{w}_{i}\psi_{i}(\mathbf{x})}{\sum_{i=1}^{N}\psi_{i}(\mathbf{x})}\mathbf{x}," class="ltx_Math" display="inline" id="S5.E14.m1" intent=":literal"><semantics><mrow><mrow><mrow><mi>𝐟</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>𝐱</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mstyle displaystyle="true"><mfrac><mrow><msubsup><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>N</mi></msubsup><mrow><msub><mi>𝐰</mi><mi>i</mi></msub><mo lspace="0em" rspace="0em">​</mo><msub><mi>ψ</mi><mi>i</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>𝐱</mi><mo stretchy="false">)</mo></mrow></mrow></mrow><mrow><msubsup><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>N</mi></msubsup><mrow><msub><mi>ψ</mi><mi>i</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>𝐱</mi><mo stretchy="false">)</mo></mrow></mrow></mrow></mfrac></mstyle><mo lspace="0em" rspace="0em">​</mo><mi>𝐱</mi></mrow></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\displaystyle\mathbf{f}(\mathbf{x})=\frac{\sum_{i=1}^{N}\mathbf{w}_{i}\psi_{i}(\mathbf{x})}{\sum_{i=1}^{N}\psi_{i}(\mathbf{x})}\mathbf{x},</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right" rowspan="1"><span class="ltx_tag ltx_tag_equation ltx_align_right">(14)</span></td></tr></tbody>
+</table>
+<p class="ltx_p" id="S5.SS2.p1.3">where <math alttext="\mathbf{w}_{i}\in\mathbb{R}^{n}" class="ltx_Math" display="inline" id="S5.SS2.p1.m8" intent=":literal"><semantics><mrow><msub><mi>𝐰</mi><mi>i</mi></msub><mo>∈</mo><msup><mi>ℝ</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">\mathbf{w}_{i}\in\mathbb{R}^{n}</annotation></semantics></math> are the learned weights, and <math alttext="\psi_{i}(\mathbf{x})" class="ltx_Math" display="inline" id="S5.SS2.p1.m9" intent=":literal"><semantics><mrow><msub><mi>ψ</mi><mi>i</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>𝐱</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\psi_{i}(\mathbf{x})</annotation></semantics></math> are the basis functions typically chosen as Gaussian functions</p>
+<table class="ltx_equationgroup ltx_eqn_align ltx_eqn_table" id="S5.EGx13">
+<tbody id="S5.E15"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_td ltx_align_right ltx_eqn_cell"><math alttext="\displaystyle\psi_{i}(\mathbf{x})=\exp\left(-h_{i}(\mathbf{x}-c_{i})^{2}\right)," class="ltx_Math" display="inline" id="S5.E15.m1" intent=":literal"><semantics><mrow><mrow><mrow><msub><mi>ψ</mi><mi>i</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>𝐱</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mi>exp</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mo>−</mo><mrow><msub><mi>h</mi><mi>i</mi></msub><mo lspace="0em" rspace="0em">​</mo><msup><mrow><mo stretchy="false">(</mo><mrow><mi>𝐱</mi><mo>−</mo><msub><mi>c</mi><mi>i</mi></msub></mrow><mo stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow></mrow><mo>)</mo></mrow></mrow></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\displaystyle\psi_{i}(\mathbf{x})=\exp\left(-h_{i}(\mathbf{x}-c_{i})^{2}\right),</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right" rowspan="1"><span class="ltx_tag ltx_tag_equation ltx_align_right">(15)</span></td></tr></tbody>
+</table>
+<p class="ltx_p" id="S5.SS2.p1.4">with <math alttext="h_{i}\in\mathbb{R}" class="ltx_Math" display="inline" id="S5.SS2.p1.m10" intent=":literal"><semantics><mrow><msub><mi>h</mi><mi>i</mi></msub><mo>∈</mo><mi>ℝ</mi></mrow><annotation encoding="application/x-tex">h_{i}\in\mathbb{R}</annotation></semantics></math> representing the width parameters and <math alttext="c_{i}\in\mathbb{R}" class="ltx_Math" display="inline" id="S5.SS2.p1.m11" intent=":literal"><semantics><mrow><msub><mi>c</mi><mi>i</mi></msub><mo>∈</mo><mi>ℝ</mi></mrow><annotation encoding="application/x-tex">c_{i}\in\mathbb{R}</annotation></semantics></math> the centers of the Gaussian functions. The weights <math alttext="\mathbf{w}_{i}" class="ltx_Math" display="inline" id="S5.SS2.p1.m12" intent=":literal"><semantics><msub><mi>𝐰</mi><mi>i</mi></msub><annotation encoding="application/x-tex">\mathbf{w}_{i}</annotation></semantics></math> are learned from demonstration data by minimizing the error between the demonstrated trajectories and those generated by the DMP framework, often using least squares optimization techniques.</p>
+</div>
+<div class="ltx_para" id="S5.SS2.p2">
+<p class="ltx_p" id="S5.SS2.p2.1">During inference, DMP framework generates motion trajectories by adapting to updated start and goal points. The start point <math alttext="\mathbf{y}_{0}" class="ltx_Math" display="inline" id="S5.SS2.p2.m1" intent=":literal"><semantics><msub><mi>𝐲</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\mathbf{y}_{0}</annotation></semantics></math> is extracted from the robot’s current pose at the time of inference, while the goal pose <math alttext="\mathbf{g}" class="ltx_Math" display="inline" id="S5.SS2.p2.m2" intent=":literal"><semantics><mi>𝐠</mi><annotation encoding="application/x-tex">\mathbf{g}</annotation></semantics></math> is determined using an RGB-D-based object state estimation pipeline. This pipeline employs a YOLO model trained to detect NIST objects, enabling accurate real-time object localization via an RGB-D camera. Hand-eye calibration is performed to accurately map detected object positions to the robot’s coordinate frame. For non-symmetric objects such as the waterproof connector and D-SUB connector, Principal Component Analysis (PCA) is applied to the point cloud data captured by the RGB-D camera. PCA identifies the primary axes of variance in the data, which can be used to determine the object’s orientation from the point cloud data of the associated object.</p>
+</div>
+<div class="ltx_para" id="S5.SS2.p3">
+<p class="ltx_p" id="S5.SS2.p3.1">The effectiveness of the proposed framework is evaluated in large gear assembly and disassembly tasks serving as a representative test case. Once the DMP generates a trajectory based on the learned weights and the provided start and goal points, the robot executes the trajectory using an impedance controller. This controller ensures compliance and adaptability to environmental uncertainties, as depicted in Figure <a class="ltx_ref" href="#S5.F10" title="Fig. 10 ‣ V-A Temporal Action Segmentation ‣ V Benchmarks ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">10</span></a>. Gripper actions are conditioned on the goal error, such that upon reaching the goal pose, gripper operations are executed according to task-specific conditions.</p>
+</div>
+<div class="ltx_para" id="S5.SS2.p4">
+<p class="ltx_p" id="S5.SS2.p4.1">Performance demonstrations highlight successful object detection and manipulation tasks, including the challenging assembly and disassembly of gears. As shown in Figure <a class="ltx_ref" href="#S5.F10" title="Fig. 10 ‣ V-A Temporal Action Segmentation ‣ V Benchmarks ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">10</span></a>, the DMP framework effectively learns the required motion trajectories for these tasks, facilitating precise operations such as picking, inserting, removing, and placing the large gear. For insertion tasks, a spiral motion search is conducted on the <math alttext="xy" class="ltx_Math" display="inline" id="S5.SS2.p4.m1" intent=":literal"><semantics><mrow><mi>x</mi><mo lspace="0em" rspace="0em">​</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">xy</annotation></semantics></math>-plane while maintaining a constant downward force along the <math alttext="z" class="ltx_Math" display="inline" id="S5.SS2.p4.m2" intent=":literal"><semantics><mi>z</mi><annotation encoding="application/x-tex">z</annotation></semantics></math>-axis <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib49" title="">49</a>]</cite>. This approach utilizes force thresholds learned from the dataset to optimize insertion precision. The spiral search strategy balances the trade-off between compliance and accuracy, ensuring successful gear insertion. By integrating DMPs with our perception pipeline and control strategies, the proposed framework achieves robust, high-precision performance in contact-rich manipulation tasks. We conducted a series of experiments to evaluate the performance of a large gear assembly and disassembly task, encompassing pick, insert, remove, and place motions. Each action was executed 10 times to assess its success rate and failure modes. The pick action was successfully executed in 8 out of 10 trials, with failures occurring due to the gear slipping from the gripper. The insert motion exhibited the lowest success rate, similar to human performance, with 7 out of 10 successful insertions. The primary failure mode for the insertion task occurred when the spiral search trajectory completed, but the gear remained outside the target position. The remove action was successfully performed in 8 out of 10 trials, with failures arising when the gripper mistakenly grasped the gear holding plate instead of the gear. This issue was attributed to tracking errors in the impedance controller, which could potentially be mitigated by increasing impedance gains. The place motion was successful in all trials. These results highlight the reliability and adaptability of DMPs and force thresholds learned from the dataset in object assembly and disassembly scenarios, demonstrating their effectiveness in executing complex manipulation tasks.</p>
+</div>
+</section>
+<section class="ltx_subsection" id="S5.SS3">
+<h3 class="ltx_title ltx_title_subsection"><span class="ltx_tag ltx_tag_subsection"><span class="ltx_text" id="S5.SS3.6">V-C</span> </span><span class="ltx_text ltx_font_italic" id="S5.SS3.7">Task Execution and Monitoring using REASSEMBLE</span></h3>
+<div class="ltx_para" id="S5.SS3.p1">
+<p class="ltx_p" id="S5.SS3.p1.1">When deploying learned policies, task execution can fail due to various reasons. First, the learned motion policies might not generalize properly to new environmental settings. Second, perception systems can introduce errors in object positioning, leading to incorrect task parameters being passed to motion planners. Third, errors may arise from controllers or robot kinematic limits. Finally, humans may interrupt robots during task execution. Therefore, detecting such errors and recovering from them is crucial.</p>
+</div>
+<div class="ltx_para" id="S5.SS3.p2">
+<p class="ltx_p" id="S5.SS3.p2.1">To demonstrate that the annotations within the REASSEMBLE dataset can be used to effectively learn anomaly detection pipelines, we train and develop an execution monitoring pipeline similar to the one presented in the ConditionNET paper <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib23" title="">23</a>]</cite>. To ensure a reliable anomaly detection framework, we train ConditionNET with observations from the wrist-mounted camera, as objects are easiest to distinguish from this view. Experimentally, we define the range where preconditions are satisfied between the 10% and 20% mark of the ground truth action segmentation label, and effects between the 95% and 100% mark. Based on this definition, we generate the ground truth labels used to train the ConditionNET model. We evaluate the anomaly detection performance using three metrics: Accuracy, Recall, and Precision. ConditionNET achieves an accuracy, precision, and recall of 96%. For motion policies, we use the DMPs learned for the picking task described in the previous section. The behavior of the robot and its reactions to anomalies are expressed using a behavior tree <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib50" title="">50</a>]</cite>, similar to the one presented in <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib23" title="">23</a>]</cite>.</p>
+</div>
+<div class="ltx_para" id="S5.SS3.p3">
+<p class="ltx_p" id="S5.SS3.p3.1">Figure <a class="ltx_ref" href="#S5.F11" title="Fig. 11 ‣ V-C Task Execution and Monitoring using REASSEMBLE ‣ V Benchmarks ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">11</span></a> showcases example situations that occur during the execution of the picking task. The leftmost figure represents the initial observation before executing the picking motion. In this case, we observe that ConditionNET predicts the state to be the precondition state of the action, as the gripper is empty. The middle figure shows the situation after the approach motion has been executed and the gear has been grasped. Here, ConditionNET predicts that the effects have been met. The last figure illustrates the case where the gear has fallen out of the gripper. ConditionNET predicts "Unsatisfied," as the gripper is closed and no object is being held. For a more detailed overview of the execution monitoring experiments, please refer to the supplementary video.</p>
+</div>
+<figure class="ltx_figure" id="S5.F11"><img alt="Original SVG figure" id="S5.F11.g1" src="https://arxiv.org/html/2502.05086v2/CN_figure.svg" style="max-width:100%;height:auto"/>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S5.F11.4">Fig. 11</span>: </span><span class="ltx_text ltx_font_bold" id="S5.F11.5">Example snapshots from the execution monitoring experiments.<span class="ltx_text ltx_font_medium" id="S5.F11.5.1"> On the left, the observation just before starting the execution of the approach primitive. In the middle, the moment after the gear is grasped and before the lift primitive is executed. On the right, the situation after the gear falls out of the gripper.</span></span></figcaption>
+</figure>
+</section>
+</section>
+<section class="ltx_section" id="S6">
+<h2 class="ltx_title ltx_title_section"><span class="ltx_tag ltx_tag_section">VI </span><span class="ltx_text ltx_font_smallcaps" id="S6.2">Limitations</span></h2>
+<div class="ltx_para" id="S6.p1">
+<p class="ltx_p" id="S6.p1.1"><span class="ltx_text" id="S6.p1.1.1">The REASSEMBLE dataset leverages the NIST Task Board#1, which consists of geometrically similar objects with limited visual features. Objects such as round and square pegs and gears pose a particular challenge, as they share similar visual characteristics but differ proprioceptively. This suggests that proprioceptive data may be more effective than visual data for object identification in temporal action segmentation tasks. While this limitation stems from the design of the selected NIST Assembly Task Board, we plan to expand the dataset with additional boards. In particular, Task Board#4 features objects, such as cables, that are more similar in terms of proprioceptive properties but can be distinguished visually.
+Additionally, the dataset not including depth information constitutes a limitation for robotic perception and manipulation. It was excluded as with the depth data, the size of the dataset would become approximately 12 times larger. Depth data provides three-dimensional spatial context that enables robots to accurately perceive object geometries, estimate distances, and plan precise manipulation trajectories. However, current approaches are developing manipulation methods using only RGB images <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib3" title="">3</a>, <a class="ltx_ref" href="#bib.bib29" title="">29</a>]</cite>.</span></p>
+</div>
+</section>
+<section class="ltx_section" id="S7">
+<h2 class="ltx_title ltx_title_section"><span class="ltx_tag ltx_tag_section">VII </span><span class="ltx_text ltx_font_smallcaps" id="S7.2">Conclusion</span></h2>
+<div class="ltx_para" id="S7.p1">
+<p class="ltx_p" id="S7.p1.1">In this work, we present the REASSEMBLE dataset, designed for long-horizon and contact-rich assembly and disassembly manipulation tasks. The REASSEMBLE dataset leverages the standardized and well-established NIST Task Board #1, which focuses on tasks such as gear meshing and insertion of pegs and electrical connectors. We collected a total of 4,551 action demonstrations, of which 4,035 were successful. The dataset includes data from multiple modalities, such as multi-view RGB cameras, robot proprioception, force and torque sensors, microphones, and event cameras. Furthermore, we provide multi-task annotations and benchmark results for key tasks, including temporal action segmentation, motion policy learning, and anomaly detection.</p>
+</div>
+<div class="ltx_para" id="S7.p2">
+<p class="ltx_p" id="S7.p2.1">The REASSEMBLE dataset addresses the scarcity of long-horizon and contact-rich manipulation datasets in robotics. We aim to facilitate research on robust and generalizable contact-rich manipulation agents capable of learning both assembly and disassembly tasks. We hope our initial results will encourage the robotics community to collaborate on solving the challenges presented by this dataset and advance the field of contact-rich manipulation.</p>
+</div>
+</section>
+<section class="ltx_section" id="Sx1">
+<h2 class="ltx_title ltx_title_section">Acknowledgments</h2>
+<div class="ltx_para" id="Sx1.p1">
+<p class="ltx_p" id="Sx1.p1.1">This work has been partially supported by the European Union project INVERSE under grant agreement No. 101136067, and in part by the Robot Industry Core Technology Development Program under Grant 00416440 funded by the Korea Ministry of Trade, Industry and Energy (MOTIE).</p>
+</div>
+</section>
+<section class="ltx_bibliography" id="bib">
+<h2 class="ltx_title ltx_title_bibliography">References</h2>
+<ul class="ltx_biblist">
+<li class="ltx_bibitem" id="bib.bib1"><span class="ltx_tag ltx_tag_bibitem">[1]</span>
+<span class="ltx_bibblock">
+K. Kimble, J. Albrecht, M. Zimmerman, and J. Falco, “Performance measures to benchmark the grasping, manipulation, and assembly of deformable objects typical to manufacturing applications,” <em class="ltx_emph ltx_font_italic" id="bib.bib1.2">Frontiers in Robotics and AI</em>, vol. 9, p. 999348, 2022.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib2"><span class="ltx_tag ltx_tag_bibitem">[2]</span>
+<span class="ltx_bibblock">
+M. Yapıcı, A. Tekerek, and N. Topaloglu, “Literature review of deep learning research areas,” <em class="ltx_emph ltx_font_italic" id="bib.bib2.2">Gazi Journal of Engineering Sciences</em>, vol. 5, pp. 188–215, 12 2019.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib3"><span class="ltx_tag ltx_tag_bibitem">[3]</span>
+<span class="ltx_bibblock">
+C. Chi et al., “Diffusion policy: Visuomotor policy learning via action diffusion,” <em class="ltx_emph ltx_font_italic" id="bib.bib3.2">The International Journal of Robotics Research</em>, p. 02783649241273668, 2023.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib4"><span class="ltx_tag ltx_tag_bibitem">[4]</span>
+<span class="ltx_bibblock">
+A. Brohan et al., “RT-1: Robotics Transformer for Real-World Control at Scale,” in <em class="ltx_emph ltx_font_italic" id="bib.bib4.2">Proceedings of Robotics: Science and Systems</em>, Daegu, Republic of Korea, 7 2023.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib5"><span class="ltx_tag ltx_tag_bibitem">[5]</span>
+<span class="ltx_bibblock">
+B. Zitkovich et al., “RT-2: Vision-language-action models transfer web knowledge to robotic control,” in <em class="ltx_emph ltx_font_italic" id="bib.bib5.2">7th Annual Conference on Robot Learning</em>, 2023.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib6"><span class="ltx_tag ltx_tag_bibitem">[6]</span>
+<span class="ltx_bibblock">
+B. Ichter et al., “Do as i can, not as i say: Grounding language in robotic affordances,” in <em class="ltx_emph ltx_font_italic" id="bib.bib6.2">6th Annual Conference on Robot Learning</em>, 2022.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib7"><span class="ltx_tag ltx_tag_bibitem">[7]</span>
+<span class="ltx_bibblock">
+K. Rana, J. Haviland, S. Garg, J. Abou-Chakra, I. D. Reid, and N. Suenderhauf, “Sayplan: Grounding large language models using 3d scene graphs for scalable task planning,” <em class="ltx_emph ltx_font_italic" id="bib.bib7.2">CoRR</em>, 2023.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib8"><span class="ltx_tag ltx_tag_bibitem">[8]</span>
+<span class="ltx_bibblock">
+D. Driess, F. Xia, M. S. Sajjadi, C. Lynch, A. Chowdhery, B. Ichter, A. Wahid, J. Tompson, Q. Vuong, T. Yu <em class="ltx_emph ltx_font_italic" id="bib.bib8.2">et al.</em>, “Palm-e: An embodied multimodal language model,” pp. 8469–8488, 2023.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib9"><span class="ltx_tag ltx_tag_bibitem">[9]</span>
+<span class="ltx_bibblock">
+X. B. Peng, E. Coumans, T. Zhang, T.-W. E. Lee, J. Tan, and S. Levine, “Learning agile robotic locomotion skills by imitating animals,” in <em class="ltx_emph ltx_font_italic" id="bib.bib9.2">Robotics: Science and Systems</em>, 07 2020.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib10"><span class="ltx_tag ltx_tag_bibitem">[10]</span>
+<span class="ltx_bibblock">
+R. Sinha, A. Elhafsi, C. Agia, M. Foutter, E. Schmerling, and M. Pavone, “Real-Time Anomaly Detection and Reactive Planning with Large Language Models,” in <em class="ltx_emph ltx_font_italic" id="bib.bib10.2">Proceedings of Robotics: Science and Systems</em>, Delft, Netherlands, 7 2024.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib11"><span class="ltx_tag ltx_tag_bibitem">[11]</span>
+<span class="ltx_bibblock">
+Y. Wu, Z. Chen, F. Wu, L. Chen, L. Zhang, Z. Bing, A. Swikir, A. Knoll, and S. Haddadin, “Tacdiffusion: Force-domain diffusion policy for precise tactile manipulation,” <em class="ltx_emph ltx_font_italic" id="bib.bib11.2">arXiv preprint arXiv:2409.11047</em>, 2024.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib12"><span class="ltx_tag ltx_tag_bibitem">[12]</span>
+<span class="ltx_bibblock">
+J. Sun, A. Curtis, Y. You, Y. Xu, M. Koehle, L. Guibas, S. Chitta, M. Schwager, and H. Li, “Hierarchical hybrid learning for long-horizon contact-rich robotic assembly,” <em class="ltx_emph ltx_font_italic" id="bib.bib12.2">arXiv preprint arXiv:2409.16451</em>, 2024.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib13"><span class="ltx_tag ltx_tag_bibitem">[13]</span>
+<span class="ltx_bibblock">
+K. Pertsch, Y. Lee, and J. Lim, “Accelerating reinforcement learning with learned skill priors,” in <em class="ltx_emph ltx_font_italic" id="bib.bib13.2">Conference on robot learning</em>. PMLR, 2021, pp. 188–204.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib14"><span class="ltx_tag ltx_tag_bibitem">[14]</span>
+<span class="ltx_bibblock">
+E. Jang, A. Irpan, M. Khansari, D. Kappler, F. Ebert, C. Lynch, S. Levine, and C. Finn, “BC-z: Zero-shot task generalization with robotic imitation learning,” in <em class="ltx_emph ltx_font_italic" id="bib.bib14.2">5th Annual Conference on Robot Learning</em>, 2021.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib15"><span class="ltx_tag ltx_tag_bibitem">[15]</span>
+<span class="ltx_bibblock">
+H. R. Walke, K. Black, T. Z. Zhao, Q. Vuong, C. Zheng, P. Hansen-Estruch, A. W. He, V. Myers, M. J. Kim, M. Du <em class="ltx_emph ltx_font_italic" id="bib.bib15.2">et al.</em>, “Bridgedata v2: A dataset for robot learning at scale,” in <em class="ltx_emph ltx_font_italic" id="bib.bib15.3">Conference on Robot Learning</em>. PMLR, 2023, pp. 1723–1736.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib16"><span class="ltx_tag ltx_tag_bibitem">[16]</span>
+<span class="ltx_bibblock">
+M. Heo, Y. Lee, D. Lee, and J. J. Lim, “Furniturebench: Reproducible real-world benchmark for long-horizon complex manipulation,” <em class="ltx_emph ltx_font_italic" id="bib.bib16.2">The International Journal of Robotics Research</em>, p. 02783649241304789, 2023.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib17"><span class="ltx_tag ltx_tag_bibitem">[17]</span>
+<span class="ltx_bibblock">
+A. Khazatsky et al., “DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset,” July 2024.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib18"><span class="ltx_tag ltx_tag_bibitem">[18]</span>
+<span class="ltx_bibblock">
+H Fang et al., “Rh20t: A comprehensive robotic dataset for learning diverse skills in one-shot,” in <em class="ltx_emph ltx_font_italic" id="bib.bib18.2">IEEE International Conference on Robotics and Automation (ICRA)</em>. IEEE, 2024, pp. 653–660.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib19"><span class="ltx_tag ltx_tag_bibitem">[19]</span>
+<span class="ltx_bibblock">
+Y. Gao, S. S. Vedula, C. E. Reiley, N. Ahmidi, B. Varadarajan, H. C. Lin, and G. D. Hager, “Jhu-isi gesture and skill assessment working set (jigsaws): A surgical activity dataset for human motion modeling,” in <em class="ltx_emph ltx_font_italic" id="bib.bib19.2">MICCAI Workshop: M2CAI</em>, vol. 3, no. 2014, 9 2014, p. 3.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib20"><span class="ltx_tag ltx_tag_bibitem">[20]</span>
+<span class="ltx_bibblock">
+S. Stein and S. J. McKenna, “Combining embedded accelerometers with computer vision for recognizing food preparation activities,” in <em class="ltx_emph ltx_font_italic" id="bib.bib20.2">Proceedings of the 2013 ACM International Joint Conference on Pervasive and Ubiquitous Computing</em>, ser. UbiComp ’13. New York, NY, USA: Association for Computing Machinery, 2013, p. 729–738.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib21"><span class="ltx_tag ltx_tag_bibitem">[21]</span>
+<span class="ltx_bibblock">
+F. Sener, D. Chatterjee, D. Shelepov, K. He, D. Singhania, R. Wang, and A. Yao, “Assembly101: A large-scale multi-view video dataset for understanding procedural activities,” <em class="ltx_emph ltx_font_italic" id="bib.bib21.2">CVPR 2022</em>.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib22"><span class="ltx_tag ltx_tag_bibitem">[22]</span>
+<span class="ltx_bibblock">
+A. Inceoglu, E. E. Aksoy, A. C. Ak, and S. Sariel, “Fino-net: A deep multimodal sensor fusion framework for manipulation failure detection,” in <em class="ltx_emph ltx_font_italic" id="bib.bib22.2">2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</em>. IEEE, 2021, pp. 6841–6847.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib23"><span class="ltx_tag ltx_tag_bibitem">[23]</span>
+<span class="ltx_bibblock">
+D. Sliwowski and D. Lee, “Conditionnet: Learning preconditions and effects for execution monitoring,” <em class="ltx_emph ltx_font_italic" id="bib.bib23.2">IEEE Robotics and Automation Letters</em>, 2024.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib24"><span class="ltx_tag ltx_tag_bibitem">[24]</span>
+<span class="ltx_bibblock">
+A. O’Neill et. al., “Open x-embodiment: Robotic learning datasets and rt-x models : Open x-embodiment collaboration0,” in <em class="ltx_emph ltx_font_italic" id="bib.bib24.2">IEEE International Conference on Robotics and Automation (ICRA)</em>, 2024, pp. 6892–6903.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib25"><span class="ltx_tag ltx_tag_bibitem">[25]</span>
+<span class="ltx_bibblock">
+N. Muhammad, A. Rai, H. Etukuru, Y. Liu, I. Misra, S. Chintala, and L. Pinto, “On bringing robots home.” <em class="ltx_emph ltx_font_italic" id="bib.bib25.2">CoRR</em>, 2023.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib26"><span class="ltx_tag ltx_tag_bibitem">[26]</span>
+<span class="ltx_bibblock">
+C. Higuera et al., “Sparsh: Self-supervised touch representations for vision-based tactile sensing,” 2024.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib27"><span class="ltx_tag ltx_tag_bibitem">[27]</span>
+<span class="ltx_bibblock">
+A. Fathi, X. Ren, and J. M. Rehg, “Learning to recognize objects in egocentric activities,” in <em class="ltx_emph ltx_font_italic" id="bib.bib27.2">CVPR</em>. IEEE, 2011, pp. 3281–3288.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib28"><span class="ltx_tag ltx_tag_bibitem">[28]</span>
+<span class="ltx_bibblock">
+H. Kuehne, A. Arslan, and T. Serre, “The language of actions: Recovering the syntax and semantics of goal-directed human activities,” in <em class="ltx_emph ltx_font_italic" id="bib.bib28.2">IEEE Conference on Computer Vision and Pattern Recognition</em>, 2014, pp. 780–787.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib29"><span class="ltx_tag ltx_tag_bibitem">[29]</span>
+<span class="ltx_bibblock">
+A. Brohan et al., “RT-1: Robotics Transformer for Real-World Control at Scale,” July 2023.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib30"><span class="ltx_tag ltx_tag_bibitem">[30]</span>
+<span class="ltx_bibblock">
+L. Li et al., “M<sup class="ltx_sup" id="bib.bib30.2">3</sup>it: A large-scale dataset towards multi-modal multilingual instruction tuning,” <em class="ltx_emph ltx_font_italic" id="bib.bib30.3">arXiv preprint arXiv:2306.04387</em>, 2023.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib31"><span class="ltx_tag ltx_tag_bibitem">[31]</span>
+<span class="ltx_bibblock">
+D. Kubus, T. Kroger, and F. Wahl, “On-line rigid object recognition and pose estimation based on inertial parameters,” 12 2007, pp. 1402 – 1408.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib32"><span class="ltx_tag ltx_tag_bibitem">[32]</span>
+<span class="ltx_bibblock">
+D. Gehrig and D. Scaramuzza, “Low-latency automotive vision with event cameras,” <em class="ltx_emph ltx_font_italic" id="bib.bib32.2">Nature</em>, vol. 629, no. 8014, pp. 1034–1040, 2024.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib33"><span class="ltx_tag ltx_tag_bibitem">[33]</span>
+<span class="ltx_bibblock">
+T. Reinold, S. Ghosh, and G. Gallego, “Combined physics and event camera simulator for slip detection,” in <em class="ltx_emph ltx_font_italic" id="bib.bib33.2">Proceedings of the Winter Conference on Applications of Computer Vision</em>, 2025, pp. 935–943.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib34"><span class="ltx_tag ltx_tag_bibitem">[34]</span>
+<span class="ltx_bibblock">
+A . Chadha et al., “Neuromorphic vision sensing for cnn-based action recognition,” in <em class="ltx_emph ltx_font_italic" id="bib.bib34.2">IEEE ICASSP</em>, 2019.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib35"><span class="ltx_tag ltx_tag_bibitem">[35]</span>
+<span class="ltx_bibblock">
+Y. Michel, R. Rahal, C. Pacchierotti, P. R. Giordano, and D. Lee, “Bilateral teleoperation with adaptive impedance control for contact tasks,” <em class="ltx_emph ltx_font_italic" id="bib.bib35.2">IEEE Robotics and Automation Letters</em>, vol. 6, no. 3, pp. 5429–5436, 2021, publisher: IEEE.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib36"><span class="ltx_tag ltx_tag_bibitem">[36]</span>
+<span class="ltx_bibblock">
+A. Radford, J. W. Kim, T. Xu, G. Brockman, C. McLeavey, and I. Sutskever, “Robust speech recognition via large-scale weak supervision,” in <em class="ltx_emph ltx_font_italic" id="bib.bib36.2">International conference on machine learning</em>. PMLR, 2023, pp. 28 492–28 518.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib37"><span class="ltx_tag ltx_tag_bibitem">[37]</span>
+<span class="ltx_bibblock">
+D. Liu, Q. Li, A.-D. Dinh, T. Jiang, M. Shah, and C. Xu, “Diffusion action segmentation,” in <em class="ltx_emph ltx_font_italic" id="bib.bib37.2">Proceedings of the IEEE/CVF International Conference on Computer Vision</em>, 2023, pp. 10 139–10 149.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib38"><span class="ltx_tag ltx_tag_bibitem">[38]</span>
+<span class="ltx_bibblock">
+S. Krishnan, A. Garg, S. Patil, C. Lea, G. Hager, P. Abbeel, and K. Goldberg, “Transition state clustering: Unsupervised surgical trajectory segmentation for robot learning,” <em class="ltx_emph ltx_font_italic" id="bib.bib38.2">The International journal of robotics research</em>, vol. 36, no. 13-14, pp. 1595–1618, 2017.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib39"><span class="ltx_tag ltx_tag_bibitem">[39]</span>
+<span class="ltx_bibblock">
+C. Willibald and D. Lee, “Multi-level task learning based on intention and constraint inference for autonomous robotic manipulation,” in <em class="ltx_emph ltx_font_italic" id="bib.bib39.2">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</em>. IEEE, 2022, pp. 7688–7695.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib40"><span class="ltx_tag ltx_tag_bibitem">[40]</span>
+<span class="ltx_bibblock">
+J. Ho, A. Jain, and P. Abbeel, “Denoising diffusion probabilistic models,” <em class="ltx_emph ltx_font_italic" id="bib.bib40.2">Advances in neural information processing systems</em>, vol. 33, pp. 6840–6851, 2020.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib41"><span class="ltx_tag ltx_tag_bibitem">[41]</span>
+<span class="ltx_bibblock">
+P. Dhariwal and A. Nichol, “Diffusion models beat gans on image synthesis,” <em class="ltx_emph ltx_font_italic" id="bib.bib41.2">Advances in neural information processing systems</em>, vol. 34, pp. 8780–8794, 2021.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib42"><span class="ltx_tag ltx_tag_bibitem">[42]</span>
+<span class="ltx_bibblock">
+J. Carreira and A. Zisserman, “Quo vadis, action recognition? a new model and the kinetics dataset,” in <em class="ltx_emph ltx_font_italic" id="bib.bib42.2">Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition</em>, 2017, pp. 6299–6308.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib43"><span class="ltx_tag ltx_tag_bibitem">[43]</span>
+<span class="ltx_bibblock">
+Z. Teed and J. Deng, “Raft: Recurrent all-pairs field transforms for optical flow,” in <em class="ltx_emph ltx_font_italic" id="bib.bib43.2">ECCV 2020</em>. Springer, 2020, pp. 402–419.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib44"><span class="ltx_tag ltx_tag_bibitem">[44]</span>
+<span class="ltx_bibblock">
+D. Sliwowski and D. Lee, “M2R2: Mulitmodal robotic representation for temporal action segmentation,” in <em class="ltx_emph ltx_font_italic" id="bib.bib44.2">Submitted to IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</em>. IEEE, 2025.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib45"><span class="ltx_tag ltx_tag_bibitem">[45]</span>
+<span class="ltx_bibblock">
+C. Chi et al., “Universal manipulation interface: In-the-wild robot teaching without in-the-wild robots,” <em class="ltx_emph ltx_font_italic" id="bib.bib45.2">RSS</em>, 2024.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib46"><span class="ltx_tag ltx_tag_bibitem">[46]</span>
+<span class="ltx_bibblock">
+T. Z. Zhao, V. Kumar, S. Levine, and C. Finn, “Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware,” July 2023.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib47"><span class="ltx_tag ltx_tag_bibitem">[47]</span>
+<span class="ltx_bibblock">
+M. Saveriano, F. J. Abu-Dakka, A. Kramberger, and L. Peternel, “Dynamic movement primitives in robotics: A tutorial survey,” <em class="ltx_emph ltx_font_italic" id="bib.bib47.2">The International Journal of Robotics Research</em>, vol. 42, no. 13, pp. 1133–1184, 2023.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib48"><span class="ltx_tag ltx_tag_bibitem">[48]</span>
+<span class="ltx_bibblock">
+H. Zhao, Y. Chen, X. Li, and H. Ding, “Robotic peg-in-hole assembly based on reversible dynamic movement primitives and trajectory optimization,” <em class="ltx_emph ltx_font_italic" id="bib.bib48.2">Mechatronics</em>, vol. 95, p. 103054, 2023.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib49"><span class="ltx_tag ltx_tag_bibitem">[49]</span>
+<span class="ltx_bibblock">
+S. R. Chhatpar and M. S. Branicky, “Search strategies for peg-in-hole assemblies with position uncertainty,” in <em class="ltx_emph ltx_font_italic" id="bib.bib49.2">IEEE/RSJ International Conference on Intelligent Robots and Systems. Expanding the Societal Role of Robotics in the the Next Millennium (Cat. No. 01CH37180)</em>, vol. 3. IEEE, 2001, pp. 1465–1470.
+
+</span></li>
+<li class="ltx_bibitem" id="bib.bib50"><span class="ltx_tag ltx_tag_bibitem">[50]</span>
+<span class="ltx_bibblock">
+M. I. et al., “A survey of behavior trees in robotics and ai,” <em class="ltx_emph ltx_font_italic" id="bib.bib50.2">Robotics and Autonomous Systems</em>, vol. 154, p. 104096, 2022.
+
+</span></li>
+</ul>
+</section>
+<section class="ltx_appendix" id="A1">
+<h2 class="ltx_title ltx_title_appendix"><span class="ltx_tag ltx_tag_appendix">Appendix A </span>Data visualization tool</h2>
+<div class="ltx_para" id="A1.p1">
+<p class="ltx_p" id="A1.p1.1"><span class="ltx_text" id="A1.p1.1.1">To simplify viewing the dataset, we designed a visualization tool based on the <span class="ltx_text ltx_font_typewriter" id="A1.p1.1.1.1">rerun</span> Python package. <span class="ltx_text ltx_font_typewriter" id="A1.p1.1.1.2">rerun</span> facilitates the easy visualization of various data types stored in the REASSEMBLE dataset and ensures that the data is displayed according to the recorded timestamps. </span></p>
+</div>
+<div class="ltx_para" id="A1.p2">
+<p class="ltx_p" id="A1.p2.1"><span class="ltx_text" id="A1.p2.1.1">To visualize the event camera data, we follow the standard practice of accumulating event information over 33 ms windows to generate a 30 FPS video. The timestamp of each frame in the generated video corresponds to the timestamp of the last chunk of event data included in the window. Since <span class="ltx_text ltx_font_typewriter" id="A1.p2.1.1.1">rerun</span> does not support audio playback, we instead display the waveform of the recorded audio signals.</span></p>
+</div>
+<div class="ltx_para" id="A1.p3">
+<p class="ltx_p" id="A1.p3.1"><span class="ltx_text" id="A1.p3.1.1">Figure <a class="ltx_ref" href="#A1.F13" title="Fig. 13 ‣ Appendix A Data visualization tool ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">13</span></a> showcases the data visualization tool. Green-marked widgets display all action segments and their success annotations, with the current action underlined. Red widgets show external and wrist camera views, while the bottom-right widget visualizes event data. Blue widgets illustrate audio waveforms from all microphones, and purple ones present proprioceptive data, including compensated forces and torques, joint and gripper states, and end-effector pose and orientation. The orange-marked timeline at the bottom displays the exact timestamps for each sensory modality. The rightmost widget shows the layout structure (Blueprint) of the visualization tool. The tool is accessible online via the <a class="ltx_ref ltx_href" href="https://dsliwowski1.github.io/REASSEMBLE_page/" title="">project website</a>.
+</span></p>
+</div>
+<figure class="ltx_figure" id="A1.F12"><img alt="Refer to caption" class="ltx_graphics ltx_centering ltx_img_portrait" height="1087" id="A1.F12.g1" src="https://arxiv.org/html/2502.05086v2/structure_v2.png" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="A1.F12.4">Fig. 12</span>: </span><span class="ltx_text ltx_font_bold" id="A1.F12.5">Structure of a single h5 file.<span class="ltx_text ltx_font_medium" id="A1.F12.5.1"> Each trial is recorded into a separate h5 file. We save the data at their native publishing frequency, allowing for task-specific data synchronization and sampling for downstream tasks. To ensure easy synchronization of all messages, we save their published timestamps in the file.</span></span></figcaption>
+</figure>
+<figure class="ltx_figure" id="A1.F13"><img alt="Refer to caption" class="ltx_graphics ltx_centering ltx_img_landscape" height="269" id="A1.F13.g1" src="https://arxiv.org/html/2502.05086v2/images/Visualization.png" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="A1.F13.3">Fig. 13</span>: </span><span class="ltx_text" id="A1.F13.4">Snapshot from the dataset visualization tool. Best viewed in color.</span></figcaption>
+</figure>
+</section>
+<section class="ltx_appendix" id="A2">
+<h2 class="ltx_title ltx_title_appendix"><span class="ltx_tag ltx_tag_appendix">Appendix B </span>Dataset structure</h2>
+<div class="ltx_para" id="A2.p1">
+<p class="ltx_p" id="A2.p1.1"><span class="ltx_text" id="A2.p1.1.1">Figure <a class="ltx_ref" href="#A1.F12" title="Fig. 12 ‣ Appendix A Data visualization tool ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">12</span></a> shows the structure of a single demonstration file in the REASSEMBLE dataset. Each demonstration is stored in an individual file, identified by the date and time the demonstration began. The HDF5 (.h5) format distinguishes between two types of structures: <span class="ltx_text ltx_font_italic" id="A2.p1.1.1.1">datasets</span>, which contain the raw data, and <span class="ltx_text ltx_font_italic" id="A2.p1.1.1.2">groups</span>, which are folder-like elements that can contain multiple datasets or subgroups. In Figure <a class="ltx_ref" href="#A1.F12" title="Fig. 12 ‣ Appendix A Data visualization tool ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">12</span></a>, groups are represented by folder icons, and datasets by file icons. Video, audio, and event data are stored directly within the main group of the file. Video and audio are stored as encoded byte strings to reduce memory usage, while event data is stored as arrays. The robot’s proprioceptive data is stored in the <span class="ltx_text ltx_font_typewriter" id="A2.p1.1.1.3">robot_state</span> group as arrays. Since each sensor modality is recorded at its own measurement frequency, the arrays have different lengths. To synchronize the sensory information, each modality’s timestamps are stored in the <span class="ltx_text ltx_font_typewriter" id="A2.p1.1.1.4">timestamps</span> group. Action segment information is stored in the <span class="ltx_text ltx_font_typewriter" id="A2.p1.1.1.5">segments_info</span> group. Each segment has its own subgroup, identified by its order in the demonstration. Each segment contains a starting timestamp, ending timestamp, a success flag, and a natural language description of the action. Skills are stored within a <span class="ltx_text ltx_font_typewriter" id="A2.p1.1.1.6">low_level</span> subgroup inside each segment, and follow the same structure as the high-level annotations. Additionally, each HDF5 file has an associated JSON file containing the poses (positions and quaternions) of the cameras and the board. Code for loading and saving the HDF5 files is available on <a class="ltx_ref ltx_href" href="https://github.com/TUWIEN-ASL/REASSEMBLE" title="">GitHub</a>.
+</span></p>
+</div>
+<figure class="ltx_figure" id="A2.F14">
+<div class="ltx_flex_figure">
+<div class="ltx_flex_cell ltx_flex_size_4">
+<figure class="ltx_figure ltx_figure_panel ltx_align_center" id="A2.F14.sf1"><img alt="Refer to caption" class="ltx_graphics ltx_img_landscape" height="265" id="A2.F14.sf1.g1" src="https://arxiv.org/html/2502.05086v2/images/objects/BNC.jpg" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="A2.F14.sf1.3">(a)</span> </span><span class="ltx_text" id="A2.F14.sf1.4">BNC connector and socket. Approx. diameter: 15 mm.</span></figcaption>
+</figure></div><div class="ltx_flex_cell ltx_flex_size_4">
+<figure class="ltx_figure ltx_figure_panel ltx_align_center" id="A2.F14.sf2"><img alt="Refer to caption" class="ltx_graphics ltx_img_landscape" height="200" id="A2.F14.sf2.g1" src="https://arxiv.org/html/2502.05086v2/images/objects/DSUB.jpg" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="A2.F14.sf2.3">(b)</span> </span><span class="ltx_text" id="A2.F14.sf2.4">D-SUB connector and socket. Approx. size: 60<math alttext="\times" class="ltx_Math" display="inline" id="A2.F14.sf2.m2" intent=":literal"><semantics><mo>×</mo><annotation encoding="application/x-tex">\times</annotation></semantics></math>20 mm.</span></figcaption>
+</figure></div><div class="ltx_flex_cell ltx_flex_size_4">
+<figure class="ltx_figure ltx_figure_panel ltx_align_center" id="A2.F14.sf3"><img alt="Refer to caption" class="ltx_graphics ltx_img_landscape" height="322" id="A2.F14.sf3.g1" src="https://arxiv.org/html/2502.05086v2/images/objects/Waterproof.jpg" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="A2.F14.sf3.3">(c)</span> </span><span class="ltx_text" id="A2.F14.sf3.4">Waterproof connector and socket. Approx. size: 50<math alttext="\times" class="ltx_Math" display="inline" id="A2.F14.sf3.m2" intent=":literal"><semantics><mo>×</mo><annotation encoding="application/x-tex">\times</annotation></semantics></math>35 mm.</span></figcaption>
+</figure></div><div class="ltx_flex_cell ltx_flex_size_4">
+<figure class="ltx_figure ltx_figure_panel ltx_align_center" id="A2.F14.sf4"><img alt="Refer to caption" class="ltx_graphics ltx_img_landscape" height="250" id="A2.F14.sf4.g1" src="https://arxiv.org/html/2502.05086v2/images/objects/gears.jpg" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="A2.F14.sf4.3">(d)</span> </span><span class="ltx_text" id="A2.F14.sf4.4">Gears: small, medium, and large (from left to right), mounted on a plate. Approx. diameters: 20 mm, 40 mm, and 60 mm.</span></figcaption>
+</figure></div><div class="ltx_flex_break"></div><div class="ltx_flex_cell ltx_flex_size_4">
+<figure class="ltx_figure ltx_figure_panel ltx_align_center" id="A2.F14.sf5"><img alt="Refer to caption" class="ltx_graphics ltx_img_portrait" height="714" id="A2.F14.sf5.g1" src="https://arxiv.org/html/2502.05086v2/images/objects/Nut.jpg" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="A2.F14.sf5.3">(e)</span> </span><span class="ltx_text" id="A2.F14.sf5.4">Nut 4 and its socket. Approx. diameter: 25 mm.</span></figcaption>
+</figure></div><div class="ltx_flex_cell ltx_flex_size_4">
+<figure class="ltx_figure ltx_figure_panel ltx_align_center" id="A2.F14.sf6"><img alt="Refer to caption" class="ltx_graphics ltx_img_square" height="535" id="A2.F14.sf6.g1" src="https://arxiv.org/html/2502.05086v2/images/objects/Pegs.jpg" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="A2.F14.sf6.3">(f)</span> </span><span class="ltx_text" id="A2.F14.sf6.4">Top: round pegs. Bottom: square pegs. Round peg diameters (sizes 1–4): 4 mm, 8 mm, 12 mm, 16 mm. Square peg dimensions (sizes 1–4): 4 mm, 8<math alttext="\times" class="ltx_Math" display="inline" id="A2.F14.sf6.m4" intent=":literal"><semantics><mo>×</mo><annotation encoding="application/x-tex">\times</annotation></semantics></math>7 mm, 12<math alttext="\times" class="ltx_Math" display="inline" id="A2.F14.sf6.m5" intent=":literal"><semantics><mo>×</mo><annotation encoding="application/x-tex">\times</annotation></semantics></math>8 mm, 16<math alttext="\times" class="ltx_Math" display="inline" id="A2.F14.sf6.m6" intent=":literal"><semantics><mo>×</mo><annotation encoding="application/x-tex">\times</annotation></semantics></math>10 mm.</span></figcaption>
+</figure></div><div class="ltx_flex_cell ltx_flex_size_4">
+<figure class="ltx_figure ltx_figure_panel ltx_align_center" id="A2.F14.sf7"><img alt="Refer to caption" class="ltx_graphics ltx_img_landscape" height="374" id="A2.F14.sf7.g1" src="https://arxiv.org/html/2502.05086v2/images/objects/USB.jpg" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="A2.F14.sf7.3">(g)</span> </span><span class="ltx_text" id="A2.F14.sf7.4">USB connector and socket. The connector is held in a custom holder.</span></figcaption>
+</figure></div><div class="ltx_flex_cell ltx_flex_size_4">
+<figure class="ltx_figure ltx_figure_panel ltx_align_center" id="A2.F14.sf8"><img alt="Refer to caption" class="ltx_graphics ltx_img_square" height="536" id="A2.F14.sf8.g1" src="https://arxiv.org/html/2502.05086v2/images/objects/Ethernet.jpg" style="max-width:100%;height:auto" width="476"/>
+<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="A2.F14.sf8.3">(h)</span> </span><span class="ltx_text" id="A2.F14.sf8.4">Ethernet connector and socket. The connector is held in a custom holder.</span></figcaption>
+</figure></div></div>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="A2.F14.3">Fig. 14</span>: </span><span class="ltx_text" id="A2.F14.4">Objects and connectors used in the REASSEMBLE dataset.</span></figcaption>
+</figure>
+</section>
+<section class="ltx_appendix" id="A3">
+<h2 class="ltx_title ltx_title_appendix"><span class="ltx_tag ltx_tag_appendix">Appendix C </span>Objects</h2>
+<div class="ltx_para" id="A3.p1">
+<p class="ltx_p" id="A3.p1.1"><span class="ltx_text" id="A3.p1.1.1">Figure <a class="ltx_ref" href="#A2.F14" title="Fig. 14 ‣ Appendix B Dataset structure ‣ REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly"><span class="ltx_text ltx_ref_tag">14</span></a> shows photos of the objects, connectors, and holders used in the REASSEMBLE dataset. We use 17 objects from the NIST task board 1 in the REASSEMBLE dataset:</span></p>
+<ul class="ltx_itemize" id="A3.I1">
+<li class="ltx_item" id="A3.I1.i1"><span class="ltx_tag ltx_tag_item">•</span>
+<div class="ltx_para" id="A3.I1.i1.p1">
+<p class="ltx_p" id="A3.I1.i1.p1.1"><span class="ltx_text" id="A3.I1.i1.p1.1.1">5 electrical connctors: Ethernet, USB, waterproof, BNC, D-SUB</span></p>
+</div></li>
+<li class="ltx_item" id="A3.I1.i2"><span class="ltx_tag ltx_tag_item">•</span>
+<div class="ltx_para" id="A3.I1.i2.p1">
+<p class="ltx_p" id="A3.I1.i2.p1.1"><span class="ltx_text" id="A3.I1.i2.p1.1.1">3 gears: small, mediun, and large</span></p>
+</div></li>
+<li class="ltx_item" id="A3.I1.i3"><span class="ltx_tag ltx_tag_item">•</span>
+<div class="ltx_para" id="A3.I1.i3.p1">
+<p class="ltx_p" id="A3.I1.i3.p1.1"><span class="ltx_text" id="A3.I1.i3.p1.1.1">1 M16 Nut</span></p>
+</div></li>
+<li class="ltx_item" id="A3.I1.i4"><span class="ltx_tag ltx_tag_item">•</span>
+<div class="ltx_para" id="A3.I1.i4.p1">
+<p class="ltx_p" id="A3.I1.i4.p1.1"><span class="ltx_text" id="A3.I1.i4.p1.1.1">4 round pegs: 4mm, 8mm, 12mm, and 16mm</span></p>
+</div></li>
+<li class="ltx_item" id="A3.I1.i5"><span class="ltx_tag ltx_tag_item">•</span>
+<div class="ltx_para" id="A3.I1.i5.p1">
+<p class="ltx_p" id="A3.I1.i5.p1.1"><span class="ltx_text" id="A3.I1.i5.p1.1.1">4 square pegs: 4mm x 4mm, 8x7, 12x8, 16x10</span></p>
+</div></li>
+</ul>
+</div>
+</section>
+</article></body></html>
