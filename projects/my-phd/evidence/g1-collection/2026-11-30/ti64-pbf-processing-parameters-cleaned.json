@@ -13,11 +13,14 @@
     "source_license": "CC BY 4.0",
     "source_license_url": "https://creativecommons.org/licenses/by/4.0/",
     "source_file_md5_reported": "f60be24c71d65717036cbe92af2ceb36",
-    "source_file_md5_independently_verified": false,
+    "source_file_md5_independently_verified": true,
     "access_date": "2026-11-30",
-    "extraction_method": "Text extracted from source CSV via Exa; original bytes were not available for an independent checksum comparison.",
+    "extraction_method": "Initially extracted from source CSV text via Exa; subsequently downloaded the original CSV directly from Zenodo. Its size and MD5 matched the repository record, and all 400 normalized records matched the original numeric values.",
     "modifications": "Normalized headers and delimiters; trimmed whitespace; parsed numeric values; retained all 400 distinct image IDs and their original numeric values.",
-    "limitation": "Only processing parameters are included here; source micrographs and defect or porosity labels are not included. The original dataset is a laboratory additive-manufacturing collection."
+    "limitation": "Only processing parameters are included here; source micrographs and defect or porosity labels are not included. The original dataset is a laboratory additive-manufacturing collection.",
+    "source_file_sha256_independently_computed": "020e974b8cc47268894c0e79e3182bd3aaf496b2b6f3d8fd11894c1a80ba27b6",
+    "source_file_size_bytes": 9596,
+    "verification_date": "2026-11-30"
   },
   "columns": {
     "image_id": "Original image identifier; use it to link to the source micrographs.",
