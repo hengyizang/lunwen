@@ -1,0 +1,13 @@
+dimension,name,count,unit,collection_or_label_note
+sensor,GelSightNoMarker,16917,images,GelSight Mini 无标记；IMM
+sensor,GelSightMarker,15487,images,GelSight Mini 有标记；IMM+MDM
+sensor,MagicGripper,16892,images,IMM+MDM+MFM
+sensor,MagicTac,12496,images,IMM+MDM+MFM
+sensor,TacTip,11000,images,MDM
+sensor,ViTac,11000,images,IMM+MFM
+sensor,ViTacTip,23008,images,MDM+MFM
+sensor_total,all sensors,106800,images,七传感器计数复算总和
+task,shape classification,30094,images,9 类 3D 接触形状
+task,grating classification,40509,images,30 类；线/点光栅，宽度与间距 0.3–1.75 mm，步长 0.05 mm
+task,force regression,36197,images,同步 Fx、Fy、Fz；M3813B 六轴力/矩传感器真值
+task_total,all tasks,106800,images,三任务计数复算总和
