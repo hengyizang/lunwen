@@ -1,0 +1,9 @@
+artifact,official_url,coverage,official_md5,license,verified_date_shanghai
+dataset.xlsx,https://zenodo.org/records/21526135/files/dataset.xlsx?download=1,"47,706 rows × 35 columns; full raw workbook; 10.2 MB",d38d88e474b40e791b96290ad6565295,CC BY 4.0,2026-12-02
+eval_multimodal.py,https://zenodo.org/records/21526135/files/eval_multimodal.py?download=1,"official Random Forest vibration/current comparison under protocols A/B/C; 5.0 kB",33efd893b2e249dbc492b3fa6da0822f,CC BY 4.0,2026-12-02
+eval_comparison.py,https://zenodo.org/records/21526135/files/eval_comparison.py?download=1,"official four-model A/B/C comparison; 8.2 kB",e2f34dd9b5d3567961e9919c61b2f09c,CC BY 4.0,2026-12-02
+makale3yeni_v2.py,https://zenodo.org/records/21526135/files/makale3yeni_v2.py?download=1,"official leakage-safe four-model pipeline; 12.0 kB",82cc1f77ea23a2591faded2f44c59e66,CC BY 4.0,2026-12-02
+protocolB_details.py,https://zenodo.org/records/21526135/files/protocolB_details.py?download=1,"official Protocol-B confusion and SHAP script; 5.8 kB",39a19fe310bae343415c6a562a2372e6,CC BY 4.0,2026-12-02
+README.md,https://zenodo.org/records/21526135/files/README.md?download=1,"official schema/protocol description; 3.4 kB",71d439ec5b4fcceb927833bd35620b7e,CC BY 4.0,2026-12-02
+representative_99_rows.csv,https://zenodo.org/records/21526135,"first/median/last source row for every one of 33 active days; all 35 source columns retained",,CC BY 4.0; derived subset with attribution,2026-12-02
+rf_protocol_results.csv,https://zenodo.org/records/21526135/files/eval_multimodal.py?download=1,"independent rerun of official Random Forest A/B/C protocol in current environment",,CC BY 4.0 for upstream method; generated result,2026-12-02
