@@ -279,3 +279,15 @@ Holosoma-Local 以约 174,753 段、851.1 小时的五源公开动作语料训�
 最大风险是划分信息不足：MLP 只说明一条 hold-out trajectory，Transformer 没有公开固定 split。相邻 1 kHz 行和重叠窗口高度相关，逐行随机划分几乎必然高估性能。复现至少应按 UUID/整轨分组，更强测试应分别留出硬件实例与地面。
 
 2026-01-16 · arXiv v1 · [论文](https://arxiv.org/abs/2601.11394v1) · [数据 v2](https://zenodo.org/records/18260659) · [本批证据表](../updates/2026-12-02/0617-shanghai/mini_wheelbot/)
+
+## P45 · TacVerse：跨视觉触觉传感器的数据与基准
+
+TacVerse 收集七种视觉触觉传感器的 106,800 张真实接触图像：9 类形状 30,094 张、30 类光栅 40,509 张、同步三轴力回归 36,197 张。两种计数维度都能复算到 106,800。论文 2026-06-24 在 arXiv 首发，Advanced Robotics Research 于 2026-09-25 首次上线；数据仓没有版本号或可见 revision hash，因此主清单只固定 2026-12-02 页面快照。
+
+作者先用 SSIM≥0.99 清除相邻近重复帧，再按 contact trial 或完整 trajectory 时间有序切成 60/20/20。MAE 预训练只使用三个任务的训练分区，少样本适配只从目标传感器训练分区抽取 0.5%–10%，验证用于早停、测试保持不动。这比逐帧随机切分可靠，但同一物理形状、压头与传感器仍跨分区；同传感器指标支持新接触试次，不是留一物体泛化。
+
+跨设备下降很大：光栅分类 GelSightMarker 同传感器准确率 0.903，迁移到 MagicGripper/ViTacTip 为 0.054/0.041；力回归 GelSightNoMarker 同传感器 RMSE 0.186、R² 0.590，跨到 ViTacTip 为 1.277/−9.058。MAE 初始化在 Table 5 的四种力回归传感器上均给出最低 RMSE，但在形状和光栅任务并非所有传感器都最优。
+
+数据发布为 CC BY 4.0、总大小 24.7 GB，需要登录 Hugging Face 并同意共享账户信息。由于门控和体量，本批没有下载或镜像原始图像；已保存文件级覆盖、论文精确结果与划分审计。
+
+2026-06-24 · arXiv v1；2026-09-25 · 期刊上线 · [论文 DOI](https://doi.org/10.1002/adrr.70169) · [数据](https://huggingface.co/datasets/Lan-2025/Tactile) · [本批证据表](../updates/2026-12-02/0644-shanghai/tacverse/)
