@@ -1,0 +1,3 @@
+feature_set,channels,raw_features,windows,segments,protocol_a_test_windows,protocol_a_accuracy,protocol_b_train_windows,protocol_b_test_windows,protocol_b_purged_windows,protocol_b_accuracy,protocol_b_macro_f1,protocol_b_mcc,protocol_c_accuracy_mean,protocol_c_accuracy_std
+vibration_only_24ch,24,168,779,15,234,0.867521368,464,231,84,0.588744589,0.551308183,0.503911180,0.188808981,0.130231040
+vibration_plus_current_32ch,32,224,779,15,234,0.944444444,464,231,84,0.614718615,0.523618720,0.543405269,0.201488005,0.088019171
