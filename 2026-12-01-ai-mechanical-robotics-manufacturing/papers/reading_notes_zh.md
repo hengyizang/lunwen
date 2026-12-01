@@ -269,3 +269,13 @@ Holosoma-Local 以约 174,753 段、851.1 小时的五源公开动作语料训�
 五个动作源各有自己的访问与许可，组合语料没有独立 DOI、固定版本或统一再分发许可，所以本轮不建立新数据集编号。
 
 2026-11-30 · arXiv · [原文](https://arxiv.org/abs/2611.40248) · [HTML 全文](https://arxiv.org/html/2611.40248) · [本批证据表](../updates/2026-12-02/0424-shanghai/holosoma/)
+
+## P44 · The Mini Wheelbot Dataset: High-Fidelity Data for Robot Learning
+
+作者在多台真实 Mini Wheelbot、三种地面和多类控制参考下记录 1 kHz 主日志、100 Hz Vicon 真值与第三视角视频。论文汇总 383 条轨迹、219.7 分钟、80 次碰撞和约 1,300 万状态转移；Zenodo v2 的 3.9 GB 压缩包采用 CC BY 4.0，当前技术元数据 Created/Modified 为 2026-01-19。论文 Table I 仍将 Racetrack/RL 标为 “Available soon”，所以不能只看总计就断言当前压缩包已覆盖赛车场轨迹。
+
+实际 AI 证据包括：在 100 Hz 状态上用 MLP 做 50 步自回归动力学预测并在一条留出轨迹展示结果；用 Vicon 真值离线核对姿态估计；用小型时间序列 Transformer 从 IMU 序列判断地面、参考类型和机器人实例。Fig. 5 给出准确率随序列长度的曲线，但没有数值表，本批没有从图片像素伪造精确数字。
+
+最大风险是划分信息不足：MLP 只说明一条 hold-out trajectory，Transformer 没有公开固定 split。相邻 1 kHz 行和重叠窗口高度相关，逐行随机划分几乎必然高估性能。复现至少应按 UUID/整轨分组，更强测试应分别留出硬件实例与地面。
+
+2026-01-16 · arXiv v1 · [论文](https://arxiv.org/abs/2601.11394v1) · [数据 v2](https://zenodo.org/records/18260659) · [本批证据表](../updates/2026-12-02/0617-shanghai/mini_wheelbot/)
