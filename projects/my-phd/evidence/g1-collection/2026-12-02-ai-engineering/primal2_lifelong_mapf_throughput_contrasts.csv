@@ -1,0 +1,13 @@
+map_family,min_agents,max_agents,comparator,primal2_minus_comparator_goals_per_step,comparator_status
+maze,4,64,PRIMAL,0.10,reported
+maze,4,64,Windowed-PBS,-0.09,reported
+maze,128,512,PRIMAL,0.24,reported
+maze,128,512,Windowed-PBS,-0.53,reported
+maze,1024,2048,PRIMAL,0.34,reported
+maze,1024,2048,Windowed-PBS,,all_scenarios_timed_out
+warehouse,4,64,PRIMAL,0.09,reported
+warehouse,4,64,Windowed-PBS,-0.01,reported
+warehouse,128,512,PRIMAL,0.75,reported
+warehouse,128,512,Windowed-PBS,-0.46,reported
+warehouse,1024,2048,PRIMAL,1.26,reported
+warehouse,1024,2048,Windowed-PBS,,all_scenarios_timed_out

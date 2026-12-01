@@ -1,0 +1,9 @@
+method,first_source_table,hamming_loss_fraction,weighted_f1_percent,accuracy_percent
+ASTM Standard,2,0.2076,76.1449,79.2419
+IEC Standard,2,0.1384,79.9385,88.0807
+CEGB Standard,2,0.0998,87.9627,90.0239
+Rogers Ratio,2,0.0643,90.4666,93.5732
+KANDiag,2,0.0323,96.8455,96.7728
+ELM,3,0.0632,93.8865,93.6747
+DT,3,0.0465,94.8331,95.3528
+k-NN,3,0.0460,95.0317,95.3959

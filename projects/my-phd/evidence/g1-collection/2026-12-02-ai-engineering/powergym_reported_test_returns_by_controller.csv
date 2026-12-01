@@ -1,0 +1,17 @@
+powergym_feeder,controller_figure_label,final_test_return_mean,final_test_return_sd,difference_in_mean_return_vs_random
+13Bus,SAC,-5.5,0.34,39.96
+13Bus,cbat_SAC,-5.41,0.42,40.05
+13Bus,PPO,-19.42,5.22,26.04
+13Bus,random,-45.46,0.71,0.00
+34Bus,SAC,-5.13,0.31,92.35
+34Bus,cbat_SAC,-5.25,0.3,92.23
+34Bus,PPO,-74.41,16.55,23.07
+34Bus,random,-97.48,1.92,0.00
+123Bus,SAC,-7.91,0.57,159.63
+123Bus,cbat_SAC,-7.53,0.27,160.01
+123Bus,PPO,-81.22,8.76,86.32
+123Bus,random,-167.54,5.74,0.00
+8500Node,SAC,-202.0,57.84,6356.08
+8500Node,cbat_SAC,-269.24,64.08,6288.84
+8500Node,PPO,-5593.96,354.08,964.12
+8500Node,random,-6558.08,169.81,0.00
