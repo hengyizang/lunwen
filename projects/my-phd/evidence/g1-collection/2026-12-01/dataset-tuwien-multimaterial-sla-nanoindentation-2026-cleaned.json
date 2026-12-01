@@ -1,0 +1,2683 @@
+{
+  "metadata": {
+    "title": "Research Data for Topological Influence on the Tensile Performance of Multi-Material SLA 3D Printed Cellular Structures",
+    "authors": [
+      "Dominik Laa",
+      "Sebastian Geyer",
+      "Thomas Koch",
+      "Jürgen Stampfl"
+    ],
+    "publisher": "TU Wien",
+    "version": "v2",
+    "publication_date": "2026-06-17",
+    "source_record_url": "https://researchdata.tuwien.ac.at/records/1x07g-g9j17",
+    "source_record_doi": "10.48436/1x07g-g9j17",
+    "associated_article_doi": "10.1080/17452759.2026.2720703",
+    "source_archive_url": "https://researchdata.tuwien.ac.at/api/records/1x07g-g9j17/files/Results.zip/content",
+    "source_archive_sha256": "e1f732c869af36a251e86ce812ff6cd448a898c8415bae66ef16882bfbebdcf7",
+    "source_lookup_archive_url": "https://researchdata.tuwien.ac.at/api/records/1x07g-g9j17/files/R-Processing.zip/content",
+    "source_lookup_archive_md5": "830b9a9bd432031da51659a8c9feb494",
+    "source_rights": [
+      {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "id": "GPL-3.0-or-later",
+        "url": "https://spdx.org/licenses/GPL-3.0-or-later"
+      }
+    ],
+    "source_rights_scope": "The official catalog lists both license notices but does not specify their scope within the archive; both notices are retained here.",
+    "gpl_3_0_full_text": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware and other kinds of works.\n\n  The licenses for most software and other practical works are designed\nto take away your freedom to share and change the works.  By contrast,\nthe GNU General Public License is intended to guarantee your freedom to\nshare and change all versions of a program--to make sure it remains free\nsoftware for all its users.  We, the Free Software Foundation, use the\nGNU General Public License for most of our software; it applies also to\nany other work released this way by its authors.  You can apply it to\nyour programs, too.\n\n  When we speak of free software, we are referring to freedom, not\nprice.  Our General Public Licenses are designed to make sure that you\nhave the freedom to distribute copies of free software (and charge for\nthem if you wish), that you receive source code or can get it if you\nwant it, that you can change the software or use pieces of it in new\nfree programs, and that you know you can do these things.\n\n  To protect your rights, we need to prevent others from denying you\nthese rights or asking you to surrender the rights.  Therefore, you have\ncertain responsibilities if you distribute copies of the software, or if\nyou modify it: responsibilities to respect the freedom of others.\n\n  For example, if you distribute copies of such a program, whether\ngratis or for a fee, you must pass on to the recipients the same\nfreedoms that you received.  You must make sure that they, too, receive\nor can get the source code.  And you must show them these terms so they\nknow their rights.\n\n  Developers that use the GNU GPL protect your rights with two steps:\n(1) assert copyright on the software, and (2) offer you this License\ngiving you legal permission to copy, distribute and/or modify it.\n\n  For the developers' and authors' protection, the GPL clearly explains\nthat there is no warranty for this free software.  For both users' and\nauthors' sake, the GPL requires that modified versions be marked as\nchanged, so that their problems will not be attributed erroneously to\nauthors of previous versions.\n\n  Some devices are designed to deny users access to install or run\nmodified versions of the software inside them, although the manufacturer\ncan do so.  This is fundamentally incompatible with the aim of\nprotecting users' freedom to change the software.  The systematic\npattern of such abuse occurs in the area of products for individuals to\nuse, which is precisely where it is most unacceptable.  Therefore, we\nhave designed this version of the GPL to prohibit the practice for those\nproducts.  If such problems arise substantially in other domains, we\nstand ready to extend this provision to those domains in future versions\nof the GPL, as needed to protect the freedom of users.\n\n  Finally, every program is threatened constantly by software patents.\nStates should not allow patents to restrict development and use of\nsoftware on general-purpose computers, but in those that do, we wish to\navoid the special danger that patents applied to a free program could\nmake it effectively proprietary.  To prevent this, the GPL assures that\npatents cannot be used to render the program non-free.\n\n  The precise terms and conditions for copying, distribution and\nmodification follow.\n\n                       TERMS AND CONDITIONS\n\n  0. Definitions.\n\n  \"This License\" refers to version 3 of the GNU General Public License.\n\n  \"Copyright\" also means copyright-like laws that apply to other kinds of\nworks, such as semiconductor masks.\n\n  \"The Program\" refers to any copyrightable work licensed under this\nLicense.  Each licensee is addressed as \"you\".  \"Licensees\" and\n\"recipients\" may be individuals or organizations.\n\n  To \"modify\" a work means to copy from or adapt all or part of the work\nin a fashion requiring copyright permission, other than the making of an\nexact copy.  The resulting work is called a \"modified version\" of the\nearlier work or a work \"based on\" the earlier work.\n\n  A \"covered work\" means either the unmodified Program or a work based\non the Program.\n\n  To \"propagate\" a work means to do anything with it that, without\npermission, would make you directly or secondarily liable for\ninfringement under applicable copyright law, except executing it on a\ncomputer or modifying a private copy.  Propagation includes copying,\ndistribution (with or without modification), making available to the\npublic, and in some countries other activities as well.\n\n  To \"convey\" a work means any kind of propagation that enables other\nparties to make or receive copies.  Mere interaction with a user through\na computer network, with no transfer of a copy, is not conveying.\n\n  An interactive user interface displays \"Appropriate Legal Notices\"\nto the extent that it includes a convenient and prominently visible\nfeature that (1) displays an appropriate copyright notice, and (2)\ntells the user that there is no warranty for the work (except to the\nextent that warranties are provided), that licensees may convey the\nwork under this License, and how to view a copy of this License.  If\nthe interface presents a list of user commands or options, such as a\nmenu, a prominent item in the list meets this criterion.\n\n  1. Source Code.\n\n  The \"source code\" for a work means the preferred form of the work\nfor making modifications to it.  \"Object code\" means any non-source\nform of a work.\n\n  A \"Standard Interface\" means an interface that either is an official\nstandard defined by a recognized standards body, or, in the case of\ninterfaces specified for a particular programming language, one that\nis widely used among developers working in that language.\n\n  The \"System Libraries\" of an executable work include anything, other\nthan the work as a whole, that (a) is included in the normal form of\npackaging a Major Component, but which is not part of that Major\nComponent, and (b) serves only to enable use of the work with that\nMajor Component, or to implement a Standard Interface for which an\nimplementation is available to the public in source code form.  A\n\"Major Component\", in this context, means a major essential component\n(kernel, window system, and so on) of the specific operating system\n(if any) on which the executable work runs, or a compiler used to\nproduce the work, or an object code interpreter used to run it.\n\n  The \"Corresponding Source\" for a work in object code form means all\nthe source code needed to generate, install, and (for an executable\nwork) run the object code and to modify the work, including scripts to\ncontrol those activities.  However, it does not include the work's\nSystem Libraries, or general-purpose tools or generally available free\nprograms which are used unmodified in performing those activities but\nwhich are not part of the work.  For example, Corresponding Source\nincludes interface definition files associated with source files for\nthe work, and the source code for shared libraries and dynamically\nlinked subprograms that the work is specifically designed to require,\nsuch as by intimate data communication or control flow between those\nsubprograms and other parts of the work.\n\n  The Corresponding Source need not include anything that users\ncan regenerate automatically from other parts of the Corresponding\nSource.\n\n  The Corresponding Source for a work in source code form is that\nsame work.\n\n  2. Basic Permissions.\n\n  All rights granted under this License are granted for the term of\ncopyright on the Program, and are irrevocable provided the stated\nconditions are met.  This License explicitly affirms your unlimited\npermission to run the unmodified Program.  The output from running a\ncovered work is covered by this License only if the output, given its\ncontent, constitutes a covered work.  This License acknowledges your\nrights of fair use or other equivalent, as provided by copyright law.\n\n  You may make, run and propagate covered works that you do not\nconvey, without conditions so long as your license otherwise remains\nin force.  You may convey covered works to others for the sole purpose\nof having them make modifications exclusively for you, or provide you\nwith facilities for running those works, provided that you comply with\nthe terms of this License in conveying all material for which you do\nnot control copyright.  Those thus making or running the covered works\nfor you must do so exclusively on your behalf, under your direction\nand control, on terms that prohibit them from making any copies of\nyour copyrighted material outside their relationship with you.\n\n  Conveying under any other circumstances is permitted solely under\nthe conditions stated below.  Sublicensing is not allowed; section 10\nmakes it unnecessary.\n\n  3. Protecting Users' Legal Rights From Anti-Circumvention Law.\n\n  No covered work shall be deemed part of an effective technological\nmeasure under any applicable law fulfilling obligations under article\n11 of the WIPO copyright treaty adopted on 20 December 1996, or\nsimilar laws prohibiting or restricting circumvention of such\nmeasures.\n\n  When you convey a covered work, you waive any legal power to forbid\ncircumvention of technological measures to the extent such circumvention\nis effected by exercising rights under this License with respect to\nthe covered work, and you disclaim any intention to limit operation or\nmodification of the work as a means of enforcing, against the work's\nusers, your or third parties' legal rights to forbid circumvention of\ntechnological measures.\n\n  4. Conveying Verbatim Copies.\n\n  You may convey verbatim copies of the Program's source code as you\nreceive it, in any medium, provided that you conspicuously and\nappropriately publish on each copy an appropriate copyright notice;\nkeep intact all notices stating that this License and any\nnon-permissive terms added in accord with section 7 apply to the code;\nkeep intact all notices of the absence of any warranty; and give all\nrecipients a copy of this License along with the Program.\n\n  You may charge any price or no price for each copy that you convey,\nand you may offer support or warranty protection for a fee.\n\n  5. Conveying Modified Source Versions.\n\n  You may convey a work based on the Program, or the modifications to\nproduce it from the Program, in the form of source code under the\nterms of section 4, provided that you also meet all of these conditions:\n\n    a) The work must carry prominent notices stating that you modified\n    it, and giving a relevant date.\n\n    b) The work must carry prominent notices stating that it is\n    released under this License and any conditions added under section\n    7.  This requirement modifies the requirement in section 4 to\n    \"keep intact all notices\".\n\n    c) You must license the entire work, as a whole, under this\n    License to anyone who comes into possession of a copy.  This\n    License will therefore apply, along with any applicable section 7\n    additional terms, to the whole of the work, and all its parts,\n    regardless of how they are packaged.  This License gives no\n    permission to license the work in any other way, but it does not\n    invalidate such permission if you have separately received it.\n\n    d) If the work has interactive user interfaces, each must display\n    Appropriate Legal Notices; however, if the Program has interactive\n    interfaces that do not display Appropriate Legal Notices, your\n    work need not make them do so.\n\n  A compilation of a covered work with other separate and independent\nworks, which are not by their nature extensions of the covered work,\nand which are not combined with it such as to form a larger program,\nin or on a volume of a storage or distribution medium, is called an\n\"aggregate\" if the compilation and its resulting copyright are not\nused to limit the access or legal rights of the compilation's users\nbeyond what the individual works permit.  Inclusion of a covered work\nin an aggregate does not cause this License to apply to the other\nparts of the aggregate.\n\n  6. Conveying Non-Source Forms.\n\n  You may convey a covered work in object code form under the terms\nof sections 4 and 5, provided that you also convey the\nmachine-readable Corresponding Source under the terms of this License,\nin one of these ways:\n\n    a) Convey the object code in, or embodied in, a physical product\n    (including a physical distribution medium), accompanied by the\n    Corresponding Source fixed on a durable physical medium\n    customarily used for software interchange.\n\n    b) Convey the object code in, or embodied in, a physical product\n    (including a physical distribution medium), accompanied by a\n    written offer, valid for at least three years and valid for as\n    long as you offer spare parts or customer support for that product\n    model, to give anyone who possesses the object code either (1) a\n    copy of the Corresponding Source for all the software in the\n    product that is covered by this License, on a durable physical\n    medium customarily used for software interchange, for a price no\n    more than your reasonable cost of physically performing this\n    conveying of source, or (2) access to copy the\n    Corresponding Source from a network server at no charge.\n\n    c) Convey individual copies of the object code with a copy of the\n    written offer to provide the Corresponding Source.  This\n    alternative is allowed only occasionally and noncommercially, and\n    only if you received the object code with such an offer, in accord\n    with subsection 6b.\n\n    d) Convey the object code by offering access from a designated\n    place (gratis or for a charge), and offer equivalent access to the\n    Corresponding Source in the same way through the same place at no\n    further charge.  You need not require recipients to copy the\n    Corresponding Source along with the object code.  If the place to\n    copy the object code is a network server, the Corresponding Source\n    may be on a different server (operated by you or a third party)\n    that supports equivalent copying facilities, provided you maintain\n    clear directions next to the object code saying where to find the\n    Corresponding Source.  Regardless of what server hosts the\n    Corresponding Source, you remain obligated to ensure that it is\n    available for as long as needed to satisfy these requirements.\n\n    e) Convey the object code using peer-to-peer transmission, provided\n    you inform other peers where the object code and Corresponding\n    Source of the work are being offered to the general public at no\n    charge under subsection 6d.\n\n  A separable portion of the object code, whose source code is excluded\nfrom the Corresponding Source as a System Library, need not be\nincluded in conveying the object code work.\n\n  A \"User Product\" is either (1) a \"consumer product\", which means any\ntangible personal property which is normally used for personal, family,\nor household purposes, or (2) anything designed or sold for incorporation\ninto a dwelling.  In determining whether a product is a consumer product,\ndoubtful cases shall be resolved in favor of coverage.  For a particular\nproduct received by a particular user, \"normally used\" refers to a\ntypical or common use of that class of product, regardless of the status\nof the particular user or of the way in which the particular user\nactually uses, or expects or is expected to use, the product.  A product\nis a consumer product regardless of whether the product has substantial\ncommercial, industrial or non-consumer uses, unless such uses represent\nthe only significant mode of use of the product.\n\n  \"Installation Information\" for a User Product means any methods,\nprocedures, authorization keys, or other information required to install\nand execute modified versions of a covered work in that User Product from\na modified version of its Corresponding Source.  The information must\nsuffice to ensure that the continued functioning of the modified object\ncode is in no case prevented or interfered with solely because\nmodification has been made.\n\n  If you convey an object code work under this section in, or with, or\nspecifically for use in, a User Product, and the conveying occurs as\npart of a transaction in which the right of possession and use of the\nUser Product is transferred to the recipient in perpetuity or for a\nfixed term (regardless of how the transaction is characterized), the\nCorresponding Source conveyed under this section must be accompanied\nby the Installation Information.  But this requirement does not apply\nif neither you nor any third party retains the ability to install\nmodified object code on the User Product (for example, the work has\nbeen installed in ROM).\n\n  The requirement to provide Installation Information does not include a\nrequirement to continue to provide support service, warranty, or updates\nfor a work that has been modified or installed by the recipient, or for\nthe User Product in which it has been modified or installed.  Access to a\nnetwork may be denied when the modification itself materially and\nadversely affects the operation of the network or violates the rules and\nprotocols for communication across the network.\n\n  Corresponding Source conveyed, and Installation Information provided,\nin accord with this section must be in a format that is publicly\ndocumented (and with an implementation available to the public in\nsource code form), and must require no special password or key for\nunpacking, reading or copying.\n\n  7. Additional Terms.\n\n  \"Additional permissions\" are terms that supplement the terms of this\nLicense by making exceptions from one or more of its conditions.\nAdditional permissions that are applicable to the entire Program shall\nbe treated as though they were included in this License, to the extent\nthat they are valid under applicable law.  If additional permissions\napply only to part of the Program, that part may be used separately\nunder those permissions, but the entire Program remains governed by\nthis License without regard to the additional permissions.\n\n  When you convey a copy of a covered work, you may at your option\nremove any additional permissions from that copy, or from any part of\nit.  (Additional permissions may be written to require their own\nremoval in certain cases when you modify the work.)  You may place\nadditional permissions on material, added by you to a covered work,\nfor which you have or can give appropriate copyright permission.\n\n  Notwithstanding any other provision of this License, for material you\nadd to a covered work, you may (if authorized by the copyright holders of\nthat material) supplement the terms of this License with terms:\n\n    a) Disclaiming warranty or limiting liability differently from the\n    terms of sections 15 and 16 of this License; or\n\n    b) Requiring preservation of specified reasonable legal notices or\n    author attributions in that material or in the Appropriate Legal\n    Notices displayed by works containing it; or\n\n    c) Prohibiting misrepresentation of the origin of that material, or\n    requiring that modified versions of such material be marked in\n    reasonable ways as different from the original version; or\n\n    d) Limiting the use for publicity purposes of names of licensors or\n    authors of the material; or\n\n    e) Declining to grant rights under trademark law for use of some\n    trade names, trademarks, or service marks; or\n\n    f) Requiring indemnification of licensors and authors of that\n    material by anyone who conveys the material (or modified versions of\n    it) with contractual assumptions of liability to the recipient, for\n    any liability that these contractual assumptions directly impose on\n    those licensors and authors.\n\n  All other non-permissive additional terms are considered \"further\nrestrictions\" within the meaning of section 10.  If the Program as you\nreceived it, or any part of it, contains a notice stating that it is\ngoverned by this License along with a term that is a further\nrestriction, you may remove that term.  If a license document contains\na further restriction but permits relicensing or conveying under this\nLicense, you may add to a covered work material governed by the terms\nof that license document, provided that the further restriction does\nnot survive such relicensing or conveying.\n\n  If you add terms to a covered work in accord with this section, you\nmust place, in the relevant source files, a statement of the\nadditional terms that apply to those files, or a notice indicating\nwhere to find the applicable terms.\n\n  Additional terms, permissive or non-permissive, may be stated in the\nform of a separately written license, or stated as exceptions;\nthe above requirements apply either way.\n\n  8. Termination.\n\n  You may not propagate or modify a covered work except as expressly\nprovided under this License.  Any attempt otherwise to propagate or\nmodify it is void, and will automatically terminate your rights under\nthis License (including any patent licenses granted under the third\nparagraph of section 11).\n\n  However, if you cease all violation of this License, then your\nlicense from a particular copyright holder is reinstated (a)\nprovisionally, unless and until the copyright holder explicitly and\nfinally terminates your license, and (b) permanently, if the copyright\nholder fails to notify you of the violation by some reasonable means\nprior to 60 days after the cessation.\n\n  Moreover, your license from a particular copyright holder is\nreinstated permanently if the copyright holder notifies you of the\nviolation by some reasonable means, this is the first time you have\nreceived notice of violation of this License (for any work) from that\ncopyright holder, and you cure the violation prior to 30 days after\nyour receipt of the notice.\n\n  Termination of your rights under this section does not terminate the\nlicenses of parties who have received copies or rights from you under\nthis License.  If your rights have been terminated and not permanently\nreinstated, you do not qualify to receive new licenses for the same\nmaterial under section 10.\n\n  9. Acceptance Not Required for Having Copies.\n\n  You are not required to accept this License in order to receive or\nrun a copy of the Program.  Ancillary propagation of a covered work\noccurring solely as a consequence of using peer-to-peer transmission\nto receive a copy likewise does not require acceptance.  However,\nnothing other than this License grants you permission to propagate or\nmodify any covered work.  These actions infringe copyright if you do\nnot accept this License.  Therefore, by modifying or propagating a\ncovered work, you indicate your acceptance of this License to do so.\n\n  10. Automatic Licensing of Downstream Recipients.\n\n  Each time you convey a covered work, the recipient automatically\nreceives a license from the original licensors, to run, modify and\npropagate that work, subject to this License.  You are not responsible\nfor enforcing compliance by third parties with this License.\n\n  An \"entity transaction\" is a transaction transferring control of an\norganization, or substantially all assets of one, or subdividing an\norganization, or merging organizations.  If propagation of a covered\nwork results from an entity transaction, each party to that\ntransaction who receives a copy of the work also receives whatever\nlicenses to the work the party's predecessor in interest had or could\ngive under the previous paragraph, plus a right to possession of the\nCorresponding Source of the work from the predecessor in interest, if\nthe predecessor has it or can get it with reasonable efforts.\n\n  You may not impose any further restrictions on the exercise of the\nrights granted or affirmed under this License.  For example, you may\nnot impose a license fee, royalty, or other charge for exercise of\nrights granted under this License, and you may not initiate litigation\n(including a cross-claim or counterclaim in a lawsuit) alleging that\nany patent claim is infringed by making, using, selling, offering for\nsale, or importing the Program or any portion of it.\n\n  11. Patents.\n\n  A \"contributor\" is a copyright holder who authorizes use under this\nLicense of the Program or a work on which the Program is based.  The\nwork thus licensed is called the contributor's \"contributor version\".\n\n  A contributor's \"essential patent claims\" are all patent claims\nowned or controlled by the contributor, whether already acquired or\nhereafter acquired, that would be infringed by some manner, permitted\nby this License, of making, using, or selling its contributor version,\nbut do not include claims that would be infringed only as a\nconsequence of further modification of the contributor version.  For\npurposes of this definition, \"control\" includes the right to grant\npatent sublicenses in a manner consistent with the requirements of\nthis License.\n\n  Each contributor grants you a non-exclusive, worldwide, royalty-free\npatent license under the contributor's essential patent claims, to\nmake, use, sell, offer for sale, import and otherwise run, modify and\npropagate the contents of its contributor version.\n\n  In the following three paragraphs, a \"patent license\" is any express\nagreement or commitment, however denominated, not to enforce a patent\n(such as an express permission to practice a patent or covenant not to\nsue for patent infringement).  To \"grant\" such a patent license to a\nparty means to make such an agreement or commitment not to enforce a\npatent against the party.\n\n  If you convey a covered work, knowingly relying on a patent license,\nand the Corresponding Source of the work is not available for anyone\nto copy, free of charge and under the terms of this License, through a\npublicly available network server or other readily accessible means,\nthen you must either (1) cause the Corresponding Source to be so\navailable, or (2) arrange to deprive yourself of the benefit of the\npatent license for this particular work, or (3) arrange, in a manner\nconsistent with the requirements of this License, to extend the patent\nlicense to downstream recipients.  \"Knowingly relying\" means you have\nactual knowledge that, but for the patent license, your conveying the\ncovered work in a country, or your recipient's use of the covered work\nin a country, would infringe one or more identifiable patents in that\ncountry that you have reason to believe are valid.\n\n  If, pursuant to or in connection with a single transaction or\narrangement, you convey, or propagate by procuring conveyance of, a\ncovered work, and grant a patent license to some of the parties\nreceiving the covered work authorizing them to use, propagate, modify\nor convey a specific copy of the covered work, then the patent license\nyou grant is automatically extended to all recipients of the covered\nwork and works based on it.\n\n  A patent license is \"discriminatory\" if it does not include within\nthe scope of its coverage, prohibits the exercise of, or is\nconditioned on the non-exercise of one or more of the rights that are\nspecifically granted under this License.  You may not convey a covered\nwork if you are a party to an arrangement with a third party that is\nin the business of distributing software, under which you make payment\nto the third party based on the extent of your activity of conveying\nthe work, and under which the third party grants, to any of the\nparties who would receive the covered work from you, a discriminatory\npatent license (a) in connection with copies of the covered work\nconveyed by you (or copies made from those copies), or (b) primarily\nfor and in connection with specific products or compilations that\ncontain the covered work, unless you entered into that arrangement,\nor that patent license was granted, prior to 28 March 2007.\n\n  Nothing in this License shall be construed as excluding or limiting\nany implied license or other defenses to infringement that may\notherwise be available to you under applicable patent law.\n\n  12. No Surrender of Others' Freedom.\n\n  If conditions are imposed on you (whether by court order, agreement or\notherwise) that contradict the conditions of this License, they do not\nexcuse you from the conditions of this License.  If you cannot convey a\ncovered work so as to satisfy simultaneously your obligations under this\nLicense and any other pertinent obligations, then as a consequence you may\nnot convey it at all.  For example, if you agree to terms that obligate you\nto collect a royalty for further conveying from those to whom you convey\nthe Program, the only way you could satisfy both those terms and this\nLicense would be to refrain entirely from conveying the Program.\n\n  13. Use with the GNU Affero General Public License.\n\n  Notwithstanding any other provision of this License, you have\npermission to link or combine any covered work with a work licensed\nunder version 3 of the GNU Affero General Public License into a single\ncombined work, and to convey the resulting work.  The terms of this\nLicense will continue to apply to the part which is the covered work,\nbut the special requirements of the GNU Affero General Public License,\nsection 13, concerning interaction through a network will apply to the\ncombination as such.\n\n  14. Revised Versions of this License.\n\n  The Free Software Foundation may publish revised and/or new versions of\nthe GNU General Public License from time to time.  Such new versions will\nbe similar in spirit to the present version, but may differ in detail to\naddress new problems or concerns.\n\n  Each version is given a distinguishing version number.  If the\nProgram specifies that a certain numbered version of the GNU General\nPublic License \"or any later version\" applies to it, you have the\noption of following the terms and conditions either of that numbered\nversion or of any later version published by the Free Software\nFoundation.  If the Program does not specify a version number of the\nGNU General Public License, you may choose any version ever published\nby the Free Software Foundation.\n\n  If the Program specifies that a proxy can decide which future\nversions of the GNU General Public License can be used, that proxy's\npublic statement of acceptance of a version permanently authorizes you\nto choose that version for the Program.\n\n  Later license versions may give you additional or different\npermissions.  However, no additional obligations are imposed on any\nauthor or copyright holder as a result of your choosing to follow a\nlater version.\n\n  15. Disclaimer of Warranty.\n\n  THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY\nAPPLICABLE LAW.  EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT\nHOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM \"AS IS\" WITHOUT WARRANTY\nOF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO,\nTHE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR\nPURPOSE.  THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM\nIS WITH YOU.  SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF\nALL NECESSARY SERVICING, REPAIR OR CORRECTION.\n\n  16. Limitation of Liability.\n\n  IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING\nWILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR CONVEYS\nTHE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY\nGENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE\nUSE OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF\nDATA OR DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD\nPARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS),\nEVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF\nSUCH DAMAGES.\n\n  17. Interpretation of Sections 15 and 16.\n\n  If the disclaimer of warranty and limitation of liability provided\nabove cannot be given local legal effect according to their terms,\nreviewing courts shall apply local law that most closely approximates\nan absolute waiver of all civil liability in connection with the\nProgram, unless a warranty or assumption of liability accompanies a\ncopy of the Program in return for a fee.\n\n                     END OF TERMS AND CONDITIONS\n\n            How to Apply These Terms to Your New Programs\n\n  If you develop a new program, and you want it to be of the greatest\npossible use to the public, the best way to achieve this is to make it\nfree software which everyone can redistribute and change under these terms.\n\n  To do so, attach the following notices to the program.  It is safest\nto attach them to the start of each source file to most effectively\nstate the exclusion of warranty; and each file should have at least\nthe \"copyright\" line and a pointer to where the full notice is found.\n\n    <one line to give the program's name and a brief idea of what it does.>\n    Copyright (C) <year>  <name of author>\n\n    This program is free software: you can redistribute it and/or modify\n    it under the terms of the GNU General Public License as published by\n    the Free Software Foundation, either version 3 of the License, or\n    (at your option) any later version.\n\n    This program is distributed in the hope that it will be useful,\n    but WITHOUT ANY WARRANTY; without even the implied warranty of\n    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n    GNU General Public License for more details.\n\n    You should have received a copy of the GNU General Public License\n    along with this program.  If not, see <https://www.gnu.org/licenses/>.\n\nAlso add information on how to contact you by electronic and paper mail.\n\n  If the program does terminal interaction, make it output a short\nnotice like this when it starts in an interactive mode:\n\n    <program>  Copyright (C) <year>  <name of author>\n    This program comes with ABSOLUTELY NO WARRANTY; for details type `show w'.\n    This is free software, and you are welcome to redistribute it\n    under certain conditions; type `show c' for details.\n\nThe hypothetical commands `show w' and `show c' should show the appropriate\nparts of the General Public License.  Of course, your program's commands\nmight be different; for a GUI interface, you would use an \"about box\".\n\n  You should also get your employer (if you work as a programmer) or school,\nif any, to sign a \"copyright disclaimer\" for the program, if necessary.\nFor more information on this, and how to apply and follow the GNU GPL, see\n<https://www.gnu.org/licenses/>.\n\n  The GNU General Public License does not permit incorporating your program\ninto proprietary programs.  If your program is a subroutine library, you\nmay consider it more useful to permit linking proprietary applications with\nthe library.  If this is what you want to do, use the GNU Lesser General\nPublic License instead of this License.  But first, please read\n<https://www.gnu.org/licenses/why-not-lgpl.html>.\n",
+    "experimental_context": "Physical tensile tests on multi-material SLA printed specimens and nanoindentation experiments, not simulated data. Source records report a 60-design space, 20 selected training and 4 validation designs.",
+    "provenance_and_cleaning": "Converted source numeric cells without scaling, smoothing, deduplication or outlier removal; all nonempty curve rows retain source workbook, sheet and Excel row. Blank or nonnumeric numeric cells are represented as null with source text preserved. Supplementary statistics retain original source values; zero/negative measurements are not assumed erroneous. Source terminology and units are retained.",
+    "interpretation_limitations": [
+      "A curve point is not an independent specimen. Do not randomly split individual points from the same specimen across machine-learning training and evaluation sets.",
+      "Groups not found in the author Lookup.xlsx are additional specimens; no training/evaluation split or topology is inferred for them.",
+      "Original summary A0, h and b are reproduced unchanged. Some records have A0 different from h times b, which may reflect entry errors or an undocumented procedure; no correction is inferred.",
+      "The source calls a curve column Standardkraft with unit N/mm^2. No assertion is made here about engineering versus true stress."
+    ],
+    "source_member": "Results/Nanoindendation.xlsx",
+    "source_member_sha256": "1bec8afe038a5caaf5b0c97934c801dab52a6c306cbdc3bcea74520899c230f3",
+    "source_headers": [
+      "Distance nm",
+      "Reduced Modolus Mpa",
+      "Error +-"
+    ],
+    "additional_limitations": [
+      "The error column has no explicit unit or definition in the source header; it is retained without interpretation. Distance is retained with the source nm unit. Source row order, including descending distance, is preserved."
+    ]
+  },
+  "data": [
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 2,
+      "distance_nm": 0.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2512.05561,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 145.97599,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 3,
+      "distance_nm": 2.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2490.67125057143,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 205.303742590021,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 4,
+      "distance_nm": 4.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2518.11630528571,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 123.450561018108,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 5,
+      "distance_nm": 6.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2526.14436128571,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 112.288458812382,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 6,
+      "distance_nm": 8.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2380.63594842857,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 146.880817256627,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 7,
+      "distance_nm": 10.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2556.41750885714,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 161.587329736755,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 8,
+      "distance_nm": 12.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2589.56533325,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 131.343490440537,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 9,
+      "distance_nm": 14.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2544.53602642857,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 57.8440479121089,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 10,
+      "distance_nm": 16.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2579.90914771429,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 91.1547402731718,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 11,
+      "distance_nm": 18.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2586.59441057143,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 145.703877074522,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 12,
+      "distance_nm": 20.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2589.26309342857,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 141.214180187238,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 13,
+      "distance_nm": 22.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2574.372861,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 113.095880749232,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 14,
+      "distance_nm": 24.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2703.38645585714,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 154.84720024213,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 15,
+      "distance_nm": 26.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2616.14071671429,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 106.836016178452,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 16,
+      "distance_nm": 28.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2689.03192842857,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 129.904958886737,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 17,
+      "distance_nm": 30.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2642.07838414286,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 99.5652774018608,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 18,
+      "distance_nm": 32.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2700.28664785714,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 125.309580841854,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 19,
+      "distance_nm": 34.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2468.77940957143,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 154.632394888565,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 20,
+      "distance_nm": 36.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2672.38779,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 120.44312,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 21,
+      "distance_nm": 38.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2578.72392214286,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 176.823271584564,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 22,
+      "distance_nm": 40.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2474.29168885714,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 145.866132929327,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 23,
+      "distance_nm": 42.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2650.60106257143,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 93.1124682376877,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 24,
+      "distance_nm": 44.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2571.714207,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 130.856888355989,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 25,
+      "distance_nm": 46.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2612.62335,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 125.274134722131,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 26,
+      "distance_nm": 48.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2690.50034785714,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 158.410490767916,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 27,
+      "distance_nm": 50.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2689.769452,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 147.028224509877,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 28,
+      "distance_nm": 52.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2637.60029628571,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 150.959865038175,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 29,
+      "distance_nm": 54.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2622.72951385714,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 194.730577192581,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 30,
+      "distance_nm": 56.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2935.18246628571,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 149.648790338547,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 31,
+      "distance_nm": 58.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2793.31043257143,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 417.307855865619,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 32,
+      "distance_nm": 60.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3513.67586671429,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 328.253577806239,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 33,
+      "distance_nm": 62.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4437.47409828572,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 675.501039708096,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 34,
+      "distance_nm": 64.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4907.486242,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 307.727029619877,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 35,
+      "distance_nm": 66.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4776.348207,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 176.253208136664,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 36,
+      "distance_nm": 68.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4690.3060105,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 203.111630121338,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 37,
+      "distance_nm": 70.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4718.24930328571,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 185.935354845992,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 38,
+      "distance_nm": 72.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4642.750134,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 145.929243007297,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 39,
+      "distance_nm": 74.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4647.04488,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 171.2872,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 40,
+      "distance_nm": 76.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4684.30248985714,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 191.492211216237,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 41,
+      "distance_nm": 78.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4669.98266483333,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 242.352707040597,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 42,
+      "distance_nm": 80.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4385.79721242857,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 287.455830568569,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 43,
+      "distance_nm": 82.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4601.59011457143,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 230.968775646806,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 44,
+      "distance_nm": 84.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4561.42274033333,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 68.0793341230083,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 45,
+      "distance_nm": 86.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4778.69452742857,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 364.682168537883,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 46,
+      "distance_nm": 88.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4544.37030842857,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 164.83478173127,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 47,
+      "distance_nm": 90.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4475.77908671429,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 297.062668861933,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 48,
+      "distance_nm": 92.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4486.5009808,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 162.813068260334,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 49,
+      "distance_nm": 94.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4615.46389,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 219.71721,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 50,
+      "distance_nm": 96.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4714.73348916667,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 246.429161561463,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 51,
+      "distance_nm": 98.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4655.85817,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 183.7840595431,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 52,
+      "distance_nm": 100.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4509.77189442857,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 143.719384613999,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 53,
+      "distance_nm": 102.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4667.41261157143,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 166.121961334789,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 54,
+      "distance_nm": 104.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4728.22807814286,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 198.812226811984,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 55,
+      "distance_nm": 106.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4643.64830857143,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 203.695103873821,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 56,
+      "distance_nm": 108.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4663.38881,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 148.38089,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 57,
+      "distance_nm": 110.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4779.552281,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 221.141415572371,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 58,
+      "distance_nm": 112.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4601.959249,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 82.090093558765,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 59,
+      "distance_nm": 114.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4632.084125,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 109.393383396194,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 60,
+      "distance_nm": 116.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4680.048298,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 202.800595747752,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 61,
+      "distance_nm": 118.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4591.51042,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 244.55691,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 62,
+      "distance_nm": 120.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4583.59562042857,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 219.249071031589,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 63,
+      "distance_nm": 122.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4721.2248845,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 155.525115402098,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 64,
+      "distance_nm": 124.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4657.310644,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 169.647501095236,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 65,
+      "distance_nm": 126.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4646.44548128572,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 211.545670776896,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 66,
+      "distance_nm": 128.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4600.2528608,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 285.107910516645,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 67,
+      "distance_nm": 130.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4473.42825485714,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 146.770683330358,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 68,
+      "distance_nm": 132.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4578.73408866667,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 198.559590302362,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 69,
+      "distance_nm": 134.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4559.27414983333,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 183.360027498249,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 70,
+      "distance_nm": 136.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4473.08011871429,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 90.0639806162816,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 71,
+      "distance_nm": 138.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4648.94817371429,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 180.784927575318,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_1",
+      "source_excel_row": 72,
+      "distance_nm": 140.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4431.0863,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 213.71437,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 2,
+      "distance_nm": 98.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4610.7490735,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 80.0972619249705,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 3,
+      "distance_nm": 96.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4678.32343071429,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 208.849875897684,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 4,
+      "distance_nm": 94.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4713.82662914286,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 176.516825625826,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 5,
+      "distance_nm": 92.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4542.82340228572,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 262.696501524043,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 6,
+      "distance_nm": 90.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4568.60658228571,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 271.472515412447,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 7,
+      "distance_nm": 88.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4615.82185216667,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 140.044125323663,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 8,
+      "distance_nm": 86.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4574.3405128,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 89.2953115473032,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 9,
+      "distance_nm": 84.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4713.67594716667,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 103.238327415309,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 10,
+      "distance_nm": 82.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4616.74331833333,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 198.774687431833,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 11,
+      "distance_nm": 80.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4815.73692142857,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 114.920943249855,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 12,
+      "distance_nm": 78.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4793.46212,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 132.08011,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 13,
+      "distance_nm": 76.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4808.40001,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 112.09248,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 14,
+      "distance_nm": 74.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4930.03556,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 157.13093,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 15,
+      "distance_nm": 72.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4866.735781,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 172.491916797877,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 16,
+      "distance_nm": 70.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4964.55995914286,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 175.730455903384,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 17,
+      "distance_nm": 68.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5110.24783557143,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 105.800375276904,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 18,
+      "distance_nm": 66.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5022.29912757143,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 393.999857017979,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 19,
+      "distance_nm": 64.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4988.14819416667,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 270.706585687292,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 20,
+      "distance_nm": 62.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5060.41722,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 173.80876,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 21,
+      "distance_nm": 60.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4938.91386,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 213.63451,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 22,
+      "distance_nm": 58.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5218.506546,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 122.552929701491,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 23,
+      "distance_nm": 56.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5036.38878,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 140.84718,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 24,
+      "distance_nm": 54.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4982.79942,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 206.04222,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 25,
+      "distance_nm": 52.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4785.92169,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 99.6929,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 26,
+      "distance_nm": 50.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4791.87976457143,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 326.991788809702,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 27,
+      "distance_nm": 48.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4805.74503871429,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 285.291699261192,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 28,
+      "distance_nm": 46.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4184.99438157143,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 515.603629261875,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 29,
+      "distance_nm": 44.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3427.890288,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 204.447246956685,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 30,
+      "distance_nm": 42.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2957.52581785714,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 258.071460504107,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 31,
+      "distance_nm": 40.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2826.40961871429,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 63.3303751131633,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 32,
+      "distance_nm": 38.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2660.93972,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 152.05569,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 33,
+      "distance_nm": 36.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2763.08878,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 136.20133,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 34,
+      "distance_nm": 34.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2633.74978,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 104.78272,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 35,
+      "distance_nm": 32.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2608.55761128571,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 96.2374867133315,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 36,
+      "distance_nm": 30.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2657.74452,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 89.55682,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 37,
+      "distance_nm": 28.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2578.21896185714,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 72.6620396278389,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 38,
+      "distance_nm": 26.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2671.65636571429,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 155.193278099937,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 39,
+      "distance_nm": 24.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2703.39802,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 107.82314,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 40,
+      "distance_nm": 22.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2576.57678642857,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 169.994058557611,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 41,
+      "distance_nm": 20.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2681.19189357143,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 120.082736205661,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 42,
+      "distance_nm": 18.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2598.70534957143,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 147.774250998803,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 43,
+      "distance_nm": 16.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2630.73565,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 118.27379,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 44,
+      "distance_nm": 14.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2569.73654071429,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 207.904907652404,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 45,
+      "distance_nm": 12.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2649.70141814286,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 109.810941746344,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 46,
+      "distance_nm": 10.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2627.815025,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 173.367236436666,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 47,
+      "distance_nm": 8.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2692.18066428571,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 123.477991287414,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 48,
+      "distance_nm": 6.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2677.54468,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 127.76287,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 49,
+      "distance_nm": 4.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2700.629391,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 135.941928059449,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 50,
+      "distance_nm": 2.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2670.08062328571,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 96.506751872734,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Ductile->Stiff_2",
+      "source_excel_row": 51,
+      "distance_nm": 0.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2683.05490471429,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 112.940294185585,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 2,
+      "distance_nm": 0.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4779.52345,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 88.43742,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 3,
+      "distance_nm": 2.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4829.5719,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 145.14053,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 4,
+      "distance_nm": 4.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4680.22703,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 126.03113,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 5,
+      "distance_nm": 6.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4737.46046,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 102.95826,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 6,
+      "distance_nm": 8.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4652.83964,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 169.06085,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 7,
+      "distance_nm": 10.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4789.43128,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 131.63076,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 8,
+      "distance_nm": 12.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4744.31518,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 120.59216,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 9,
+      "distance_nm": 14.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4736.60308,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 127.20895,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 10,
+      "distance_nm": 16.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4551.79463,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 106.23312,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 11,
+      "distance_nm": 18.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4847.6153,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 154.87221,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 12,
+      "distance_nm": 20.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4842.30213,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 199.81578,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 13,
+      "distance_nm": 22.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4730.21735,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 191.44525,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 14,
+      "distance_nm": 24.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4720.9513,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 123.53707,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 15,
+      "distance_nm": 26.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4752.71276,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 129.2988,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 16,
+      "distance_nm": 28.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4527.973,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 291.76983,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 17,
+      "distance_nm": 30.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4587.25249,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 265.75558,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 18,
+      "distance_nm": 32.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4647.18574,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 101.67286,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 19,
+      "distance_nm": 34.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4545.75425,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 264.41719,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 20,
+      "distance_nm": 36.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4638.74292,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 195.3823,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 21,
+      "distance_nm": 38.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4717.49533,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 177.95133,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 22,
+      "distance_nm": 40.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4699.18938,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 201.56896,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 23,
+      "distance_nm": 42.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4813.94479,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 148.64574,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 24,
+      "distance_nm": 44.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4627.92077,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 116.70699,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 25,
+      "distance_nm": 46.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4650.08985,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 210.72348,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 26,
+      "distance_nm": 48.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4493.37212,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 202.67472,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 27,
+      "distance_nm": 50.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4249.53909,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 169.00061,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 28,
+      "distance_nm": 52.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3803.50063,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 160.36527,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 29,
+      "distance_nm": 54.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3473.4707,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 193.39687,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 30,
+      "distance_nm": 56.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3129.77482,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 195.58143,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 31,
+      "distance_nm": 58.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2956.52806,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 131.07156,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 32,
+      "distance_nm": 60.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2879.93208,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 173.57833,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 33,
+      "distance_nm": 62.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2688.87837,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 143.58828,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 34,
+      "distance_nm": 64.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2651.46626,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 237.65597,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 35,
+      "distance_nm": 66.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2750.93416,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 138.60314,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 36,
+      "distance_nm": 68.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2557.01793,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 293.68453,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 37,
+      "distance_nm": 70.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2708.66929,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 227.04665,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 38,
+      "distance_nm": 72.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2684.83327,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 149.6228,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 39,
+      "distance_nm": 74.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2851.83566,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 149.13969,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 40,
+      "distance_nm": 76.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2921.68949,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 277.73881,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 41,
+      "distance_nm": 78.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3047.43544,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 215.46728,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 42,
+      "distance_nm": 80.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2983.80823,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 177.68586,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 43,
+      "distance_nm": 82.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3015.83351,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 231.43342,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 44,
+      "distance_nm": 84.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2935.11668,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 304.65711,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 45,
+      "distance_nm": 86.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2985.11633,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 276.12349,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 46,
+      "distance_nm": 88.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3057.58539,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 267.37437,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 47,
+      "distance_nm": 90.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2961.62906,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 269.52426,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 48,
+      "distance_nm": 92.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2844.33452,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 290.62122,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 49,
+      "distance_nm": 94.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2806.54059,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 434.03193,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 50,
+      "distance_nm": 96.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2763.17607,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 248.4603,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 51,
+      "distance_nm": 98.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2767.73641,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 180.21974,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_1",
+      "source_excel_row": 52,
+      "distance_nm": 100.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2800.34684,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 262.75633,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 2,
+      "distance_nm": 0.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4996.63477,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 124.71349,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 3,
+      "distance_nm": 2.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5045.20761,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 186.56506,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 4,
+      "distance_nm": 4.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5130.48345,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 156.21574,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 5,
+      "distance_nm": 6.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5161.74613,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 103.82101,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 6,
+      "distance_nm": 8.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5102.26717,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 159.56906,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 7,
+      "distance_nm": 10.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5246.68594,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 71.58038,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 8,
+      "distance_nm": 12.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4967.35387,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 156.26883,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 9,
+      "distance_nm": 14.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5065.76086,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 171.98251,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 10,
+      "distance_nm": 16.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5083.38883,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 119.67421,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 11,
+      "distance_nm": 18.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5023.73271,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 98.15542,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 12,
+      "distance_nm": 20.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5036.79062,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 203.53723,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 13,
+      "distance_nm": 22.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5048.46142,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 153.98151,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 14,
+      "distance_nm": 24.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5000.35866,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 96.67206,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 15,
+      "distance_nm": 26.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4994.35651,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 139.39142,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 16,
+      "distance_nm": 28.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4932.04817,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 178.16282,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 17,
+      "distance_nm": 30.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4975.41721,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 157.52754,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 18,
+      "distance_nm": 32.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4991.47923,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 204.40046,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 19,
+      "distance_nm": 34.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5072.78272,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 137.6648,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 20,
+      "distance_nm": 36.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5090.04658,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 103.62379,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 21,
+      "distance_nm": 38.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4914.69601,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 94.30555,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 22,
+      "distance_nm": 40.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5075.38153,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 64.63794,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 23,
+      "distance_nm": 42.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5061.63089,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 105.4315,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 24,
+      "distance_nm": 44.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4997.16546,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 294.27053,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 25,
+      "distance_nm": 46.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5081.1534,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 132.38072,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 26,
+      "distance_nm": 48.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5099.76106,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 142.7739,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 27,
+      "distance_nm": 50.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5075.6052,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 154.13198,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 28,
+      "distance_nm": 52.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5045.2694,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 61.18949,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 29,
+      "distance_nm": 54.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5028.13013,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 153.72248,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 30,
+      "distance_nm": 56.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4839.57804,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 309.56297,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 31,
+      "distance_nm": 58.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5008.62893,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 140.37724,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 32,
+      "distance_nm": 60.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4976.48871,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 225.9605,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 33,
+      "distance_nm": 62.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5092.52353,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 143.5058,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 34,
+      "distance_nm": 64.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5009.02347,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 203.00388,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 35,
+      "distance_nm": 66.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5015.92927,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 157.70774,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 36,
+      "distance_nm": 68.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4983.87066,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 195.74935,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 37,
+      "distance_nm": 70.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4981.68418,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 106.59047,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 38,
+      "distance_nm": 72.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5144.80643,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 105.51161,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 39,
+      "distance_nm": 74.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5056.46646,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 238.47712,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 40,
+      "distance_nm": 76.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5107.03024,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 130.61709,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 41,
+      "distance_nm": 78.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5010.16542,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 108.4201,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 42,
+      "distance_nm": 80.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5038.60699,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 205.4992,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 43,
+      "distance_nm": 82.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 5182.28708,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 55.50445,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 44,
+      "distance_nm": 84.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4936.77998,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 155.21097,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 45,
+      "distance_nm": 86.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4708.41044,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 401.01301,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 46,
+      "distance_nm": 88.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 4105.00399,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 260.59118,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 47,
+      "distance_nm": 90.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3963.38972,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 264.14998,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 48,
+      "distance_nm": 92.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3618.59312,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 268.21172,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 49,
+      "distance_nm": 94.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3397.54531,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 198.39136,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 50,
+      "distance_nm": 96.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3308.25857,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 216.4177,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 51,
+      "distance_nm": 98.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3378.67786,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 260.12553,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 52,
+      "distance_nm": 100.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3378.93818,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 216.3956,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 53,
+      "distance_nm": 102.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3516.65705,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 246.78391,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 54,
+      "distance_nm": 104.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3259.58025,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 267.95479,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 55,
+      "distance_nm": 106.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3122.59624,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 224.02123,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 56,
+      "distance_nm": 108.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3203.32457,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 233.81234,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 57,
+      "distance_nm": 110.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3052.21538,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 230.72265,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 58,
+      "distance_nm": 112.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2942.80156,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 327.7184,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 59,
+      "distance_nm": 114.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3009.65244,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 230.02546,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 60,
+      "distance_nm": 116.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3005.76123,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 152.26604,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 61,
+      "distance_nm": 118.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3104.23176,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 150.93344,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 62,
+      "distance_nm": 120.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2961.77827,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 228.79214,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 63,
+      "distance_nm": 122.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 3056.17483,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 149.17741,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 64,
+      "distance_nm": 124.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2899.22593,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 234.89966,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 65,
+      "distance_nm": 126.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2855.66034,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 156.73166,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 66,
+      "distance_nm": 128.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2926.29074,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 153.86665,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 67,
+      "distance_nm": 130.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2872.70798,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 154.3611,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 68,
+      "distance_nm": 132.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2885.71776,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 199.18222,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 69,
+      "distance_nm": 134.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2751.74295,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 158.53299,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 70,
+      "distance_nm": 136.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2738.4183,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 151.34588,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 71,
+      "distance_nm": 138.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2783.7662,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 164.87185,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 72,
+      "distance_nm": 140.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2829.11709,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 146.75499,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 73,
+      "distance_nm": 142.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2646.50658,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 123.47995,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 74,
+      "distance_nm": 144.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2785.96142,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 145.62985,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 75,
+      "distance_nm": 146.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2629.94513,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 125.06316,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 76,
+      "distance_nm": 148.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2762.88121,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 232.99402,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 77,
+      "distance_nm": 150.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2685.83376,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 203.51043,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 78,
+      "distance_nm": 152.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2713.54057,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 201.51492,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 79,
+      "distance_nm": 154.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2741.67679,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 114.10451,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 80,
+      "distance_nm": 156.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2608.61166,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 260.34557,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 81,
+      "distance_nm": 158.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2573.87769,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 150.80484,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 82,
+      "distance_nm": 160.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2618.5802,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 124.59377,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 83,
+      "distance_nm": 162.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2678.38447,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 187.33723,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 84,
+      "distance_nm": 164.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2701.32133,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 137.75463,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 85,
+      "distance_nm": 166.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2707.24635,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 129.89685,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 86,
+      "distance_nm": 168.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2763.19954,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 210.76077,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 87,
+      "distance_nm": 170.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2529.20191,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 139.7204,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 88,
+      "distance_nm": 172.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2689.53242,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 166.43929,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 89,
+      "distance_nm": 174.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2694.43055,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 92.02162,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 90,
+      "distance_nm": 176.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2589.23362,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 181.94322,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 91,
+      "distance_nm": 178.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2541.10816,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 155.98084,
+      "error_source_text": null
+    },
+    {
+      "source_sheet": "Stiff->Ductile_2",
+      "source_excel_row": 92,
+      "distance_nm": 180.0,
+      "distance_source_text": null,
+      "reduced_modulus_mpa": 2681.86148,
+      "modulus_source_text": null,
+      "error_plus_minus_source": 157.67782,
+      "error_source_text": null
+    }
+  ]
+}
