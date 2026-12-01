@@ -1,0 +1,82 @@
+controller_or_cumulative_ablation,metric,reported_mean,reported_plus_minus,mean_difference_from_control,distinct_validation_routes,weather_settings_per_route,repetitions_per_route_weather
+Control,driving_score,32.45,2.23,0.0,4,4,3
+Control,route_completion,76.54,3.22,0.0,4,4,3
+Control,infraction_penalty,0.45,0.03,0.0,4,4,3
+Control,vehicle_collisions,1.24,0.06,0.0,4,4,3
+Control,pedestrian_collisions,0.00,0.00,0.0,4,4,3
+Control,layout_collisions,0.23,0.09,0.0,4,4,3
+Control,red_light_infractions,0.18,0.05,0.0,4,4,3
+Control,off_road_infractions,0.59,0.06,0.0,4,4,3
+Control,agent_blocked,0.41,0.11,0.0,4,4,3
++ traj-task,driving_score,34.98,1.96,2.53,4,4,3
++ traj-task,route_completion,81.32,5.50,4.78,4,4,3
++ traj-task,infraction_penalty,0.49,0.05,0.04,4,4,3
++ traj-task,vehicle_collisions,1.39,0.15,0.15,4,4,3
++ traj-task,pedestrian_collisions,0.00,0.00,0.0,4,4,3
++ traj-task,layout_collisions,0.15,0.07,-0.08,4,4,3
++ traj-task,red_light_infractions,0.11,0.04,-0.07,4,4,3
++ traj-task,off_road_infractions,0.39,0.04,-0.2,4,4,3
++ traj-task,agent_blocked,0.38,0.10,-0.03,4,4,3
++ temporal,driving_score,42.87,4.77,10.42,4,4,3
++ temporal,route_completion,87.51,3.63,10.97,4,4,3
++ temporal,infraction_penalty,0.49,0.07,0.04,4,4,3
++ temporal,vehicle_collisions,1.14,0.25,-0.1,4,4,3
++ temporal,pedestrian_collisions,0.00,0.00,0.0,4,4,3
++ temporal,layout_collisions,0.20,0.07,-0.03,4,4,3
++ temporal,red_light_infractions,0.18,0.04,0.0,4,4,3
++ temporal,off_road_infractions,0.18,0.05,-0.41,4,4,3
++ temporal,agent_blocked,0.22,0.03,-0.19,4,4,3
++ traj-attn,driving_score,46.08,3.47,13.63,4,4,3
++ traj-attn,route_completion,84.95,1.84,8.41,4,4,3
++ traj-attn,infraction_penalty,0.56,0.03,0.11,4,4,3
++ traj-attn,vehicle_collisions,0.90,0.20,-0.34,4,4,3
++ traj-attn,pedestrian_collisions,0.00,0.00,0.0,4,4,3
++ traj-attn,layout_collisions,0.04,0.06,-0.19,4,4,3
++ traj-attn,red_light_infractions,0.14,0.07,-0.04,4,4,3
++ traj-attn,off_road_infractions,0.54,0.06,-0.05,4,4,3
++ traj-attn,agent_blocked,0.29,0.08,-0.12,4,4,3
+Ensemble,driving_score,45.03,1.28,12.58,4,4,3
+Ensemble,route_completion,79.30,5.13,2.76,4,4,3
+Ensemble,infraction_penalty,0.59,0.04,0.14,4,4,3
+Ensemble,vehicle_collisions,0.62,0.09,-0.62,4,4,3
+Ensemble,pedestrian_collisions,0.00,0.00,0.0,4,4,3
+Ensemble,layout_collisions,0.22,0.03,-0.01,4,4,3
+Ensemble,red_light_infractions,0.22,0.07,0.04,4,4,3
+Ensemble,off_road_infractions,0.28,0.03,-0.31,4,4,3
+Ensemble,agent_blocked,0.35,0.10,-0.06,4,4,3
+MTL,driving_score,48.27,0.58,15.82,4,4,3
+MTL,route_completion,81.62,2.74,5.08,4,4,3
+MTL,infraction_penalty,0.60,0.02,0.15,4,4,3
+MTL,vehicle_collisions,0.51,0.07,-0.73,4,4,3
+MTL,pedestrian_collisions,0.00,0.00,0.0,4,4,3
+MTL,layout_collisions,0.26,0.06,0.03,4,4,3
+MTL,red_light_infractions,0.06,0.05,-0.12,4,4,3
+MTL,off_road_infractions,0.36,0.03,-0.23,4,4,3
+MTL,agent_blocked,0.28,0.09,-0.13,4,4,3
+TCP-SB,driving_score,52.46,4.66,20.01,4,4,3
+TCP-SB,route_completion,83.94,3.75,7.4,4,4,3
+TCP-SB,infraction_penalty,0.64,0.04,0.19,4,4,3
+TCP-SB,vehicle_collisions,0.53,0.14,-0.71,4,4,3
+TCP-SB,pedestrian_collisions,0.00,0.00,0.0,4,4,3
+TCP-SB,layout_collisions,0.08,0.03,-0.15,4,4,3
+TCP-SB,red_light_infractions,0.13,0.09,-0.05,4,4,3
+TCP-SB,off_road_infractions,0.06,0.00,-0.53,4,4,3
+TCP-SB,agent_blocked,0.29,0.04,-0.12,4,4,3
+TCP,driving_score,57.01,1.88,24.56,4,4,3
+TCP,route_completion,85.27,1.20,8.73,4,4,3
+TCP,infraction_penalty,0.67,0.01,0.22,4,4,3
+TCP,vehicle_collisions,0.37,0.10,-0.87,4,4,3
+TCP,pedestrian_collisions,0.00,0.00,0.0,4,4,3
+TCP,layout_collisions,0.08,0.03,-0.15,4,4,3
+TCP,red_light_infractions,0.10,0.03,-0.08,4,4,3
+TCP,off_road_infractions,0.14,0.06,-0.45,4,4,3
+TCP,agent_blocked,0.20,0.03,-0.21,4,4,3
+TCP-Ens,driving_score,59.09,3.66,26.64,4,4,3
+TCP-Ens,route_completion,87.02,2.02,10.48,4,4,3
+TCP-Ens,infraction_penalty,0.70,0.03,0.25,4,4,3
+TCP-Ens,vehicle_collisions,0.41,0.19,-0.83,4,4,3
+TCP-Ens,pedestrian_collisions,0.00,0.00,0.0,4,4,3
+TCP-Ens,layout_collisions,0.00,0.00,-0.23,4,4,3
+TCP-Ens,red_light_infractions,0.10,0.13,-0.08,4,4,3
+TCP-Ens,off_road_infractions,0.18,0.05,-0.41,4,4,3
+TCP-Ens,agent_blocked,0.27,0.06,-0.14,4,4,3
