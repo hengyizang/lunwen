@@ -1,0 +1,6 @@
+candidate,domain_zh,official_url,version_or_date,decision_zh,reason_zh
+Holosoma assembled 851.1-hour training corpus,机器人,https://arxiv.org/html/2611.40248,2026-11-30,只列论文不建数据集,"由 Bones-seed、HiPHI、AMASS、100STYLE、OMOMO 五个上游源拼接；没有独立版本 DOI 或统一数据许可，不能把上游许可合并成新数据集许可。"
+Burd-UAV 4444-image UAV dataset,机器人,https://data.mendeley.com/,2026-12,暂缓核心,"核到图像规模但未核到在该公开版本上执行的可复核 AI 基准或评测结果。"
+LPBF beam-shaping supplementary release,智能制造,https://data.mendeley.com/,2026-12,暂缓核心,"补充材料可访问，但当前证据不足以证明公开文件承载了可复核的 AI 训练/测试划分。"
+Biased EIS aging dataset,机电一体化,https://data.mendeley.com/,2026-12-02,暂缓核心,"核验时仍处于平台 embargo 时间边界，且未核到与公开版本绑定的实际 AI 实验。"
+UMFDD v2,智能制造,https://data.mendeley.com/,2026-11-23,继续核验,"作者关联 AI 论文可查，但公开 v2 与论文使用版本、测试划分和许可映射仍未闭合。"
