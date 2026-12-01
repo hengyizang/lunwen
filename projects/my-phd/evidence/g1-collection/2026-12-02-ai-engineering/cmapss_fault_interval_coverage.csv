@@ -1,0 +1,51 @@
+fault_family,dataset,empirical_coverage_pct,difference_from_nominal_90_pp,change_from_clean_pp
+Clean,FD001,91.1,1.1,0.0
+Clean,FD002,94.9,4.9,0.0
+Clean,FD003,90.8,0.8,0.0
+Clean,FD004,91.8,1.8,0.0
+Clean,PHM08,89.5,-0.5,0.0
+F1 Random loss,FD001,84.9,-5.1,-6.2
+F1 Random loss,FD002,91.6,1.6,-3.3
+F1 Random loss,FD003,85.8,-4.2,-5.0
+F1 Random loss,FD004,87.1,-2.9,-4.7
+F1 Random loss,PHM08,87.5,-2.5,-2.0
+F2 Block loss,FD001,90.5,0.5,-0.6
+F2 Block loss,FD002,94.6,4.6,-0.3
+F2 Block loss,FD003,90.1,0.1,-0.7
+F2 Block loss,FD004,91.3,1.3,-0.5
+F2 Block loss,PHM08,89.2,-0.8,-0.3
+F3 Random-channel loss,FD001,80.9,-9.1,-10.2
+F3 Random-channel loss,FD002,89.9,-0.1,-5.0
+F3 Random-channel loss,FD003,80.9,-9.1,-9.9
+F3 Random-channel loss,FD004,83.7,-6.3,-8.1
+F3 Random-channel loss,PHM08,84.5,-5.5,-5.0
+F4 Critical-channel loss,FD001,85.4,-4.6,-5.7
+F4 Critical-channel loss,FD002,89.5,-0.5,-5.4
+F4 Critical-channel loss,FD003,83.0,-7.0,-7.8
+F4 Critical-channel loss,FD004,85.1,-4.9,-6.7
+F4 Critical-channel loss,PHM08,85.1,-4.9,-4.4
+F5 Frozen sensor,FD001,89.0,-1.0,-2.1
+F5 Frozen sensor,FD002,93.9,3.9,-1.0
+F5 Frozen sensor,FD003,88.9,-1.1,-1.9
+F5 Frozen sensor,FD004,90.6,0.6,-1.2
+F5 Frozen sensor,PHM08,88.6,-1.4,-0.9
+F6 Drift,FD001,85.1,-4.9,-6.0
+F6 Drift,FD002,91.8,1.8,-3.1
+F6 Drift,FD003,84.7,-5.3,-6.1
+F6 Drift,FD004,87.5,-2.5,-4.3
+F6 Drift,PHM08,86.7,-3.3,-2.8
+F7 Noise,FD001,89.5,-0.5,-1.6
+F7 Noise,FD002,94.1,4.1,-0.8
+F7 Noise,FD003,89.5,-0.5,-1.3
+F7 Noise,FD004,90.7,0.7,-1.1
+F7 Noise,PHM08,88.4,-1.6,-1.1
+F8 Compound,FD001,85.9,-4.1,-5.2
+F8 Compound,FD002,92.4,2.4,-2.5
+F8 Compound,FD003,86.5,-3.5,-4.3
+F8 Compound,FD004,88.4,-1.6,-3.4
+F8 Compound,PHM08,87.8,-2.2,-1.7
+F9 Spikes,FD001,70.4,-19.6,-20.7
+F9 Spikes,FD002,81.7,-8.3,-13.2
+F9 Spikes,FD003,72.2,-17.8,-18.6
+F9 Spikes,FD004,73.7,-16.3,-18.1
+F9 Spikes,PHM08,72.2,-17.8,-17.3
