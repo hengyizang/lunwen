@@ -259,3 +259,13 @@ RoboFailAtlas 将机器人失败轨迹按事件、结果和恢复状态标注，
 自动视觉轨使用 Qwen3-VL-8B-Instruct，连续动作轨从 RGB 恢复；全部失败 rollout 也保留计分。十名人工评审给出的五模型均值排序与自动排序 Spearman ρ=0.90，但前两名相反。公开案例来自既有数据集，存在与模型预训练语料重叠且未量化的风险；200 个构造案例更接近新增评测，但仍按体现匹配分配，而非五模型共享的统一盲测集。
 
 2026-11-30 · arXiv · 数据 D44 · [论文 HTML](https://arxiv.org/html/2611.41757v1) · [固定数据修订](https://huggingface.co/datasets/Chengzhiwww/WorldOlympiad2.0/tree/c1045d937b9344c5845e698fc7575a14d715ae7e)
+
+### P43 · Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking
+
+Holosoma-Local 以约 174,753 段、851.1 小时的五源公开动作语料训练 PPO 全身跟踪器，并在固定 MotionDecode/HumanTracker 协议下与九个已发布基线比较；FastSAC 与 SuperMimic 说明同一跟踪任务也可用更低成本配方训练。Local 的 Locomotion 身体位置误差为 26.81 mm。主 PPO 配方耗约 6,000 L40S GPU·h，MuJoCo Warp 的 SuperMimic 配方为 36 GPU·h，但低误差并不自动等于更高完成率。
+
+在真实 Unitree G1 的四段参考动作上，Global 配合动作捕捉的平均根误差为 0.06 m，Local 与 SONIC v1.1 分别为 0.59/0.65 m；四名操作者的 Kneel-down、Bi-manual、4-in-a-row 遥操作成功率为 72.6%、77.2%、85.2%。作者审计出 HumanTracker 126 段通用步行内容匹配和 MotionDecode 13 段相似步行/慢跑，剔除后排名不变，但训练语料仍覆盖约 90% 的评测工作空间。真机只测四段、遥操作仅四人，不宜把小差异外推为普遍优势。
+
+五个动作源各有自己的访问与许可，组合语料没有独立 DOI、固定版本或统一再分发许可，所以本轮不建立新数据集编号。
+
+2026-11-30 · arXiv · [原文](https://arxiv.org/abs/2611.40248) · [HTML 全文](https://arxiv.org/html/2611.40248) · [本批证据表](../updates/2026-12-02/0424-shanghai/holosoma/)
