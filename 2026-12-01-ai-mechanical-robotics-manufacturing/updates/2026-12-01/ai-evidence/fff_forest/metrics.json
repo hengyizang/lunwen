@@ -1,0 +1,334 @@
+{
+  "sklearn_version": "1.8.0",
+  "forest_parameters": {
+    "n_estimators": 300,
+    "max_depth": 5,
+    "min_samples_leaf": 3,
+    "max_features": 1.0,
+    "random_state": 20261201,
+    "n_jobs": 1
+  },
+  "features": [
+    "fan_pct",
+    "speed_mm_s",
+    "layer_mm",
+    "design_length_mm"
+  ],
+  "labels": [
+    "Failure",
+    "Transition",
+    "Success"
+  ],
+  "source_print_count": 256,
+  "three_way_ties": 7,
+  "folds": {
+    "10.0": {
+      "training_n": 192,
+      "training_label_counts": {
+        "Failure": 46,
+        "Success": 65,
+        "Transition": 81
+      },
+      "majority_class": "Transition",
+      "forest": {
+        "n": 64,
+        "support": {
+          "Failure": 27,
+          "Success": 10,
+          "Transition": 27
+        },
+        "macro_f1": 0.6839080459770116,
+        "balanced_accuracy": 0.7234567901234567,
+        "confusion_matrix": [
+          [
+            17,
+            6,
+            4
+          ],
+          [
+            0,
+            20,
+            7
+          ],
+          [
+            0,
+            2,
+            8
+          ]
+        ]
+      },
+      "majority": {
+        "n": 64,
+        "support": {
+          "Failure": 27,
+          "Success": 10,
+          "Transition": 27
+        },
+        "macro_f1": 0.1978021978021978,
+        "balanced_accuracy": 0.3333333333333333,
+        "confusion_matrix": [
+          [
+            0,
+            27,
+            0
+          ],
+          [
+            0,
+            27,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ]
+        ]
+      }
+    },
+    "12.5": {
+      "training_n": 192,
+      "training_label_counts": {
+        "Failure": 53,
+        "Success": 59,
+        "Transition": 80
+      },
+      "majority_class": "Transition",
+      "forest": {
+        "n": 64,
+        "support": {
+          "Failure": 20,
+          "Success": 16,
+          "Transition": 28
+        },
+        "macro_f1": 0.7020417853751187,
+        "balanced_accuracy": 0.7047619047619048,
+        "confusion_matrix": [
+          [
+            18,
+            2,
+            0
+          ],
+          [
+            6,
+            20,
+            2
+          ],
+          [
+            4,
+            4,
+            8
+          ]
+        ]
+      },
+      "majority": {
+        "n": 64,
+        "support": {
+          "Failure": 20,
+          "Success": 16,
+          "Transition": 28
+        },
+        "macro_f1": 0.2028985507246377,
+        "balanced_accuracy": 0.3333333333333333,
+        "confusion_matrix": [
+          [
+            0,
+            20,
+            0
+          ],
+          [
+            0,
+            28,
+            0
+          ],
+          [
+            0,
+            16,
+            0
+          ]
+        ]
+      }
+    },
+    "15.0": {
+      "training_n": 192,
+      "training_label_counts": {
+        "Failure": 58,
+        "Success": 53,
+        "Transition": 81
+      },
+      "majority_class": "Transition",
+      "forest": {
+        "n": 64,
+        "support": {
+          "Failure": 15,
+          "Success": 22,
+          "Transition": 27
+        },
+        "macro_f1": 0.7892801771871539,
+        "balanced_accuracy": 0.8131313131313131,
+        "confusion_matrix": [
+          [
+            15,
+            0,
+            0
+          ],
+          [
+            5,
+            18,
+            4
+          ],
+          [
+            0,
+            5,
+            17
+          ]
+        ]
+      },
+      "majority": {
+        "n": 64,
+        "support": {
+          "Failure": 15,
+          "Success": 22,
+          "Transition": 27
+        },
+        "macro_f1": 0.1978021978021978,
+        "balanced_accuracy": 0.3333333333333333,
+        "confusion_matrix": [
+          [
+            0,
+            15,
+            0
+          ],
+          [
+            0,
+            27,
+            0
+          ],
+          [
+            0,
+            22,
+            0
+          ]
+        ]
+      }
+    },
+    "20.0": {
+      "training_n": 192,
+      "training_label_counts": {
+        "Failure": 62,
+        "Success": 48,
+        "Transition": 82
+      },
+      "majority_class": "Transition",
+      "forest": {
+        "n": 64,
+        "support": {
+          "Failure": 11,
+          "Success": 27,
+          "Transition": 26
+        },
+        "macro_f1": 0.7381676808654496,
+        "balanced_accuracy": 0.7863247863247862,
+        "confusion_matrix": [
+          [
+            11,
+            0,
+            0
+          ],
+          [
+            5,
+            18,
+            3
+          ],
+          [
+            2,
+            7,
+            18
+          ]
+        ]
+      },
+      "majority": {
+        "n": 64,
+        "support": {
+          "Failure": 11,
+          "Success": 27,
+          "Transition": 26
+        },
+        "macro_f1": 0.19259259259259257,
+        "balanced_accuracy": 0.3333333333333333,
+        "confusion_matrix": [
+          [
+            0,
+            11,
+            0
+          ],
+          [
+            0,
+            26,
+            0
+          ],
+          [
+            0,
+            27,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "pooled": {
+    "forest": {
+      "n": 256,
+      "support": {
+        "Failure": 73,
+        "Success": 75,
+        "Transition": 108
+      },
+      "macro_f1": 0.7348303142823691,
+      "balanced_accuracy": 0.7397733806866227,
+      "confusion_matrix": [
+        [
+          61,
+          8,
+          4
+        ],
+        [
+          16,
+          76,
+          16
+        ],
+        [
+          6,
+          18,
+          51
+        ]
+      ]
+    },
+    "majority": {
+      "n": 256,
+      "support": {
+        "Failure": 73,
+        "Success": 75,
+        "Transition": 108
+      },
+      "macro_f1": 0.1978021978021978,
+      "balanced_accuracy": 0.3333333333333333,
+      "confusion_matrix": [
+        [
+          0,
+          73,
+          0
+        ],
+        [
+          0,
+          108,
+          0
+        ],
+        [
+          0,
+          75,
+          0
+        ]
+      ]
+    }
+  }
+}

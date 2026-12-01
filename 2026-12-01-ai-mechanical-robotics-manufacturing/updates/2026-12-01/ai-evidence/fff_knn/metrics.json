@@ -1,0 +1,76 @@
+{
+  "classes": [
+    "Failure",
+    "Transition",
+    "Success"
+  ],
+  "n_source": 256,
+  "n_evaluated": 255,
+  "excluded_print_ids": [
+    64
+  ],
+  "holdout_speed_mm_s": [
+    20,
+    37,
+    54,
+    71,
+    88,
+    105,
+    122,
+    140
+  ],
+  "knn": {
+    "confusion_matrix": [
+      [
+        51,
+        20,
+        1
+      ],
+      [
+        14,
+        79,
+        15
+      ],
+      [
+        5,
+        30,
+        40
+      ]
+    ],
+    "n_correct": 170,
+    "accuracy": 0.6666666666666666,
+    "macro_f1": 0.6652211829074531,
+    "class_f1": {
+      "Failure": 0.7183098591549296,
+      "Transition": 0.6666666666666666,
+      "Success": 0.6106870229007634
+    }
+  },
+  "fold_training_majority": {
+    "confusion_matrix": [
+      [
+        0,
+        72,
+        0
+      ],
+      [
+        0,
+        108,
+        0
+      ],
+      [
+        0,
+        75,
+        0
+      ]
+    ],
+    "n_correct": 108,
+    "accuracy": 0.4235294117647059,
+    "macro_f1": 0.19834710743801653,
+    "class_f1": {
+      "Failure": 0.0,
+      "Transition": 0.5950413223140496,
+      "Success": 0.0
+    }
+  }
+}

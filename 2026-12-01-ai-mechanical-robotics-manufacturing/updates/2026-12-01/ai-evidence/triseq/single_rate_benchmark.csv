@@ -1,0 +1,19 @@
+model,sensor,loading_rate_mm_per_s,held_out_directions,force_magnitude_mae_n,mean_direction_error_deg
+Static MLP,D1,2,41,0.2177,7.91
+Static MLP,D2,2,42,0.2626,7.31
+Static MLP,D3,2,40,0.2800,8.27
+ESN,D1,2,41,0.1370,6.69
+ESN,D2,2,42,0.1453,6.68
+ESN,D3,2,40,0.1451,6.59
+TCN,D1,2,41,0.0652,5.34
+TCN,D2,2,42,0.0662,4.80
+TCN,D3,2,40,0.0642,5.36
+GRU,D1,2,41,0.0685,5.57
+GRU,D2,2,42,0.0621,4.93
+GRU,D3,2,40,0.0709,6.17
+LSTM,D1,2,41,0.0764,6.79
+LSTM,D2,2,42,0.0712,5.34
+LSTM,D3,2,40,0.0686,6.26
+Proposed,D1,2,41,0.0546,5.02
+Proposed,D2,2,42,0.0596,4.28
+Proposed,D3,2,40,0.0538,5.10

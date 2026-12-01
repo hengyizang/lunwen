@@ -97,3 +97,65 @@ RoboFailAtlas 将机器人失败轨迹按事件、结果和恢复状态标注，
 融合连续振动特征估计裂纹转子剩余寿命；配套发布按轴提供连续采集段。 R2 是作者指定的测试轴。其特征已有加工，训练与测试应按轴分开；数据说明注明部分训练轴与论文寿命记录存在差异。
 
 2025-01 · Measurement · 数据 D16 · [原文](https://doi.org/10.1016/j.measurement.2024.115433)
+
+## AI 证据补充批次
+
+### P17 · Ground-Wing: A Parametric 3D Wing-in-Ground-Effect Dataset for Benchmarking Neural Surrogate Models
+
+六个神经代理模型预测近地翼面的压力和剪应力。 三套工况划分考察插值与离群表现；CFD 标签适用于指定几何和流动设定。
+
+2026-11-03 首版，2026-11-23 修订 · arXiv · D23 · [原文](https://arxiv.org/abs/2611.04571v3)
+
+### P18 · Blueprint2CAD: Benchmarking Foundation Models on Engineering Drawing-to-CAD Render Correspondence
+
+冻结视觉编码器和视觉语言模型将工程图匹配到 CAD 渲染。 视角未知时检索更困难；生成式几何族与实际企业图纸的分布差异待验证。
+
+2026-11-02 首版，2026-11-11 修订 · arXiv · D24 · [原文](https://arxiv.org/abs/2611.02433v3)
+
+### P19 · HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation
+
+在 100 个仿真人形全身操作任务上比较六种策略，并按八类任务报告成功率。 区分模拟的固定评估库和每模型实测运行数；同分布与分布外条件分开报告。
+
+2026-11-30 · arXiv · D25 · [原文](https://arxiv.org/abs/2611.41337v1)
+
+### P20 · DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data
+
+将人手操作重定向为可执行仿真轨迹，用训练出的策略检验数据效用。 视觉变体共享基础动作；真实机器人外部测试很少。
+
+2026-11-25 · arXiv · D26 · [原文](https://arxiv.org/abs/2611.33579v1)
+
+### P21 · TriSeq: soft triaxial force sensor with sequential excitation and temporal reconstruction
+
+从时序电极信号重建三轴接触力，在留出加载方向上比较神经网络和静态模型。 独立校准三只传感器；单速率对照和合并速率对照须分开。
+
+2026-10-05 · Research Square · D27 · [原文](https://doi.org/10.21203/rs.3.rs-11031287/v1)
+
+### P22 · A Semi-Self-Supervised framework for universal Multi-Domain Machinery fault diagnosis via unit normalized Selective Embedding and Cross-Domain contrastive Alignment
+
+用单位归一化的嵌入及跨域对比学习进行多机械域故障诊断。 数据发布方列为关联论文。期刊卷期为 2027 年 1 月，线上首发日和该版本的测试指标仍待核实。
+
+线上首发日待核对 · Mechanical Systems and Signal Processing · D28 · [原文](https://doi.org/10.1016/j.ymssp.2026.115269)
+
+### P23 · LangFabric: A Language-Annotated Multimodal Fabric Dataset for Fabric Defect Detection
+
+用 LangFabric 训练 AA-CLIP，在 AITEX 与 VisA 上外部测试织物异常检测。 图文配对数与缺陷样本数差异大，罕见缺陷的类级性能需独立核查。
+
+2026-11-22 · Scientific Data · D29 · [原文](https://www.nature.com/articles/s41597-026-08651-9)
+
+### P24 · A Dataset and Benchmark for End-of-Life Desktop Disassembly
+
+用真实拆解过程评测检测、分割、视觉语言推理与动作策略；独立评测的机器可避免逐帧切割导致的泄漏。 论文把 54 台非测试机进一步分为 48 台训练、6 台验证；研究记录中还要区分人工拆解步和机器人示教。
+
+2026-11-30 · arXiv · D30 · [原文](https://arxiv.org/abs/2611.41449v1)
+
+### P25 · Uncertainty-Aware Active Learning Enables Multi-Objective Process Optimization of High-Performance LPBF TA15 Alloy
+
+将高斯过程与期望超体积改善用于 TA15 激光粉床熔融的试验选点，并完成四轮闭环实验。 两个 Mendeley 存档的工作簿 SHA-256 相同，仅计一个数据集。
+
+2026-09-29 · SSRN · D20 · [原文](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7540142)
+
+### P26 · Multi-Class Error Detection in Industrial Screw Driving Operations Using Machine Learning
+
+以四类时序分类器识别工业拧紧错误，在 2,500 次作业上做分层五折。 历史实验使用 v1.2.2；v1.2.4 标签有更新，性能需按版本解读。
+
+2025-08-07 · ITISE 2025 · D15 · [原文](https://www.mdpi.com/2673-4591/101/1/15)

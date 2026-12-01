@@ -1,0 +1,103 @@
+source_table,domain,policy,aggregation,condition,success_percent,rollouts_per_task_per_condition
+2,in_distribution,Diffusion Policy,suite_mean,Basic,2.8,25
+2,in_distribution,Diffusion Policy,suite_mean,Advanced,0.4,25
+2,in_distribution,Diffusion Policy,suite_mean,Spatial,4.6,25
+2,in_distribution,Diffusion Policy,suite_mean,Object,12.4,25
+2,in_distribution,Diffusion Policy,suite_mean,Movement,11.6,25
+2,in_distribution,Diffusion Policy,suite_mean,Goal,3.6,25
+2,in_distribution,Diffusion Policy,suite_mean,Long,0.6,25
+2,in_distribution,Diffusion Policy,suite_mean,Conditional,0.4,25
+2,in_distribution,Diffusion Policy,reported_macro_average,average,4.6,25
+2,in_distribution,Flow Matching,suite_mean,Basic,2.0,25
+2,in_distribution,Flow Matching,suite_mean,Advanced,1.2,25
+2,in_distribution,Flow Matching,suite_mean,Spatial,9.8,25
+2,in_distribution,Flow Matching,suite_mean,Object,26.4,25
+2,in_distribution,Flow Matching,suite_mean,Movement,20.0,25
+2,in_distribution,Flow Matching,suite_mean,Goal,4.4,25
+2,in_distribution,Flow Matching,suite_mean,Long,3.2,25
+2,in_distribution,Flow Matching,suite_mean,Conditional,6.8,25
+2,in_distribution,Flow Matching,reported_macro_average,average,9.2,25
+2,in_distribution,ACT,suite_mean,Basic,4.0,25
+2,in_distribution,ACT,suite_mean,Advanced,2.4,25
+2,in_distribution,ACT,suite_mean,Spatial,9.8,25
+2,in_distribution,ACT,suite_mean,Object,32.0,25
+2,in_distribution,ACT,suite_mean,Movement,29.6,25
+2,in_distribution,ACT,suite_mean,Goal,3.6,25
+2,in_distribution,ACT,suite_mean,Long,1.2,25
+2,in_distribution,ACT,suite_mean,Conditional,7.2,25
+2,in_distribution,ACT,reported_macro_average,average,11.2,25
+2,in_distribution,pi0.5,suite_mean,Basic,20.4,25
+2,in_distribution,pi0.5,suite_mean,Advanced,37.6,25
+2,in_distribution,pi0.5,suite_mean,Spatial,27.0,25
+2,in_distribution,pi0.5,suite_mean,Object,41.6,25
+2,in_distribution,pi0.5,suite_mean,Movement,38.4,25
+2,in_distribution,pi0.5,suite_mean,Goal,8.8,25
+2,in_distribution,pi0.5,suite_mean,Long,3.8,25
+2,in_distribution,pi0.5,suite_mean,Conditional,13.6,25
+2,in_distribution,pi0.5,reported_macro_average,average,23.9,25
+2,in_distribution,GR00T N1.7,suite_mean,Basic,21.6,25
+2,in_distribution,GR00T N1.7,suite_mean,Advanced,34.0,25
+2,in_distribution,GR00T N1.7,suite_mean,Spatial,35.8,25
+2,in_distribution,GR00T N1.7,suite_mean,Object,41.6,25
+2,in_distribution,GR00T N1.7,suite_mean,Movement,36.4,25
+2,in_distribution,GR00T N1.7,suite_mean,Goal,19.2,25
+2,in_distribution,GR00T N1.7,suite_mean,Long,14.6,25
+2,in_distribution,GR00T N1.7,suite_mean,Conditional,24.8,25
+2,in_distribution,GR00T N1.7,reported_macro_average,average,28.5,25
+2,in_distribution,Psi0,suite_mean,Basic,8.8,25
+2,in_distribution,Psi0,suite_mean,Advanced,17.6,25
+2,in_distribution,Psi0,suite_mean,Spatial,12.6,25
+2,in_distribution,Psi0,suite_mean,Object,31.6,25
+2,in_distribution,Psi0,suite_mean,Movement,38.4,25
+2,in_distribution,Psi0,suite_mean,Goal,4.8,25
+2,in_distribution,Psi0,suite_mean,Long,1.0,25
+2,in_distribution,Psi0,suite_mean,Conditional,6.4,25
+2,in_distribution,Psi0,reported_macro_average,average,15.2,25
+3,out_of_distribution,Diffusion Policy,eight_suite_mean,Distractor,3.9,25
+3,out_of_distribution,Diffusion Policy,eight_suite_mean,Lighting,1.7,25
+3,out_of_distribution,Diffusion Policy,eight_suite_mean,Background,4.8,25
+3,out_of_distribution,Diffusion Policy,eight_suite_mean,Camera,0.2,25
+3,out_of_distribution,Diffusion Policy,eight_suite_mean,Language,4.3,25
+3,out_of_distribution,Diffusion Policy,eight_suite_mean,Sensor,0.4,25
+3,out_of_distribution,Diffusion Policy,eight_suite_mean,Robot Init.,2.1,25
+3,out_of_distribution,Diffusion Policy,reported_macro_average,OOD average,2.5,25
+3,out_of_distribution,Flow Matching,eight_suite_mean,Distractor,5.9,25
+3,out_of_distribution,Flow Matching,eight_suite_mean,Lighting,3.6,25
+3,out_of_distribution,Flow Matching,eight_suite_mean,Background,9.5,25
+3,out_of_distribution,Flow Matching,eight_suite_mean,Camera,2.4,25
+3,out_of_distribution,Flow Matching,eight_suite_mean,Language,9.3,25
+3,out_of_distribution,Flow Matching,eight_suite_mean,Sensor,1.6,25
+3,out_of_distribution,Flow Matching,eight_suite_mean,Robot Init.,7.7,25
+3,out_of_distribution,Flow Matching,reported_macro_average,OOD average,5.7,25
+3,out_of_distribution,ACT,eight_suite_mean,Distractor,5.5,25
+3,out_of_distribution,ACT,eight_suite_mean,Lighting,2.5,25
+3,out_of_distribution,ACT,eight_suite_mean,Background,10.0,25
+3,out_of_distribution,ACT,eight_suite_mean,Camera,0.8,25
+3,out_of_distribution,ACT,eight_suite_mean,Language,11.3,25
+3,out_of_distribution,ACT,eight_suite_mean,Sensor,0.6,25
+3,out_of_distribution,ACT,eight_suite_mean,Robot Init.,7.6,25
+3,out_of_distribution,ACT,reported_macro_average,OOD average,5.4,25
+3,out_of_distribution,pi0.5,eight_suite_mean,Distractor,21.1,25
+3,out_of_distribution,pi0.5,eight_suite_mean,Lighting,20.1,25
+3,out_of_distribution,pi0.5,eight_suite_mean,Background,22.0,25
+3,out_of_distribution,pi0.5,eight_suite_mean,Camera,14.3,25
+3,out_of_distribution,pi0.5,eight_suite_mean,Language,23.0,25
+3,out_of_distribution,pi0.5,eight_suite_mean,Sensor,8.1,25
+3,out_of_distribution,pi0.5,eight_suite_mean,Robot Init.,15.7,25
+3,out_of_distribution,pi0.5,reported_macro_average,OOD average,17.8,25
+3,out_of_distribution,GR00T N1.7,eight_suite_mean,Distractor,21.8,25
+3,out_of_distribution,GR00T N1.7,eight_suite_mean,Lighting,24.7,25
+3,out_of_distribution,GR00T N1.7,eight_suite_mean,Background,28.5,25
+3,out_of_distribution,GR00T N1.7,eight_suite_mean,Camera,11.0,25
+3,out_of_distribution,GR00T N1.7,eight_suite_mean,Language,26.9,25
+3,out_of_distribution,GR00T N1.7,eight_suite_mean,Sensor,10.3,25
+3,out_of_distribution,GR00T N1.7,eight_suite_mean,Robot Init.,17.0,25
+3,out_of_distribution,GR00T N1.7,reported_macro_average,OOD average,20.0,25
+3,out_of_distribution,Psi0,eight_suite_mean,Distractor,10.4,25
+3,out_of_distribution,Psi0,eight_suite_mean,Lighting,12.3,25
+3,out_of_distribution,Psi0,eight_suite_mean,Background,12.8,25
+3,out_of_distribution,Psi0,eight_suite_mean,Camera,6.8,25
+3,out_of_distribution,Psi0,eight_suite_mean,Language,13.2,25
+3,out_of_distribution,Psi0,eight_suite_mean,Sensor,2.5,25
+3,out_of_distribution,Psi0,eight_suite_mean,Robot Init.,9.1,25
+3,out_of_distribution,Psi0,reported_macro_average,OOD average,9.6,25

@@ -1,0 +1,8 @@
+dataset_id,domain_zh,dataset_title,official_data_url,reason_for_exclusion_from_core,evidence_url
+D04,机器人,AIRoA MoMa 5k,https://huggingface.co/datasets/airoa-org/airoa-moma-5k,"官方 5k 发布集与研究中实际训练模型使用的 15,952 小时内部集分别整理，含采集于训练集冻结之后的记录；尚未核实公开 5k 版本本身的独立训练或评测。",https://arxiv.org/html/2611.40310v1
+D17,机电一体化,Vibration data from a single-stage spur gearbox under seven health states and sixty-eight speed profiles,https://data.mendeley.com/datasets/gwdwjyyk39/3,作者提供变速齿轮振动和健康状态；未核实在该版本上实际运行的模型或公开测试。,https://data.mendeley.com/datasets/gwdwjyyk39/3
+D18,机电一体化,Cylindrical Roller Bearing Vibration Dataset with Multiple Defect Orientations and Widths under Varying Speeds and Loads,https://data.mendeley.com/datasets/h7mwygbj5c/1,作者列出诊断及机器学习用途；暂缺在指定版本上的模型及评测证据。,https://data.mendeley.com/datasets/h7mwygbj5c/1
+D19,智能制造,Tool wear and surface integrity data for ultrasonic-assisted milling of Ti–Ta alloy,https://data.mendeley.com/datasets/f5hxctdv2z/1,发布内容为铣削工况的物理测量与汇总；未核实该表对应的 AI 实验。,https://data.mendeley.com/datasets/f5hxctdv2z/1
+D21,机器人,Paddy Data cable sorting sample,https://huggingface.co/datasets/PaddyDataCollection/cable_sorting_sample,遥操作数据和训练掩码说明可核实；尚未找到在该样本上实际训练或评测策略的证据。,https://huggingface.co/datasets/PaddyDataCollection/cable_sorting_sample
+D22,智能制造,Tailoring Process Dynamics and Microstructural Evolution in Laser Powder Bed Fusion via Beam Shaping — supplementary source data,https://data.mendeley.com/datasets/jkwm2x4k4w/2,12 月 1 日的新版本含几何、晶粒与工艺曲线；未核实用该版本训练或评价模型的公开研究。,https://data.mendeley.com/datasets/jkwm2x4k4w/2
+D28,机电一体化,Universal Machinery Fault Diagnosis Dataset (UMFDD),https://data.mendeley.com/datasets/3bz24t6tf4/2,作者明确关联跨域对比学习论文，六个上游源、数据版本和单位可核实；尚未独立核实该发布版本实际使用的测试划分或模型对照结果，列为候选。,https://data.mendeley.com/public-api/datasets/3bz24t6tf4?version=2
