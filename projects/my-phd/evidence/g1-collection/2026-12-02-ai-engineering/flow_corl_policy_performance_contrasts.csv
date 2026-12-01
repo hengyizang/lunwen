@@ -1,0 +1,45 @@
+benchmark,policy,physical_metric,source_availability,improvement_over_scenario_baseline
+Figure Eight 0,ARS,avg_speed_m_s,reported,3.13
+Figure Eight 0,ES,avg_speed_m_s,reported,2.69
+Figure Eight 0,TRPO,avg_speed_m_s,reported,4.08
+Figure Eight 0,PPO,avg_speed_m_s,n/a,
+Figure Eight 1,ARS,avg_speed_m_s,reported,2.25
+Figure Eight 1,ES,avg_speed_m_s,n/a,
+Figure Eight 1,TRPO,avg_speed_m_s,reported,1.43
+Figure Eight 1,PPO,avg_speed_m_s,n/a,
+Figure Eight 2,ARS,avg_speed_m_s,reported,1.52
+Figure Eight 2,ES,avg_speed_m_s,reported,1.78
+Figure Eight 2,TRPO,avg_speed_m_s,reported,0.85
+Figure Eight 2,PPO,avg_speed_m_s,n/a,
+Merge 0,ARS,avg_speed_m_s,reported,3.91
+Merge 0,ES,avg_speed_m_s,reported,5.92
+Merge 0,TRPO,avg_speed_m_s,reported,7.56
+Merge 0,PPO,avg_speed_m_s,reported,6.27
+Merge 1,ARS,avg_speed_m_s,reported,3.67
+Merge 1,ES,avg_speed_m_s,reported,9.90
+Merge 1,TRPO,avg_speed_m_s,reported,6.35
+Merge 1,PPO,avg_speed_m_s,reported,7.22
+Merge 2,ARS,avg_speed_m_s,reported,4.11
+Merge 2,ES,avg_speed_m_s,reported,9.97
+Merge 2,TRPO,avg_speed_m_s,reported,6.75
+Merge 2,PPO,avg_speed_m_s,reported,7.15
+Grid 0,ARS,avg_delay_s,reported,10.6
+Grid 0,ES,avg_delay_s,reported,9.1
+Grid 0,TRPO,avg_delay_s,reported,-15.4
+Grid 0,PPO,avg_delay_s,reported,-16.0
+Grid 1,ARS,avg_delay_s,reported,2.1
+Grid 1,ES,avg_delay_s,reported,2.5
+Grid 1,TRPO,avg_delay_s,reported,-19.2
+Grid 1,PPO,avg_delay_s,reported,-19.4
+Bottleneck 0,ARS,outflow_vehicles_h,reported,242
+Bottleneck 0,ES,outflow_vehicles_h,reported,337
+Bottleneck 0,TRPO,outflow_vehicles_h,reported,275
+Bottleneck 0,PPO,outflow_vehicles_h,reported,144
+Bottleneck 1,ARS,outflow_vehicles_h,reported,215
+Bottleneck 1,ES,outflow_vehicles_h,reported,243
+Bottleneck 1,TRPO,outflow_vehicles_h,reported,240
+Bottleneck 1,PPO,outflow_vehicles_h,reported,123
+Bottleneck 2,ARS,outflow_vehicles_h,reported,395
+Bottleneck 2,ES,outflow_vehicles_h,reported,435
+Bottleneck 2,TRPO,outflow_vehicles_h,reported,242
+Bottleneck 2,PPO,outflow_vehicles_h,reported,254

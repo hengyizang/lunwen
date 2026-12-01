@@ -1,0 +1,16 @@
+test_fold,landolt_labels_observed,matbench_target,unique_normalized_compositions,source_observations,source_full_glass_observations,compositions_with_minority_positive_reports,compositions_with_tied_positive_negative_reports,compositions_with_majority_positive_reports
+0,0,0,332,389,0,332,0,0
+0,0|1,1,14,40,24,1,9,4
+0,1,1,790,1002,1002,0,0,790
+1,0,0,343,411,0,343,0,0
+1,0|1,1,15,73,55,2,7,6
+1,1,1,778,979,979,0,0,778
+2,0,0,305,351,0,305,0,0
+2,0|1,1,17,55,29,2,12,3
+2,1,1,814,1025,1025,0,0,814
+3,0,0,321,395,0,321,0,0
+3,0|1,1,11,30,15,2,7,2
+3,1,1,804,1019,1019,0,0,804
+4,0,0,344,408,0,344,0,0
+4,0|1,1,9,45,20,4,2,3
+4,1,1,783,969,969,0,0,783

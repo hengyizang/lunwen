@@ -1,0 +1,29 @@
+source_table,reference_Hz,waveform,controller,metric,unit_as_reported,reported_value
+4,1,triangular,ANN-based IFTSMC,IAE,μm,0.0259
+4,1,sinusoidal,ANN-based IFTSMC,IAE,μm,0.0313
+4,1,triangular,PI,IAE,μm,0.2934
+4,1,sinusoidal,PI,IAE,μm,0.2864
+4,1,triangular,ANN-based IFTSMC,IAE mean,μm,2.5899e-05
+4,1,sinusoidal,ANN-based IFTSMC,IAE mean,μm,1.5637e-05
+4,1,triangular,PI,IAE mean,μm,0.00014672
+4,1,sinusoidal,PI,IAE mean,μm,0.00014322
+4,1,triangular,ANN-based IFTSMC,RMSE,μm,0.0256
+4,1,sinusoidal,ANN-based IFTSMC,RMSE,μm,0.0197
+4,1,triangular,PI,RMSE,μm,0.1578
+4,1,sinusoidal,PI,RMSE,μm,0.1603
+4,1,triangular,ANN-based IFTSMC,RRMSE,%,0.4066
+4,1,sinusoidal,ANN-based IFTSMC,RRMSE,%,0.4414
+4,1,triangular,PI,RRMSE,%,3.5474
+4,1,sinusoidal,PI,RRMSE,%,3.5961
+5,10,triangular,ANN-based IFTSMC,IAE,μm,0.0591
+5,10,sinusoidal,ANN-based IFTSMC,IAE,μm,0.0187
+5,10,triangular,PI,IAE,μm,0.5623
+5,10,sinusoidal,PI,IAE,μm,0.572
+5,10,triangular,ANN-based IFTSMC,RMSE,μm,0.2376
+5,10,sinusoidal,ANN-based IFTSMC,RMSE,μm,0.0238
+5,10,triangular,PI,RMSE,μm,1.4708
+5,10,sinusoidal,PI,RMSE,μm,0.6406
+5,10,triangular,ANN-based IFTSMC,RRMSE,%,5.2137
+5,10,sinusoidal,ANN-based IFTSMC,RRMSE,%,0.5214
+5,10,triangular,PI,RRMSE,%,32.2692
+5,10,sinusoidal,PI,RRMSE,%,14.0568

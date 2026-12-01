@@ -1,0 +1,7 @@
+source_quality_tag,source_phase_tag,source_rows,unique_normalized_formulas,distinct_logrc_targets,min_logrc,p10_logrc,median_logrc,p90_logrc,max_logrc,min_source_weight,max_source_weight
+expt,Unkown,77,77,63,-2.0457575,-0.92568902,1.5550944,6,8,1,1
+exptdmax,unknown,334,334,28,0.14600242,1.0048207,1.7211127,2.8048207,4.0629667,1,1
+exptzmax,unknown,8,8,6,1.2800067,1.364294,1.5428325,2.583427,3.3414325,1,1
+meltspunAC,AC,536,536,1,5.5,5.5,5.5,5.5,5.5,1,1
+meltspunCR,CR,1029,1029,1,7,7,7,7,7,1,1
+omega,Unkown,141,141,128,-1.3872224,0.34412879,1.490845,5.0485068,8.443287,1,1

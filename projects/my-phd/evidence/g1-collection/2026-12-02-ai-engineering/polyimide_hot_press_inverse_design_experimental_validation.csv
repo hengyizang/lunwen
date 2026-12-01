@@ -1,0 +1,7 @@
+sample_label,stage,target_tensile_strength_mpa,pressure_mpa,time_min,temperature_c,cf_content_pct,gp_content_pct,pi_content_pct,sizing_agent_content_pct,predicted_tensile_strength_mpa,measured_tensile_strength_mpa,predicted_thermal_conductivity_w_mk,measured_thermal_conductivity_w_mk
+a,pure_PI_process,80,11.9,40.3,411.4,,,,,80.16,86.53,,
+b,pure_PI_process,90,18.4,38.2,422.6,,,,,90.05,91.34,,
+c,pure_PI_process,100,20.0,38.6,419.0,,,,,101.26,104.72,,
+d,pure_PI_process,110,19.9,39.7,419.4,,,,,104.78,102.25,,
+e,carbon_filled_PI_formulation,,,,,13,11,76,5,67.02,66.79,13.79,10.50
+g,carbon_filled_PI_formulation,,,,,13,9,78,5,67.68,67.82,12.15,9.85

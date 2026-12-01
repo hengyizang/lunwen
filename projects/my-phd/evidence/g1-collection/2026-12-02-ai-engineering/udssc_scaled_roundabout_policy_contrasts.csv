@@ -1,0 +1,8 @@
+training_method,training_perturbation,policy_trials,baseline_trials,mean_travel_time_minus_baseline_s,mean_speed_minus_baseline_m_s,crashes_reported
+adversarial_multiagent,action_state,29,47,-1.5,0.01,0
+adversarial_multiagent,action,23,47,-1.5,0.00,0
+adversarial_multiagent,state,26,47,-2.2,0.01,10
+single_agent,gaussian_action_state,26,47,2.2,-0.02,0
+single_agent,gaussian_state,18,47,-0.6,0.00,0
+single_agent,gaussian_action,37,47,-0.5,-0.01,0
+single_agent,noiseless,32,47,-0.8,0.00,0

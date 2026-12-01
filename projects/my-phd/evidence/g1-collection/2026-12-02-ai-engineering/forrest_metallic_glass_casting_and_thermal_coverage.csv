@@ -1,0 +1,16 @@
+distinct_elements,reported_form_class,source_records,unique_compositions,nonmissing_dmax_entries,missing_dmax_entries,bmg_median_dmax_mm,bmg_p90_dmax_mm,nonmissing_tg,nonmissing_tx,nonmissing_tl,paired_tg_tx_count,median_tx_minus_tg_k,paired_tg_tl_count,median_reduced_glass_temperature_tg_over_tl
+1,Crystal,66,66,66,0,,,0,0,66,0,,0,
+2,BMG,18,16,7,11,2,2,7,7,7,7,46,7,0.60284168
+2,Crystal,209,209,209,0,,,0,0,0,0,,0,
+2,Ribbon,251,251,251,0,,,0,0,0,0,,0,
+3,BMG,338,330,214,124,2,6,222,213,213,212,40,212,0.56562251
+3,Crystal,1375,1375,1375,0,,,0,0,102,0,,0,
+3,Ribbon,3496,3496,3496,0,,,0,1,0,0,,0,
+4,BMG,433,416,335,98,4,10,363,338,328,337,52,325,0.5758427
+4,Crystal,5,5,5,0,,,0,0,5,0,,0,
+4,Ribbon,16,16,16,0,,,16,14,14,14,43,14,0.58737491
+5,BMG,244,233,174,70,5,25,178,170,163,169,60,162,0.59497292
+5,Crystal,45,45,45,0,,,0,0,45,0,,0,
+6,BMG,89,87,63,26,4,15.2,65,62,63,62,46,63,0.57784011
+7,BMG,46,45,37,9,5,11.2,38,37,38,37,46,38,0.58015311
+8,BMG,6,6,3,3,4,4.8,5,5,5,5,42,5,0.60410334

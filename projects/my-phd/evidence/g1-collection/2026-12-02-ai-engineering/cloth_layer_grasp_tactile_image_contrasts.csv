@@ -1,0 +1,7 @@
+target_layer_count,cloth_material,training_material,trials_per_method,tactile_minus_image_success_percentage_points,tactile_minus_image_prediction_failure_percentage_points,tactile_minus_image_grasp_failure_percentage_points,tactile_minus_image_mean_attempts
+1,gray_towel,1,10,20,-20,0,0.8
+1,white_towel,0,10,50,-50,0,0.7
+1,patterned_cloth,0,10,50,-60,10,-0.5
+2,gray_towel,1,10,-20,10,10,1.7
+2,white_towel,0,10,40,-60,20,-4.2
+2,patterned_cloth,0,10,10,-70,60,-3.6
