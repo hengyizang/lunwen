@@ -1,0 +1,4 @@
+artifact,official_url,version_or_date,size_or_coverage,checksum_type,checksum,local_status,note_zh
+Zenodo data.zip,https://zenodo.org/records/18260659/files/data.zip?download=1,v2; technical metadata created/modified 2026-01-19,3.9 GB compressed; paper reports 11 GB uncompressed and 13 million state transitions,MD5,5865f762b8e48812517036db91800dbf,未下载,文件过大，本批按规则保留官方入口与校验值，不镜像；Zenodo 预览因 ZIP 内文件过多不可展开
+Zenodo record,https://zenodo.org/records/18260659,v2; Published 2026,CC BY 4.0; 383 trajectories and 219.7 min reported in paper,,,已核元数据,Zenodo 页面未显示精确 Published 日；Created/Modified 日期单独记录
+arXiv paper v1,https://arxiv.org/pdf/2601.11394v1,submitted 2026-01-16 16:06:32 UTC,"3 pages; 1,859 KB",,,已核全文,Table I、Table II 与 Figs. 3–5 是本批清洗表的来源
