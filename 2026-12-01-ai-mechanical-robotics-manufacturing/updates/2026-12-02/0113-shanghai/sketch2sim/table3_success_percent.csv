@@ -1,0 +1,14 @@
+model,naive_plus_text_success_percent,naive_sketch_success_percent,ir_sketch_success_percent,ir_plus_text_success_percent
+Qwen3-VL-32B-Instruct,94.8,30.4,76.5,88.7
+Qwen3.5-27B,47.8,1.7,75.7,92.2
+Qwen3.6-27B,99.1,66.1,68.7,86.1
+gemma-4-31B-it,100,74.8,67,87
+Qwen3.5-9B,81.7,20,64.3,87.8
+Qwen3-VL-8B-Instruct,68.7,6.1,56.5,93
+Ministral-3-8B-Instruct-2512,78.3,15.7,44.3,75.7
+Qwen2.5-VL-32B-Instruct,87,38.3,43.5,70.4
+Ministral-3-14B-Instruct-2512,67.8,18.3,37.4,81.7
+gemma-3-27b-it,85.2,14.8,24.3,77.4
+Qwen2.5-VL-7B-Instruct,31.3,0.9,17.4,67.8
+gemma-3-4b-it,0.9,0,0.9,30.4
+mean_over_12_models,70.2,23.9,48,78.2

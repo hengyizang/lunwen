@@ -225,3 +225,12 @@ RoboFailAtlas 将机器人失败轨迹按事件、结果和恢复状态标注，
 智能制造 · 2026-11-20。将工艺参数映射到发射极描述符和电池性能，用机器学习代理及符号回归做预测与逆向设计。 高效配方的公开表以 TCAD 为参考，入库误差单位为效率百分点；这里没有产线或电池实测效率。
 
 [出版方或作者原文](https://pubs.rsc.org/en/content/articlelanding/2026/ee/d6ee06674g)
+
+### P38 · Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models
+
+机械 · 2026-11-30 首次提交。作者从 23 个参数化多体模型生成 115 个标准草图，以 12 个开源权重 VLM 比较直接生成、草图加文字和先提取中间表示的方案。纯草图中，先抽取中间表示再由固定代码模型生成 Exudyn 代码，平均成功率为 48.0%，直接由 VLM 生成代码为 23.9%。成功需要通过执行、拓扑、参数和轨迹核对。
+
+复现边界需要单列。115 张标准草图由真值程序渲染，每张包含求解所需的完整信息。三组手绘图只有 8 个模型，其中 A 组参与管线开发，B、C 组重画 A 的布局和参数。论文声明代码、提示词和草图可获取，但其独立制品许可未在本轮核实，因此只收论文和论文表格，不建立核心数据集 ID。
+
+[论文 HTML](https://arxiv.org/html/2611.41871v1) · [arXiv 记录](https://arxiv.org/abs/2611.41871)
+

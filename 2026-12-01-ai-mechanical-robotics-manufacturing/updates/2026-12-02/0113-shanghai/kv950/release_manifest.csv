@@ -1,0 +1,6 @@
+item,reported_count,unit,access_note
+raw_sensor_measurements,40309,rows,官方完整 ZIP
+propeller_configurations,9,configurations,九份原始 CSV
+steady_state_conditions,45,conditions,01_steady_state_45_conditions.csv
+out_of_fold_predictions,630,prediction rows,02_predictions_out_of_fold_630.csv
+benchmark_metrics,18,metric rows,03_benchmark_metrics_18.csv

@@ -1,0 +1,4 @@
+candidate,domain,decision,reason,primary_evidence
+Perception Before Simulation,机械,论文纳入 P38,有 115 个标准任务、12 个 VLM 和四阶段自动核验。论文指向的代码与草图制品未核到独立许可，因此不建立数据集 ID。,https://arxiv.org/html/2611.41871v1
+RoboBuilder precision assembly,机器人,暂缓,论文表述为将发布基准任务与指标。本轮未从出版方或作者数据页核实到带版本和许可的数据快照；同名公开 RoboBuilder 数据属于另一项机器人共同设计研究。,https://arxiv.org/abs/2611.41336
+RStudio_Reproducibility_KV950,机电一体化,更新既有 D01,12 月 1 日正式发布页补充了 27 个内部 PWM 测试工况、45 个留一桨型测试工况，以及输出文件的 630 条折外预测和 18 条指标。,https://data.mendeley.com/datasets/bp74p26g7w/1

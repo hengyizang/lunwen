@@ -1,0 +1,3 @@
+protocol,test_conditions,models_or_methods,outputs_or_metrics,leakage_note
+interior_pwm_holdout,27,PCHIP|Ridge|ExtraTrees|GPR|Sugeno FIS,MAE|RMSE|R2,同一电机和桨型集合内的 PWM 留出
+leave_one_propeller_out,45,PCHIP|Ridge|ExtraTrees|GPR|Sugeno FIS,630 out-of-fold predictions; 18 benchmark metrics,按桨配置留出，仍局限于同一 KV950 电机台架

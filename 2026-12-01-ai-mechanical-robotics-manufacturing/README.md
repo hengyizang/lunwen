@@ -1,8 +1,8 @@
 # AI × 机械、机器人、机电一体化与智能制造
 
-**核心清单含 35 个数据集，文献表含 37 条研究记录。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
+**核心清单含 35 个数据集，文献表含 38 条研究记录。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
 
-[数据集主清单](datasets.csv) · [12 月 2 日新增数据、清洗表与 AI 验证](updates/2026-12-02/benchmarks/) · [12 月 1 日增量与 AI 实验](updates/2026-12-01/ai-evidence/) · [文献表](papers/papers.csv) · [中文阅读笔记](papers/reading_notes_zh.md) · [BibTeX](papers/references.bib)
+[数据集主清单](datasets.csv) · [12 月 2 日 01:13 增量](updates/2026-12-02/0113-shanghai/) · [12 月 2 日数据、清洗表与 AI 验证](updates/2026-12-02/benchmarks/) · [12 月 1 日增量与 AI 实验](updates/2026-12-01/ai-evidence/) · [文献表](papers/papers.csv) · [中文阅读笔记](papers/reading_notes_zh.md) · [BibTeX](papers/references.bib)
 
 | 方向 | 核心数据集 | 示例及所测问题 |
 |---|---:|---|
@@ -18,3 +18,4 @@
 第一次筛选中的 6 个条目保留出处和复核原因，其中包括公开版 AIRoA MoMa 5k、变速齿轮箱、圆柱滚子轴承、Ti–Ta 铣削、Paddy 理线和激光光束整形。另有新候选 UMFDD，作者关联的 AI 论文可查，公开版本的实际测试划分待核实。[待验证清单](updates/2026-12-01/ai-evidence/review.csv) · [第一次筛选的 22 条原始记录](archive/2026-12-01-first-pass-datasets.csv)
 
 [初次检索与数据清洗方法](search_and_cleaning.md) · [出版方原件下载清单](verified_downloads.csv) · [全目录文件 SHA-256](SHA256SUMS)
+
