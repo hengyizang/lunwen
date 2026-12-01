@@ -1,0 +1,9 @@
+real_terrain_task,comparator,reported_trials_per_method_task,rma_minus_comparator_success_pp,rma_minus_comparator_normalized_time_to_fall,rma_minus_comparator_normalized_distance
+upward_incline,RMA_without_adaptation,5,80,0,0.4
+upward_incline,stock_A1_controller,5,0,0,0
+mattress,RMA_without_adaptation,5,100,0,0.75
+mattress,stock_A1_controller,5,0,0,0
+step_up_6cm,RMA_without_adaptation,5,60,,
+step_up_6cm,stock_A1_controller,5,20,,
+step_up_8cm,RMA_without_adaptation,5,60,,
+step_up_8cm,stock_A1_controller,5,40,,

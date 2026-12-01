@@ -1,0 +1,4 @@
+original_report_id,reported_start,reported_end,elapsed_clock_seconds,original_paper_reported_examples,original_paper_fault_type,original_paper_component,ml_paper_class,component_agrees_after_case_normalization
+Failure 1,2022-02-28 21:53:00,2022-03-01 02:00:00,14820,14820,Air Leak,Clients,Air leak in the air dryer,0
+Failure 2,2022-03-23 14:54:00,2022-03-23 15:24:00,1800,1800,Air Leak,Air Dryer,Air leak in clients,0
+Failure 3,2022-05-30 12:00:00,2022-06-02 06:18:00,238680,281800,Oil Leak,Compressor,Oil leak in the compressor,1
