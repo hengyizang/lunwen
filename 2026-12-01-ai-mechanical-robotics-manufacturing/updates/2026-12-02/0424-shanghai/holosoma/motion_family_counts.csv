@@ -1,0 +1,10 @@
+family,clips,clip_share_percent,hours,hour_share_percent,source
+Ground and floor,5330,3.1,24.6,2.9,arXiv:2611.40248 Table S6
+Dance,14393,8.2,38.5,4.5,arXiv:2611.40248 Table S6
+Athletic and combat,19619,11.2,49.4,5.8,arXiv:2611.40248 Table S6
+Object interaction,37186,21.3,265.6,31.2,arXiv:2611.40248 Table S6
+Gesture and expression,22664,13.0,64.9,7.6,arXiv:2611.40248 Table S6
+Locomotion,54099,31.0,258.9,30.4,arXiv:2611.40248 Table S6
+Idle posture and crouch,13399,7.7,115.1,13.5,arXiv:2611.40248 Table S6
+Other,8063,4.6,34.0,4.0,arXiv:2611.40248 Table S6
+Total,174753,,851.1,,arXiv:2611.40248 Table S6
