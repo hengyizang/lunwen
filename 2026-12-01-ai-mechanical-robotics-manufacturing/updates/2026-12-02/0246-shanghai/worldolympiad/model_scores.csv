@@ -1,0 +1,6 @@
+model,protocol_cohort,evaluations,automatic_overall,cae_path,cae_velocity,human_mean,human_rank,automatic_rank
+Fast-WAM,dual_arm_shared,500,0.454,0.242,0.156,0.487,4,4
+Long-WAM,dual_arm_shared,500,0.496,0.243,0.157,0.512,3,3
+LingBot-VA,dual_arm_shared,500,0.519,0.246,0.159,0.608,1,2
+Cosmos3,single_arm_native,500,0.439,0.382,0.183,0.435,5,5
+GR00T N1.6-DROID,single_arm_native,500,0.643,0.239,0.146,0.595,2,1

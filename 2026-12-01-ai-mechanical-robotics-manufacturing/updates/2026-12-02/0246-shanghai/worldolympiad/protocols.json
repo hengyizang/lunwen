@@ -1,0 +1,49 @@
+{
+  "case_pool": 1100,
+  "model_case_evaluations": 2500,
+  "instruction_field": "instruction",
+  "inference_boundary": "Provide only the instruction and initial observations allowed by the native protocol. Hold reference footage and future observations for evaluation.",
+  "cohorts": {
+    "dual_arm_shared": [
+      "fastwam",
+      "longwam_cod",
+      "lingbot_va"
+    ],
+    "single_arm_native": [
+      "cosmos3",
+      "gr00t_n1.6_droid"
+    ]
+  },
+  "models": {
+    "fastwam": {
+      "display_name": "Fast-WAM",
+      "public": 400,
+      "constructed": 100,
+      "manifest": "benchmark/splits/fastwam.jsonl"
+    },
+    "lingbot_va": {
+      "display_name": "LingBot-VA",
+      "public": 400,
+      "constructed": 100,
+      "manifest": "benchmark/splits/lingbot_va.jsonl"
+    },
+    "longwam_cod": {
+      "display_name": "Long-WAM",
+      "public": 400,
+      "constructed": 100,
+      "manifest": "benchmark/splits/longwam_cod.jsonl"
+    },
+    "cosmos3": {
+      "display_name": "Cosmos3",
+      "public": 400,
+      "constructed": 100,
+      "manifest": "benchmark/splits/cosmos3.jsonl"
+    },
+    "gr00t_n1.6_droid": {
+      "display_name": "GR00T N1.6-DROID",
+      "public": 400,
+      "constructed": 100,
+      "manifest": "benchmark/splits/gr00t_n1.6_droid.jsonl"
+    }
+  }
+}

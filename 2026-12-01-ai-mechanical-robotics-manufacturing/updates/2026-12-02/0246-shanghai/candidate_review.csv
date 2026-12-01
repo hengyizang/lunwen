@@ -1,0 +1,2 @@
+candidate,domain_zh,official_data_url,data_version,data_date,size,license,linked_ai_evidence,decision_zh,reason_zh
+PVD semiconductor manufacturing APC/SPC AlCu inputs/outputs,智能制造,https://zenodo.org/records/23442538,v2 / DOI 10.5281/zenodo.23442538,2026-11-07,15.3 MB,CC BY 4.0,ECAI paper DOI 10.3233/FAIA251482 evaluates v1 DOI 10.5281/zenodo.16881338,暂缓核心,v2 是新版本，但论文实际实验固定在 v1，未核到 v2 的重跑或正式版本映射；不把旧版 XGBoost 结果移植到 v2。

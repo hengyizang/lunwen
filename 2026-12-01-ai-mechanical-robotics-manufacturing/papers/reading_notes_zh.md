@@ -251,3 +251,11 @@ RoboFailAtlas 将机器人失败轨迹按事件、结果和恢复状态标注，
 八通道肌电仅作为训练期辅助监督，推理时不需生理信号。论文在九项真实操作任务上把平均成功率从 40.9% 提升到 58.9%；但本轮没有核到可访问的版本化原始数据页和数据许可，所以只列论文。
 
 2026-11-29 · arXiv · [原文](https://arxiv.org/abs/2611.39508v1) · [PDF](https://arxiv.org/pdf/2611.39508v1)
+
+### P42 · WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation
+
+论文从 1,100 个参考案例中为五个具身世界模型各分配 500 例（400 公开、100 构造），共执行 2,500 次 rollout。共享 500 例的双臂组中，Fast-WAM、Long-WAM、LingBot-VA 总分为 0.454、0.496、0.519。单臂原生协议下 Cosmos3 与 GR00T 为 0.439、0.643，但两者及双臂组不是完全相同的案例集合，不能按五模型同集榜单解读。GR00T 的 CAE 路径/速度分数仅 0.239/0.146，说明高视觉总分可掩盖动作轨迹漂移或停顿。
+
+自动视觉轨使用 Qwen3-VL-8B-Instruct，连续动作轨从 RGB 恢复；全部失败 rollout 也保留计分。十名人工评审给出的五模型均值排序与自动排序 Spearman ρ=0.90，但前两名相反。公开案例来自既有数据集，存在与模型预训练语料重叠且未量化的风险；200 个构造案例更接近新增评测，但仍按体现匹配分配，而非五模型共享的统一盲测集。
+
+2026-11-30 · arXiv · 数据 D44 · [论文 HTML](https://arxiv.org/html/2611.41757v1) · [固定数据修订](https://huggingface.co/datasets/Chengzhiwww/WorldOlympiad2.0/tree/c1045d937b9344c5845e698fc7575a14d715ae7e)
