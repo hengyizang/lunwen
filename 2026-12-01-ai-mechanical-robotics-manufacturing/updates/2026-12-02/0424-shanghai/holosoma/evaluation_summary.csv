@@ -1,0 +1,11 @@
+evaluation,method,metric,value,unit,comparison_or_scope,source
+MotionDecode Locomotion-80,Holosoma-Local,body position error,26.81,mm,"lower than all nine released baselines under the fixed harness",arXiv:2611.40248 Table 1
+real G1 four reference clips,SONIC v1.1,mean root error,0.65,m,policy onboard at 50 Hz,arXiv:2611.40248 Table 3
+real G1 four reference clips,Holosoma-Local,mean root error,0.59,m,policy onboard at 50 Hz,arXiv:2611.40248 Table 3
+real G1 four reference clips,Holosoma-Global with Super Odometry,mean root error,0.13,m,lidar-inertial pose source,arXiv:2611.40248 Table 3
+real G1 four reference clips,Holosoma-Global with motion capture,mean root error,0.06,m,OptiTrack pose at 200 Hz,arXiv:2611.40248 Table 3
+teleoperation Kneel-down PnP,Holosoma-Local,success rate,72.6,percent,four operators pooled,arXiv:2611.40248 Table 4
+teleoperation Bi-manual PnP,Holosoma-Local,success rate,77.2,percent,four operators pooled,arXiv:2611.40248 Table 4
+teleoperation 4-in-a-row PnP,Holosoma-Local,success rate,85.2,percent,four operators pooled,arXiv:2611.40248 Table 4
+training compute,Holosoma-Local PPO,GPU-hours,6000,L40S GPU-hour,64 GPUs and 40000 iterations,arXiv:2611.40248 Table S4
+training compute,Holosoma-SM MuJoCo Warp,GPU-hours,36,L40S GPU-hour,one GPU and 100000 iterations,arXiv:2611.40248 Table S4
