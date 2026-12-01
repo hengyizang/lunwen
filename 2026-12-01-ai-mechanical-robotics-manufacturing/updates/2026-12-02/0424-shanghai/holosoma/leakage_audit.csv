@@ -1,0 +1,5 @@
+benchmark,overlap_level,matched_count_or_duration,action,sensitivity_result,interpretation
+HumanTracker 2500-clip test,content-level generic steady walking,126 clips,"remove matched clips and mirrors in sensitivity analysis","no tracker loses more than 0.7 overall success points; rank unchanged","limited near-duplicate content does not determine ranking but workspace remains familiar"
+MotionDecode,exact clips or source takes,0,full-suite retained,not applicable,"no exact clip/take overlap found"
+MotionDecode Locomotion,content-level walking or jogging,13 clips with 3.5-17 s segments,"remove 13 clips in sensitivity analysis","Holosoma-Local still has lower body and wrist errors than every baseline","supports robustness to these matches but not a fully out-of-workspace claim"
+all evaluation suites,workspace coverage,about 90 percent,report as limitation,not a removal test,"new motions are mostly inside a familiar kinematic workspace"
