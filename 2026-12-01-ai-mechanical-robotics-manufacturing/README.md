@@ -1,19 +1,19 @@
 # AI × 机械、机器人、机电一体化与智能制造
 
-**核心清单含 35 个数据集，文献表含 38 条研究记录。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
+**核心清单含 36 个数据集，文献表含 41 条研究记录。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
 
-[数据集主清单](datasets.csv) · [12 月 2 日 01:13 增量](updates/2026-12-02/0113-shanghai/) · [12 月 2 日数据、清洗表与 AI 验证](updates/2026-12-02/benchmarks/) · [12 月 1 日增量与 AI 实验](updates/2026-12-01/ai-evidence/) · [文献表](papers/papers.csv) · [中文阅读笔记](papers/reading_notes_zh.md) · [BibTeX](papers/references.bib)
+[数据集主清单](datasets.csv) · [12 月 2 日 02:28 增量](updates/2026-12-02/0228-shanghai/) · [12 月 2 日 01:13 增量](updates/2026-12-02/0113-shanghai/) · [12 月 2 日数据、清洗表与 AI 验证](updates/2026-12-02/benchmarks/) · [12 月 1 日增量与 AI 实验](updates/2026-12-01/ai-evidence/) · [文献表](papers/papers.csv) · [中文阅读笔记](papers/reading_notes_zh.md) · [BibTeX](papers/references.bib)
 
 | 方向 | 核心数据集 | 示例及所测问题 |
 |---|---:|---|
 | AI × 机械 | 7 | [Ground-Wing](updates/2026-12-01/ai-evidence/ground_wing/) 的 770 个工况用于检验流场神经代理模型；[AeroZoo](data/aerozoo/) 提供边界条件外推基准。 |
 | AI × 机器人 | 12 | [HUMANO](updates/2026-12-01/ai-evidence/humano/) 按同分布与分布外条件评测全身操作策略；[ArmnetBench](data/armnet/) 有真实机械臂逐帧状态与动作。 |
-| AI × 机电一体化 | 5 | [TriSeq](updates/2026-12-01/ai-evidence/triseq/) 比较神经模型重建三轴力的误差；[裂纹转子](data/rotor/) 用于剩余寿命预测。 |
+| AI × 机电一体化 | 6 | [PULSE](updates/2026-12-02/0228-shanghai/pulse/) 以主体级五折评测五模态时序学习；[TriSeq](updates/2026-12-01/ai-evidence/triseq/) 比较神经模型重建三轴力的误差；[裂纹转子](data/rotor/) 用于剩余寿命预测。 |
 | AI × 智能制造 | 11 | [VP100](updates/2026-12-01/ai-evidence/vp100/) 用 9 次额外铣削试验做独立确认；[打印质量预测](updates/2026-12-01/ai-evidence/fff_forest/) 附 256 个打印件的逐件折外预测。 |
 
 **如何使用。** 在主清单筛选 `domain_zh`，按 `data_origin_zh` 区分实测与仿真。最后四列说明模型、实验证据、证据类型与出处。`included_directory` 指向已归档表格；对只收录索引或论文评测结果的条目，完整图像、视频和信号从发布方获取。公开访问条件和许可逐项列出。数据及文章沿用各自的引用要求。
 
-**如何判断新旧。** 12 月 1 日的 KV950 台架数据同时公开了预测与验证流程。11 月 30 日有 HUMANO、EoL3D 等新论文。LangFabric 的论文 11 月发表，数据 v2 则在 4 月公开。模型或实验与所列版本的关系见 `tested_protocol_or_result_zh`。
+**如何判断新旧。** 12 月 1 日的 KV950 台架数据同时公开了预测与验证流程。11 月 30 日有 HUMANO、EoL3D 等新论文。LangFabric 的论文 11 月发表，数据 v2 则在 4 月公开。模型或实验与所列版本的关系见 `tested_protocol_or_result_zh`。PULSE 数据 v1.0/v1.1 分别发布于 2026-05/10，配套论文于 2026-11-29 首发，三者没有混作同一日期。
 
 第一次筛选中的 6 个条目保留出处和复核原因，其中包括公开版 AIRoA MoMa 5k、变速齿轮箱、圆柱滚子轴承、Ti–Ta 铣削、Paddy 理线和激光光束整形。另有新候选 UMFDD，作者关联的 AI 论文可查，公开版本的实际测试划分待核实。[待验证清单](updates/2026-12-01/ai-evidence/review.csv) · [第一次筛选的 22 条原始记录](archive/2026-12-01-first-pass-datasets.csv)
 

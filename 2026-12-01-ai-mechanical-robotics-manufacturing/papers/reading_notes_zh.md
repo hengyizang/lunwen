@@ -234,3 +234,20 @@ RoboFailAtlas 将机器人失败轨迹按事件、结果和恢复状态标注，
 
 [论文 HTML](https://arxiv.org/html/2611.41871v1) · [arXiv 记录](https://arxiv.org/abs/2611.41871)
 
+### P39 · PULSE: A Synchronized Five-Modality Dataset for Sensorimotor Coordination in Long-Horizon Daily Activities
+
+五模态均对齐到 100 Hz，任务同时覆盖活动识别、细粒度动作、抓握预测、缺失模态与压力/手姿重建。论文采用志愿者不交叉的五折协议；T1 中 SyncFuse Macro-F1 为 0.440±0.063，但相对 CTR-GCN 的差异不显著（p=0.849）。T2 的 DailyActFormer 在 27 人池上取得 verb、noun、joint action top-1 0.292、0.261、0.097。
+
+2026-11-29 · NeurIPS 2026 Evaluations and Datasets Track（Spotlight） · 数据 D43 · [原文](https://arxiv.org/abs/2611.39720v1) · [数据](https://huggingface.co/datasets/velvet-pine-22/PULSE)
+
+### P40 · SafeCasa: A Benchmark Dataset for Physical Safety in Household Robotic Manipulation
+
+六个零样本 VLM 与两个微调模型判断家务操作轨迹的安全、危险起点和理由。975/140 条遥操作/生成轨迹用于训练/测试，另有 249 条策略回放独立测试；Qwen3-VL-8B 与 LLaVA-v1.5-7B 在后者的 Macro-F1 为 69.60 与 67.10。测试的不安全网格按真值危险起点居中，起点定位结论需谨慎。
+
+2026-11-28 · RSS 2026 Workshop · [原文](https://arxiv.org/html/2611.38430v1) · [PDF](https://arxiv.org/pdf/2611.38430v1)
+
+### P41 · Robo-EMG: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies
+
+八通道肌电仅作为训练期辅助监督，推理时不需生理信号。论文在九项真实操作任务上把平均成功率从 40.9% 提升到 58.9%；但本轮没有核到可访问的版本化原始数据页和数据许可，所以只列论文。
+
+2026-11-29 · arXiv · [原文](https://arxiv.org/abs/2611.39508v1) · [PDF](https://arxiv.org/pdf/2611.39508v1)

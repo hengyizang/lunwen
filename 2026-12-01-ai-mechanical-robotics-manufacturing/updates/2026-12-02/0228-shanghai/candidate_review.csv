@@ -1,0 +1,4 @@
+candidate,domain_zh,paper_url,data_claim,ai_experiment,status_zh,reason_zh
+SafeCasa,机器人,https://arxiv.org/abs/2611.38430v1,1115 条遥操作/生成轨迹 + 249 条策略回放,六个零样本 VLM；微调 Qwen3-VL-8B、LLaVA-v1.5-7B,仅收论文 P40,未核到可独立访问、版本化且带数据许可的原始发布页；测试网格对不安全样本使用真值起点居中
+Robo-EMG,机器人,https://arxiv.org/abs/2611.39508v1,5500 段示范、35 项任务、八通道 EMG,训练期肌电辅助监督使九项真机任务均值 40.9%→58.9%,仅收论文 P41,未核到可访问的版本化原始数据页和数据许可
+Biased EIS GDC-SFTO,智能制造,https://data.mendeley.com/datasets/j9v8ynhpp8/1,电化学阻抗数据,本轮未核到合格 AI 实验,暂缓,数据页标示到 2026-12-02 00:00 UTC 才解禁；当前上海时间 02:28 尚未到，不能把未来开放误作已访问
