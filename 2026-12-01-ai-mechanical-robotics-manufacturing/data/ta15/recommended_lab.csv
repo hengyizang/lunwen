@@ -1,0 +1,5 @@
+uts_mpa,elongation_pct,laser_power_w,scan_speed_mm_s,s_mm,h_mm,temperature_k,time_h,lab_label
+1149.31,4.83,290,800,0.12,0.03,298,0,our lab_0
+1274.93,5.65,275,900,0.14,0.03,298,0,our lab_1
+1317.6,6.24,275,1350,0.14,0.03,298,0,our lab_2
+1330.2,7.33,325,1800,0.14,0.03,298,0,our lab_3

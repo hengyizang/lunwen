@@ -1,0 +1,19 @@
+{
+  "input_files": 4,
+  "input_sheets": 9,
+  "geometry_rows": 20,
+  "grain_summary_rows": 5,
+  "profile_rows": 1995,
+  "profile_numeric_values": 1989,
+  "profile_missing_values": 6,
+  "profile_duplicate_keys": 0,
+  "profile_source_axis_rows": 399,
+  "removed_source_rows_with_no_axis_and_no_observations": {
+    "Temperature.xlsx / AVE": 101,
+    "Temperature.xlsx / MAX": 101,
+    "velocity.xlsx / Average": 101,
+    "velocity.xlsx / MAX.": 102
+  },
+  "input_sheets_without_units": true,
+  "imputations": 0
+}

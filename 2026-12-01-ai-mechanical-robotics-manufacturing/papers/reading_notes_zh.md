@@ -1,0 +1,99 @@
+# 文献阅读笔记
+
+日期按首次公开、正式上线或期刊卷期标注。修订日见各条记录。PDF 由原站提供，个别期刊依订阅状态开放。
+
+### P16 · A Computer Vision-Based Intelligent Framework for Real-Time Defect Detection and Corrective Control in Fused Filament Additive Manufacturing
+
+在桌面熔融丝材打印中，用 RGB 图像识别五种缺陷与正常状态，并经时间窗口复核后触发纠正操作。 论文报告 6,240 张标注图，留出测试集上 YOLO 的 F1 为 0.86，传统视觉基线为 0.71；结果不能直接外推到其他设备或材料。
+
+2026-12-01 · Electronics · [原文](https://www.mdpi.com/2079-9292/15/23/5645) · [PDF](https://www.mdpi.com/2079-9292/15/23/5645/pdf)
+
+### P01 · RoboFailAtlas: Structured Reward Learning from Diverse Robot Failures
+
+RoboFailAtlas 将机器人失败轨迹按事件、结果和恢复状态标注，用于学习结构化奖励。 124,354 条轨迹中的 29,500 条具有细粒度标注；按任务和平台划分能检验失败诊断的迁移。
+
+2026-11-30 · arXiv · 数据 D02 · [原文](https://arxiv.org/abs/2611.41560v1) · [PDF](https://arxiv.org/pdf/2611.41560v1)
+
+### P02 · RealMobility-117K: A Realistic Articulated Object Dataset via Aligning Video Motion with 3D Generation
+
+从运动视频和三维重建生成有关节的可动物体，可用于关节估计与机械交互仿真。 质量、摩擦等由视觉语言模型估计；人工核验外观与运动结构并不能验证动力学参数。
+
+2026-11-30 · arXiv · 数据 D03 · [原文](https://arxiv.org/abs/2611.41540v1) · [PDF](https://arxiv.org/pdf/2611.41540v1)
+
+### P03 · AIRoA MoMa: A Fleet-Scale Platform for Mobile-Manipulation Data Collection, Conversion, and VLA Pre-Training
+
+移动操作平台将真实机器人数据转换为可独立访问的基本动作，保留其上层任务上下文。 公开子集只有成功动作；用完整任务的 UUID 分组，避免相邻动作跨训练与测试。内部预训练小时数单列。
+
+2026-11-30 · arXiv · 数据 D04 · [原文](https://arxiv.org/abs/2611.40310v1) · [PDF](https://arxiv.org/pdf/2611.40310v1)
+
+### P04 · DCAFNet: deformable context-aware fusion network for steel surface defect detection
+
+使用可变形上下文融合检测钢带表面缺陷，在东北大学 NEU-DET 上报告 mAP50 为 78.7%。 这是新论文在已有基准上的结果；与其他方法比较时要匹配测试划分和指标阈值。
+
+2026-11-30 · Engineering Research Express · 数据 D05 · [原文](https://doi.org/10.1088/2631-8695/aebff6)
+
+### P05 · CAD-from-Code: A Programmatic Data Engine for CAD Synthesis and Deterministic Evaluation
+
+同一份可执行几何描述生成零件、尺寸图、标注和装配任务，支持从工程图重建三维 CAD 的确定性评测。 85 项任务包含 44 项图纸重建、28 项标注恢复、13 项装配；归档数据的独立许可未核实。
+
+2026-11-27 · arXiv · [原文](https://arxiv.org/abs/2611.37262v1) · [PDF](https://arxiv.org/pdf/2611.37262v1)
+
+### P06 · RoboTrack: Point Tracking for Real-World Robotic Manipulation
+
+用实景操作视频上的人工核验点轨迹评估跟踪模型，另提供仿真训练数据。 实景标注与上游视频使用条件不同；仿真点轨迹数量不能作为实景测量的样本量。
+
+2026-11-25 · arXiv · 数据 D06、D07 · [原文](https://arxiv.org/abs/2611.35306v1) · [PDF](https://arxiv.org/pdf/2611.35306v1)
+
+### P07 · DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training
+
+把少量实采种子扩展为合成操作视频，再从 RGB 恢复运动轨迹用于微调。 340 个合成回合中 300 个通过作者质检。实机结果来自单一物品和每个策略 20 次试验，跨物品能力待验证。
+
+2026-11-25 · arXiv · 数据 D08 · [原文](https://arxiv.org/abs/2611.34287v1) · [PDF](https://arxiv.org/pdf/2611.34287v1)
+
+### P08 · An infrared thermal image dataset for failure detection in fused filament fabrication
+
+公开熔融丝材制造热像、工艺参数和三人质量评判，可按打印件预测失败或观察失败演变。 778,065 帧来源于 256 个打印件。按打印件划分训练与测试可防止相邻帧泄漏，并应保留三人投票中的分歧。
+
+2026-11-23 · Scientific Data · 数据 D09 · [原文](https://www.nature.com/articles/s41597-026-08207-x) · [PDF](https://www.nature.com/articles/s41597-026-08207-x.pdf)
+
+### P09 · OAT3D: A Generative Model for 3D Shape- and Resolution-Free Structural Topology Optimization
+
+用边界条件和载荷生成三维拓扑密度场，支持跨分辨率的结构设计研究。 按边界条件或载荷家族划分更能检验外推能力；数据卡未明确物理单位和独立许可。
+
+2026-11-22 · arXiv · 数据 D10 · [原文](https://arxiv.org/abs/2611.29253v1) · [PDF](https://arxiv.org/pdf/2611.29253v1)
+
+### P10 · AeroZoo: A Benchmark of Well-Posed Flow Problems for Foundation Models of Aerodynamics
+
+将几何、边界条件和流动参数作为输入，检验流场代理模型对新形状和新边界布置的泛化。 基准中 2,816 个时均稳定案例可用于主评测；全部已完成案例、稳定子集和发布附带的展示样本各有不同口径。
+
+2026-11-12 首版，2026-11-23 修订 · arXiv · 数据 D11 · [原文](https://arxiv.org/abs/2611.17152v2) · [PDF](https://arxiv.org/pdf/2611.17152v2)
+
+### P11 · Rollout then Recycle: 3,718 Labelled Real-Robot Episodes from Benchmarking 7 Policies on 12 Tasks
+
+汇总 SO-101 机械臂示教和策略执行轨迹，记录成功、次优及失败结果；收录的装环表属于示教部分。 全集含 600 条遥操作示教与 3,118 条策略执行回合。装环示教单任务只有 50 回合，不能代表七种策略的成功率。
+
+2026-11-02 首版，2026-11-19 修订 · arXiv · 数据 D12 · [原文](https://arxiv.org/abs/2611.03168v2) · [PDF](https://arxiv.org/pdf/2611.03168v2)
+
+### P12 · CADENA: Stepwise CAD Reverse Engineering
+
+把终态三角网格反推为分步 CAD 构造序列，按零件类别评价逆向工程模型。 作者移除了与训练数据字节级相同的 108 个网格；小样本工装与量具类仅 17 件。
+
+2026-08-01 首版，2026-11-18 修订 · arXiv · 数据 D13 · [原文](https://arxiv.org/abs/2608.00799v2) · [PDF](https://arxiv.org/pdf/2608.00799v2)
+
+### P13 · Development and Model-in-the-Loop Validation of a Neural-Network Algorithm for the Detection and Isolation of Faults in PMSM Drives for UAV Propellers
+
+通过模型在环仿真评估神经网络识别永磁同步电机驱动故障的能力。 运行工况、Monte Carlo 扰动和类别标签来自仿真。真实驱动器上的有效性需要独立数据。
+
+2026-10-14 · Actuators · 数据 D14 · [原文](https://doi.org/10.3390/act15100539) · [PDF](https://www.mdpi.com/2076-0825/15/10/539/pdf)
+
+### P14 · PyScrew: A Comprehensive Dataset Collection from Industrial Screw Driving Experiments
+
+从拧紧过程时序研究螺纹磨损、摩擦、装配差异和注塑工艺对质量监测的影响。 数据于 2026 年 11 月修订部分工况标签；复现实验应固定到 v1.2.4。
+
+2025-05-17 · arXiv · 数据 D15 · [原文](https://arxiv.org/abs/2505.11925v1) · [PDF](https://arxiv.org/pdf/2505.11925v1)
+
+### P15 · Remaining useful life prediction for a cracked rotor system via moving feature fusion based deep learning approach
+
+融合连续振动特征估计裂纹转子剩余寿命；配套发布按轴提供连续采集段。 R2 是作者指定的测试轴。其特征已有加工，训练与测试应按轴分开；数据说明注明部分训练轴与论文寿命记录存在差异。
+
+2025-01 · Measurement · 数据 D16 · [原文](https://doi.org/10.1016/j.measurement.2024.115433)

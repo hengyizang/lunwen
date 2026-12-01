@@ -1,0 +1,21 @@
+measure,beam_condition,value,companion_value
+Denudation width,FT,400.7,32.1
+Denudation width,U1,461.5,25.3
+Denudation width,U2,455.96,34.9
+Denudation width,T1,411.5,22.6
+Denudation width,T2,433.05,19.2
+Track width,FT,284.3,10.3
+Track width,U1,297.43,14.7
+Track width,U2,316.38,16.8
+Track width,T1,288.97,12.4
+Track width,T2,163.08,13.7
+Track height,FT,24.08,3.21
+Track height,U1,20.65,5.64
+Track height,U2,18.9,4.38
+Track height,T1,21.29,4.42
+Track height,T2,36.01,3.39
+Molten depth,FT,14.21,1.32
+Molten depth,U1,16.3,1.86
+Molten depth,U2,11.93,0.87
+Molten depth,ND1,28.76,2.13
+Molten depth,ND2,15.9,1.31

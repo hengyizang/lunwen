@@ -1,0 +1,9 @@
+condition_id,process,wear_state,nominal_flank_wear_mm,ra_mean_um,ra_sd_um,n_independent_trials_for_ra,illustrated_local_peak_to_valley_um_approx
+CM_000,CM,new_tool,0,0.37,,3,9.2
+CM_010,CM,worn,0.1,0.35,,3,9.8
+CM_020,CM,worn,0.2,0.41,,3,9.3
+CM_030,CM,worn,0.3,0.52,,3,7.9
+LUVM_000,LUVM,new_tool,0,0.36,,3,14.2
+LUVM_010,LUVM,worn,0.1,0.38,,3,9.6
+LUVM_020,LUVM,worn,0.2,0.36,,3,11
+LUVM_030,LUVM,worn,0.3,0.46,,3,13.7

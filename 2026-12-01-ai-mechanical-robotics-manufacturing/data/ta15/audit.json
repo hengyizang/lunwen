@@ -1,0 +1,32 @@
+{
+  "Original": {
+    "rows": 92,
+    "full_row_duplicates": 0,
+    "missing_source_cells": 0,
+    "different_process_settings": 88,
+    "reference_strings": 25,
+    "non_doi_reference_rows": 10,
+    "doi_trailing_punctuation_trimmed_rows": 1
+  },
+  "Unabledata": {
+    "rows": 4912,
+    "full_row_duplicates": 0,
+    "missing_source_cells": 0,
+    "different_process_settings": 4912
+  },
+  "Recommended": {
+    "rows": 4,
+    "full_row_duplicates": 0,
+    "missing_source_cells": 0,
+    "different_process_settings": 4,
+    "lab_labels_found_in_candidate_space": [
+      "our lab_1",
+      "our lab_2",
+      "our lab_3"
+    ]
+  },
+  "rows_deleted": 0,
+  "upstream_url": "https://data.mendeley.com/datasets/wp2pw8btt4/1",
+  "xlsx_sha256_as_listed_by_publisher": "f7b27fbbb621a0194c4b553b12d49692d733d8514f1a1a1feeb1ee019b79df53",
+  "initial_extraction": "All three worksheets in the Mendeley file_viewed rendering, including the final populated row of each."
+}

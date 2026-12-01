@@ -1,0 +1,7 @@
+test_no,process,peak_amplitude_um,frequency_khz,ra_mean_um,ra_sd_um,n_independent_trials_for_ra,selection
+1,CM,0,0,0.34,,3,screened
+2,LUVM,2,22.5,0.44,,3,screened
+3,LUVM,4,22.5,0.34,,3,selected
+4,LUVM,6,22.5,0.86,,3,screened
+5,LUVM,8,22.5,0.94,,3,screened
+6,LUVM,10,22.5,1.16,,3,screened
