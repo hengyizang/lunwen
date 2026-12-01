@@ -1,0 +1,3 @@
+candidate,domain_zh,decision,official_source,decision_basis_zh
+The Mini Wheelbot Dataset v2,机器人,纳入 D47/P44,https://zenodo.org/records/18260659,官方数据页提供版本、许可、文件大小与校验值；论文提供三类可核对评估图和真实机器人采集协议，达核心门槛。
+Robot-view photovoltaic panel and transmission-line images v4,智能制造,不纳入核心,https://data.mendeley.com/datasets/gvjstpzf3w/4,"v4 有 6,200 张图像、CC BY 4.0，配套 Data in Brief 论文 DOI 10.1016/j.dib.2026.113308 主要描述数据构造；未核到在该版本上执行并报告结果的实际 AI 模型实验，暂不满足核心门槛。"
