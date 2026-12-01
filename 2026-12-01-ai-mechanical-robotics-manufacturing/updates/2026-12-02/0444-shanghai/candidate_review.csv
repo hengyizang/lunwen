@@ -1,0 +1,6 @@
+candidate,domain_zh,official_url,version_or_date,decision_zh,reason_zh
+Record log for privacy-preserving smart sensing in manufacturing,智能制造,https://data.mendeley.com/datasets/ycmfcmz6vm/1,2026-11-26 v1,暂缓核心,"是 225 项研究的系统综述编码表，不是在原始生产数据上执行的可复核 AI 实验。"
+SMART-GTPP utility-scale gas turbine dataset,机械,https://data.mendeley.com/datasets/6sk3mhm7hb/1,2026-07-21 v1,暂缓核心,"7,893 条真实运行记录和许可可核，但发布页只列可用模型，没有与固定版本绑定的实际训练/测试结果或代码。"
+Processed Kuroshio turbine typhoon package,机械,https://data.mendeley.com/datasets/9srpxmvvcf/1,2026-12-01 v1,暂缓核心,"最新且可复现，但核心是条件能量计算和敏感性分析；未核到实际 AI 模型实验。"
+Shock valve-assembly records,机械,https://data.mendeley.com/datasets/kjv479p3x4/1,2026-12-01 v1,暂缓核心,"包含实测冲击记录、SRS 和标量比较，但没有满足主清单要求的 AI 训练或评测。"
+Industrial robot servo-motor bearing current dataset,机电一体化,https://data.mendeley.com/datasets/2wdzt4j5sf/1,2026-11-01 v1,暂缓核心,"文件受 embargo 至 2027-10-29，当前不可访问，无法完成原始数据与实际划分核验。"
