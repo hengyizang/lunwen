@@ -1,0 +1,6 @@
+platform,test_track,controller,evaluated_laps,protocol_target_laps,mean_lap_s,sd_lap_s,min_lap_s,max_lap_s,mean_abs_lateral_error_m,sd_abs_lateral_error_m,mean_compute_ms,sd_compute_ms
+F1TENTH_real,fixed_track_figure_2,TC-Driver,4,10,22.43,1.07,21.13,23.50,0.15,0.19,7.44,2.38
+F1TENTH_real,fixed_track_figure_2,PP,10,10,14.35,0.04,14.28,14.43,0.21,0.24,1.68,0.15
+F1TENTH_real,fixed_track_figure_2,RLPP,10,10,13.60,0.19,13.37,13.94,0.21,0.26,8.38,2.78
+F1TENTH_real,fixed_track_figure_2,MAP,10,10,12.60,0.05,12.56,12.69,0.15,0.17,1.82,0.26
+F1TENTH_real,fixed_track_figure_2,MPC,10,10,12.75,0.11,12.58,12.99,0.16,0.17,11.23,2.87

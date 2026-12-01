@@ -1,0 +1,12 @@
+model,locked_turbines,locked_anomaly_cases,locked_normal_cases,care_style_score,cluster_bootstrap_ci95_lower,cluster_bootstrap_ci95_upper,detected_anomaly_events,missed_anomaly_events,false_positive_events,mean_normal_case_accuracy
+conformal_pca_alpha_0.005,13,18,19,0.506,0.378,0.632,5,13,4,0.865
+isolation_forest_plus_pca,13,18,19,0.252,0.098,0.425,13,5,17,0.252
+development_tuned_isolation_forest,13,18,19,0.542,0.430,0.661,12,6,9,0.650
+conformalized_isolation_forest,13,18,19,0.502,0.395,0.603,7,11,6,0.831
+in_sample_pca_threshold,13,18,19,0.420,0.223,0.594,13,5,12,0.420
+empirical_calibration_pca,13,18,19,0.506,0.378,0.632,5,13,4,0.865
+conformal_pca_alpha_0.010,13,18,19,0.511,0.387,0.633,6,12,5,0.838
+robust_deviation,13,18,19,0.544,0.423,0.659,7,11,4,0.896
+physics_residual,13,18,19,0.000,0.000,0.000,0,18,0,0.992
+equal_fusion,13,18,19,0.447,0.000,0.519,1,17,2,0.963
+regime_conformal_pca,13,18,19,0.517,0.400,0.622,8,10,8,0.814

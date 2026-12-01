@@ -1,0 +1,17 @@
+platform,controller,training_map,test_map,mean_lap_s,lap_sd_s
+F1TENTH_simulation,Classic planner,,AUT,22.11,0.00
+F1TENTH_simulation,Classic planner,,ESP,47.85,0.00
+F1TENTH_simulation,Classic planner,,GBR,38.95,0.00
+F1TENTH_simulation,Classic planner,,MCO,35.51,0.00
+F1TENTH_simulation,Full planning,MCO,AUT,21.52,0.15
+F1TENTH_simulation,Full planning,MCO,ESP,48.19,2.38
+F1TENTH_simulation,Full planning,MCO,GBR,42.46,1.18
+F1TENTH_simulation,Full planning,MCO,MCO,37.85,0.12
+F1TENTH_simulation,Trajectory tracking,MCO,AUT,22.28,0.81
+F1TENTH_simulation,Trajectory tracking,MCO,ESP,49.81,0.42
+F1TENTH_simulation,Trajectory tracking,MCO,GBR,39.64,1.58
+F1TENTH_simulation,Trajectory tracking,MCO,MCO,36.08,1.24
+F1TENTH_simulation,End-to-end,MCO,AUT,21.90,1.42
+F1TENTH_simulation,End-to-end,MCO,ESP,49.25,2.90
+F1TENTH_simulation,End-to-end,MCO,GBR,43.34,3.21
+F1TENTH_simulation,End-to-end,MCO,MCO,38.14,1.83
