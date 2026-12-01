@@ -1,0 +1,4 @@
+experiment,model_or_algorithm,input,target_or_task,evaluation_evidence,split_or_leakage_status,reproducibility_note
+Dynamics learning,多层感知机 MLP,姿态、角速度、轮角/轮速、指令转矩与上下文；100 Hz 子采样,下一状态；50 步自回归,Fig. 3 展示最终模型在一条 hold-out test trajectory 上对 roll_vel、pitch_vel、yaw_vel 的预测与实测对照,论文只明确一条留出轨迹，未公布固定 train/validation/test 清单；必须按轨迹 UUID 分组，不能按时间行随机切分,论文链接 Full Example；公开 Python 包 wheelbot-dataset，但本批事实以论文与 Zenodo 为准
+State estimation,论文 [7] 的姿态估计器（纯 Python 示例）,IMU/轮状态,roll、pitch、yaw,Fig. 4 以 Vicon ground truth 对照离线估计曲线,是算法示例，不是学习模型；论文未报告汇总误差数值,论文链接 Full Example；可用 Vicon 100 Hz 真值重算角误差
+Time-series classification,小型 time-series Transformer,加速度计与陀螺仪序列；长度 2/5/10/20/50,地面类别、Human vs Geometric 参考、机器人实例,Fig. 5 报告三任务 accuracy-vs-sequence-length 曲线，并给 chance 基线；长度 50 时地面与机器人曲线接近 1.0，但论文未给可精确抄录的数值表,论文未说明分类 train/validation/test 构造；同一轨迹滑窗高度相关，必须让整条轨迹只属于一个 split，跨硬件/地面结论需独立留出相应组,不把图上像素读数写成精确数字；复现时应发布 UUID 级 manifest 与逐任务混淆矩阵
