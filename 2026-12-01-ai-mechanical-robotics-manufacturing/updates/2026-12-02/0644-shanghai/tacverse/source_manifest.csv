@@ -1,0 +1,9 @@
+artifact,official_url,snapshot_or_date,size,checksum,access_status,coverage_note_zh
+Hugging Face dataset root,https://huggingface.co/datasets/Lan-2025/Tactile,2026-12-02 snapshot,24.7 GB total,,需登录并同意共享 HF 账户信息,页面标记 imagefolder、100K–1M、CC BY 4.0；仓库未显示版本号或可见 revision hash
+Force_Regression.zip,https://huggingface.co/datasets/Lan-2025/Tactile/tree/main,2026-12-02 snapshot,6.82 GB,,门控,完整力回归任务包；未下载
+Grating_Classification.zip,https://huggingface.co/datasets/Lan-2025/Tactile/tree/main,2026-12-02 snapshot,8.27 GB,,门控,完整光栅分类任务包；未下载
+Shape_Classification.zip,https://huggingface.co/datasets/Lan-2025/Tactile/tree/main,2026-12-02 snapshot,4.99 GB,,门控,完整形状分类任务包；未下载
+Tactile_Data_0412.zip,https://huggingface.co/datasets/Lan-2025/Tactile/tree/main,2026-12-02 snapshot,4.64 GB,,门控,发布方未在可见空数据卡中说明与三任务 ZIP 的重叠关系，不把大小相加解释为额外样本
+code.zip,https://huggingface.co/datasets/Lan-2025/Tactile/tree/main,2026-12-02 snapshot,124 kB,,门控,训练和评测代码包；未下载
+Journal article,https://doi.org/10.1002/adrr.70169,first published 2026-09-25,,,公开 HTML 全文,数据规模、划分、超参数与结果表来源
+arXiv v1,https://arxiv.org/abs/2606.25877v1,submitted 2026-06-24 14:22:48 UTC,,,公开,论文首次公开日期；早于期刊上线
