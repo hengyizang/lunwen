@@ -1,0 +1,19 @@
+{
+  "source": "https://zenodo.org/records/21526135",
+  "version": "v1",
+  "source_md5": "d38d88e474b40e791b96290ad6565295",
+  "source_sha256": "0390447d6162106b2063fea36a820b7e241c713335b4b200374f5b5818f66410",
+  "rows": 47706,
+  "source_columns": 35,
+  "missing_cells": 0,
+  "fully_duplicate_rows": 0,
+  "active_days": 33,
+  "first_timestamp": "2026-01-07T12:55:30",
+  "last_timestamp": "2026-02-26T13:24:30",
+  "representative_rows": 99,
+  "representative_sha256": "d8060c43e10cbb186564da49641fd42f2aa954caed4691a36e46606b77dc39a9",
+  "results_sha256": "4e02ded7271a5a9ceca0c75ebb4ae80f738bcc54b9acdaa2c38674866cd87fa8",
+  "environment": {
+    "pandas": "2.2.3"
+  }
+}
