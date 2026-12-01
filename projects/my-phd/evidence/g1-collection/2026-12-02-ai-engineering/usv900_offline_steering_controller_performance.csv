@@ -1,0 +1,8 @@
+setting,source_table,controller,heading_mae_deg,cross_track_mae_m,mean_absolute_steering_deg,mean_command_compute_time_ms
+simulation,4,NMPC,2.4,1.1,0.9,
+simulation,4,TD3,4.4,5.4,0.8,
+simulation,4,SAC-N,3.7,4.4,0.5,
+physical_USV900,5,PID,8.64,16.3,4.14,0.064
+physical_USV900,5,NMPC,3.18,7.9,6.67,16.29
+physical_USV900,5,TD3,5.18,8.6,5.42,1.86
+physical_USV900,5,SAC-N,5.31,11.3,5.33,2.62

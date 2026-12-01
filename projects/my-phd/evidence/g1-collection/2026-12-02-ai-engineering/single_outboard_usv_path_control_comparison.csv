@@ -1,0 +1,7 @@
+setting,source_table,controller,average_cross_error_m,average_heading_error_deg
+simulated_straight,6,ALOS-PID,7.871,14.0
+simulated_straight,6,DDPG-MPC,4.955,11.1
+simulated_polyline,8,ALOS-PID,4.801,10.8
+simulated_polyline,8,DDPG-MPC,4.394,11.3
+physical_boat,10,ALOS-PID,7.233,34.6
+physical_boat,10,DDPG-MPC,6.747,13.8

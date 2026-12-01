@@ -1,0 +1,13 @@
+model,test_source,axis,reported_rmse
+ESN,physical,X,5.72162
+ESN,physical,Y,4.63309
+ESN,physical,Z,15.74720
+LSTM,physical,X,1.66453
+LSTM,physical,Y,0.83381
+LSTM,physical,Z,0.83234
+ESN,finite_element,X,8.76696
+ESN,finite_element,Y,8.25630
+ESN,finite_element,Z,11.69436
+LSTM,finite_element,X,2.5964
+LSTM,finite_element,Y,3.3739
+LSTM,finite_element,Z,2.0618

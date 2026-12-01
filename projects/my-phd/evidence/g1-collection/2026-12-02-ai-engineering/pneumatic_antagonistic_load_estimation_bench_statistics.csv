@@ -1,0 +1,57 @@
+source_table,nominal_load_N,antagonistic_setting,source_probe_setting,reference_mean_N,reference_variance_N2,estimated_mean_N,estimated_variance_N2,mean_bias_N
+1,0.15,Antag-0,Instantaneous Load,0.156,0.00003413,0.140,0.011,-0.016
+1,0.15,Antag-0,Synthesized Load (±1),0.156,0.00003413,0.141,0.007,-0.015
+1,0.15,Antag-0,Synthesized Load (±2),0.156,0.00003413,0.141,0.003,-0.015
+1,0.15,Antag-0,Synthesized Load (±3),0.156,0.00003413,0.141,0.004,-0.015
+1,0.15,Antag-0,Synthesized Load (+2),0.156,0.00003413,0.143,0.008,-0.013
+1,0.15,Antag-0,Synthesized Load (+3),0.156,0.00003413,0.144,0.007,-0.012
+1,0.15,Antag-0,Synthesized Load (+4),0.156,0.00003413,0.144,0.005,-0.012
+1,0.15,Antag-10,Instantaneous Load,0.156,0.000008078,0.161,0.018,0.005
+1,0.15,Antag-10,Synthesized Load (±1),0.156,0.000008078,0.159,0.013,0.003
+1,0.15,Antag-10,Synthesized Load (±2),0.156,0.000008078,0.159,0.011,0.003
+1,0.15,Antag-10,Synthesized Load (±3),0.156,0.000008078,0.159,0.009,0.003
+1,0.15,Antag-10,Synthesized Load (+2),0.156,0.000008078,0.166,0.010,0.010
+1,0.15,Antag-10,Synthesized Load (+3),0.156,0.000008078,0.167,0.009,0.011
+1,0.15,Antag-10,Synthesized Load (+4),0.156,0.000008078,0.168,0.006,0.012
+1,0.15,Antag-20,Instantaneous Load,0.156,0.00001479,0.156,0.015,0.000
+1,0.15,Antag-20,Synthesized Load (±1),0.156,0.00001479,0.155,0.006,-0.001
+1,0.15,Antag-20,Synthesized Load (±2),0.156,0.00001479,0.156,0.004,0.000
+1,0.15,Antag-20,Synthesized Load (±3),0.156,0.00001479,0.155,0.002,-0.001
+1,0.15,Antag-20,Synthesized Load (+2),0.156,0.00001479,0.158,0.003,0.002
+1,0.15,Antag-20,Synthesized Load (+3),0.156,0.00001479,0.157,0.002,0.001
+1,0.15,Antag-20,Synthesized Load (+4),0.156,0.00001479,0.156,0.003,0.000
+1,0.15,Antag-30,Instantaneous Load,0.156,0.00001742,0.143,0.023,-0.013
+1,0.15,Antag-30,Synthesized Load (±1),0.156,0.00001742,0.145,0.007,-0.011
+1,0.15,Antag-30,Synthesized Load (±2),0.156,0.00001742,0.148,0.005,-0.008
+1,0.15,Antag-30,Synthesized Load (±3),0.156,0.00001742,0.149,0.005,-0.007
+1,0.15,Antag-30,Synthesized Load (+2),0.156,0.00001742,0.149,0.006,-0.007
+1,0.15,Antag-30,Synthesized Load (+3),0.156,0.00001742,0.151,0.006,-0.005
+1,0.15,Antag-30,Synthesized Load (+4),0.156,0.00001742,0.150,0.006,-0.006
+2,0.22,Antag-0,Instantaneous Load,0.216,0.00004357,0.223,0.019,0.007
+2,0.22,Antag-0,Synthesized Load (±1),0.216,0.00004357,0.221,0.010,0.005
+2,0.22,Antag-0,Synthesized Load (±2),0.216,0.00004357,0.219,0.005,0.003
+2,0.22,Antag-0,Synthesized Load (±3),0.216,0.00004357,0.218,0.004,0.002
+2,0.22,Antag-0,Synthesized Load (+2),0.216,0.00004357,0.221,0.010,0.005
+2,0.22,Antag-0,Synthesized Load (+3),0.216,0.00004357,0.220,0.007,0.004
+2,0.22,Antag-0,Synthesized Load (+4),0.216,0.00004357,0.219,0.004,0.003
+2,0.22,Antag-10,Instantaneous Load,0.216,0.00001029,0.229,0.014,0.013
+2,0.22,Antag-10,Synthesized Load (±1),0.216,0.00001029,0.225,0.013,0.009
+2,0.22,Antag-10,Synthesized Load (±2),0.216,0.00001029,0.224,0.008,0.008
+2,0.22,Antag-10,Synthesized Load (±3),0.216,0.00001029,0.223,0.005,0.007
+2,0.22,Antag-10,Synthesized Load (+2),0.216,0.00001029,0.227,0.010,0.011
+2,0.22,Antag-10,Synthesized Load (+3),0.216,0.00001029,0.228,0.006,0.012
+2,0.22,Antag-10,Synthesized Load (+4),0.216,0.00001029,0.228,0.004,0.012
+2,0.22,Antag-20,Instantaneous Load,0.216,0.00001479,0.240,0.025,0.024
+2,0.22,Antag-20,Synthesized Load (±1),0.216,0.00001479,0.239,0.015,0.023
+2,0.22,Antag-20,Synthesized Load (±2),0.216,0.00001479,0.242,0.009,0.026
+2,0.22,Antag-20,Synthesized Load (±3),0.216,0.00001479,0.241,0.006,0.025
+2,0.22,Antag-20,Synthesized Load (+2),0.216,0.00001479,0.247,0.010,0.031
+2,0.22,Antag-20,Synthesized Load (+3),0.216,0.00001479,0.247,0.008,0.031
+2,0.22,Antag-20,Synthesized Load (+4),0.216,0.00001479,0.246,0.007,0.030
+2,0.22,Antag-30,Instantaneous Load,0.216,0.00001742,0.218,0.031,0.002
+2,0.22,Antag-30,Synthesized Load (±1),0.216,0.00001742,0.221,0.017,0.005
+2,0.22,Antag-30,Synthesized Load (±2),0.216,0.00001742,0.224,0.011,0.008
+2,0.22,Antag-30,Synthesized Load (±3),0.216,0.00001742,0.226,0.006,0.010
+2,0.22,Antag-30,Synthesized Load (+2),0.216,0.00001742,0.228,0.017,0.012
+2,0.22,Antag-30,Synthesized Load (+3),0.216,0.00001742,0.230,0.016,0.014
+2,0.22,Antag-30,Synthesized Load (+4),0.216,0.00001742,0.230,0.012,0.014
