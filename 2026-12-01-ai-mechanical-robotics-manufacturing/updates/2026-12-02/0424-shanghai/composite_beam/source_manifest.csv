@@ -1,0 +1,24 @@
+path,size_display,coverage,sha256_if_published,official_url,license,verified_date_shanghai
+README.md,3.85 KB,完整说明,b55474c167dfaf430ab6d7a650558103a82e3fd060ffb7da1d3060a7ef4e84ac,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+code/ablation_leakage_study.py,6.17 KB,完整代码,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+code/benchmark_experimental.py,10.3 KB,完整代码,c7a082dae9442cbfb022d3aa3bd442aa930fe001807109d7783f646fc6e4a151,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+code/clt_engine.py,4.6 KB,完整代码,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+code/derive_design_equation.py,21.6 KB,完整代码,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+code/explainable_ai.py,11.4 KB,完整代码,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+code/feature_engineering.py,5.16 KB,完整代码,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+code/generate_10k_data.py,6.02 KB,完整代码,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+code/plot_separated_suites.py,21.3 KB,完整代码,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+code/train_and_tune_models.py,5.78 KB,完整代码,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+code/train_and_tune_models_v2.py,10.6 KB,完整代码,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+code/verify_specimens.py,4.04 KB,完整代码,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+data/ablation_leakage_results.csv,1.28 KB,完整结果表,8c1ecb824ca7b31359531cd3b1c4d84b4aa2c287a5fbe1d7c68304ee5109ebd7,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+data/bani_hani_tables.json,5.94 KB,10 根既有实体梁基准,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+data/clt_feature_correlation_matrix.csv,724 B,完整相关矩阵,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+data/dataset_10000_LTB.csv,3.1 MB,"10,000 行合成梁主表",,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+data/design_equation_fit_results.json,4.57 KB,完整拟合结果,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+data/experimental_benchmark.csv,1.75 KB,完整实验基准,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+data/experimental_ml_benchmark.csv,1.99 KB,完整 ML 对照,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+data/shap_vs_permutation_importance.csv,871 B,完整重要性对照,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+data/train_and_tune_v2_best_params.json,1.91 KB,完整超参数,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+data/train_and_tune_v2_results.csv,750 B,完整模型结果,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
+full_zip,22.9 MB,全部上述文件,,https://data.mendeley.com/datasets/27xts4ddtx/1,CC BY 4.0,2026-12-02
