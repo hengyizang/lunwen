@@ -1,0 +1,968 @@
+{
+  "dataset_title": "Experimental design and results for surface roughness (Ra) and specific cutting energy (Ec) in AISI 1045 end milling",
+  "authors": [
+    "Matheus Almeida",
+    "Nathan Oliveira",
+    "Tarcísio Brito"
+  ],
+  "published": "2026-07-01",
+  "version": 1,
+  "doi": "10.17632/rwk8z3hg7c.1",
+  "source_url": "https://data.mendeley.com/datasets/rwk8z3hg7c/1",
+  "source_file": "database.docx",
+  "source_file_sha256": "39499a78496b2bd69326cb9143128a05fc7424160b781890e1863dd3c61ce583",
+  "license": "Creative Commons Attribution 4.0 International",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "experiment": "41 runs from a combined central composite design for end milling of AISI 1045 carbon steel; the source describes fz (feed rate), ap (depth of cut), Vc (cutting speed) as control factors, and vb (tool wear) and C (cutting fluid concentration) as noise factors. Ra is surface roughness and Ec is specific cutting energy.",
+  "limitations": "The five factor values are coded levels, not physical units. The source file supplies neither the decoding table nor units for Ra and Ec. Physical conditions and response units must not be inferred. Center runs may be replicates, but their independence is not documented here. The source calls this a transcription of manuscript Table 3; the manuscript itself is not supplied in the downloaded source file and has not been independently checked.",
+  "processing": "2026-12-02: verified source file SHA-256 against the repository; extracted all 41 rows from the sole Word table; parsed numeric cells while preserving their exact text as source_cells; represented original hyphens as null; retained all missing values without imputation.",
+  "missing_responses": {
+    "Ra": 1,
+    "Ec": 3
+  },
+  "rows": [
+    {
+      "run": 1,
+      "coded_factors": {
+        "fz": -1.0,
+        "ap": -1.0,
+        "Vc": -1.0,
+        "vb": -1.0,
+        "C": -1.0
+      },
+      "measured_responses": {
+        "Ra": 0.308,
+        "Ec": null
+      },
+      "source_cells": {
+        "fz": "-1",
+        "ap": "-1",
+        "Vc": "-1",
+        "vb": "-1",
+        "C": "-1",
+        "Ra": "0.308",
+        "Ec": "-"
+      }
+    },
+    {
+      "run": 2,
+      "coded_factors": {
+        "fz": 1.0,
+        "ap": -1.0,
+        "Vc": -1.0,
+        "vb": -1.0,
+        "C": -1.0
+      },
+      "measured_responses": {
+        "Ra": 2.488,
+        "Ec": null
+      },
+      "source_cells": {
+        "fz": "1",
+        "ap": "-1",
+        "Vc": "-1",
+        "vb": "-1",
+        "C": "-1",
+        "Ra": "2.488",
+        "Ec": "-"
+      }
+    },
+    {
+      "run": 3,
+      "coded_factors": {
+        "fz": -1.0,
+        "ap": 1.0,
+        "Vc": -1.0,
+        "vb": -1.0,
+        "C": -1.0
+      },
+      "measured_responses": {
+        "Ra": 0.468,
+        "Ec": 4.215
+      },
+      "source_cells": {
+        "fz": "-1",
+        "ap": "1",
+        "Vc": "-1",
+        "vb": "-1",
+        "C": "-1",
+        "Ra": "0.468",
+        "Ec": "4.215"
+      }
+    },
+    {
+      "run": 4,
+      "coded_factors": {
+        "fz": 1.0,
+        "ap": 1.0,
+        "Vc": -1.0,
+        "vb": -1.0,
+        "C": -1.0
+      },
+      "measured_responses": {
+        "Ra": 2.725,
+        "Ec": 3.87
+      },
+      "source_cells": {
+        "fz": "1",
+        "ap": "1",
+        "Vc": "-1",
+        "vb": "-1",
+        "C": "-1",
+        "Ra": "2.725",
+        "Ec": "3.870"
+      }
+    },
+    {
+      "run": 5,
+      "coded_factors": {
+        "fz": -1.0,
+        "ap": -1.0,
+        "Vc": 1.0,
+        "vb": -1.0,
+        "C": -1.0
+      },
+      "measured_responses": {
+        "Ra": 0.312,
+        "Ec": 3.7
+      },
+      "source_cells": {
+        "fz": "-1",
+        "ap": "-1",
+        "Vc": "1",
+        "vb": "-1",
+        "C": "-1",
+        "Ra": "0.312",
+        "Ec": "3.700"
+      }
+    },
+    {
+      "run": 6,
+      "coded_factors": {
+        "fz": 1.0,
+        "ap": -1.0,
+        "Vc": 1.0,
+        "vb": -1.0,
+        "C": -1.0
+      },
+      "measured_responses": {
+        "Ra": null,
+        "Ec": 3.575
+      },
+      "source_cells": {
+        "fz": "1",
+        "ap": "-1",
+        "Vc": "1",
+        "vb": "-1",
+        "C": "-1",
+        "Ra": "-",
+        "Ec": "3.575"
+      }
+    },
+    {
+      "run": 7,
+      "coded_factors": {
+        "fz": -1.0,
+        "ap": 1.0,
+        "Vc": 1.0,
+        "vb": -1.0,
+        "C": -1.0
+      },
+      "measured_responses": {
+        "Ra": 0.41,
+        "Ec": 3.615
+      },
+      "source_cells": {
+        "fz": "-1",
+        "ap": "1",
+        "Vc": "1",
+        "vb": "-1",
+        "C": "-1",
+        "Ra": "0.410",
+        "Ec": "3.615"
+      }
+    },
+    {
+      "run": 8,
+      "coded_factors": {
+        "fz": 1.0,
+        "ap": 1.0,
+        "Vc": 1.0,
+        "vb": -1.0,
+        "C": -1.0
+      },
+      "measured_responses": {
+        "Ra": 1.968,
+        "Ec": 3.3
+      },
+      "source_cells": {
+        "fz": "1",
+        "ap": "1",
+        "Vc": "1",
+        "vb": "-1",
+        "C": "-1",
+        "Ra": "1.968",
+        "Ec": "3.300"
+      }
+    },
+    {
+      "run": 9,
+      "coded_factors": {
+        "fz": -1.0,
+        "ap": -1.0,
+        "Vc": -1.0,
+        "vb": 1.0,
+        "C": -1.0
+      },
+      "measured_responses": {
+        "Ra": 0.447,
+        "Ec": 5.595
+      },
+      "source_cells": {
+        "fz": "-1",
+        "ap": "-1",
+        "Vc": "-1",
+        "vb": "1",
+        "C": "-1",
+        "Ra": "0.447",
+        "Ec": "5.595"
+      }
+    },
+    {
+      "run": 10,
+      "coded_factors": {
+        "fz": 1.0,
+        "ap": -1.0,
+        "Vc": -1.0,
+        "vb": 1.0,
+        "C": -1.0
+      },
+      "measured_responses": {
+        "Ra": 1.917,
+        "Ec": null
+      },
+      "source_cells": {
+        "fz": "1",
+        "ap": "-1",
+        "Vc": "-1",
+        "vb": "1",
+        "C": "-1",
+        "Ra": "1.917",
+        "Ec": "-"
+      }
+    },
+    {
+      "run": 11,
+      "coded_factors": {
+        "fz": -1.0,
+        "ap": 1.0,
+        "Vc": -1.0,
+        "vb": 1.0,
+        "C": -1.0
+      },
+      "measured_responses": {
+        "Ra": 0.375,
+        "Ec": 7.025
+      },
+      "source_cells": {
+        "fz": "-1",
+        "ap": "1",
+        "Vc": "-1",
+        "vb": "1",
+        "C": "-1",
+        "Ra": "0.375",
+        "Ec": "7.025"
+      }
+    },
+    {
+      "run": 12,
+      "coded_factors": {
+        "fz": 1.0,
+        "ap": 1.0,
+        "Vc": -1.0,
+        "vb": 1.0,
+        "C": -1.0
+      },
+      "measured_responses": {
+        "Ra": 3.015,
+        "Ec": 5.635
+      },
+      "source_cells": {
+        "fz": "1",
+        "ap": "1",
+        "Vc": "-1",
+        "vb": "1",
+        "C": "-1",
+        "Ra": "3.015",
+        "Ec": "5.635"
+      }
+    },
+    {
+      "run": 13,
+      "coded_factors": {
+        "fz": -1.0,
+        "ap": -1.0,
+        "Vc": 1.0,
+        "vb": 1.0,
+        "C": -1.0
+      },
+      "measured_responses": {
+        "Ra": 0.762,
+        "Ec": 5.24
+      },
+      "source_cells": {
+        "fz": "-1",
+        "ap": "-1",
+        "Vc": "1",
+        "vb": "1",
+        "C": "-1",
+        "Ra": "0.762",
+        "Ec": "5.240"
+      }
+    },
+    {
+      "run": 14,
+      "coded_factors": {
+        "fz": 1.0,
+        "ap": -1.0,
+        "Vc": 1.0,
+        "vb": 1.0,
+        "C": -1.0
+      },
+      "measured_responses": {
+        "Ra": 1.118,
+        "Ec": 6.41
+      },
+      "source_cells": {
+        "fz": "1",
+        "ap": "-1",
+        "Vc": "1",
+        "vb": "1",
+        "C": "-1",
+        "Ra": "1.118",
+        "Ec": "6.410"
+      }
+    },
+    {
+      "run": 15,
+      "coded_factors": {
+        "fz": -1.0,
+        "ap": 1.0,
+        "Vc": 1.0,
+        "vb": 1.0,
+        "C": -1.0
+      },
+      "measured_responses": {
+        "Ra": 0.442,
+        "Ec": 6.16
+      },
+      "source_cells": {
+        "fz": "-1",
+        "ap": "1",
+        "Vc": "1",
+        "vb": "1",
+        "C": "-1",
+        "Ra": "0.442",
+        "Ec": "6.160"
+      }
+    },
+    {
+      "run": 16,
+      "coded_factors": {
+        "fz": 1.0,
+        "ap": 1.0,
+        "Vc": 1.0,
+        "vb": 1.0,
+        "C": -1.0
+      },
+      "measured_responses": {
+        "Ra": 2.732,
+        "Ec": 5.68
+      },
+      "source_cells": {
+        "fz": "1",
+        "ap": "1",
+        "Vc": "1",
+        "vb": "1",
+        "C": "-1",
+        "Ra": "2.732",
+        "Ec": "5.680"
+      }
+    },
+    {
+      "run": 17,
+      "coded_factors": {
+        "fz": -1.0,
+        "ap": -1.0,
+        "Vc": -1.0,
+        "vb": -1.0,
+        "C": 1.0
+      },
+      "measured_responses": {
+        "Ra": 0.658,
+        "Ec": 4.455
+      },
+      "source_cells": {
+        "fz": "-1",
+        "ap": "-1",
+        "Vc": "-1",
+        "vb": "-1",
+        "C": "1",
+        "Ra": "0.658",
+        "Ec": "4.455"
+      }
+    },
+    {
+      "run": 18,
+      "coded_factors": {
+        "fz": 1.0,
+        "ap": -1.0,
+        "Vc": -1.0,
+        "vb": -1.0,
+        "C": 1.0
+      },
+      "measured_responses": {
+        "Ra": 2.058,
+        "Ec": 3.425
+      },
+      "source_cells": {
+        "fz": "1",
+        "ap": "-1",
+        "Vc": "-1",
+        "vb": "-1",
+        "C": "1",
+        "Ra": "2.058",
+        "Ec": "3.425"
+      }
+    },
+    {
+      "run": 19,
+      "coded_factors": {
+        "fz": -1.0,
+        "ap": 1.0,
+        "Vc": -1.0,
+        "vb": -1.0,
+        "C": 1.0
+      },
+      "measured_responses": {
+        "Ra": 0.483,
+        "Ec": 4.885
+      },
+      "source_cells": {
+        "fz": "-1",
+        "ap": "1",
+        "Vc": "-1",
+        "vb": "-1",
+        "C": "1",
+        "Ra": "0.483",
+        "Ec": "4.885"
+      }
+    },
+    {
+      "run": 20,
+      "coded_factors": {
+        "fz": 1.0,
+        "ap": 1.0,
+        "Vc": -1.0,
+        "vb": -1.0,
+        "C": 1.0
+      },
+      "measured_responses": {
+        "Ra": 2.333,
+        "Ec": 4.29
+      },
+      "source_cells": {
+        "fz": "1",
+        "ap": "1",
+        "Vc": "-1",
+        "vb": "-1",
+        "C": "1",
+        "Ra": "2.333",
+        "Ec": "4.290"
+      }
+    },
+    {
+      "run": 21,
+      "coded_factors": {
+        "fz": -1.0,
+        "ap": -1.0,
+        "Vc": 1.0,
+        "vb": -1.0,
+        "C": 1.0
+      },
+      "measured_responses": {
+        "Ra": 0.635,
+        "Ec": 3.925
+      },
+      "source_cells": {
+        "fz": "-1",
+        "ap": "-1",
+        "Vc": "1",
+        "vb": "-1",
+        "C": "1",
+        "Ra": "0.635",
+        "Ec": "3.925"
+      }
+    },
+    {
+      "run": 22,
+      "coded_factors": {
+        "fz": 1.0,
+        "ap": -1.0,
+        "Vc": 1.0,
+        "vb": -1.0,
+        "C": 1.0
+      },
+      "measured_responses": {
+        "Ra": 1.722,
+        "Ec": 3.31
+      },
+      "source_cells": {
+        "fz": "1",
+        "ap": "-1",
+        "Vc": "1",
+        "vb": "-1",
+        "C": "1",
+        "Ra": "1.722",
+        "Ec": "3.310"
+      }
+    },
+    {
+      "run": 23,
+      "coded_factors": {
+        "fz": -1.0,
+        "ap": 1.0,
+        "Vc": 1.0,
+        "vb": -1.0,
+        "C": 1.0
+      },
+      "measured_responses": {
+        "Ra": 0.453,
+        "Ec": 3.39
+      },
+      "source_cells": {
+        "fz": "-1",
+        "ap": "1",
+        "Vc": "1",
+        "vb": "-1",
+        "C": "1",
+        "Ra": "0.453",
+        "Ec": "3.390"
+      }
+    },
+    {
+      "run": 24,
+      "coded_factors": {
+        "fz": 1.0,
+        "ap": 1.0,
+        "Vc": 1.0,
+        "vb": -1.0,
+        "C": 1.0
+      },
+      "measured_responses": {
+        "Ra": 1.345,
+        "Ec": 3.38
+      },
+      "source_cells": {
+        "fz": "1",
+        "ap": "1",
+        "Vc": "1",
+        "vb": "-1",
+        "C": "1",
+        "Ra": "1.345",
+        "Ec": "3.380"
+      }
+    },
+    {
+      "run": 25,
+      "coded_factors": {
+        "fz": -1.0,
+        "ap": -1.0,
+        "Vc": -1.0,
+        "vb": 1.0,
+        "C": 1.0
+      },
+      "measured_responses": {
+        "Ra": 0.822,
+        "Ec": 5.9
+      },
+      "source_cells": {
+        "fz": "-1",
+        "ap": "-1",
+        "Vc": "-1",
+        "vb": "1",
+        "C": "1",
+        "Ra": "0.822",
+        "Ec": "5.900"
+      }
+    },
+    {
+      "run": 26,
+      "coded_factors": {
+        "fz": 1.0,
+        "ap": -1.0,
+        "Vc": -1.0,
+        "vb": 1.0,
+        "C": 1.0
+      },
+      "measured_responses": {
+        "Ra": 2.777,
+        "Ec": 5.12
+      },
+      "source_cells": {
+        "fz": "1",
+        "ap": "-1",
+        "Vc": "-1",
+        "vb": "1",
+        "C": "1",
+        "Ra": "2.777",
+        "Ec": "5.120"
+      }
+    },
+    {
+      "run": 27,
+      "coded_factors": {
+        "fz": -1.0,
+        "ap": 1.0,
+        "Vc": -1.0,
+        "vb": 1.0,
+        "C": 1.0
+      },
+      "measured_responses": {
+        "Ra": 0.51,
+        "Ec": 7.58
+      },
+      "source_cells": {
+        "fz": "-1",
+        "ap": "1",
+        "Vc": "-1",
+        "vb": "1",
+        "C": "1",
+        "Ra": "0.510",
+        "Ec": "7.580"
+      }
+    },
+    {
+      "run": 28,
+      "coded_factors": {
+        "fz": 1.0,
+        "ap": 1.0,
+        "Vc": -1.0,
+        "vb": 1.0,
+        "C": 1.0
+      },
+      "measured_responses": {
+        "Ra": 2.565,
+        "Ec": 6.04
+      },
+      "source_cells": {
+        "fz": "1",
+        "ap": "1",
+        "Vc": "-1",
+        "vb": "1",
+        "C": "1",
+        "Ra": "2.565",
+        "Ec": "6.040"
+      }
+    },
+    {
+      "run": 29,
+      "coded_factors": {
+        "fz": -1.0,
+        "ap": -1.0,
+        "Vc": 1.0,
+        "vb": 1.0,
+        "C": 1.0
+      },
+      "measured_responses": {
+        "Ra": 0.72,
+        "Ec": 7.73
+      },
+      "source_cells": {
+        "fz": "-1",
+        "ap": "-1",
+        "Vc": "1",
+        "vb": "1",
+        "C": "1",
+        "Ra": "0.720",
+        "Ec": "7.730"
+      }
+    },
+    {
+      "run": 30,
+      "coded_factors": {
+        "fz": 1.0,
+        "ap": -1.0,
+        "Vc": 1.0,
+        "vb": 1.0,
+        "C": 1.0
+      },
+      "measured_responses": {
+        "Ra": 2.233,
+        "Ec": 4.73
+      },
+      "source_cells": {
+        "fz": "1",
+        "ap": "-1",
+        "Vc": "1",
+        "vb": "1",
+        "C": "1",
+        "Ra": "2.233",
+        "Ec": "4.730"
+      }
+    },
+    {
+      "run": 31,
+      "coded_factors": {
+        "fz": -1.0,
+        "ap": 1.0,
+        "Vc": 1.0,
+        "vb": 1.0,
+        "C": 1.0
+      },
+      "measured_responses": {
+        "Ra": 0.473,
+        "Ec": 6.245
+      },
+      "source_cells": {
+        "fz": "-1",
+        "ap": "1",
+        "Vc": "1",
+        "vb": "1",
+        "C": "1",
+        "Ra": "0.473",
+        "Ec": "6.245"
+      }
+    },
+    {
+      "run": 32,
+      "coded_factors": {
+        "fz": 1.0,
+        "ap": 1.0,
+        "Vc": 1.0,
+        "vb": 1.0,
+        "C": 1.0
+      },
+      "measured_responses": {
+        "Ra": 2.545,
+        "Ec": 5.225
+      },
+      "source_cells": {
+        "fz": "1",
+        "ap": "1",
+        "Vc": "1",
+        "vb": "1",
+        "C": "1",
+        "Ra": "2.545",
+        "Ec": "5.225"
+      }
+    },
+    {
+      "run": 33,
+      "coded_factors": {
+        "fz": -1.682,
+        "ap": 0.0,
+        "Vc": 0.0,
+        "vb": 0.0,
+        "C": 0.0
+      },
+      "measured_responses": {
+        "Ra": 0.1,
+        "Ec": 5.384
+      },
+      "source_cells": {
+        "fz": "-1.682",
+        "ap": "0",
+        "Vc": "0",
+        "vb": "0",
+        "C": "0",
+        "Ra": "0.100",
+        "Ec": "5.384"
+      }
+    },
+    {
+      "run": 34,
+      "coded_factors": {
+        "fz": 1.682,
+        "ap": 0.0,
+        "Vc": 0.0,
+        "vb": 0.0,
+        "C": 0.0
+      },
+      "measured_responses": {
+        "Ra": 2.841,
+        "Ec": 4.031
+      },
+      "source_cells": {
+        "fz": "1.682",
+        "ap": "0",
+        "Vc": "0",
+        "vb": "0",
+        "C": "0",
+        "Ra": "2.841",
+        "Ec": "4.031"
+      }
+    },
+    {
+      "run": 35,
+      "coded_factors": {
+        "fz": 0.0,
+        "ap": -1.682,
+        "Vc": 0.0,
+        "vb": 0.0,
+        "C": 0.0
+      },
+      "measured_responses": {
+        "Ra": 0.35,
+        "Ec": 5.177
+      },
+      "source_cells": {
+        "fz": "0",
+        "ap": "-1.682",
+        "Vc": "0",
+        "vb": "0",
+        "C": "0",
+        "Ra": "0.350",
+        "Ec": "5.177"
+      }
+    },
+    {
+      "run": 36,
+      "coded_factors": {
+        "fz": 0.0,
+        "ap": 1.682,
+        "Vc": 0.0,
+        "vb": 0.0,
+        "C": 0.0
+      },
+      "measured_responses": {
+        "Ra": 1.573,
+        "Ec": 5.129
+      },
+      "source_cells": {
+        "fz": "0",
+        "ap": "1.682",
+        "Vc": "0",
+        "vb": "0",
+        "C": "0",
+        "Ra": "1.573",
+        "Ec": "5.129"
+      }
+    },
+    {
+      "run": 37,
+      "coded_factors": {
+        "fz": 0.0,
+        "ap": 0.0,
+        "Vc": -1.682,
+        "vb": 0.0,
+        "C": 0.0
+      },
+      "measured_responses": {
+        "Ra": 0.65,
+        "Ec": 6.77
+      },
+      "source_cells": {
+        "fz": "0",
+        "ap": "0",
+        "Vc": "-1.682",
+        "vb": "0",
+        "C": "0",
+        "Ra": "0.650",
+        "Ec": "6.770"
+      }
+    },
+    {
+      "run": 38,
+      "coded_factors": {
+        "fz": 0.0,
+        "ap": 0.0,
+        "Vc": 1.682,
+        "vb": 0.0,
+        "C": 0.0
+      },
+      "measured_responses": {
+        "Ra": 0.44,
+        "Ec": 4.18
+      },
+      "source_cells": {
+        "fz": "0",
+        "ap": "0",
+        "Vc": "1.682",
+        "vb": "0",
+        "C": "0",
+        "Ra": "0.440",
+        "Ec": "4.180"
+      }
+    },
+    {
+      "run": 39,
+      "coded_factors": {
+        "fz": 0.0,
+        "ap": 0.0,
+        "Vc": 0.0,
+        "vb": 0.0,
+        "C": 0.0
+      },
+      "measured_responses": {
+        "Ra": 0.343,
+        "Ec": 4.75
+      },
+      "source_cells": {
+        "fz": "0",
+        "ap": "0",
+        "Vc": "0",
+        "vb": "0",
+        "C": "0",
+        "Ra": "0.343",
+        "Ec": "4.750"
+      }
+    },
+    {
+      "run": 40,
+      "coded_factors": {
+        "fz": 0.0,
+        "ap": 0.0,
+        "Vc": 0.0,
+        "vb": 0.0,
+        "C": 0.0
+      },
+      "measured_responses": {
+        "Ra": 0.54,
+        "Ec": 4.88
+      },
+      "source_cells": {
+        "fz": "0",
+        "ap": "0",
+        "Vc": "0",
+        "vb": "0",
+        "C": "0",
+        "Ra": "0.540",
+        "Ec": "4.880"
+      }
+    },
+    {
+      "run": 41,
+      "coded_factors": {
+        "fz": 0.0,
+        "ap": 0.0,
+        "Vc": 0.0,
+        "vb": 0.0,
+        "C": 0.0
+      },
+      "measured_responses": {
+        "Ra": 0.68,
+        "Ec": 4.48
+      },
+      "source_cells": {
+        "fz": "0",
+        "ap": "0",
+        "Vc": "0",
+        "vb": "0",
+        "C": "0",
+        "Ra": "0.680",
+        "Ec": "4.480"
+      }
+    }
+  ]
+}
