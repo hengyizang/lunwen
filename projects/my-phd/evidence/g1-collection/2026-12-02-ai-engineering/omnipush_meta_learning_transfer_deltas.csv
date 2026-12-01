@@ -1,0 +1,6 @@
+evaluation_scope,delta_normalized_rmse_meta_minus_pooled,relative_rmse_reduction_pct,delta_negative_log_predictive_density_meta_minus_pooled,delta_distance_equivalent_mm_meta_minus_pooled
+omnipush,-0.103,31.402,-0.27,-2.3
+pooled_out_of_distribution,-0.043,8.398,-0.13,-0.9
+different_surface,-0.048,14.414,-0.69,-1.1
+different_objects,-0.043,7.155,0.29,-1.0
+different_objects_and_surface,-0.045,8.007,0.01,-1.0

@@ -1,0 +1,10 @@
+wafer_pattern,original_labeled_maps,original_train_maps,heldout_test_maps,training_maps_after_augmentation,added_training_views
+Center,4294,3435,859,10000,6565
+Donut,555,444,111,10000,9556
+Edge-loc,5189,4151,1038,10000,5849
+Edge-ring,9680,7744,1936,10000,2256
+Loc,3593,2874,719,10000,7126
+Near-full,149,119,30,10000,9881
+Random,866,693,173,10000,9307
+Scratch,1193,954,239,10000,9046
+None,147431,117945,29486,117945,0
