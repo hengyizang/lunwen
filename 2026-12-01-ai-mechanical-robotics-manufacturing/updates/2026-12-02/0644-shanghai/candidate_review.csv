@@ -1,0 +1,4 @@
+candidate,domain_zh,decision,official_source,decision_basis_zh
+TacVerse: cross-sensor vision-based tactile benchmark (Lan-2025/Tactile),机电一体化,纳入 D48/P45,https://doi.org/10.1002/adrr.70169,"有 106,800 张真实传感器图像、CC BY 4.0、固定 trial/trajectory 划分、三类任务与跨设备实际 AI 结果；满足核心门槛。"
+TacVerse: large-scale bimanual visuo-tactile manipulation dataset (TacVerse/TacVerse),机器人/机电一体化,暂不纳入核心,https://huggingface.co/datasets/TacVerse/TacVerse,"这是 2026-12-01 更新的同名但不同数据集，页面称 650 GB、75,000+ episodes、CC BY-SA 4.0；本轮未核到与当前发布版本对应的论文级固定 AI 基准、划分和结果，不能因更新更近就替代 D48。"
+Multi-Sensor Condition-Monitoring Dataset of a Brushed DC Servo Motor v13,机电一体化,暂不纳入核心,https://data.mendeley.com/datasets/g28trvywnx/13,有原始多传感器记录和 CC BY 4.0，但配套 Data in Brief 主要描述采集与建议划分，未在该版本上执行并报告实际 AI 模型结果。
