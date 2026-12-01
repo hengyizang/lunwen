@@ -1,0 +1,10 @@
+parameter_group,material,laser_power_W,scan_speed_mm_s,spot_radius_um_as_in_table_3,volumetric_energy_density_J_mm3_as_reported,optical_melting_state,repeated_tracks,track_length_mm,powder_layer_thickness_um
+1,316L,50,50,80,49.8,LOM,4,60,50
+2,316L,60,60,80,49.8,LOM,4,60,50
+3,316L,70,70,80,49.8,LOM,4,60,50
+4,316L,120,28.8,80,207.3,NM,4,60,50
+5,316L,125,30,80,207.3,NM,4,60,50
+6,316L,130,31.2,80,207.3,NM,4,60,50
+7,316L,180,18,80,497.6,OM,4,60,50
+8,316L,200,20,80,497.6,OM,4,60,50
+9,316L,220,22,80,497.6,OM,4,60,50

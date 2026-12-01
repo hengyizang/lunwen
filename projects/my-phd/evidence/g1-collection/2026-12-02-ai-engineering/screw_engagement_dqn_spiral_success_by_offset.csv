@@ -1,0 +1,13 @@
+screw_size,search_method,initial_offset_mm,engagement_success_pct
+M8,DQN,0.5,95
+M8,DQN,1.0,100
+M8,DQN,1.5,92
+M8,DQN,2.0,88
+M8,DQN,2.5,70
+M8,DQN,3.0,59
+M8,Spiral_search,0.5,98
+M8,Spiral_search,1.0,93
+M8,Spiral_search,1.5,95
+M8,Spiral_search,2.0,100
+M8,Spiral_search,2.5,100
+M8,Spiral_search,3.0,85

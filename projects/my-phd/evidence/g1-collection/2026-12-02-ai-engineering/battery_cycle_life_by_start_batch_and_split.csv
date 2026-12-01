@@ -1,0 +1,6 @@
+batch_start_date,publication_split,unique_cells,unique_charge_policy_triplets,constant_rate_cells,stepping_up_cells,stepping_down_cells,median_first_stage_c_rate,median_switch_soc_pct,median_second_stage_c_rate,lifespan_min_cycles,lifespan_p25_cycles,lifespan_median_cycles,lifespan_p75_cycles,lifespan_max_cycles,lifespan_at_most_550_cycles_n,lifespan_over_550_cycles_n
+2017-05-12,primary_test,21,20,5,0,16,5.4,50.0,3.6,534,651,854,1014,2237,1,20
+2017-05-12,train,20,20,5,0,15,5.4,50.0,3.6,559,707.75,788.0,894.0,2160,0,20
+2017-06-30,primary_test,22,21,2,9,11,4.85,35.5,4.775,148,465.25,486.0,507.25,713,20,2
+2017-06-30,train,21,21,1,10,10,4.8,37.0,4.8,300,461,477,492,527,21,0
+2018-04-12,secondary_test,40,8,4,3,33,5.3,45.0,4.3,541,827.25,964.5,1122.75,1935,1,39

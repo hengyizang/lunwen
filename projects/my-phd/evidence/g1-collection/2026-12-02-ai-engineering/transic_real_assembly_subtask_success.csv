@@ -1,0 +1,41 @@
+real_subtask,method,evaluation_trials,reported_success_percent,derived_successes
+Stabilize,TRANSIC,20,100,20
+Stabilize,Direct_transfer,20,10,2
+Stabilize,Domain_randomization_and_data_augmentation,20,35,7
+Stabilize,BC_fine_tune,20,55,11
+Stabilize,IQL_fine_tune,20,0,0
+Stabilize,HG_DAgger,20,65,13
+Stabilize,IWR,20,65,13
+Stabilize,BC,20,40,8
+Stabilize,BC_RNN,20,40,8
+Stabilize,IQL,20,5,1
+Reach and Grasp,TRANSIC,20,95,19
+Reach and Grasp,Direct_transfer,20,35,7
+Reach and Grasp,Domain_randomization_and_data_augmentation,20,60,12
+Reach and Grasp,BC_fine_tune,20,35,7
+Reach and Grasp,IQL_fine_tune,20,0,0
+Reach and Grasp,HG_DAgger,20,30,6
+Reach and Grasp,IWR,20,40,8
+Reach and Grasp,BC,20,25,5
+Reach and Grasp,BC_RNN,20,0,0
+Reach and Grasp,IQL,20,5,1
+Insert,TRANSIC,20,45,9
+Insert,Direct_transfer,20,0,0
+Insert,Domain_randomization_and_data_augmentation,20,15,3
+Insert,BC_fine_tune,20,15,3
+Insert,IQL_fine_tune,20,25,5
+Insert,HG_DAgger,20,35,7
+Insert,IWR,20,40,8
+Insert,BC,20,10,2
+Insert,BC_RNN,20,5,1
+Insert,IQL,20,0,0
+Screw,TRANSIC,20,85,17
+Screw,Direct_transfer,20,0,0
+Screw,Domain_randomization_and_data_augmentation,20,35,7
+Screw,BC_fine_tune,20,50,10
+Screw,IQL_fine_tune,20,65,13
+Screw,HG_DAgger,20,40,8
+Screw,IWR,20,40,8
+Screw,BC,20,15,3
+Screw,BC_RNN,20,25,5
+Screw,IQL,20,0,0

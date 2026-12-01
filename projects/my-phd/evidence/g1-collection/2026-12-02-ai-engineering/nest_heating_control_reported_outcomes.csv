@@ -1,0 +1,7 @@
+setting,test_controller,reference_controller,metric,value,unit,scope,source_section
+simulation,DRL_basic,RBC,relative_heating_cost_reduction,66.7,percent,averaged over simulation month,7.3
+simulation,DRL_u,DRL_basic,relative_heating_cost_reduction,44,percent,averaged over simulation month,7.3
+simulation,DRL_u_uT,DRL_u,relative_heating_cost_reduction,11.5,percent,averaged over simulation month,7.3
+living_lab,DRL_u_uT,RBC,relative_heating_cost_reduction,79,percent,66 h each on separate weather-matched periods,7.1 and 7.8
+living_lab,DRL_u_uT,,accumulated_comfort_violation,7,kelvin_hour,66 h total trial,7.8
+living_lab,DRL_u_uT,,mean_excursion_beyond_comfort_bounds,0.32,degree_Celsius,as reported with the 7 K h violation,7.8
