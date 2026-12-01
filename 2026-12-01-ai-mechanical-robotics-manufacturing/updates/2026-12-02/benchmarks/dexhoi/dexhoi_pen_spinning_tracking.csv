@@ -1,0 +1,3 @@
+robot_hand,reference_hz,simulator,simulation_hz,training_steps_per_policy,tracking_success_percent,metric_denominator,paper_url
+Wuji Hand 2,400,MuJoCo Warp,2000,30000,92.36,total reference duration,https://arxiv.org/abs/2611.39826v1
+Sharpa Wave W01,400,MuJoCo Warp,2000,30000,90.52,total reference duration,https://arxiv.org/abs/2611.39826v1

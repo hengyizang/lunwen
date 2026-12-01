@@ -1,0 +1,7 @@
+task,trials_per_policy,tacinno_vla_success_pct,simpletouch_success_pct,tacinno_minus_simpletouch_pp,source
+insert_hole,100,95,94,1,https://arxiv.org/html/2611.26405v3
+insert_tube,100,95,93,2,https://arxiv.org/html/2611.26405v3
+lift_bottle,100,78,82,-4,https://arxiv.org/html/2611.26405v3
+lift_can,100,88,65,23,https://arxiv.org/html/2611.26405v3
+pull_out_key,100,94,54,40,https://arxiv.org/html/2611.26405v3
+put_bottle_in_shelf,100,75,73,2,https://arxiv.org/html/2611.26405v3

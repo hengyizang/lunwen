@@ -1,0 +1,17 @@
+filename,policy,batch,source_rows,conditions,source_successes_including_shared_baseline,published_file_bytes,source_url
+GROOT_p2.csv,GROOT,p2,900,9,517,28038,https://arxiv.org/src/2611.41730v1/anc/release/outcomes/GROOT_p2.csv
+GROOT_p2g_corr.csv,GROOT,p2g_corr,900,9,551,28538,https://arxiv.org/src/2611.41730v1/anc/release/outcomes/GROOT_p2g_corr.csv
+GROOT_p2g_diag.csv,GROOT,p2g_diag,400,4,252,12038,https://arxiv.org/src/2611.41730v1/anc/release/outcomes/GROOT_p2g_diag.csv
+GROOT_p2g_rep1.csv,GROOT,p2g_rep1,800,8,502,24638,https://arxiv.org/src/2611.41730v1/anc/release/outcomes/GROOT_p2g_rep1.csv
+GROOT_p2g_rep2.csv,GROOT,p2g_rep2,800,8,498,24638,https://arxiv.org/src/2611.41730v1/anc/release/outcomes/GROOT_p2g_rep2.csv
+PI05_p2.csv,PI05,p2,900,9,317,28038,https://arxiv.org/src/2611.41730v1/anc/release/outcomes/PI05_p2.csv
+PI05_p2g_corr.csv,PI05,p2g_corr,900,9,253,28538,https://arxiv.org/src/2611.41730v1/anc/release/outcomes/PI05_p2g_corr.csv
+PI05_p2g_diag.csv,PI05,p2g_diag,400,4,105,12038,https://arxiv.org/src/2611.41730v1/anc/release/outcomes/PI05_p2g_diag.csv
+TAU0_p2.csv,TAU0,p2,900,9,407,28038,https://arxiv.org/src/2611.41730v1/anc/release/outcomes/TAU0_p2.csv
+TAU0_p2g_corr.csv,TAU0,p2g_corr,900,9,349,28538,https://arxiv.org/src/2611.41730v1/anc/release/outcomes/TAU0_p2g_corr.csv
+TAU0_p2g_diag.csv,TAU0,p2g_diag,400,4,164,12038,https://arxiv.org/src/2611.41730v1/anc/release/outcomes/TAU0_p2g_diag.csv
+TAU0_p2g_rep1.csv,TAU0,p2g_rep1,800,8,305,24638,https://arxiv.org/src/2611.41730v1/anc/release/outcomes/TAU0_p2g_rep1.csv
+TAU0_p2g_rep2.csv,TAU0,p2g_rep2,800,8,327,24638,https://arxiv.org/src/2611.41730v1/anc/release/outcomes/TAU0_p2g_rep2.csv
+XVLA_p2.csv,XVLA,p2,900,9,321,28038,https://arxiv.org/src/2611.41730v1/anc/release/outcomes/XVLA_p2.csv
+XVLA_p2g_corr.csv,XVLA,p2g_corr,900,9,307,28538,https://arxiv.org/src/2611.41730v1/anc/release/outcomes/XVLA_p2g_corr.csv
+XVLA_p2g_diag.csv,XVLA,p2g_diag,400,4,140,12038,https://arxiv.org/src/2611.41730v1/anc/release/outcomes/XVLA_p2g_diag.csv

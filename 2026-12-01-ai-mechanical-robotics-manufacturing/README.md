@@ -1,15 +1,15 @@
 # AI × 机械、机器人、机电一体化与智能制造
 
-**核心清单含 24 个数据集，文献表含 26 条研究记录。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
+**核心清单含 35 个数据集，文献表含 37 条研究记录。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
 
-[数据集主清单](datasets.csv) · [最新增量、清洗表与独立 AI 实验](updates/2026-12-01/ai-evidence/) · [文献表](papers/papers.csv) · [中文阅读笔记](papers/reading_notes_zh.md) · [BibTeX](papers/references.bib)
+[数据集主清单](datasets.csv) · [12 月 2 日新增数据、清洗表与 AI 验证](updates/2026-12-02/benchmarks/) · [12 月 1 日增量与 AI 实验](updates/2026-12-01/ai-evidence/) · [文献表](papers/papers.csv) · [中文阅读笔记](papers/reading_notes_zh.md) · [BibTeX](papers/references.bib)
 
 | 方向 | 核心数据集 | 示例及所测问题 |
 |---|---:|---|
-| AI × 机械 | 5 | [Ground-Wing](updates/2026-12-01/ai-evidence/ground_wing/) 的 770 个工况用于检验流场神经代理模型；[AeroZoo](data/aerozoo/) 提供边界条件外推基准。 |
-| AI × 机器人 | 8 | [HUMANO](updates/2026-12-01/ai-evidence/humano/) 按同分布与分布外条件评测全身操作策略；[ArmnetBench](data/armnet/) 有真实机械臂逐帧状态与动作。 |
-| AI × 机电一体化 | 4 | [TriSeq](updates/2026-12-01/ai-evidence/triseq/) 比较神经模型重建三轴力的误差；[裂纹转子](data/rotor/) 用于剩余寿命预测。 |
-| AI × 智能制造 | 7 | [VP100](updates/2026-12-01/ai-evidence/vp100/) 用 9 次额外铣削试验做独立确认；[打印质量预测](updates/2026-12-01/ai-evidence/fff_forest/) 附 256 个打印件的逐件折外预测。 |
+| AI × 机械 | 7 | [Ground-Wing](updates/2026-12-01/ai-evidence/ground_wing/) 的 770 个工况用于检验流场神经代理模型；[AeroZoo](data/aerozoo/) 提供边界条件外推基准。 |
+| AI × 机器人 | 12 | [HUMANO](updates/2026-12-01/ai-evidence/humano/) 按同分布与分布外条件评测全身操作策略；[ArmnetBench](data/armnet/) 有真实机械臂逐帧状态与动作。 |
+| AI × 机电一体化 | 5 | [TriSeq](updates/2026-12-01/ai-evidence/triseq/) 比较神经模型重建三轴力的误差；[裂纹转子](data/rotor/) 用于剩余寿命预测。 |
+| AI × 智能制造 | 11 | [VP100](updates/2026-12-01/ai-evidence/vp100/) 用 9 次额外铣削试验做独立确认；[打印质量预测](updates/2026-12-01/ai-evidence/fff_forest/) 附 256 个打印件的逐件折外预测。 |
 
 **如何使用。** 在主清单筛选 `domain_zh`，按 `data_origin_zh` 区分实测与仿真。最后四列说明模型、实验证据、证据类型与出处。`included_directory` 指向已归档表格；对只收录索引或论文评测结果的条目，完整图像、视频和信号从发布方获取。公开访问条件和许可逐项列出。数据及文章沿用各自的引用要求。
 

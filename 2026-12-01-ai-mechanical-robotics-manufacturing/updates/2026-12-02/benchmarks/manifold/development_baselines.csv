@@ -1,0 +1,3 @@
+method,target,evaluation_scope,n_cases,n_geometry_groups,r2,rmse,mae,unit
+Additive RSM,pressure drop,development_leave_one_geometry_out,36,12,0.99812,12.992,8.848,Pa
+GPR,maximum flow deviation,development_leave_one_geometry_out,36,12,0.65517,0.007069,0.005453,dimensionless

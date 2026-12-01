@@ -1,0 +1,17 @@
+source_column,clean_column,meaning_zh,units_or_values,model_input,n_missing,notes_zh
+batch,batch_id,批号,integer,no,0,原始批次主键。1–768为因子设计，769–1000为maximin补充设计。
+label_viability,viability_code,类别,G/Y/R,no,0,G 可成形也可能有缺陷。Y 可成形但有明显短射。R 不可成形。
+Tinj,injection_temperature_c,注射温度,degC,yes,0,注射前工艺设定
+tinj,injection_time_s,注射时间,s,yes,0,注射前工艺设定
+Pinj,injection_pressure_bar,注射压力,bar,yes,0,注射前工艺设定
+Ph,holding_pressure_bar,保压压力,bar,yes,0,注射前工艺设定
+Bp,back_pressure_bar,背压,bar,yes,0,注射前工艺设定
+th,holding_time_s,保压时间,s,yes,0,注射前工艺设定
+P1_weight,part_1_weight_g,第1个零件的重量,g,no,261,成形后称量。保留原空值。
+P2_weight,part_2_weight_g,第2个零件的重量,g,no,261,成形后称量。保留原空值。
+P3_weight,part_3_weight_g,第3个零件的重量,g,no,261,成形后称量。保留原空值。
+P4_weight,part_4_weight_g,第4个零件的重量,g,no,261,成形后称量。保留原空值。
+P5_weight,part_5_weight_g,第5个零件的重量,g,no,262,成形后称量。保留原空值。
+weight_avg,source_mean_weight_g,批次平均重量,g,no,261,保留作者原始均值。未重新计算或填补。
+energy,energy_wh,能耗,Wh,no,223,来源标注为批次关联能耗。保留原空值。
+cycle_time,cycle_time_s,成形周期时间,s,no,0,源表周期时间。未进入模型。

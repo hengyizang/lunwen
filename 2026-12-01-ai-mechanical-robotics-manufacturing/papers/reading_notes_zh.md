@@ -159,3 +159,69 @@ RoboFailAtlas 将机器人失败轨迹按事件、结果和恢复状态标注，
 以四类时序分类器识别工业拧紧错误，在 2,500 次作业上做分层五折。 历史实验使用 v1.2.2；v1.2.4 标签有更新，性能需按版本解读。
 
 2025-08-07 · ITISE 2025 · D15 · [原文](https://www.mdpi.com/2673-4591/101/1/15)
+
+### P27 · TacMind: Benchmarking and Modeling Tactile Interaction for Robotic Manipulation
+
+机器人 · 2026-10-30，修订于 2026-11-27。以预测触觉状态辅助策略生成动作，对 28 个标准任务做域内与域外测试。 表 2 的 34.1% 和 20.2% 是仿真任务成功率。版本以 v2 正文标题为准。
+
+[出版方或作者原文](https://arxiv.org/html/2611.00455v2)
+
+### P28 · TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action
+
+机电一体化 · 2026-11-19，修订于 2026-11-25。把双指触觉信息用于闭环动作控制。六项任务各测 100 个独立种子，平均成功率 87.5%，对照为 76.8%。 公开 800 段均为仿真，论文所用六任务以外的两个任务与另外的实机实验在表中区分。
+
+[出版方或作者原文](https://arxiv.org/html/2611.26405v3)
+
+### P29 · Multi-Objective optimization of injection molding parameters: an experimental SHAP-Guided memetic NSGA-II approach
+
+智能制造 · 2026-10-26。在同一注塑设备上训练工艺代理并用 SHAP 引导多目标优化，七个帕累托设置回到机器上复测。 四组通过批内重量波动门槛。目录中的质量分级实验是对公开表另做的验证。
+
+[出版方或作者原文](https://link.springer.com/article/10.1007/s00170-026-19387-6)
+
+### P30 · Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections
+
+机器人 · 2026-11-30。替换夹爪外观与物理配置，以成对回合测不同 VLA 对图像或机械设置修正的响应。 正文比较五种策略。纠正实验逐回合附件包含四种；结果限于 LIBERO-Spatial 仿真。
+
+[出版方或作者原文](https://arxiv.org/html/2611.41730v1)
+
+### P31 · DexHOI: A Dataset of High-Speed Hand-Object Interactions for Understanding and Learning Dexterous Manipulation
+
+机器人 · 2026-11-29。用高速多视角手物动作重建轨迹，训练仿真灵巧手按 400 Hz 的转笔参考轨迹追踪。 结果以笔未掉落的参考时长占比衡量。官方高帧率实录数据需注册领取。
+
+[出版方或作者原文](https://arxiv.org/html/2611.39826v1)
+
+### P32 · Rosetta Touch: a force-matched tactile dataset across sensors
+
+机电一体化 · 2026-11-30。以 9 个压头、三台设备采集的配对触觉信号适配编码器，再用线性模型读出接触力。 原设备未见压头上法向力 R² 为 0.92–0.99；两台额外 DIGIT 为 0.62 与 −0.02。全量采集有 23 个压头；原始数据目前需向作者申请。
+
+[出版方或作者原文](https://arxiv.org/html/2611.41552v1)
+
+### P33 · Deep learning enables 3D manufacturing inspection from a single image
+
+智能制造 · 2026-11-20。用 3,700 个 CAD 模型的渲染图训练单图三维工业测量模型，在 50 个实体零件上测试。 小件数码相机测量误差 71 µm，大件手机为 164 µm。未核到作者开放的全量训练图像文件。
+
+[出版方或作者原文](https://www.nature.com/articles/s44334-026-00123-7)
+
+### P34 · CAE-Bench: Benchmarking AI Agents for Reusable CAE Solver Development
+
+机械 · 2026-11-16，修订于 2026-11-26。让模型从公开工况开发可复用 CAE 求解器，再以未见工况评分。v2 包括 43 道流体题，涉及 340 个工况。 15 个模型中 GPT-6.2 Astra 在可变物理输入任务上的留出平均分为 42.48/100。该平均分覆盖范围大于流体题子集；数据包需审核。
+
+[出版方或作者原文](https://arxiv.org/html/2611.21273v2)
+
+### P35 · Enhancing weld defect detection in low-resolution environments via selective aggregation transformer super-resolution
+
+智能制造 · 2026-11-25。将选择性聚合 Transformer 超分辨率模型置于焊缝缺陷检测器前端，比较退化图像上的检测质量。 四倍双三次退化时 mAP50 从 0.49 提高到 0.52。这个差值对应特定模拟退化条件。
+
+[出版方或作者原文](https://www.nature.com/articles/s41598-026-82193-3)
+
+### P36 · SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning
+
+机器人 · 2026-11-30。从单次人类仿真示范扩展不同物体与位姿，再在真实双臂机器人上评估零样本迁移。 三项任务各超过 96% 的成功率对应论文最大训练规模。收录的三批 300 段示范可用于查看数据结构。
+
+[出版方或作者原文](https://arxiv.org/html/2611.41502v1)
+
+### P37 · Machine learning and symbolic regression enabled process–performance prediction and inverse design for TOPCon solar cells
+
+智能制造 · 2026-11-20。将工艺参数映射到发射极描述符和电池性能，用机器学习代理及符号回归做预测与逆向设计。 高效配方的公开表以 TCAD 为参考，入库误差单位为效率百分点；这里没有产线或电池实测效率。
+
+[出版方或作者原文](https://pubs.rsc.org/en/content/articlelanding/2026/ee/d6ee06674g)

@@ -1,0 +1,463 @@
+{
+  "input_sha256": "2fe9bfa3f71fb5728fc2115f3a5efbefa764daadea8a59fa46ba6eee3433ffcd",
+  "sklearn": "1.8.0",
+  "numpy": "2.4.2",
+  "seed": 20261201,
+  "predictors": [
+    "injection_temperature_c",
+    "injection_time_s",
+    "injection_pressure_bar",
+    "holding_pressure_bar",
+    "back_pressure_bar",
+    "holding_time_s"
+  ],
+  "class_order": [
+    "G",
+    "Y",
+    "R"
+  ],
+  "rows": 1000,
+  "unique_exact_recipes": 1000,
+  "label_counts": {
+    "G": 691,
+    "Y": 49,
+    "R": 260
+  },
+  "pooled_oof": {
+    "forest": {
+      "accuracy": 0.964,
+      "macro_f1": 0.8834020402981285,
+      "class_recall": {
+        "G": 0.9826338639652678,
+        "Y": 0.7142857142857143,
+        "R": 0.9615384615384616
+      },
+      "confusion_matrix_true_rows_predicted_columns_GYR": [
+        [
+          679,
+          7,
+          5
+        ],
+        [
+          13,
+          35,
+          1
+        ],
+        [
+          1,
+          9,
+          250
+        ]
+      ]
+    },
+    "majority": {
+      "accuracy": 0.691,
+      "macro_f1": 0.2724226296077272,
+      "class_recall": {
+        "G": 1.0,
+        "Y": 0.0,
+        "R": 0.0
+      },
+      "confusion_matrix_true_rows_predicted_columns_GYR": [
+        [
+          691,
+          0,
+          0
+        ],
+        [
+          49,
+          0,
+          0
+        ],
+        [
+          260,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "train_rows": 800,
+      "test_rows": 200,
+      "test_labels": {
+        "G": 139,
+        "Y": 9,
+        "R": 52
+      },
+      "train_majority": "G",
+      "forest": {
+        "accuracy": 0.975,
+        "macro_f1": 0.9063596557756677,
+        "class_recall": {
+          "G": 0.9928057553956835,
+          "Y": 0.8888888888888888,
+          "R": 0.9423076923076923
+        },
+        "confusion_matrix_true_rows_predicted_columns_GYR": [
+          [
+            138,
+            1,
+            0
+          ],
+          [
+            0,
+            8,
+            1
+          ],
+          [
+            0,
+            3,
+            49
+          ]
+        ]
+      },
+      "majority": {
+        "accuracy": 0.695,
+        "macro_f1": 0.27335299901671584,
+        "class_recall": {
+          "G": 1.0,
+          "Y": 0.0,
+          "R": 0.0
+        },
+        "confusion_matrix_true_rows_predicted_columns_GYR": [
+          [
+            139,
+            0,
+            0
+          ],
+          [
+            9,
+            0,
+            0
+          ],
+          [
+            52,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "fold": 2,
+      "train_rows": 800,
+      "test_rows": 200,
+      "test_labels": {
+        "G": 138,
+        "Y": 10,
+        "R": 52
+      },
+      "train_majority": "G",
+      "forest": {
+        "accuracy": 0.965,
+        "macro_f1": 0.8523659949416661,
+        "class_recall": {
+          "G": 0.9927536231884058,
+          "Y": 0.5,
+          "R": 0.9807692307692307
+        },
+        "confusion_matrix_true_rows_predicted_columns_GYR": [
+          [
+            137,
+            1,
+            0
+          ],
+          [
+            5,
+            5,
+            0
+          ],
+          [
+            0,
+            1,
+            51
+          ]
+        ]
+      },
+      "majority": {
+        "accuracy": 0.69,
+        "macro_f1": 0.27218934911242604,
+        "class_recall": {
+          "G": 1.0,
+          "Y": 0.0,
+          "R": 0.0
+        },
+        "confusion_matrix_true_rows_predicted_columns_GYR": [
+          [
+            138,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            52,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "fold": 3,
+      "train_rows": 800,
+      "test_rows": 200,
+      "test_labels": {
+        "G": 138,
+        "Y": 10,
+        "R": 52
+      },
+      "train_majority": "G",
+      "forest": {
+        "accuracy": 0.95,
+        "macro_f1": 0.8804190629939797,
+        "class_recall": {
+          "G": 0.9565217391304348,
+          "Y": 0.8,
+          "R": 0.9615384615384616
+        },
+        "confusion_matrix_true_rows_predicted_columns_GYR": [
+          [
+            132,
+            2,
+            4
+          ],
+          [
+            2,
+            8,
+            0
+          ],
+          [
+            0,
+            2,
+            50
+          ]
+        ]
+      },
+      "majority": {
+        "accuracy": 0.69,
+        "macro_f1": 0.27218934911242604,
+        "class_recall": {
+          "G": 1.0,
+          "Y": 0.0,
+          "R": 0.0
+        },
+        "confusion_matrix_true_rows_predicted_columns_GYR": [
+          [
+            138,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            52,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "fold": 4,
+      "train_rows": 800,
+      "test_rows": 200,
+      "test_labels": {
+        "G": 138,
+        "Y": 10,
+        "R": 52
+      },
+      "train_majority": "G",
+      "forest": {
+        "accuracy": 0.97,
+        "macro_f1": 0.9080821257504205,
+        "class_recall": {
+          "G": 0.9855072463768116,
+          "Y": 0.8,
+          "R": 0.9615384615384616
+        },
+        "confusion_matrix_true_rows_predicted_columns_GYR": [
+          [
+            136,
+            2,
+            0
+          ],
+          [
+            2,
+            8,
+            0
+          ],
+          [
+            1,
+            1,
+            50
+          ]
+        ]
+      },
+      "majority": {
+        "accuracy": 0.69,
+        "macro_f1": 0.27218934911242604,
+        "class_recall": {
+          "G": 1.0,
+          "Y": 0.0,
+          "R": 0.0
+        },
+        "confusion_matrix_true_rows_predicted_columns_GYR": [
+          [
+            138,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            52,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "fold": 5,
+      "train_rows": 800,
+      "test_rows": 200,
+      "test_labels": {
+        "G": 138,
+        "Y": 10,
+        "R": 52
+      },
+      "train_majority": "G",
+      "forest": {
+        "accuracy": 0.96,
+        "macro_f1": 0.8602899999877461,
+        "class_recall": {
+          "G": 0.9855072463768116,
+          "Y": 0.6,
+          "R": 0.9615384615384616
+        },
+        "confusion_matrix_true_rows_predicted_columns_GYR": [
+          [
+            136,
+            1,
+            1
+          ],
+          [
+            4,
+            6,
+            0
+          ],
+          [
+            0,
+            2,
+            50
+          ]
+        ]
+      },
+      "majority": {
+        "accuracy": 0.69,
+        "macro_f1": 0.27218934911242604,
+        "class_recall": {
+          "G": 1.0,
+          "Y": 0.0,
+          "R": 0.0
+        },
+        "confusion_matrix_true_rows_predicted_columns_GYR": [
+          [
+            138,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            52,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "factorial_train_maximin_test": {
+    "train_rows": 768,
+    "test_rows": 232,
+    "train_labels": {
+      "G": 514,
+      "Y": 44,
+      "R": 210
+    },
+    "test_labels": {
+      "G": 177,
+      "Y": 5,
+      "R": 50
+    },
+    "forest": {
+      "accuracy": 0.8405172413793104,
+      "macro_f1": 0.5371560725096078,
+      "class_recall": {
+        "G": 0.943502824858757,
+        "Y": 0.0,
+        "R": 0.56
+      },
+      "confusion_matrix_true_rows_predicted_columns_GYR": [
+        [
+          167,
+          8,
+          2
+        ],
+        [
+          4,
+          0,
+          1
+        ],
+        [
+          15,
+          7,
+          28
+        ]
+      ]
+    },
+    "majority": {
+      "accuracy": 0.7629310344827587,
+      "macro_f1": 0.2885085574572127,
+      "class_recall": {
+        "G": 1.0,
+        "Y": 0.0,
+        "R": 0.0
+      },
+      "confusion_matrix_true_rows_predicted_columns_GYR": [
+        [
+          177,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          50,
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}
