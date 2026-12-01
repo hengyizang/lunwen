@@ -1,0 +1,11 @@
+controller,controller_family,reference_controller,stochastic_runs_per_published_mean,profit_difference_eur,user_satisfaction_difference_pp,charged_energy_difference_kwh,discharged_energy_difference_kwh,transformer_overload_difference_kwh,reward_difference_in_thousands
+AFAP,nonlearning_comparator,RR,100,-0.8,1.0,2.0,0.0,127.0,-12.6
+ALAP,nonlearning_comparator,RR,100,-2.6,1.0,2.0,0.0,95.0,-9.4
+ARS,RL,RR,100,40.3,-46.0,-62.0,107.0,25.0,-2.4
+DDPG,RL,RR,100,47.9,-55.0,-74.0,125.0,32.0,-3.2
+PPO,RL,RR,100,46.3,-53.0,-71.0,123.0,26.0,-2.5
+TD3,RL,RR,100,53.7,-61.0,-82.0,142.0,63.0,-6.3
+TQC,RL,RR,100,24.5,-27.0,-41.0,62.0,24.0,-2.3
+TRPO,RL,RR,100,36.1,-42.0,-66.0,88.0,-4.0,0.5
+MPC,nonlearning_comparator,RR,100,40.4,-23.0,373.0,462.0,172.0,-17.1
+Optimal,offline_upper_bound,RR,100,26.3,1.0,471.0,469.0,-7.0,0.8

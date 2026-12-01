@@ -1,0 +1,17 @@
+paper_table,training_test_regime,model,motor_current_accuracy_pct,vibration_accuracy_pct,vibration_minus_current_pp
+9,train_artificial_test_fatigue,CART,26.8,65.9,39.1
+9,train_artificial_test_fatigue,RF,45.0,64.1,19.1
+9,train_artificial_test_fatigue,BT,38.6,62.3,23.7
+9,train_artificial_test_fatigue,NN,45.5,65.5,20.0
+9,train_artificial_test_fatigue,SVM-PSO,60.9,65.5,4.6
+9,train_artificial_test_fatigue,ELM,45.5,65.9,20.4
+9,train_artificial_test_fatigue,kNN,45.5,63.2,17.7
+9,train_artificial_test_fatigue,Ensemble,45.9,75.0,29.1
+11,train_fatigue_test_other_fatigue,CART,66.7,98.3,31.6
+11,train_fatigue_test_other_fatigue,RF,83.3,98.3,15.0
+11,train_fatigue_test_other_fatigue,BT,81.7,83.3,1.6
+11,train_fatigue_test_other_fatigue,NN,65.8,44.2,-21.6
+11,train_fatigue_test_other_fatigue,SVM-PSO,56.7,75.8,19.1
+11,train_fatigue_test_other_fatigue,ELM,69.2,60.8,-8.4
+11,train_fatigue_test_other_fatigue,kNN,68.3,62.5,-5.8
+11,train_fatigue_test_other_fatigue,Ensemble,93.3,98.3,5.0
