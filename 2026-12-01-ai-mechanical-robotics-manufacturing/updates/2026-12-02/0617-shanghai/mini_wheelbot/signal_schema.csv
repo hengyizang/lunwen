@@ -1,0 +1,12 @@
+field_pattern,description_zh,unit,nominal_rate_hz,cleaning_or_use_note_zh
+time,时间戳,s,1000,轨迹内排序键；不得把相邻时间行随机拆到训练和测试
+"/gyro_i/x,y,z",四只 IMU 的机体系角速度（i=0…3）,rad/s,1000,Transformer 输入之一
+"/accel_i/x,y,z",四只 IMU 的含重力机体系加速度,m/s^2,200,主日志仍为 1 kHz；低速率量会重复/保持，不能当作 1 kHz 独立观测
+"/q_yrp/yaw,roll,pitch",估计的偏航、横滚、俯仰角,rad,1000,MLP 状态
+/dq_yrp/*,姿态角时间导数,rad/s,1000,MLP 状态
+/q_DR/*; /dq_DR/*; /ddq_DR/*,两轮角度、角速度、角加速度,rad; rad/s; rad/s^2,1000,MLP 状态
+/tau_DR_command/*,执行器指令转矩,N·m,167,MLP 动作；低于日志频率
+/setpoint/*,姿态、角速度、轮角和轮速参考,,,论文未给统一更新率
+/vicon_position/*,Vicon 世界坐标位置,m,100,状态估计真值
+/vicon_orientation_wxyz/*,"Vicon 四元数姿态 [w,x,y,z]",,100,状态估计真值；注意四元数顺序
+battery/voltage,电池电压,V,0.5,缓慢变化上下文
