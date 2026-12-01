@@ -1,0 +1,7 @@
+stage_or_task,partition_unit,ordering_or_ratio,leakage_control,remaining_limit
+SSIM 去冗余,相邻帧,SSIM >= 0.99 删除后再划分,减少近重复时间邻居跨集,阈值只能减少图像近重复，不能产生新物体或新传感器
+shape classification,contact trial,按传感器与形状类分层，采集时间排序后连续 60/20/20,同一 contact trial 不跨集,相同 3D 形状与同一传感器仍跨分区；测试的是新接触试次，不是留一形状
+grating classification,完整 trial,按时间排序 60/20/20,同一 trial 全部帧只在一个分区,同一光栅类别和源传感器跨分区
+force regression,完整 trajectory,按时间排序 60/20/20,同一轨迹不跨集,同一球形压头与传感器跨分区
+few-shot force adaptation,target-sensor training partition 内的样本,0.5/1/2.5/5/10% 无放回抽样,validation 用于早停；test 保持不动,论文未在正文表格给出多随机种子不确定性
+MAE pretraining,三个任务的 training partitions,200 epochs；validation/test 全部排除,预训练不接触评测分区,多任务训练分区可能共享传感器特征；这是设计目标而非跨传感器纯零样本结论
