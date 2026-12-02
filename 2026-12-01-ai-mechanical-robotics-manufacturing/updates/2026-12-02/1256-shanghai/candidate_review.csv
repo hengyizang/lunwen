@@ -1,0 +1,5 @@
+candidate,domain_zh,decision,official_source,decision_basis_zh
+PVIS-10K v1.0.0,智能制造,纳入 D49/P46,https://zenodo.org/records/23886365,有真实巡检图像、站点隔离划分、CC BY 4.0、原始文件校验、四个监督模型和零样本模型的精确结果。
+Sidewall and Base Inspection of Glass Containers v1,智能制造,不纳入核心,https://data.mendeley.com/datasets/dw8p6ptv6k/1,2026-12-01 新发布，但条目主要是玻璃容器检查说明和商业系统链接，未提供可训练原始图像、固定基准或实际 AI 评测。
+BLDC_LSEC_Dataset_v1,机电一体化,暂不纳入核心,https://data.mendeley.com/datasets/gphc6wy6p5/1,2026-12-01 发布的 192 次 BLDC 实验、7.61 GB、CC BY 4.0，数据质量较好；本轮未核到在该版本上执行并报告结果的 AI 模型实验。
+BDFD9 v3,智能制造,暂不纳入核心,https://data.mendeley.com/datasets/z49cc7zvfc/3,"有 1,088 张四厂实拍图、近重复组隔离划分和 CC BY 4.0，但未核到与 v3 固定划分对应的已报告 AI 基准；因此不能仅凭数据卡的用途说明进入核心。"
