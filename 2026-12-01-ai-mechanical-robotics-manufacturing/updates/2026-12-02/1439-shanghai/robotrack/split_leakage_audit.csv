@@ -1,0 +1,8 @@
+risk_id,unit,risk,evidence,required_control,severity
+L1,RoboTrack-15M house,同一住宅的 5 回合共享场景；随机按视频切分会把同一房屋分入不同集合,数据卡说明每宅 5 回合、每回合两相机,若自建验证集，按 house 分组,高
+L2,RoboTrack-15M episode pair,同一动作的腕视角与外视角同步，按视频随机切分产生近重复运动泄漏,每回合两相机、同帧索引,按 house+episode 成对分组,高
+L3,RoboTrack-Bench synchronized pair,DROID 12 对、Ego-Exo4D 21 对同步 ego–exo 视角；片段级重采样会跨集合,论文/数据卡共 33 对,评测重划分必须 pair-grouped；官方用途为单一 test,高
+L4,upstream source overlap,部分通用跟踪器预训练来源是否覆盖 DROID/Ego 数据未被逐模型完全审计,论文公开训练数据概览但无法逐帧排重,报告 source-aware 成绩并披露预训练语料,中
+L5,benchmark selection,基准仅 test；禁止用 307 段挑 checkpoint 或调参,数据卡明确单一 test，论文用最终训练步,保持训练/调参不看 benchmark 标签,高
+L6,synthetic visibility,深度 3 cm 规则会把约一半真实自遮挡错标为 visible；修正重渲染未显著改变真实结果,论文限制分析,把它视为标签噪声，不作为真实可见性基准,中
+L7,subgroup uncertainty,除 DROID 外每子源 24–42 段，细小差异方差较大,论文明确要求谨慎解释子组差异,报告片段数与置信区间，避免过度排序,中
