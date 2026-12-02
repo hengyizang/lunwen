@@ -1,0 +1,7 @@
+audit_item,evidence,risk,recommended_reuse_protocol
+experimental unit,"官方 README 为 7,000 个 5 秒 CSV；论文分类表 support 合计 20,300。按各配置传感器数复算 300+1000+1800+1800+3300+3300+4400+4400=20,300。",论文将同步采集中的各传感器三轴信号视作独立模型样本。,为每个原始 CSV 建 acquisition_id；同一文件的全部传感器必须在同一折。
+cross-validation,论文报告 stratified 5-fold，没有 GroupKFold、会话 ID 或配置隔离。,同次采集的不同位置传感器、相邻采集和固定装配指纹可能跨折；RF 0.9926 可能偏乐观。,至少 GroupKFold(acquisition_id)；更严格使用 session/configuration/component-instance 外推。
+class/configuration confounding,某些故障只存在于包含相应部件的配置；配置的传感器数量与位置不同。,模型可能识别配置/传感器位置而非故障机制。,固定配置内评估；或留一配置/留一传感器位置测试。
+temporal/session generalization,100 次采集分多会话进行，但无公开 session manifest。,无法验证跨日、重新装配或更换故障件泛化。,发布 session、run order、fault specimen ID；按这些实体分组。
+autoencoder validation,20% 随机验证且每 epoch shuffle；没有采集级分组。,验证损失可能受共采集/同配置相关性影响。,按 acquisition/session 分组后冻结验证集；仅在训练折拟合标准化。
+code reproducibility,论文称未使用自定义代码，只说明 scikit-learn 1.5.2；自编码器实现框架、随机种子清单和脚本未发布。,精确复算受限。,发布特征提取、CV 索引、AE 框架版本、种子和 Hungarian 映射代码。
