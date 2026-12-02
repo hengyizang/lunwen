@@ -1,0 +1,8 @@
+audit_item,evidence,assessment,recommended_action
+evaluation_unit,"5327 images; 20 SampleIDHarm; 228 unique (SampleIDHarm,Phase,PatchID) groups",图片数远大于独立材料/物理补丁数,同时报告图像数、钢样数和物理补丁组数
+correlative_multiplicity,"12 groups×18; 175×19; 29×38; 12×57 variants; every row is in a multi-variant group",同一物理位置跨设备/倍率/采集配置像素配准,所有配准变体必须共享split_group
+random_80_20,"paper states 80/20 but gives no specimen/ROI/patch grouping or manifest",critical；独立随机分配时理论上约98.8%物理补丁组会跨train/test,按SampleIDHarm做主留出；至少按SampleIDHarm+Phase+PatchID成组
+without_leakage_definition,"publisher Table 1 defines it as excluding training samples from validation even when in same filtered subset",只排除完全相同文件，不排除配准近重复,改称exact-file exclusion并另做unseen-patch/unseen-sample测试
+paired_domain_test,"identical ROIs are intentionally registered across microscopes and magnifications",对隔离成像域效应是合理控制设计；对未见形貌泛化不是独立测试,分别标注paired/correlative domain test与unpaired morphology test
+preprocessing_shift,"20x 96px upscaled to 256px; native-96px rerun raises 50x accuracy 56→89 and all-data 57→96",CNN学到插值纹理；跨倍率结果对预处理高度敏感,保存物理pixel size并报告native/downsample/upscale三套结果
+code_and_seed,"no public code link, fixed split manifest, optimizer/epochs/seed located in publisher article or dataset record",部分可复现,发布文件级split、seed、完整训练配置和checkpoint

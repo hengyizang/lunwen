@@ -1,0 +1,29 @@
+{
+  "metadata_rows": 5327,
+  "material_samples": 20,
+  "physical_patch_groups": 228,
+  "phase_counts": {
+    "Martensite": 2850,
+    "Bainite": 2477
+  },
+  "microscope_counts": {
+    "0": 2248,
+    "1": 843,
+    "2": 2236
+  },
+  "magnification_counts": {
+    "100x": 247,
+    "20x": 2529,
+    "50x": 2551
+  },
+  "variant_multiplicity_distribution": {
+    "18": 12,
+    "19": 175,
+    "38": 29,
+    "57": 12
+  },
+  "all_rows_belong_to_multi_variant_physical_patch_groups": true,
+  "recommended_primary_split_group": "SampleIDHarm",
+  "recommended_correlative_split_group": "SampleIDHarm + Phase + PatchID",
+  "risk_note": "An image-level random split can place registered variants of the same physical patch in both train and test. The paper's exact-file exclusion does not establish specimen- or physical-patch-group independence."
+}

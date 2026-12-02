@@ -1,0 +1,5 @@
+source_type,title,url,checked_at_shanghai,evidence_used
+publisher_article,Scientific Reports article,https://www.nature.com/articles/s41598-026-73141-2,2026-12-03 03:36,"作者、VOR日期、模型/切分/跨域结果、without leakage定义、许可"
+dataset_record,Zenodo record,https://zenodo.org/records/19851246,2026-12-03 03:36,"v1发布日期、作者、描述、许可、文件大小与MD5"
+dataset_api,Zenodo REST API,https://zenodo.org/api/records/19851246,2026-12-03 03:36,"技术created/updated时间、文件对象与下载URL"
+official_file,Dataset + Metadata.zip,https://zenodo.org/records/19851246/files/Dataset%20%2B%20Metadata.zip?download=1,2026-12-03 03:36,"ZIP总大小、中心目录5558项、完整元数据XLSX和14张PNG的byte-range提取与CRC验证"

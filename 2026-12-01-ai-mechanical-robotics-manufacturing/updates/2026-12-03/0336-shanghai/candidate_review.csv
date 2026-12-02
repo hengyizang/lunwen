@@ -1,0 +1,2 @@
+candidate,status,reason,dedupe_check
+Cross-microscope steel microstructure dataset,accepted,"公开原始数据、CC BY 4.0、实际CNN实验、跨域评测和可审计元数据证据链完整","DOI 10.1038/s41598-026-73141-2、10.5281/zenodo.19851246及精确标题在交付仓默认分支均无结果"

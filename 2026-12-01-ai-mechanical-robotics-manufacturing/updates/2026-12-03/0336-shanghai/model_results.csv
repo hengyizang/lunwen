@@ -1,0 +1,11 @@
+paper_id,training_subset,validation_subset,metric,value,unit,protocol_note
+P63,全数据80%,全数据20%,F1,99.91,percent,Inception-v4+ImageNet+ImageNet标准化；图像级随机切分且未给group manifest
+P63,20x,20x,F1,100,percent,同倍率80/20基准
+P63,50x,50x,F1,100,percent,同倍率80/20基准
+P63,20x@256px,50x@256px,accuracy,57,percent,跨倍率；20x由96px上采样
+P63,50x@256px,20x@256px,accuracy,83,percent,跨倍率；20x由96px上采样
+P63,全部显微镜50x,20x,accuracy,83,percent,跨倍率/多显微镜
+P63,Leica 50x,LSM 100x,accuracy,93,percent,跨显微镜且物理像素尺度相近
+P63,LSM 50x,全数据排除完全相同训练文件,accuracy,63,percent,论文without leakage不排除同物理补丁的配准变体
+P63,20x@原生96px,50x下采样到96px,accuracy,89,percent,补充实验；原报告256px流程为56%
+P63,20x@原生96px,全数据下采样且排除完全相同训练文件,accuracy,96,percent,补充实验；原报告256px流程为57%
