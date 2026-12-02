@@ -1,0 +1,5 @@
+candidate,domain,status,reason,primary_evidence
+TrussGraph,机械,accepted,"917098个可访问JSON图；当前数据版本与许可可核；论文有节点/边/图三级实际GNN实验；本批下载Fink全包并完成30图审计",https://doi.org/10.1038/s41597-026-08450-2
+ANN-CM composite mechanics dataset,机械,hold,"候选具备AI代理模型线索，但本轮未同时闭合当前数据版本、许可、原始文件与独立留出协议",publisher/author records pending
+Nonlinear mechanical identification dynamics dataset,机械,hold,"可访问性与AI实验关系尚未同时闭合；不进入主清单",publisher/author records pending
+Longitudinal turning force dataset,机械,reject,"公开数据可用但未核到在该版本上执行的可复核AI训练/评估，未达到主清单门槛",institutional data page

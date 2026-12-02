@@ -1,0 +1,15 @@
+{
+  "source_doi": "10.5281/zenodo.21841194",
+  "file": "Fink.zip",
+  "bytes": 291356304,
+  "platform_md5": "f80e4cbf724d8a38c69f3632d85bacf5",
+  "measured_md5": "f80e4cbf724d8a38c69f3632d85bacf5",
+  "measured_sha256": "52700f78a7332b9e14a1412059a39ce5f72c6d0ea031edfb4c111ba7c805d1e4",
+  "archive_entries": 113283,
+  "json_entries": 113252,
+  "directory_entries": 31,
+  "json_by_panels": {"7": 40811, "9": 37774, "11": 34667},
+  "paper_reported_fink_json": 113252,
+  "count_matches_paper": true,
+  "audit_date_asia_shanghai": "2026-12-03"
+}

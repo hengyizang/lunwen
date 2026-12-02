@@ -1,0 +1,32 @@
+{
+  "source_record_doi": "10.5281/zenodo.21841194",
+  "source_file": "Fink.zip",
+  "selection_rule": "For each of 3 panel counts x 10 LHS seeds, select the lowest numeric surviving graph_id.",
+  "json_files": 30,
+  "parsed_rows": 30,
+  "unique_sha256": 30,
+  "panel_counts": {
+    "7": 10,
+    "9": 10,
+    "11": 10
+  },
+  "seed_counts": {
+    "7": 3,
+    "143": 3,
+    "262": 3,
+    "389": 3,
+    "409": 3,
+    "574": 3,
+    "617": 3,
+    "795": 3,
+    "891": 3,
+    "999": 3
+  },
+  "total_nodes": 570,
+  "total_edges": 1050,
+  "total_faces": 510,
+  "total_forces": 330,
+  "anomalies": 0,
+  "max_force_equilibrium_residual": 2.220446049250313e-16,
+  "unit_interpretation": "JSON labels use SI-looking units, but the article states stored structural responses are nominal dimensionless coefficients that require scaling by load, E, A, yield strength and density."
+}

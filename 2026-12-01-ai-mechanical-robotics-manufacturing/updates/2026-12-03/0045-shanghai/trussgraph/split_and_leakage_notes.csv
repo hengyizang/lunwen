@@ -1,0 +1,7 @@
+issue,severity,verified_fact,risk,recommended_control
+split_size,high,"Publisher PDF says test set but gives no train/validation/test counts or ratio",Cannot reproduce reported metrics exactly,Publish exact graph IDs or deterministic split manifest
+grouping_by_seed,critical,"Ten fixed LHS seeds generate examples within every typology/panel configuration; split grouping is not stated",Random graph split may put examples from the same generator seed/configuration in train and test,Leave-one-seed-out grouped evaluation
+grouping_by_typology,high,"Headline AI example is Pratt 8-panel only",Performance does not establish cross-typology or cross-panel generalization,Leave-one-typology-out and leave-one-panel-count-out evaluations
+hyperparameters,high,"Publisher PDF does not disclose epochs batch size optimizer or training random seed",Training run is not exactly reproducible,Publish full config seeds checkpoints and environment lockfile
+physical_scaling,critical,"Article states outputs are nominal coefficients requiring scaling despite SI-looking JSON unit labels",Direct use as physical displacement force stress or mass can be wrong,Apply documented load/E/A/yield/density scaling and report target units
+synthetic_domain,high,"All 917098 items are generated 2D linear-elastic planar trusses",Cannot infer real fabrication nonlinear buckling joint imperfection or material behavior,Validate on FEA variants and physical/experimental structures

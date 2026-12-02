@@ -1,0 +1,17 @@
+task,model,evaluation_scope,metric,value,unit_or_note
+node_displacement_x,4-layer GINE,Pratt 8-panel test set,MAE,2.47,nominal coefficient
+node_displacement_x,4-layer GINE,Pratt 8-panel test set,RMSE,4.76,nominal coefficient
+node_displacement_x,4-layer GINE,Pratt 8-panel test set,R2,0.906,
+node_displacement_z,4-layer GINE,Pratt 8-panel test set,MAE,20.48,nominal coefficient
+node_displacement_z,4-layer GINE,Pratt 8-panel test set,RMSE,39.14,nominal coefficient
+node_displacement_z,4-layer GINE,Pratt 8-panel test set,R2,0.824,
+node_displacement_magnitude,4-layer GINE,Pratt 8-panel test set,MAE,20.62,nominal coefficient
+node_displacement_magnitude,4-layer GINE,Pratt 8-panel test set,RMSE,39.33,nominal coefficient
+node_displacement_magnitude,4-layer GINE,Pratt 8-panel test set,R2,0.820,
+edge_axial_force,MPNN,Pratt 8-panel test set,MAE,0.217,nominal coefficient
+edge_axial_force,MPNN,Pratt 8-panel test set,RMSE,0.338,nominal coefficient
+edge_axial_force,MPNN,Pratt 8-panel test set,R2,0.934,
+edge_tension_compression,MPNN,Pratt 8-panel test set,sign_accuracy,93.79,percent
+graph_static_action,edge-force readout,Pratt 8-panel test set,MAE,5.60,nominal coefficient
+graph_static_action,edge-force readout,Pratt 8-panel test set,RMSE,8.36,nominal coefficient
+graph_static_action,edge-force readout,Pratt 8-panel test set,R2,0.725,

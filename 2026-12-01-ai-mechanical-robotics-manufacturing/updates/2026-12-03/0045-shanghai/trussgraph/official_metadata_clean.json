@@ -1,0 +1,22 @@
+{
+  "concept_doi": "10.5281/zenodo.18419271",
+  "current_record_doi": "10.5281/zenodo.21841194",
+  "current_record_id": 21841194,
+  "current_publication_date": "2026-08-07",
+  "current_created_utc": "2026-08-09T18:31:07.487734+00:00",
+  "current_updated_utc": "2026-11-05T15:28:54.249791+00:00",
+  "current_record_revision": 14,
+  "semantic_version": null,
+  "version_note": "Zenodo lists this as the current second published record (version index 1), but no semantic version string is supplied.",
+  "old_record_doi": "10.5281/zenodo.18419272",
+  "old_publication_date": "2026-01-29",
+  "license": "CC BY 4.0",
+  "creator": {
+    "name": "Mirtsopoulos, Ioannis",
+    "affiliation": "ETH Zürich",
+    "orcid": "0000-0002-3726-8807"
+  },
+  "current_total_files": 11,
+  "current_total_bytes": 15314009847,
+  "snapshot_date_asia_shanghai": "2026-12-03"
+}
