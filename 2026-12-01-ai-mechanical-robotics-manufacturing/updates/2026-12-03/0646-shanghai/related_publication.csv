@@ -1,0 +1,3 @@
+title,authors,venue,doi,first_online_date,relation_to_dataset,core_paper_decision,date_caveat
+Multi-sensor condition-monitoring dataset of a brushed DC servo motor,"Marin Zhilevski; Nikolay Yordanov; Danail Slavov",Data in Brief,10.1016/j.dib.2026.113451,2026-11-19,"describes Mendeley Data v12 and recommends grouped splits; latest dataset is v13 whose experimental files are unchanged; contains no reported AI model result",excluded from core papers because main-paper entries require an actual AI experiment,"Crossref volume/published-print metadata says 2026-08; record creation and publisher available-online date are 2026-11-19"
+

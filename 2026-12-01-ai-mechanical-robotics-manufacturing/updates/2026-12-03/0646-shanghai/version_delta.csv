@@ -1,0 +1,2 @@
+from_version,to_version,from_publish_date,to_publish_date,selected_files_compared,unchanged_files,replaced_files,experimental_data_changed,detail
+v12,v13,2026-10-09,2026-10-12,98,97,1,no,"root README.md changed from 22825 bytes SHA-256 82773811fdf6415e8029fe778cbeb724e7b201a7e66125c2caa49215fdf65ff5 to 22814 bytes SHA-256 3ab151e5b2fb88ea50ae4a44c3e1b22835d1510e52c3f7fff064833be49fb585; only citation DOI text changed; metadata quality files and all 91 XLS unchanged"

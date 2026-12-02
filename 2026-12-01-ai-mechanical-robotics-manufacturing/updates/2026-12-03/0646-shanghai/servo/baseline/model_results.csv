@@ -1,0 +1,13 @@
+protocol,model,rows,folds,accuracy,balanced_accuracy,macro_f1,matthews_corrcoef,feature_set,seed
+leave_one_session_out,RBF-SVM,91,8,0.21978021978021978,0.23578595317725753,0.19131790195619983,-0.018432770725330956,"18 spot statistics; excludes speed, reversal, date, path and labels",42
+leave_one_session_out,ExtraTrees,91,8,0.12087912087912088,0.11158723522853958,0.11571166928309785,-0.16853937358005638,"18 spot statistics; excludes speed, reversal, date, path and labels",42
+leave_one_session_out,LogisticRegression,91,8,0.0989010989010989,0.10739502043849869,0.09181448632668145,-0.18940376100114073,"18 spot statistics; excludes speed, reversal, date, path and labels",42
+leave_one_session_out,RandomForest,91,8,0.04395604395604396,0.04222408026755853,0.04353741496598639,-0.27030277734640856,"18 spot statistics; excludes speed, reversal, date, path and labels",42
+leave_one_speed_out,ExtraTrees,91,14,0.5494505494505495,0.5317145113340765,0.5307132922109337,0.39661784700070696,"18 spot statistics; excludes speed, reversal, date, path and labels",42
+leave_one_speed_out,RandomForest,91,14,0.5604395604395604,0.5366034931252323,0.5289995308468215,0.40860745962982964,"18 spot statistics; excludes speed, reversal, date, path and labels",42
+leave_one_speed_out,RBF-SVM,91,14,0.46153846153846156,0.4731164065403196,0.4740199158431865,0.3209791288718105,"18 spot statistics; excludes speed, reversal, date, path and labels",42
+leave_one_speed_out,LogisticRegression,91,14,0.4725274725274725,0.4784002229654403,0.46623562388859374,0.3130477050038224,"18 spot statistics; excludes speed, reversal, date, path and labels",42
+stratified_random_5fold,RandomForest,91,5,0.4175824175824176,0.39814427722036416,0.39336675579322633,0.21801513188902671,"18 spot statistics; excludes speed, reversal, date, path and labels",42
+stratified_random_5fold,RBF-SVM,91,5,0.38461538461538464,0.3793664065403196,0.3887432774093743,0.19548341157492188,"18 spot statistics; excludes speed, reversal, date, path and labels",42
+stratified_random_5fold,ExtraTrees,91,5,0.4065934065934066,0.38898179115570425,0.3866532700036536,0.20529101995093627,"18 spot statistics; excludes speed, reversal, date, path and labels",42
+stratified_random_5fold,LogisticRegression,91,5,0.3516483516483517,0.3403706800445931,0.3405253283302064,0.13600268116887287,"18 spot statistics; excludes speed, reversal, date, path and labels",42

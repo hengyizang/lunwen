@@ -1,0 +1,10 @@
+source_type,url,checked_at_shanghai,used_for,local_copy_or_output
+dataset,https://doi.org/10.17632/g28trvywnx.13,2026-12-03,最新版本日期许可规模采集方法,servo/raw/README.md
+dataset_api,https://data.mendeley.com/public-api/datasets/g28trvywnx,2026-12-03,v13元数据和393个全量文件入口,servo/raw/api/dataset_v13.json
+dataset_api,https://data.mendeley.com/public-api/datasets/g28trvywnx/versions,2026-12-03,v1至v13发布日期链,servo/raw/api/versions.json
+dataset_api,https://data.mendeley.com/public-api/datasets/g28trvywnx/folders/13,2026-12-03,目录ID和v13结构,servo/raw/api/folders_v13.json
+dataset_api,https://data.mendeley.com/public-api/datasets/g28trvywnx/files,2026-12-03,文件ID大小SHA-256和下载入口,servo/cleaned/official_file_inventory.csv
+publisher,https://doi.org/10.1016/j.dib.2026.113451,2026-12-03,数据论文身份与首次在线日期,related_publication.csv
+raw_data,https://data.mendeley.com/datasets/g28trvywnx/13,2026-12-03,91份点测XLS与385文件元数据,servo/raw/spot_xls_v13.zip
+derived_experiment,updates/2026-12-03/0646-shanghai/servo/clean_and_benchmark.py,2026-12-03,四模型三切分固定基线,servo/baseline/model_results.csv
+

@@ -1,0 +1,50 @@
+{
+  "dataset": "Multi-Sensor Condition-Monitoring Dataset of a Brushed DC Servo Motor",
+  "dataset_version": 13,
+  "dataset_doi": "10.17632/g28trvywnx.13",
+  "dataset_publish_date": "2026-10-12",
+  "machine_units": 1,
+  "condition_speed_operating_points_claimed": 98,
+  "measurement_files_in_metadata": 385,
+  "measurement_files_total_bytes": 8254802598,
+  "spot_xls_files": 91,
+  "spot_reading_rows": 2588,
+  "spot_files_by_target": {
+    "loose_foundation": 24,
+    "normal": 23,
+    "suboptimal_speed_control": 18,
+    "suboptimal_current_control": 26
+  },
+  "spot_files_by_variant": {
+    "loose_foundation_no_reversal": 11,
+    "loose_foundation_with_reversal": 13,
+    "normal_no_reversal": 11,
+    "normal_with_reversal": 12,
+    "suboptimal_control_no_reversal": 8,
+    "suboptimal_control_with_reversal": 10,
+    "suboptimal_control_rt_no_reversal": 13,
+    "suboptimal_control_rt_with_reversal": 13
+  },
+  "speeds_present": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    65,
+    70,
+    80,
+    90,
+    100
+  ],
+  "api_files_downloaded": 98,
+  "api_files_downloaded_bytes": 852777,
+  "all_platform_hashes_match": true,
+  "independent_unit": "one condition × speed operating point; each modality was recorded once and sequentially, not synchronized",
+  "split_note": "Random folds mix speed groups. Leave-one-speed-out holds each speed out completely. Leave-one-session-out holds one condition×reversal acquisition series out while retaining the paired reversal series of the same target class.",
+  "external_validity_note": "One unloaded motor, one laboratory, one acquisition period; no across-motor or across-day independent replication."
+}

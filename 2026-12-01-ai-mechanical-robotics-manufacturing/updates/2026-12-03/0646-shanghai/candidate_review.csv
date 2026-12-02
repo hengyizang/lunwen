@@ -1,0 +1,5 @@
+candidate,direction,decision,reason,external_evidence
+Multi-Sensor Condition-Monitoring Dataset of a Brushed DC Servo Motor,AI × 机电一体化,accepted,"最新v13于2026-10-12发布、数据论文11-19上线且对应v12；CC BY、原始数据和质量校验完整，v12/v13实验文件字节相同，可在独立工况单位上重跑AI",https://doi.org/10.17632/g28trvywnx.13
+Rotating Electromechanical System Dataset for Condition Monitoring,AI × 机电一体化,not selected this round,"2026-04发布，质量高但不如当前候选新；留待后续跨设备/非稳态审计",https://doi.org/10.1038/s41597-026-07224-0
+A Hydraulic Actuator Condition Monitoring Dataset for Machine Learning,AI × 机电一体化,not selected this round,"含六个执行器和ML基线但2026-02发布；留待后续补漏",https://doi.org/10.36001/ijphm.2026.v17i1.4337
+

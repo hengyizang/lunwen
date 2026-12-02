@@ -1,0 +1,10 @@
+issue,observed_evidence,risk_level,interpretation,recommended_control
+Independent hardware,"all 98 operating points come from one unloaded 3PI12.06 motor and one rig",critical for deployment,No across-machine or across-load evidence,Collect multiple motors loads dates and laboratories
+Per-point repetition,"each modality recorded once per condition×speed point",critical for uncertainty,Windows or samples are not independent physical repeats,Split before windowing and report operating-point counts
+Cross-modal synchronization,"current WAV M4A and XLS recorded sequentially rather than simultaneously",high for fusion,Condition-matched does not mean time-aligned,Do not perform sample-level fusion without explicit alignment
+Random stratified split,"same condition×reversal acquisition series appears in train and test; RF Macro-F1 0.3934",high,Weak interpolation baseline only,Prefer session-grouped split
+Leave-one-speed-out,"14 complete speed groups; best Macro-F1 0.5307",medium,Tests unseen commanded speed but shares motor session and condition series,Report separately from cross-session results
+Leave-one-session-out,"8 condition×reversal series; best RBF-SVM Macro-F1 0.1913",lower leakage but high variance,Shows major acquisition-series dependence,Use as current strict baseline and add independent repeat sessions
+Missingness,"7 XLS missing only at 1/2% and speed-control fault cannot exceed 65%",high confounding,Missingness and speed range reveal condition structure,Exclude missingness/path/speed metadata from features and balance future acquisition
+Signal quality,"one current BIN truncated; 94/98 WAV clipped; all WAV/M4A have quiet starts",medium,Automated preprocessing can learn capture artifacts,Trim consistently and publish artifact-aware ablations
+

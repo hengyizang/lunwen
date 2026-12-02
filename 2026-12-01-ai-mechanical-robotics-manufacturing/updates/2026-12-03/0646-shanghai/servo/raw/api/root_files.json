@@ -1,0 +1,62 @@
+[
+  {
+    "filename": "LICENSE.txt",
+    "id": "3e2a9d0d-3910-4e77-82ca-ae1a85b421d2",
+    "content_details": {
+      "id": "b0b6682b-5095-4974-a314-f52666cd54ec",
+      "sha256_hash": "c73286a849a1234d6ee377198a97465761475f08b0ff44209da41dd1729ae272",
+      "content_type": "text/plain",
+      "size": 281,
+      "created_date": "2026-08-14T12:01:34.127Z",
+      "download_url": "https://data.mendeley.com/public-files/datasets/g28trvywnx/files/3e2a9d0d-3910-4e77-82ca-ae1a85b421d2/file_downloaded",
+      "view_url": "https://data.mendeley.com/public-files/datasets/g28trvywnx/files/3e2a9d0d-3910-4e77-82ca-ae1a85b421d2/file_viewed",
+      "download_expiry_time": "2126-12-02T23:00:48.275067568Z"
+    },
+    "metrics": {
+      "downloads": 0,
+      "previews": 0
+    },
+    "size": 281,
+    "status": "COMPLETED"
+  },
+  {
+    "filename": "metadata.csv",
+    "id": "acaccf05-7e40-454a-8af3-4b2e222e8a88",
+    "content_details": {
+      "id": "bb41c039-6b16-4ad3-bb2d-c44881ebef6e",
+      "sha256_hash": "8cd391952bb1a7f6070d3f4c412538513760327cef7d103f9d89fc3642f4792f",
+      "content_type": "text/csv",
+      "size": 102346,
+      "created_date": "2026-09-04T08:45:30.52Z",
+      "download_url": "https://data.mendeley.com/public-files/datasets/g28trvywnx/files/acaccf05-7e40-454a-8af3-4b2e222e8a88/file_downloaded",
+      "view_url": "https://data.mendeley.com/public-files/datasets/g28trvywnx/files/acaccf05-7e40-454a-8af3-4b2e222e8a88/file_viewed",
+      "download_expiry_time": "2126-12-02T23:00:48.275074248Z"
+    },
+    "metrics": {
+      "downloads": 0,
+      "previews": 0
+    },
+    "size": 102346,
+    "status": "COMPLETED"
+  },
+  {
+    "filename": "README.md",
+    "id": "3b15ed3d-1a90-49f2-8238-92d041dd9548",
+    "content_details": {
+      "id": "dd7bfc50-74a1-4aa6-88a3-d5e008c27353",
+      "sha256_hash": "3ab151e5b2fb88ea50ae4a44c3e1b22835d1510e52c3f7fff064833be49fb585",
+      "content_type": "text/markdown",
+      "size": 22814,
+      "created_date": "2026-10-11T14:06:57.605Z",
+      "download_url": "https://data.mendeley.com/public-files/datasets/g28trvywnx/files/3b15ed3d-1a90-49f2-8238-92d041dd9548/file_downloaded",
+      "view_url": "https://data.mendeley.com/public-files/datasets/g28trvywnx/files/3b15ed3d-1a90-49f2-8238-92d041dd9548/file_viewed",
+      "download_expiry_time": "2126-12-02T23:00:48.275093758Z"
+    },
+    "metrics": {
+      "downloads": 0,
+      "previews": 0
+    },
+    "size": 22814,
+    "status": "COMPLETED"
+  }
+]
