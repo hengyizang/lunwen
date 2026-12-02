@@ -1,0 +1,18 @@
+{
+  "title": "Gearbox Fault Diagnosis Data",
+  "identifier": "https://data.openei.org/submissions/623",
+  "publisher": "Prestige Institute of Engineering Management and Research (PIEMR)",
+  "distribution": {
+    "title": "Gearbox Fault Diagnosis Data.zip",
+    "download_url": "https://data.openei.org/files/623/gearboxdata.zip",
+    "format": "zip",
+    "media_type": "application/zip",
+    "description": "Healthy and Broken Tooth data; 0% to 90% load; four sensor directions; ten text files per condition"
+  },
+  "issued": "2018-06-02T06:00:00Z",
+  "modified": "2025-10-08T17:58:24Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "access_level": "public",
+  "catalog_snapshot_date": "2026-12-02",
+  "note": "Cleaned subset of the official Data.gov harvest metadata; no raw sensor values are embedded."
+}
