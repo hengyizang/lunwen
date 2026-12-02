@@ -1,0 +1,7 @@
+representation,model,evaluation,runs_or_folds,accuracy_mean,accuracy_sd,ari_mean,ari_sd,nmi_mean,nmi_sd,notes
+21 statistical features,SVM RBF,stratified 5-fold CV,5,0.1342,0.0019,,,,,C=1; train-fold normalization only
+21 statistical features,Random Forest,stratified 5-fold CV,5,0.9926,0.0009,,,,,100 trees; no group binding by acquisition/session/configuration reported
+21 statistical features,K-Means,full sensor-level set; Hungarian relabeling,10,0.2071,0.0065,0.0732,0.0026,0.2721,0.0038,n_clusters=17; seeds 0–9
+21 statistical features,Gaussian Mixture Model,full sensor-level set; Hungarian relabeling,10,0.2233,0.0081,0.0839,0.0041,0.3014,0.0067,default initialization; seeds 0–9
+128-d 1D-CNN autoencoder latent,K-Means,20% shuffled validation for AE; clustering after each AE run,10,0.0932,0.0024,0.0085,0.0025,0.0383,0.0102,AE 30 epochs; batch 64; Adam/MSE; no pretraining/early stopping
+128-d 1D-CNN autoencoder latent,Gaussian Mixture Model,20% shuffled validation for AE; clustering after each AE run,10,0.1057,0.009,0.0088,0.0049,0.0537,0.0165,AE trained from scratch 10 times
