@@ -1,0 +1,1031 @@
+{
+  "utc": "2026-11-22T06:40:22.712471+00:00",
+  "cases": 10807,
+  "checked": 146,
+  "failed": 0,
+  "affected_cases": [],
+  "results": [
+    {
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/1127bda94f172d757386945af3eb3a6754d1a4e6/Assets/Object/RoboDojo/Rigid/shoe/00004/description.json",
+      "sha256": "cbc750fdc81fce81982446e6206badc9d687fd564e8841c773dd646cad590d65",
+      "bytes": 7339,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/1127bda94f172d757386945af3eb3a6754d1a4e6/Assets/Object/RoboDojo/Rigid/shoe/00004/metadata.json",
+      "sha256": "d73214bba37e8746b03cb9757706fffadc5058d2bbd12875bdebcc2f94829e32",
+      "bytes": 3497,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/1127bda94f172d757386945af3eb3a6754d1a4e6/Assets/Object/RoboDojo/Rigid/shoe/00004/object.usdz",
+      "sha256": "d9f54e9607a19cf653a7c4b1875108dc1d97416e2748a2e39e878cd0ccbf05cd",
+      "bytes": 27791541,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/1127bda94f172d757386945af3eb3a6754d1a4e6/Assets/Object/RoboDojo/Rigid/shoe/00005/description.json",
+      "sha256": "1fab4ccd45e4f414b1c858711f70c1b05b29f8a8b76e041d2b506f7d0edd07e3",
+      "bytes": 6487,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/1127bda94f172d757386945af3eb3a6754d1a4e6/Assets/Object/RoboDojo/Rigid/shoe/00005/metadata.json",
+      "sha256": "e3fdb3105c6d368e0ca753a3690244073a05da87a85c887da4fe52291782b44b",
+      "bytes": 3498,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/1127bda94f172d757386945af3eb3a6754d1a4e6/Assets/Object/RoboDojo/Rigid/shoe/00005/object.usdz",
+      "sha256": "426992e2802d1414fdcfc02fb9741d109b15226ff7c3764b24ca46c56b3e8a4c",
+      "bytes": 27783670,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/Materials/Textures/Logo_Textures_Albedo.png",
+      "sha256": "1435665d48ebaf5633c7b701cca4df1a904f0b75db577017fc2244b40e5c4441",
+      "bytes": 8402019,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/Materials/Textures/Logo_Textures_Metallic.png",
+      "sha256": "a64a447c5305a9ef167a6960450ee9d80f6af91fefd88f7b010e35efbe9cc03e",
+      "bytes": 314702,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/Materials/Textures/Logo_Textures_Opacity.png",
+      "sha256": "164df977bd09d55ed78a419626cd17ef931fa4c04df60975ea61850c70962945",
+      "bytes": 358545,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/Materials/Textures/Logo_Textures_roughness.png",
+      "sha256": "2ab1caaa7a575f66b5582a610ce880650f69ac7e86db120e4cbb564e988b94dc",
+      "bytes": 5577851,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/Materials/Textures/normal.png",
+      "sha256": "8cce4c8966b94c7401bd90147d60e1dadf6a50bb2458c55c3418ce10081b4eeb",
+      "bytes": 70,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/cables_connected.usd",
+      "sha256": "bd924a85e8cc10cfc08a3324cf0234b29753857bb349bfc1bcdff88e106ee384",
+      "bytes": 1349457,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/logo_decals.usd",
+      "sha256": "4c5f7e81db961e87743c9c6a43d91e1354152d45102e7f68369145efe7c185c1",
+      "bytes": 15786,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_hand.usd",
+      "sha256": "f09c6cb71f769fbfdf7d20428d405aa35f98ad5b5914907bf602714f2c092244",
+      "bytes": 803493,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_hand_realsense.usd",
+      "sha256": "fe406d1bda5886eac12748d42e687b2134c1763335d3dc55885e5ba3dbad7d28",
+      "bytes": 3310,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_leftfinger_flex.usd",
+      "sha256": "f07cd6a2dc2fc6599c1e21f71dc90661e1a5b226a9d5639da09379d83271dc88",
+      "bytes": 2146520,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_link0.usd",
+      "sha256": "cb340e51f4f92d75408520a4c33e29d0915d4fc3d3856c2a12dadbd81e11acc5",
+      "bytes": 1131306,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_link1.usd",
+      "sha256": "0011dab0b26a8cba4feb3f937666e7f71a90fa099f3577941cace98bca4b9fcd",
+      "bytes": 733373,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_link2.usd",
+      "sha256": "f1c0f580d19b566dc6e7df7b2b555406f12772d053ae997188eb23ada9f847a8",
+      "bytes": 596141,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_link3.usd",
+      "sha256": "5ab994706b75ac52cfdeee9eb1968fafa4da7a33c3ddfb2f691f8637fe177d1d",
+      "bytes": 684829,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_link4.usd",
+      "sha256": "309fe7891bd81f76e5647b67abe09b0a7ee7b63a2750e8725284116caabe0fd1",
+      "bytes": 678392,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_link5.usd",
+      "sha256": "d5b76729ce8f9301d6024272ce191a0c8b5b5e2f67df658c1dbf474e68535f11",
+      "bytes": 607888,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_link6.usd",
+      "sha256": "79786360382ee2d10ebdf59a65076848b889caf52e7307440b26d2bf5cfa5c02",
+      "bytes": 969161,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_link7.usd",
+      "sha256": "8c361eac199ce60615804fbc026f31cc60f1018ba5a3f6837ea49fb467b07a09",
+      "bytes": 880227,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_rightfinger_flex.usd",
+      "sha256": "c92a297c21c82ade3b8390bc8a10a8449cd2ef6d526b40c65dee636da3eb7134",
+      "bytes": 2147531,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/realsense.usd",
+      "sha256": "5c01fecf46c0c8c3b9b4bff34102eae1b3aa9418c75e364ba2f69ca577c5684d",
+      "bytes": 1165961,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/Materials/Materials.usd",
+      "sha256": "163ad21137370dfa8f8fda6337fa5a84aab3b7dbcdd134c91792239272c33691",
+      "bytes": 4696,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/Props/panda_hand.usd",
+      "sha256": "5804fcf4755239d43583b6b480510d5aa32aab30a3aa44d2901a2322b307cdf9",
+      "bytes": 687843,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/Props/panda_leftfinger.usd",
+      "sha256": "0532b478f680d9fa5071fbecaf4c7e3b88b13981403170d432e26eb2bce74f2b",
+      "bytes": 73924,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/Props/panda_link0.usd",
+      "sha256": "b5d768dcb73fe2d3970604e12328d0086a404d147ac1a242106e0a1d3985ca18",
+      "bytes": 2154800,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/Props/panda_link1.usd",
+      "sha256": "2774a399b6d2e8d68af7761b0a4b0c5674544d5b03e7d4a256be0a9cd6165e56",
+      "bytes": 502455,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/Props/panda_link2.usd",
+      "sha256": "53a45d9c505151bbc789e0649dd1d7f9f7b4a5791e43a5128427baf71ebb83ce",
+      "bytes": 502446,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/Props/panda_link3.usd",
+      "sha256": "926e1eca5e0f315188e433053d528b626e6205466d5e87ea4f26589a0c25b2b0",
+      "bytes": 868319,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/Props/panda_link4.usd",
+      "sha256": "e58096b8bf42e980e169b5b231c384147efd67050dd6e2f4a8e4978b8183deb9",
+      "bytes": 868321,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/Props/panda_link5.usd",
+      "sha256": "19143c5e88afedb5186bebe378097018b3bb2ae29394601f34701604ca5cc46a",
+      "bytes": 779669,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/Props/panda_link6.usd",
+      "sha256": "c994cdb6f5b00e704e708ce929b48e57abaea7817b1e0065ef0cd11dbd854afc",
+      "bytes": 2273293,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/Props/panda_link7.usd",
+      "sha256": "5815c3f1e55c8ef397b1b652f1dfcb03c56cc0d5ec1058caed4ccd52ac54e00d",
+      "bytes": 1255317,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/Props/panda_rightfinger.usd",
+      "sha256": "81113e40e70f11669ec4159f8ae4279ca0fc493b4183eb4d88667012ac46e407",
+      "bytes": 71217,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/configuration/franka_Gripper_Robotiq_2F_85.usd",
+      "sha256": "00b55dd38414c7ead3cdfd30372ebf2a7925279a21dc313666899f5601e05f7e",
+      "bytes": 4169,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/configuration/franka_alt_fingers_robot_schema.usd",
+      "sha256": "10767fd3da6b445e9b9c3356f3bf37c8e3d90e79f8fda0a4a56857b42fafdce2",
+      "bytes": 2994,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/configuration/franka_robot_schema.usd",
+      "sha256": "a5cd92ddcf43f91e26d90b51d900b895fa95f3a708c4241459d812b8e80a0758",
+      "bytes": 4353,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/franka-LICENSE.txt",
+      "sha256": "94b9224462ffdd31fb184897c2e6c69dfc9f03f667d8e2a458ed57b302df4684",
+      "bytes": 10316,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/franka.usd",
+      "sha256": "aa480a0c26cfacedd223259bd82b0825a44f857a27769db8be1d34c3f82c6d0f",
+      "bytes": 29898,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/README.md",
+      "sha256": "95680571b7a070936d01619870b4b492a8433aa60ceb6dfd5fe4e83e9aea66df",
+      "bytes": 712,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/USD/piper_v1.usd",
+      "sha256": "a7d36d89d485cee08105363b9be82128b37008636eb25fe86a9d1eb25e05ed2a",
+      "bytes": 11988,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/USD/piper_v2.usd",
+      "sha256": "2c2062dbcf650239c9c9645dc9071b28f5669c890fa4992a64333becbf5d5450",
+      "bytes": 5368,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/USD/piper_x_v1.usd",
+      "sha256": "8af9c84ca87d3acebf47a362be3e21465ddd951acd1f3fb114c4c97ad5fc3cc2",
+      "bytes": 19090,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/CMakeLists.txt",
+      "sha256": "cd97f8dc8916fb2a0817893cb7af48745b272ede3965be14d68bf7a312acfadd",
+      "bytes": 1156,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/launch/piper_no_gripper/display_no_gripper_urdf.launch.py",
+      "sha256": "dd94a90803ca23ee2a204dee8c7b9ae1ef00eca2909842916615d26fbfd9237a",
+      "bytes": 2500,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/launch/piper_no_gripper/display_no_gripper_xacro.launch.py",
+      "sha256": "8ad60f3e8310c836c222c283a78a1cd3828f1641a55601f2e3cdda79d09597d4",
+      "bytes": 2501,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/launch/piper_with_gripper/display_urdf.launch.py",
+      "sha256": "92782cc36c6d142ddfd4cf66587619889dd9395cc42c0f61a486b9a52819da04",
+      "bytes": 2484,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/launch/piper_with_gripper/display_xacro.launch.py",
+      "sha256": "feb4baa2177437940bd4366bf98e20c80f921312eb38469dcb436658c5abc940",
+      "bytes": 2505,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/base_link.STL",
+      "sha256": "fd4a3d6d0266205fe3f725f048645be66592c23564db22e08b0807d5569b2c64",
+      "bytes": 607384,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/dae/base_link.dae",
+      "sha256": "3c9a5f47db03dfbaa75fc2a98135bd5c7d0e3661c2a601b7372bd04e3cfdb689",
+      "bytes": 934237,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/dae/camera.dae",
+      "sha256": "1b8f617228ef57daaf16af6854e16a748b83d0354db908ddf9b83ef6d4f11b63",
+      "bytes": 7448010,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/dae/camera_v2.dae",
+      "sha256": "4e279c1d30b6424f883dc8da9f6b8f833848ebc085bfb3b92475af40bb36fe8a",
+      "bytes": 5276066,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/dae/camera_v3.dae",
+      "sha256": "c5b74840458937912aea866ca1f50d3eed6417aa390ad7066739415ba5bdcdd4",
+      "bytes": 5280711,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/dae/gripper_base_100_v2.dae",
+      "sha256": "cb4e20bf4c7ae757b5ef8f73518229a6d7c5247c8da987410ffe418f58bc9bed",
+      "bytes": 3759853,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/dae/link1.dae",
+      "sha256": "2bb0e08b05a4de1a1c3f073c59dde29335ba3cec9a020e0a09735108c0420b28",
+      "bytes": 1756520,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/dae/link2.dae",
+      "sha256": "64e70cd8927b3f4d23f056f978e3f1004ca8d6f6a01843ef6a5e08075be2c6f3",
+      "bytes": 6053490,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/dae/link3.dae",
+      "sha256": "c3f3f592868362852da55bdfc6fdbbfeef653bb8e226721dbdd448161f298d04",
+      "bytes": 4869700,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/dae/link4.dae",
+      "sha256": "d74c2f686f8e42e0b71044afa29f2726cddfb346f4e2d92f8566489be5882a14",
+      "bytes": 1189463,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/dae/link5.dae",
+      "sha256": "cb463d5e034adb780fea4a0b7d716d1b3b1de1535c728d747a3370bc347f95e2",
+      "bytes": 1981489,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/dae/link6.dae",
+      "sha256": "397e24f536d1f0827ab79adce41af87c016d5869098601284eefe8748510cda6",
+      "bytes": 1872101,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/dae/link6_.dae",
+      "sha256": "a83f8f6b9d5e5605ec18e4110a0ec1878252be7b2a5e027dc9d31bbf25370a00",
+      "bytes": 1169868,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/dae/link7.dae",
+      "sha256": "7534447abb248829c447a8e19d84c6fb3903ab70ebc32dfd164abcc4099fc74a",
+      "bytes": 162800,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/dae/link8.dae",
+      "sha256": "662d36ce7edf3e1cbb887302f4499a76aff75ccf1996730fa63f2a30f749adda",
+      "bytes": 167576,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/dae/realsense_mid_stand.dae",
+      "sha256": "1b9253505836723353528b41c7008c4d8f539a774959da3ad9669c26ae62e45a",
+      "bytes": 713245,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/gripper_base.STL",
+      "sha256": "2895bfa6f1eef2d0ad2cb9dfdedd5f6c760ec07388bcde2b4d1e412e1189c9cb",
+      "bytes": 649484,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/link1.STL",
+      "sha256": "9ee6e1d67c0241f42a0dbaf5c676d19230375ed078ee1943bb8c4c37ab303d14",
+      "bytes": 447784,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/link2.STL",
+      "sha256": "0d37675b699b643f2e15348de99aed535fac10dc5f09a79b8e4b0acfaf4e0378",
+      "bytes": 3658384,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/link3.STL",
+      "sha256": "e8ae51f17c0c7f6d67b753922e2cc269f5e8372a65734f859231639a64fe8fad",
+      "bytes": 1845784,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/link4.STL",
+      "sha256": "efa33022976218f246f736a6133494b5d0e5486e8b50b52900c42f285ae85558",
+      "bytes": 877984,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/link5.STL",
+      "sha256": "a1c69d1c7f6f8c60e2c82331c0f444725200ed4053d3e5ec23aa82cb5db5b29f",
+      "bytes": 833684,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/link6.STL",
+      "sha256": "88374973bc3bd9e7389b5853cd6e555af9731c30b658b1ee6f85be34a126cb92",
+      "bytes": 58884,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/link7.STL",
+      "sha256": "475a7d8db056524d7659fadf5a2c307d62791047b6214d733dfc7846ed1c613d",
+      "bytes": 104384,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/meshes/link8.STL",
+      "sha256": "3f88d534a85e28a33ef7d2061adacbd1d25214aa9325f9e464aad0f9e4b74606",
+      "bytes": 104384,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/mujoco_model/piper_description.xml",
+      "sha256": "3c2e4bf29dd7fc80acfbb056ad711548bdd57f5c26f2e0fcb43f179b8e02f726",
+      "bytes": 6423,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/mujoco_model/piper_no_gripper_description.xml",
+      "sha256": "0a7d86958c3e998ab92a9ed491b488e4c9a25575509a147a466f0dacdc70998c",
+      "bytes": 4630,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/package.xml",
+      "sha256": "307ddcda650974988726809436f3aeb63d19db55174ac5976d4869ddbd994177",
+      "bytes": 901,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/rviz/piper_ctrl.rviz",
+      "sha256": "96e09cecd1683277bc861566988989361c12eb45c341f3c055a4e90e5dc2ad0e",
+      "bytes": 6577,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/rviz/piper_no_gripper.rviz",
+      "sha256": "9c6d1964cbf5e4fc03bc714a0bd1916de46f00825bc76366cfc5f8344fc19a81",
+      "bytes": 6243,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description.csv",
+      "sha256": "2135a9ef82b9caa70accee5947f16661e53e63c116db24f54db9781e23245c39",
+      "bytes": 5290,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description.urdf",
+      "sha256": "f634778af25a04d27eedf391323c125d69b5b22104a77a9c235d5d95f6be5709",
+      "bytes": 12628,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description.xacro",
+      "sha256": "7823fc8ce465624f133b923913884c30cc5f08c897995148d3d52b4e96af5801",
+      "bytes": 15106,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description_gazebo.xacro",
+      "sha256": "bf6946aeb95ad897d8fd63c299ca17c8cf8b86763c47dca784c02d141a823bcd",
+      "bytes": 17274,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description_old.urdf",
+      "sha256": "a070225e5863f09413c354a9f0f91b6fa72da14068af3e2898b1093b130c1337",
+      "bytes": 12521,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description_v100_camera.urdf",
+      "sha256": "fdc7d17b62be6e3315a93460cdb47baccd0aef1ae975b0e1a29437d79dce9d09",
+      "bytes": 12712,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description_v100_camera/configuration/piper_description_v100_camera_base.usd",
+      "sha256": "d83990d4b476ea8e4ebc9fb6aa40862d6b8483ee8596537e67200a2d0cdfa02e",
+      "bytes": 31274409,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description_v100_camera/configuration/piper_description_v100_camera_physics.usd",
+      "sha256": "d98e180e13c2289749d117b4da3b5aa48a7b36d5cc2f45fc4a27e0a0270ea4f1",
+      "bytes": 6239,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description_v100_camera/configuration/piper_description_v100_camera_robot.usd",
+      "sha256": "672549cb6b209d8c9765ed498bd7c9427aa2723dbcc23d67fa13909df1d4adec",
+      "bytes": 1792,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description_v100_camera/configuration/piper_description_v100_camera_sensor.usd",
+      "sha256": "c6a7ac55240fdaf28cbf4257937ee3a310b5e4757b5b7437e7feb37655ac5141",
+      "bytes": 652,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description_v100_camera/piper_description_v100_camera.usd",
+      "sha256": "cc1b1df6e0f9da56a9fd567655d086abcb2339d57c04e24e0a976d38460644b9",
+      "bytes": 1481,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description_v100_realsense_camera.urdf",
+      "sha256": "19a0975378044ea38f7adeb9a287bb9789089a66c0665f8751cd299a92649dff",
+      "bytes": 13142,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description_v100_realsense_camera_v2.urdf",
+      "sha256": "d21046ed1614b8077ce00b5309beae4fa4fbc7d3b654c3f500c815deec90d287",
+      "bytes": 12070,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description_v100_realsense_camera_v2/configuration/piper_description_v100_realsense_camera_v2_base.usd",
+      "sha256": "7561a29c320017aab66ca8a067af48722e6644e47598a2315bde8eb8e9738ec4",
+      "bytes": 41020584,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description_v100_realsense_camera_v2/configuration/piper_description_v100_realsense_camera_v2_physics.usd",
+      "sha256": "1d669ae9a31210130eef6fe67f98f8406f9907d9a1e0762e9b1444792d214ed5",
+      "bytes": 6209,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description_v100_realsense_camera_v2/configuration/piper_description_v100_realsense_camera_v2_robot.usd",
+      "sha256": "844f0a6ce1664a3cbf6d1a9c76856070c526b2de94248017c0bb4ec4c5496476",
+      "bytes": 1789,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description_v100_realsense_camera_v2/configuration/piper_description_v100_realsense_camera_v2_sensor.usd",
+      "sha256": "c6a7ac55240fdaf28cbf4257937ee3a310b5e4757b5b7437e7feb37655ac5141",
+      "bytes": 652,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_description_v100_realsense_camera_v2/piper_description_v100_realsense_camera_v2.usd",
+      "sha256": "f9fcf945f4f7b1639d46d12423c1abe4b916903d0bc046fb572faee266215381",
+      "bytes": 1493,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_no_gripper_description.csv",
+      "sha256": "409ee5c1faf54eccfbd49649add4439975b5cf503cce6bcff72691e96577bbc6",
+      "bytes": 4252,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_no_gripper_description.urdf",
+      "sha256": "40e96ce6fe5f88dcabd54fb5b92b63af852ae3068acf1e5b078dbcbf002880dc",
+      "bytes": 8922,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_no_gripper_description.xacro",
+      "sha256": "fc4e9b89e3b86fa25d6491e0035d09dd8a114af4ea278919ce92a3e29d4ba930",
+      "bytes": 10142,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_no_gripper_description_gazebo.xacro",
+      "sha256": "37babe3df844a0053759b3bbac7b0831fb99cc194799a77f37832f385688a692",
+      "bytes": 12476,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_description/urdf/piper_no_gripper_description_old.urdf",
+      "sha256": "3b43bf73de0bf82da32883d7982f97224ea44fc1b264b6d67e079665836fda4a",
+      "bytes": 8815,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/CMakeLists.txt",
+      "sha256": "57b4525f4b91fe736e99bddeca020bb930df853d9f8ee031e8419357ed6cbc8e",
+      "bytes": 1146,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/config/joint_names_PIPER-XURDF.yaml",
+      "sha256": "73b60cd9c4207e0d82471ca44dc088cfee93eae0c0f1e0527ede7a6f9ed5915b",
+      "bytes": 92,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/launch/display.launch",
+      "sha256": "c20cf09f8ef08f024108c9dc65ce18eb2003eacc131feb7456131f4ca10991a5",
+      "bytes": 528,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/launch/display_urdf.launch.py",
+      "sha256": "0153923c68a683b91c58f4b2fa349a008b104bcdfb2684231a3d4a3f8bcede1b",
+      "bytes": 2492,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/launch/display_xacro.launch.py",
+      "sha256": "8f3c7ab7a83cee1cd6fb284e56c5f1a5424bd35f908e90f5d1c4d593181b3786",
+      "bytes": 2488,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/launch/gazebo.launch",
+      "sha256": "baf12a9406be411b882735ce94b19ac36766442b71d1584270b6c48b36215fa7",
+      "bytes": 585,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/Link1.STL",
+      "sha256": "11fa0162db2c6a25b50d3f49bc92812ace74f8b6a4bfe4176002a85f2dd928f5",
+      "bytes": 1332084,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/Link2.STL",
+      "sha256": "0316b881cd0bae6c9f8f794fabdee7fbf041f83f2f75980d34b67555fe8a3561",
+      "bytes": 2951684,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/Link3.STL",
+      "sha256": "c51994fa4ca6a0577cfc65fe5a666ad47ad6af8dc98fbe81b71c4a7fe8ad09a5",
+      "bytes": 2362084,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/Link4.STL",
+      "sha256": "10b69bde5305c53fbb4a6dc4e910e8604d54d250a969e6cda8128d8244989831",
+      "bytes": 1163284,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/Link5.STL",
+      "sha256": "04600f455655b6a4117597c9e2fbd4269610b6a7689b747066dd413bb1800142",
+      "bytes": 1139184,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/Link6.STL",
+      "sha256": "0861e122e406f891a57a550551ad1ce0ef4ca5babf58f476cf8914395e144319",
+      "bytes": 162084,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/base_link.STL",
+      "sha256": "b732cf8a1f8435f51e3ec860f11189c3ec63744d3df008b7d3e9b6505dfc483d",
+      "bytes": 605984,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/dae/J1.dae",
+      "sha256": "e78dee99bc84857c09183463f3fb3fdea292ea7570f1bfb0001a79674bb69d45",
+      "bytes": 2323489,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/dae/J2.dae",
+      "sha256": "97e9079580af6e423317c33b2a0f4fe0f6dbc67c3e1d9e6f4836c87c6c8f34a2",
+      "bytes": 14480060,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/dae/J3.dae",
+      "sha256": "db5b39eef745655a67e57870d8ee56f26a03651d2161635ca2ec3c58c9269907",
+      "bytes": 5098355,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/dae/J4.dae",
+      "sha256": "ccc08d3ef1cb8bdfb8ab5395ff65893d13386ad526d7bc954d468b7dc885d557",
+      "bytes": 2037373,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/dae/J5.dae",
+      "sha256": "78718679ffdf9d81130047c4267ed66a081315eff36f216833bc3781c6241417",
+      "bytes": 2155609,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/dae/J6.dae",
+      "sha256": "5ec011d5e0adc7704dd4b9be7ed13c8260a47f6d35c3622d490a3b3ca79f8073",
+      "bytes": 324529,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/dae/J7.dae",
+      "sha256": "7534447abb248829c447a8e19d84c6fb3903ab70ebc32dfd164abcc4099fc74a",
+      "bytes": 162800,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/dae/J8.dae",
+      "sha256": "662d36ce7edf3e1cbb887302f4499a76aff75ccf1996730fa63f2a30f749adda",
+      "bytes": 167576,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/dae/Link1.dae",
+      "sha256": "3d619e05ffc73192388f03adc0cc32c4a36ecd46eb5d8a7be989c280dc4af8e9",
+      "bytes": 3114893,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/dae/Link2.dae",
+      "sha256": "ddf320e7d07357e3d535a69c38b4d653e8a4f9614c57aca723fcabd71be65e0f",
+      "bytes": 21624276,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/dae/Link3.dae",
+      "sha256": "418e41f6dc9eaf479df1db9ba8b96d00a40ffd37f37de494a93f4099670ccb4f",
+      "bytes": 6664512,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/dae/Link4.dae",
+      "sha256": "da482e80de621a44646c6dd44267aa46df098f7ee3d92c021790c74aa9472250",
+      "bytes": 2574764,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/dae/Link5.dae",
+      "sha256": "d71ecf49520a65d301eaa55d8cbb8b79402b3b8a0434d2ad9122f7ef1bae1bf0",
+      "bytes": 2737211,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/dae/Link6.dae",
+      "sha256": "278201bbb30b287b8b4a9d9eacb3edf2eb5962859cd9ea3af55818a48f3be1e5",
+      "bytes": 409514,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/dae/base_Link.dae",
+      "sha256": "7f2251dbce131f23e0c23a98bd4ef3fc6c071dbcbcfc8b6cb71350a0f4bff76c",
+      "bytes": 1001936,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/dae/base_link.dae",
+      "sha256": "3498774ee60368656b7eace99ab21c1a1b2b4809219fce80e6c0fe13c4047d34",
+      "bytes": 1492416,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/meshes/dae/gripper_base_100_v2.dae",
+      "sha256": "b5dd490ade6a0fea939e43d490106d09f90a5de5e5bab55e2ff139925f2e47ab",
+      "bytes": 3759505,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/package.xml",
+      "sha256": "cdb218bce0c6f1f8618fa537c38640d25984acd0dd9bf9aa590aa9b14e85a505",
+      "bytes": 903,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/rviz/piper_ctrl.rviz",
+      "sha256": "ed7633cfb114e112c6eed905d6fda10ac75bf331df47ae21372ee802b3b61414",
+      "bytes": 6465,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/urdf/PIPER-XURDF.csv",
+      "sha256": "79484d27d930cba368f3df40f6a50cbf2e621bdf4ae1000316a6e7373c9284e2",
+      "bytes": 5061,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/urdf/piper_x_description.urdf",
+      "sha256": "7d4b9bcb49f9d337fa429a681c360af9a86a465ebd2d6d405aecfa0ddd7b20d8",
+      "bytes": 11021,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/urdf/piper_x_description.xacro",
+      "sha256": "d8de35b6355d5fa19757411085d902dd7acaba59ab99843909e9ba32b82e3fab",
+      "bytes": 12553,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/urdf/piper_x_description_d435.urdf",
+      "sha256": "8b06fdf342c585012759c82b30de6b6f7af4aa176bafc2ab26fdb47138b4942d",
+      "bytes": 12355,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/urdf/piper_x_description_d435/configuration/piper_x_description_d435_base.usd",
+      "sha256": "4f37069cdc5cad626525892e7c95996664aecbb7afebcbb0aa38fb9443fb06ab",
+      "bytes": 33504789,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/urdf/piper_x_description_d435/configuration/piper_x_description_d435_physics.usd",
+      "sha256": "5270315bd8ebfbd9050203e22502fcd33e3ac571ef90f8486ccb5605abd87bae",
+      "bytes": 6082,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/urdf/piper_x_description_d435/configuration/piper_x_description_d435_robot.usd",
+      "sha256": "8fbd40342d32d110b17ff923b1f44dbff31b9ffa9859d340aaeeec1836456ecd",
+      "bytes": 1769,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/urdf/piper_x_description_d435/configuration/piper_x_description_d435_sensor.usd",
+      "sha256": "2e0130a8139706f6079c7b21446a4d43dd847538d1f3059c4dfde7e26e645448",
+      "bytes": 654,
+      "http": 200,
+      "ok": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/agilexrobotics/piper_isaac_sim/8e1f88fdb7afca49c40e9a0c1c01cc588e86f0d2/piper_x_description/urdf/piper_x_description_d435/piper_x_description_d435.usd",
+      "sha256": "986ff7a41e6fde4956974dd06f71a5b4069d69a35b06fb71d360cb7cefee87b8",
+      "bytes": 1479,
+      "http": 200,
+      "ok": true
+    }
+  ]
+}
