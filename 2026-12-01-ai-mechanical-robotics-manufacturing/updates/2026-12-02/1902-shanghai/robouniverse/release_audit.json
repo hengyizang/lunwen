@@ -1,0 +1,37 @@
+{
+  "fixed_revision": "0775b4832b70997eb9b138072566cff5d13b254a",
+  "catalog_rows": 10807,
+  "robot_counts": {
+    "agilex": 6675,
+    "franka": 4132
+  },
+  "catalog_total_bytes": 18598873430,
+  "catalog_total_gib": 17.321550687775016,
+  "archive_bytes_min": 40786,
+  "archive_bytes_median": 1109659,
+  "archive_bytes_max": 32495621,
+  "duplicate_case_ids": 0,
+  "duplicate_archive_paths": 0,
+  "duplicate_sha256_values": 0,
+  "invalid_sha256_rows": 0,
+  "heldout_rows": 500,
+  "heldout_robot_counts": {
+    "agilex": 300,
+    "franka": 200
+  },
+  "heldout_category_counts": {
+    "分阶段协作": 30,
+    "协同搬运与交接": 93,
+    "协同物料与柔性操作": 78,
+    "协同装配与稳定操作": 99,
+    "复合与专项操作": 19,
+    "搬运与姿态调整": 45,
+    "清洁、内容物与柔性操作": 68,
+    "装配与机构操作": 68
+  },
+  "duplicate_heldout_cases": 0,
+  "heldout_missing_from_catalog": [],
+  "heldout_robot_mismatches": 0,
+  "catalog_sha256": "599e58415a2782aba41eaba54f0bc0a6ad56500bcd7d9c60919729713cc4bc60",
+  "heldout_sha256": "cc717f17c017822e83f7656ded3002071d4f1a112d0ec92e5115ceccb57534a5"
+}
