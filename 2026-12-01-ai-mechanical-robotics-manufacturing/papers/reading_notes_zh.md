@@ -366,3 +366,13 @@ MFGNet-Gear 是机械齿轮质量检验的合成三维基准：12 种齿轮设�
 论文于 2026-11-23 首发，固定数据 revision 于 2026-11-26 发布。测试任务未用于收集 SFT 轨迹，但训练与测试仍来自相同上游域和构建流水线；GPT 系列与其余模型使用不同 harness，每任务只运行一次。公开任务包含 oracle、verifier 与 tests，复现评测必须在受控环境中隐藏这些文件。约 17K 条教师轨迹未随环境包发布，真实 Franka 仅有一次绘图展示，不能视作统计性实机验证。
 
 2026-11-23 · arXiv:2611.31002 · [论文](https://arxiv.org/abs/2611.31002) · [项目页](https://lab.einsia.ai/robo-universe/) · [固定数据](https://huggingface.co/datasets/Einsia/RoboUniverse-10K)
+
+### P53 · RGB-based visual encoding of vibration data for gearbox fault diagnosis using U-Net segmentation model
+
+论文使用四方向振动传感器的健康/断齿数据，将每行的最大值、均值和最小值归一化为 RGB，再随机抽样填入 16 个 64×64 block，以六层 U-Net 预测人工特征空间中的二类分割掩码。讨论部分报告十个负载各 500 张图、总计 5,000 张，训练 10 epoch；总体 accuracy 为 99.87%，IoU/mAP 为 99.74%。
+
+高分存在严重的独立性问题：400/100 划分在随机合成图之后实施，没有按原始文件、负载、连续时间段或设备留出；同一原始行可能重复进入训练和测试图像。随机图块的空间邻接也没有物理或时间含义，论文明确说明分割不代表齿轮箱上的故障位置。因此该结果只能视为同一台架、同一二分类样本池中的人工图像分割结果，不能作为跨工况或跨设备泛化证据。
+
+原始数据于 2018-06-02 首发，机构元数据 2025-10-08 更新，论文于 2026-06-22 正式发表。OEDI/Data.gov 将机构数据标为 CC BY 4.0；Kaggle 镜像标为 CC BY-SA 4.0，两者没有混作同一许可版本。
+
+2026-06-22 · PLOS ONE · doi:10.1371/journal.pone.0350838 · [论文](https://doi.org/10.1371/journal.pone.0350838) · [机构数据](https://catalog.data.gov/dataset/gearbox-fault-diagnosis-data)
