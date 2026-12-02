@@ -1,0 +1,10 @@
+audit_item,release_status,risk,severity,recommended_control
+official train/validation/test manifest,not provided,Results cannot be reproduced from a fixed public split and different random splits are not directly comparable,high,Publish immutable file-stem manifests and random seeds
+mesh-point-cloud pairing,24000 one-to-one pairs sharing the same stem,The same physical synthetic instance can leak if mesh and sampled cloud are split independently,critical,Group both representations by filename stem before any split
+design family,12 designs crossed with four quality classes,Random instance splits share exact nominal design and defect generator distributions across folds,high,Report both in-design random split and leave-design-out defect transfer
+instance index,500 per design-quality cell,Indices do not document independent physical production lots because all data are parametric CAD,medium,Do not treat 24000 synthetic parts as 24000 independent production trials
+single-design defect result,prior paper reports 85 percent,The published score does not test transfer to the other 11 designs,high,Use grouped leave-one-design-out evaluation across all 12 designs
+design classification result,up to 100 percent,Tooth count and inner diameter are explicit large-scale class cues; score does not measure fine defect sensitivity,medium,Keep design and defect tasks separate and include confusion by tooth-count family
+sensor domain,fully synthetic and no scanner-specific noise,Random synthetic holdout cannot establish real metrology performance,critical,Add scanner-held-out real gears or synthetic-to-real domain-adaptation tests
+defect semantics,engineering-judgment distributions and one label per part,No concurrent faults or empirically measured production prevalence,high,Validate on production failure inventories and create multi-label cases
+known mesh defects,10 of 24000 P0 meshes fail strict closed-surface validation,Mesh-based models may learn tessellation artifacts or fail preprocessing,medium,Flag or repair the ten files and report whether results change
