@@ -1,0 +1,10 @@
+item,status,verified_value,limitation
+DOI,verified,10.6084/m9.figshare.33472327,DataCite findable
+release_date,verified,2026-09-09,Created/Issued/Updated同日
+version,not_declared,,DataCite version为null
+total_size,verified,234587534 Bytes,DataCite记录级总量
+license_field,verified,CC BY 4.0,记录描述另有限学术教育研究的文字
+dataset_count,paper_verified,109722 topology-mask pairs,不是独立源拓扑数
+file_inventory,blocked,,Figshare HTML/文件入口在本轮云浏览器返回403
+raw_file_checksums,not_available,,未伪造或引用非官方镜像
+raw_subset,not_redistributed,,无可核文件级下载，不从论文图片重建伪原始样本
