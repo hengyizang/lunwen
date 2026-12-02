@@ -1,0 +1,8 @@
+issue,severity,evidence,impact,recommended_protocol
+single_reference_cycle,critical,"全部合成周期来自一个真实周期、一个零件和一个材料",测试集不独立于底层物理来源；不能估计跨周期/零件/材料/设备泛化,后续采集多个真实周期并按生产批次/零件/材料/设备分组留出
+heldout_fault_mode,positive_control,"每次将一个故障模式从训练和验证完全移除并只加入测试",能检验标签层面的开放集识别，但故障仍共享同一参考轨迹与生成器,保留该协议并增加真实未见故障测试
+balanced_classes,high,"六类或九类被人为均衡",与少故障且代价不对称的生产分布不一致,报告真实先验下PR曲线和成本敏感指标
+threshold_5pct_fpr,high,"阈值取已知验证周期分数95百分位",5%良品误拒率对许多生产线过高,加入0.1%/1% FPR和产线成本曲线
+hyperparameter_selection,mild,"KLD和分类权重在1000周期单种子上选择；相同折也进入最终sweep",存在轻度选择偏差,使用嵌套验证或冻结独立开发集
+code_availability,high,"论文与作者公开页未找到实现/生成脚本入口",公式较详细但难以字节级复现,公开代码、环境锁文件、随机种子和生成数据摘要
+no_formal_ablation,medium,"论文明确未记录正式消融，网络规模和潜维经验选取",无法归因latent separation来自BCE还是其他目标,补充预注册消融和独立重复
