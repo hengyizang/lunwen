@@ -1,0 +1,10 @@
+artifact_or_component,license,redistribution_status,required_action
+RoboTrack-15M,ODC-BY 1.0,可按许可再分发,保留归属；遵守上游 THOR 资产归属
+RoboTrack-Bench point_tracks.npz,ODC-BY 1.0,可按许可再分发,引用 RoboTrack 与来源数据
+RoboTrack-Bench egoexo4d_clips.csv,ODC-BY 1.0,可按许可再分发,只含取回索引，不替代视频许可
+DROID videos,CC BY 4.0,可按条款再分发,保留 DROID 归属
+MolmoAct2 videos,Apache-2.0,可按条款再分发,保留 NOTICE/许可要求
+EgoVerse videos,CC BY-SA 4.0,可按相同方式共享,保留归属并 ShareAlike
+Ego-Exo4D videos,Ego-Exo4D license,本批不再分发,从官方源按许可获取
+RoboTracker code/model,Apache-2.0,可按条款使用,核对模型卡归属
+RoboTracker-Warp model,CC BY-NC 4.0；依赖 CoWTracker FAIR 非商业研究许可,仅非商业,商业使用前另行取得权利
