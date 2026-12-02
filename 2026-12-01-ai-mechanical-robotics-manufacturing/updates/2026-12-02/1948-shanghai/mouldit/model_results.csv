@@ -1,0 +1,7 @@
+setting,dataset_size,classes,task,metric,mouldit,comparison,source_location
+single-modal pressure,16000,6,known classification,balanced accuracy,99.1±0.5%,RF 97.9±0.3%; others below 88%,paper IV-A
+single-modal pressure,16000,6,unknown detection,AUROC,0.937±0.016,PCA and other baselines lower overall,paper Table II
+single-modal pressure,16000,6,part sorting,sorting loss,6.0±0.7%,PCA+RF 7.5±0.1%; kNN 10.4±0.3%,paper Table II
+multi-modal pressure-temperature-ultrasound,200,9,unknown detection,detection at 5% FPR,90.7±7.4%,PCA 72.3±5.1%,paper IV-B
+multi-modal pressure-temperature-ultrasound,16000,9,part sorting,sorting loss,1.0±0.3%,PCA+RF 1.1±0.1%; kNN 5.5±0.3%,paper IV-B/Table II
+multi-modal pressure-temperature-ultrasound,8000+,9,unknown detection,detection at 5% FPR,100% in every seed,,paper IV-B
