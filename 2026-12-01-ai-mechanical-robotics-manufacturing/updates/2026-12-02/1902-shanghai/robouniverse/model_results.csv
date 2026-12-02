@@ -1,0 +1,15 @@
+model,harness,reasoning_effort,scope,metric,value_percent,attempts_per_task,evidence_note
+GPT-6.2 Astra,Codex,max,RoboUniverse-Verified 500 tasks,success_rate,85.8,1,Closed-source frontier result
+Claude Opus 5.5,Claude Code,max,RoboUniverse-Verified 500 tasks,success_rate,76.8,1,Closed-source frontier result
+GPT-6 Astra,Codex,max,RoboUniverse-Verified 500 tasks,success_rate,54.6,1,Teacher used separately to collect about 17K training trajectories
+GPT-6.1 Sol,Codex,max,RoboUniverse-Verified 500 tasks,success_rate,49.4,1,Closed-source frontier result
+DeepSeek V4.1 Flash 1017,Claude Code,max,RoboUniverse-Verified 500 tasks,success_rate,10.0,1,Best open-source baseline in Table 2
+Tencent Hy4,Claude Code,high,RoboUniverse-Verified 500 tasks,success_rate,9.2,1,Open-source baseline
+Qwen4-Max,Claude Code,xhigh,RoboUniverse-Verified 500 tasks,success_rate,8.6,1,Closed-source baseline
+GPT-6 Luna,Codex,max,RoboUniverse-Verified 500 tasks,success_rate,5.6,1,Closed-source baseline
+Kimi K3.1 Pro,Claude Code,max,RoboUniverse-Verified 500 tasks,success_rate,5.0,1,Open-source baseline
+Doubao-Seed-Evolving-1105,Claude Code,high,RoboUniverse-Verified 500 tasks,success_rate,4.0,1,Closed-source baseline
+GLM-5.3-Flash,Claude Code,max,RoboUniverse-Verified 500 tasks,success_rate,2.6,1,Open-source baseline
+Qwen3.6-35B-A3B,Claude Code,not stated,RoboUniverse-Verified 500 tasks,success_rate,0.8,1,Base model before SFT
+RoboUniverse-35B-A3B,Claude Code,not stated,RoboUniverse-Verified 500 tasks,success_rate,21.2,1,Full-parameter language-backbone SFT on about 17K teacher trajectories; vision encoder frozen
+RoboUniverse-35B-A3B,physical Franka,not applicable,one unseen drawing demonstration,qualitative_success,100.0,1,Single showcased execution only; not a repeated real-robot success-rate estimate
