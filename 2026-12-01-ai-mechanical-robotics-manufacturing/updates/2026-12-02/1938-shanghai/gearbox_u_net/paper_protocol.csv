@@ -1,0 +1,15 @@
+item,value,evidence_note
+raw conditions,healthy and broken tooth,Binary labels only
+load levels,0% to 90% in 10% increments,Ten source files per condition
+sensor inputs,four synchronized vibration channels,Per-row max mean and min are mapped to RGB
+synthetic image size,256 x 256 x 3,Each image contains sixteen 64 x 64 blocks
+image construction,random class then random source rows per block,Destroys original temporal ordering and creates reuse risk
+overall image count,5000,Discussion states 500 per load across ten loads
+split,400 train and 100 test per 500-image generation,80/20 after synthetic image creation
+model,six-level U-Net,Semantic segmentation used as representation learning
+optimizer,Adam,Initial learning rate 1e-4
+training,10 epochs; batch size 16,Validation frequency 10
+overall accuracy,99.87%,Paper conclusion
+IoU or mAP,99.74%,Paper conclusion labels IoU as mAP
+hardware,8th-generation Intel i7 and 32 GB RAM,MATLAB implementation
+random seed,not reported,Exact synthetic images cannot be regenerated deterministically from the paper alone
