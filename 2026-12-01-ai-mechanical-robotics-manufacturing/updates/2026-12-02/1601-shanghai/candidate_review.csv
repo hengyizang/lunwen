@@ -1,0 +1,5 @@
+candidate_id,domain_zh,title,official_url,doi,release_or_status,access_license,decision_zh,reason_zh
+C1601-01,机电一体化,BLDC_LSEC_Dataset_v1,https://data.mendeley.com/datasets/gphc6wy6p5/1,10.17632/gphc6wy6p5.1,v1 · 2026-12-01 · 192 次真实运行 · 7.61 GB,公开 · CC BY 4.0,暂不进入核心,已核到数据及配套脚本 DOI 10.5281/zenodo.24649878，但未核到在该公开版本上执行并报告测试指标的实际 AI 实验。
+C1601-02,机电一体化,Pectoral fin DIC calibration dataset,https://data.mendeley.com/datasets/dp8pwdmwnx/1,10.17632/dp8pwdmwnx.1,v1 · 2026-11-23 · 30.9 MB,公开 · CC BY 4.0,暂不进入核心,公开的是 DIC/标定实验数据；本轮未核到可对应的 AI 模型、留出评测与指标。
+C1601-03,机电一体化,Industrial robot servo bearing motor-current dataset,https://data.mendeley.com/datasets/2wdzt4j5sf/1,10.17632/2wdzt4j5sf.1,2026-11-01 页面记录；embargo 至 2027-10-29,禁运期内不可访问,不进入核心,当前不能访问原始数据，无法核对规模、划分、许可适用范围及复现实验。
+C1601-04,机电一体化,AC motor testbed dataset,https://data.mendeley.com/, ,页面记录 2026-11-19；embargo 至 2027-02-15,禁运期内不可访问,不进入核心,当前不能访问原始数据；只保留候选状态，不把未来解禁日当作已公开日期。
