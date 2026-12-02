@@ -1,0 +1,2 @@
+candidate,domain,decision,reason,primary_sources
+MFGNet-Gear,AI × 机械,accepted,"2026-11-03 IEEE descriptor plus an openly accessible 24,000-part CC BY 4.0 release; paired 2024 PointNet++ experiments provide verifiable AI evidence. Full-space fixed splits are absent, so leakage controls are recorded rather than hidden.","https://doi.org/10.1109/IEEEDATA.2026.3749527 | https://doi.org/10.7302/qrdj-n812 | https://doi.org/10.1016/j.mfglet.2024.09.159"
