@@ -1,0 +1,5 @@
+source_type,title,url,checked_at_shanghai,evidence_used
+dataset_record,Mendeley Data v1,https://data.mendeley.com/datasets/xrxgpn9njw/1,2026-12-03 05:02,"发布日期、版本、作者、许可、描述、论文关系"
+dataset_api,Mendeley public file API,https://data.mendeley.com/public-api/datasets/xrxgpn9njw/files?version=1&folder_id=root,2026-12-03 05:02,"7个文件ID、创建时间、大小、SHA-256、官方下载URL"
+conference_fulltext,EWSHM 2026/NDT.net PDF,https://www.ndt.net/article/ewshm2026/papers/EWSHM_2026_1294.pdf,2026-12-03 05:02,"结构/载荷、模型、完整trial切分、逐trial R2、局限与CC BY 4.0"
+doi_metadata,Crossref/DOI CSL metadata,https://doi.org/10.58286/33748,2026-12-03 05:02,"论文题名、作者、publisher及仅月精度的2026-08 issued date"

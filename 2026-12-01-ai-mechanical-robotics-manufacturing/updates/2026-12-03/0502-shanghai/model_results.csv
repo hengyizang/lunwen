@@ -1,0 +1,19 @@
+paper_id,method,training_unit,test_unit,trial,metric,value,source_note
+P64,PADL,Trial 4,完整留出Trial,1,R2,0.97,论文Table 1
+P64,PADL,Trial 4,完整留出Trial,2,R2,0.99,论文Table 1
+P64,PADL,Trial 4,完整留出Trial,3,R2,1.00,论文Table 1
+P64,PADL,Trial 4,完整留出Trial,5,R2,1.00,论文Table 1
+P64,PADL,Trial 4,完整留出Trial,6,R2,0.99,论文Table 1
+P64,DL,Trial 4,完整留出Trial,1,R2,0.87,论文Table 1
+P64,DL,Trial 4,完整留出Trial,2,R2,0.92,论文Table 1
+P64,DL,Trial 4,完整留出Trial,3,R2,0.97,论文Table 1
+P64,DL,Trial 4,完整留出Trial,5,R2,0.95,论文Table 1
+P64,DL,Trial 4,完整留出Trial,6,R2,0.76,论文Table 1
+P64,FEM,不适用,完整留出Trial,1,R2,0.94,论文Table 1
+P64,FEM,不适用,完整留出Trial,2,R2,0.95,论文Table 1
+P64,FEM,不适用,完整留出Trial,3,R2,0.92,论文Table 1
+P64,FEM,不适用,完整留出Trial,5,R2,0.80,论文Table 1
+P64,FEM,不适用,完整留出Trial,6,R2,0.67,论文Table 1
+P64,PADL,Trial 4,五个完整留出Trial,mean,R2,0.99,论文Table 1；发布曲线最后一行为0.991263084
+P64,DL,Trial 4,五个完整留出Trial,mean,R2,0.89,论文Table 1；发布曲线最后一行为0.882695219
+P64,FEM,不适用,五个完整留出Trial,mean,R2,0.85,论文Table 1与发布曲线

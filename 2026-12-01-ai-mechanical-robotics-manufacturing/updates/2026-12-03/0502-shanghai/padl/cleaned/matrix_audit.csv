@@ -1,0 +1,4 @@
+matrix,rows,columns,rank,max_symmetry_abs_error,minimum_symmetric_eigenvalue,maximum_symmetric_eigenvalue,finite
+mass,216,216,216,0.0,1.3223532378100575e-05,0.4567827676194802,True
+damping,216,216,216,0.0,0.1813061985910705,229275.62070437407,True
+stiffness,216,216,216,0.0,30.724772318418392,119066486.09810087,True

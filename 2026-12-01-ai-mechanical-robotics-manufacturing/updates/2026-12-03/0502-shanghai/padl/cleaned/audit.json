@@ -1,0 +1,43 @@
+{
+  "dataset_doi": "10.17632/xrxgpn9njw.1",
+  "dataset_version": 1,
+  "dataset_publish_date": "2026-10-20",
+  "license": "CC BY 4.0",
+  "official_files": 7,
+  "official_total_bytes": 6130008,
+  "finite_values": true,
+  "time_points_per_trial": 10000,
+  "trial_count": 6,
+  "training_trials": [
+    4
+  ],
+  "test_trials": [
+    1,
+    2,
+    3,
+    5,
+    6
+  ],
+  "time_start_s": 0.0,
+  "time_end_s": 10.000243902439024,
+  "median_dt_s": 0.001000124402684044,
+  "actual_sample_rate_hz": 999.8756127900589,
+  "nominal_paper_sample_rate_hz": 1000,
+  "matrix_shape": [
+    216,
+    216
+  ],
+  "response_channels_per_trial": 4,
+  "official_r2_header_defect": "first row is \"PADL,\"DL\",\"FEM\" and parses into two fields",
+  "curve_rows": 100,
+  "epoch_mapping_note": "The release has 100 curve rows but no explicit epoch column; both zero-based row and assumed one-based epoch are retained.",
+  "padl_final_mean_test_r2": 0.991263084,
+  "padl_peak_mean_test_r2": 0.99356082,
+  "padl_peak_row_index_0based": 38,
+  "dl_final_mean_test_r2": 0.882695219,
+  "dl_peak_mean_test_r2": 0.92021588,
+  "dl_peak_row_index_0based": 8,
+  "fem_mean_test_r2": 0.85,
+  "evaluation_unit_warning": "Six simulated load histories, not 60,000 independent physical experiments.",
+  "selection_warning": "The paper plots mean test R2 at every training epoch and then reports stopping at epoch 50; no validation trial or pre-registered stopping rule is disclosed."
+}

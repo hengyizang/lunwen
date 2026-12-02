@@ -1,0 +1,10 @@
+audit_item,evidence,assessment,recommended_action
+split_unit,"Trial 4 train; Trials 1–3 and 5–6 test",按完整试验留出，低于随机时间窗混拆的直接泄漏风险,保持trial-level split并发布固定窗口索引
+independent_units,"6 simulated load histories; one train and five test",10000时点/试验是高度相关观测，不是独立重复,以trial为统计单位并增加独立载荷族/噪声seed/结构
+validation_absent,"no validation trial disclosed; mean test R2 is released for every epoch",high test-as-validation risk；test曲线可能影响epoch 50停止或配置选择,从训练Trial内部按预先规则建validation或增加独立validation trials；测试只评一次
+generator_overlap,"all six trials use one 216-DOF frame and tapered-sine family",只验证同生成器内幅值/频率迁移,增加脉冲/随机/多点载荷、结构参数和几何外推
+simulation_to_reality,"Newmark-beta simulation plus 20% Gaussian white noise",不等于实验室或现场传感器验证,以独立物理结构和真实噪声作外部测试
+reproducibility,"two LSTM layers, linear FC, MSE and 50 epochs disclosed; window length value, hidden size, optimizer, batch, normalization implementation, seed and code absent",部分可复现,发布训练代码、完整超参数、checkpoint与trial/window manifest
+official_csv_header,"R2 file first line parses as two fields while all 100 data rows contain three values",直接pandas读取会错列,保留原件并在派生表明确修复为PADL/DL/FEM
+matrix_headers,"mass/damping/stiffness CSV have no header",默认pandas读取会误成215×216,使用header=None；验证216×216、对称、满秩和有限值
+paper_data_numeric_mismatch,"paper says 1000 Hz and peaks about 9.6 to 3.7 N; files imply 999.8756 Hz and abs peaks 10.8339 to 4.6858 N",小但实质的复现口径差异,建模时使用文件时间向量和实际载荷，不用正文近似值重建
