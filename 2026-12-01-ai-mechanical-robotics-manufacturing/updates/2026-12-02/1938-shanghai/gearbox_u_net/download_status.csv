@@ -1,0 +1,3 @@
+source,attempt_time_shanghai,status,observed_result,redistributed
+https://data.openei.org/files/623/gearboxdata.zip,2026-12-02 19:33,blocked,current execution environment returned x-openai-site-blocked HTTP 403,false
+https://www.kaggle.com/datasets/brjapon/gearbox-fault-diagnosis,2026-12-02 19:41,login_required,public page and 32 MB download option were visible but anonymous download redirected to sign-in,false
