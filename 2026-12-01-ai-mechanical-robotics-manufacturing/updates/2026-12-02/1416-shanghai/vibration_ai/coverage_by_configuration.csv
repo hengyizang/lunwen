@@ -1,0 +1,10 @@
+configuration,states,acquisitions_per_state,acquisition_files,sensors_per_acquisition,sensor_level_examples_reconstructed,components
+C1,3,100,300,1,300,V-belt
+C2,5,100,500,2,1000,V-belt + chain
+C3,9,100,900,2,1800,V-belt + 25-tooth driving gear
+C4,9,100,900,2,1800,V-belt + 50-tooth driving gear
+C5,11,100,1100,3,3300,V-belt + 25-tooth gear + chain
+C6,11,100,1100,3,3300,V-belt + 50-tooth gear + chain
+C7,11,100,1100,4,4400,V-belt + 25-tooth gear + chain + worm/turbine
+C8,11,100,1100,4,4400,V-belt + 50-tooth gear + chain + worm/turbine
+TOTAL,70,,7000,,20300,8 configurations
