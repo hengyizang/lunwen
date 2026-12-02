@@ -1,0 +1,7 @@
+artifact,source_url,version_or_date,coverage,license,redistributed,bytes,rows,columns,sha256_or_etag,notes
+NAD dataset,https://huggingface.co/datasets/frankzydou/NAD,88838bce278e381a830a71af83e27dfbb1dac414,全部三平台；417146 行；3.31 GB,MIT,no,,,,,官方原始 CSV 为规范格式；Parquet 是 viewer 重打包
+paper,https://doi.org/10.15607/RSS.2026.XXII.159,2026 RSS,正式论文与实验表,出版方条款,no,,,,,arXiv 首发 2026-07-13；未把未来卷期当发布日期
+author project,https://people.csail.mit.edu/frankzydou/projects/NeuralActuator/index.html,核验于 2026-12-02,项目说明、结果表和入口,网页条款,no,,,,,用于交叉核对论文结果
+full official trajectory,https://huggingface.co/datasets/frankzydou/NAD/resolve/88838bce278e381a830a71af83e27dfbb1dac414/data/franka/lift_hold/test/200_006.csv,200_006 test at fixed revision,Franka 200 g 测试轨迹,MIT,no,1020944,929,72,sha256:86d49d30d60821021a6da1a884937f49be601999bba47cda00cb9d3ff7234cf9; HTTP ETag:699814736e609192b00311f6b319292ad35b5e3e,完整文件用于清洗与校验；仓库只再分发前 100 行
+raw representative sample,franka_test_200g_200_006_first100_raw.csv,derived 2026-12-02,源文件表头及前 100 数据行逐值不改,MIT,yes,112105,100,72,sha256:902586a19f5921f0f0010ae8d5c6b4ae6bd04a72d567d5e7c86a1948f1d489bd,确定性 head sample；不代表全部时段
+clean representative sample,franka_test_200g_200_006_first100_clean.csv,derived 2026-12-02,前 100 行选定状态/力矩/命令/力通道,MIT,yes,96847,100,61,sha256:8efdc64be9ac5f1c71b70bb5db67ebdb0a51a42d88efe9df516ccbb3c47a9144,force_x/y 的 -999 置空并增加 missing；force_z 保留 -1.962 N
