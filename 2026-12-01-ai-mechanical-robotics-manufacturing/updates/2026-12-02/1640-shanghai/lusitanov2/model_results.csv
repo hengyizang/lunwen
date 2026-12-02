@@ -1,0 +1,26 @@
+experiment,model_or_method,params_m,input_or_train_domain,eval_domain,precision,recall,map50,map50_95,image_auroc,protocol_note
+matched_detector,RT-DETR-L,31.99,COCO初始化；LUSITANOv2 train,LUSITANOv2 test,0.706,0.614,0.610,0.339,,512方形画布内保留512×128织物内容
+matched_detector,Faster R-CNN ResNet-50-FPN v2,43.26,COCO初始化；LUSITANOv2 train,LUSITANOv2 test,0.514,0.710,0.597,0.326,,P/R为IoU0.5且置信度0.5；不可与Ultralytics最大F1点直接混用
+matched_detector,YOLOv12n,2.57,预训练yolo12n；LUSITANOv2 train,LUSITANOv2 test,0.714,0.562,0.592,0.372,,最多100 epochs；多架构记录使用patience 5
+resolution_ablation,YOLOv12n,2.57,LUSITANOv2 train s=256,LUSITANOv2 test,0.654,0.449,0.449,0.263,,100 epochs seed0；实际织物内容256×64
+resolution_ablation,YOLOv12n,2.57,LUSITANOv2 train s=384,LUSITANOv2 test,0.655,0.512,0.511,0.315,,100 epochs seed0；实际织物内容384×96
+resolution_ablation,YOLOv12n,2.57,LUSITANOv2 train s=512,LUSITANOv2 test,0.684,0.557,0.567,0.350,,100 epochs seed0；实际织物内容512×128
+resolution_ablation,YOLOv12n,2.57,LUSITANOv2 train s=640,LUSITANOv2 test,0.698,0.581,0.598,0.367,,100 epochs seed0；实际织物内容640×160
+zero_shot_transfer,YOLOv12n,2.57,LUSITANOv2,LUSITANOv2,0.714,0.562,0.592,0.372,,2503图/1850兼容框；九个文件被过滤
+zero_shot_transfer,YOLOv12n,2.57,LUSITANOv2,TILDA,0.208,0.066,0.035,0.011,,无目标域微调
+zero_shot_transfer,YOLOv12n,2.57,LUSITANOv2,ZJU-Leaper,0.124,0.066,0.024,0.008,,无目标域微调
+zero_shot_transfer,YOLOv12n,2.57,TILDA,LUSITANOv2,0.241,0.103,0.059,0.016,,无目标域微调
+zero_shot_transfer,YOLOv12n,2.57,TILDA,TILDA,0.830,0.747,0.805,0.449,,统一单类映射
+zero_shot_transfer,YOLOv12n,2.57,TILDA,ZJU-Leaper,0.517,0.253,0.254,0.095,,统一单类映射
+zero_shot_transfer,YOLOv12n,2.57,ZJU-Leaper,LUSITANOv2,0.085,0.064,0.009,0.003,,无目标域微调
+zero_shot_transfer,YOLOv12n,2.57,ZJU-Leaper,TILDA,0.146,0.183,0.039,0.014,,无目标域微调
+zero_shot_transfer,YOLOv12n,2.57,ZJU-Leaper,ZJU-Leaper,0.796,0.704,0.748,0.434,,统一单类映射
+one_class,SimpleNet,,仅无缺陷LUSITANOv2 train,LUSITANOv2 test,,,,,0.57,图像级；无统一像素级协议
+one_class,SuperSimpleNet,,仅无缺陷LUSITANOv2 train,LUSITANOv2 test,,,,,0.72,图像级；九方法最佳
+one_class,CFlow,,仅无缺陷LUSITANOv2 train,LUSITANOv2 test,,,,,0.61,图像级
+one_class,DRAEM,,仅无缺陷LUSITANOv2 train,LUSITANOv2 test,,,,,0.34,图像级；原始分数与极性配置未发布
+one_class,EfficientAD,,仅无缺陷LUSITANOv2 train,LUSITANOv2 test,,,,,0.59,图像级
+one_class,PaDiM,,仅无缺陷LUSITANOv2 train,LUSITANOv2 test,,,,,0.68,图像级
+one_class,PatchCore,,仅无缺陷LUSITANOv2 train,LUSITANOv2 test,,,,,0.60,图像级
+one_class,STFPM,,仅无缺陷LUSITANOv2 train,LUSITANOv2 test,,,,,0.63,图像级
+one_class,ReverseDistillation,,仅无缺陷LUSITANOv2 train,LUSITANOv2 test,,,,,0.64,图像级
