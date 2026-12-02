@@ -1,0 +1,57 @@
+{
+  "dataset_doi": "10.6084/m9.figshare.27216219.v1",
+  "license": "CC BY 4.0",
+  "csv_prefix_audit": {
+    "source": "FILE_1_head_bytes.csv",
+    "source_is_http_range_prefix": true,
+    "source_byte_count": 262144,
+    "discarded_trailing_incomplete_bytes": 133,
+    "complete_rows_in_prefix": 1613,
+    "redistributed_rows": 1000,
+    "columns": [
+      "x",
+      "y",
+      "Z",
+      "I1",
+      "I2",
+      "I3",
+      "V1",
+      "V2",
+      "V3"
+    ],
+    "finite_values": true,
+    "unique_rows_in_subset": 201,
+    "adjacent_exact_duplicate_pairs_in_subset": 799,
+    "output": "FILE_1_representative_1000_rows.csv",
+    "output_sha256": "bd55899e34166b2693c278ed43bcb3f4bfe9f167c740c02bc9d041f53b07852a"
+  },
+  "label_audit": {
+    "source": "LABEL_DATASET.mat",
+    "complete_official_file": true,
+    "source_bytes": 160112,
+    "source_md5": "698afa491e538adb22dd8351da96173f",
+    "source_sha256": "567070d270ae888de2b7bba2c33dd9057380cba24a483424a6a7954080900069",
+    "label_count": 19982,
+    "classes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "class_count": 13,
+    "minimum_class_count": 99,
+    "maximum_class_count": 2197,
+    "output": "label_counts.csv",
+    "output_sha256": "3c16a7ee1f0cc07b0b1dd04f60482f599ef38d9200bf0bdc3de5be62f600a066"
+  },
+  "scope_warning": "The 1000-row CSV is a byte-range representative prefix, not a random or class-balanced sample. The complete label MAT is redistributed unchanged."
+}

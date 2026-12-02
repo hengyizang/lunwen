@@ -1,0 +1,7 @@
+artifact,source_url,source_status,local_or_platform_checksum,license_or_rights,coverage
+Figshare metadata,https://api.figshare.com/v2/articles/27216219,downloaded,API snapshot 2026-12-03,CC BY 4.0,"title/version/dates/license/authors/22-file inventory"
+LABEL DATASET.mat,https://ndownloader.figshare.com/files/53993639,downloaded_complete,"MD5 698afa491e538adb22dd8351da96173f; SHA256 567070d270ae888de2b7bba2c33dd9057380cba24a483424a6a7954080900069",CC BY 4.0,"19,982 window labels; 13 classes"
+FILE 1.csv,https://ndownloader.figshare.com/files/53993675,http_range_prefix_only,"official full MD5 8c4f55965d08917c5ab94f25cd416ce6; local 262144-byte prefix",CC BY 4.0,"first 1,613 complete rows available locally; first 1,000 redistributed"
+Scientific Data paper,https://doi.org/10.1038/s41597-025-05437-3,verified_publisher_fulltext,Version of Record 2025-08-22,CC BY-NC-ND 4.0 article,"data generation; RF benchmark; data DOI"
+Machines validation paper,https://doi.org/10.3390/machines14080903,verified_publisher_fulltext,Published 2026-08-07,CC BY article,"five models; random vs block split; ablation/noise/results"
+

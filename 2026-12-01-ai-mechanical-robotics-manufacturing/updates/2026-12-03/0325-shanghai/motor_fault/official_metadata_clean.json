@@ -1,0 +1,40 @@
+{
+  "title": "MOTOR FAULT DETECTION DATA",
+  "doi": "10.6084/m9.figshare.27216219.v1",
+  "version": 1,
+  "published_date": "2025-06-03T11:53:49Z",
+  "modified_date": "2025-06-03T11:53:50Z",
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "defined_type_name": "dataset",
+  "authors": [
+    {
+      "id": 19840350,
+      "full_name": "Kevin Thomas",
+      "first_name": "Kevin",
+      "last_name": "Thomas",
+      "is_active": true,
+      "url_name": "Kevin_Thomas",
+      "orcid_id": "0000-0002-6482-8742"
+    }
+  ],
+  "categories": [
+    {
+      "id": 27217,
+      "title": "Motor control",
+      "parent_id": 27208,
+      "path": "/27001/27208/27217",
+      "source_id": "420703",
+      "taxonomy_id": 100
+    }
+  ],
+  "tags": [
+    "Motor fault detection"
+  ],
+  "description": "<p dir=\"ltr\">Induction motors play a crucial role in industrial applications, but their operation is often compromised by various mechanical and electrical faults. This paper presents a new dataset for comprehensive fault diagnosis of three-phase induction motors, using synchronized multi-sensor data collection. The dataset includes real-time measurements of vibration, voltage, and current collected from a 0.2 kW squirrel cage induction motor. Fault scenarios such as phase removal and mechanical misalignments were simulated to capture a wide range of motor behaviors. Data were collected using high-resolution sensors, with the vibration ,voltage and current sampled at 50kHz. The dataset is organized into tem distinct CSV files, covering different operational scenarios, providing a comprehensive resource for researchers aiming to develop or test fault detection algorithms. The dataset was used to train a RandomForest classifier for fault detection, achieving an accuracy of 99.82%. This demonstrates the effectiveness of the dataset for developing machine learning models aimed at real-time fault diagnosis and predictive maintenance. Unlike existing datasets, this collection provides synchronized data across multiple sensor types, enabling cross-analysis of electrical and mechanical faults. The dataset is publicly available, offering a valuable tool for advancing research in motor fault diagnosis and predictive maintenance.</p>",
+  "url": "https://api.figshare.com/v2/articles/27216219",
+  "figshare_url": "https://figshare.com/articles/dataset/MOTOR_FAULT_DETECTION_DATA/27216219"
+}

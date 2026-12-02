@@ -1,0 +1,7 @@
+candidate,status,reason,external_evidence
+MOTOR FAULT DETECTION DATA + 2026 strict-block validation,accepted,"公开原始数据、明确许可、实际AI模型与随机/块划分对照；可量化泄漏影响",https://doi.org/10.3390/machines14080903
+Temporal deep learning framework for multi condition fault classification,held_as_risk_context,"RNN/LSTM/BiLSTM/GRU实际实验充分，但使用1000点窗口且未报告记录级切分；作者把recording-level split和cross-validation列为未来工作，故不把94.19%作为主推荐",https://doi.org/10.1038/s41598-026-62262-3
+Industrial End-of-Line Vibroacoustic Measurements of Electric Drive Units,not_main,"规模与许可优秀，但2026数据描述论文只给统计验证和参考划分生成器，没有在本数据上报告实际训练AI模型结果，不满足主清单门槛",https://doi.org/10.3390/data11100257
+Multi-Block Vibration and Motor-Current Dataset from an Industrial Wire-Drawing Machine,deduplicated,"外部检索命中，但仓库主清单已交付同一工业拉丝机数据与泄漏审计，不重复新增",https://doi.org/10.5281/zenodo.21526135
+Multi-Sensor Condition-Monitoring Dataset of a Brushed DC Servo Motor,held,"2026-11-19上线很新，但当前可核出版页未闭合公开数据许可、完整AI基准和可复现实验链条",https://www.sciencedirect.com/science/article/pii/S2352340926009972
+
