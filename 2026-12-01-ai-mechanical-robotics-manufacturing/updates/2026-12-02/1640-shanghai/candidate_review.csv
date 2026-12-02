@@ -1,0 +1,5 @@
+candidate_id,domain_zh,title,official_url,doi,release_or_status,access_license,decision_zh,reason_zh
+C1640-01,智能制造,Supporting Data for In Situ Anomaly Detection in Additive Manufacturing Using Multi-Scale Normalizing Flows,https://data.mendeley.com/datasets/hfjpr65wjm/1,10.17632/hfjpr65wjm.1,v1 · 2026-11-16 · 1023 MB,公开 · CC BY 4.0,待复核,数据说明称含划分、预测、评估和训练日志，但本轮未定位到可公开核验的正式论文全文与精确测试表；不能仅凭数据标题把模型表现写入核心。
+C1640-02,智能制造,FabriD: Fabric Defect Detection Dataset,https://data.mendeley.com/datasets/vncdwps24r/5,10.17632/vncdwps24r.5,v5 · 2026-11-26 · 3166张图/5220实例,公开 · CC BY 4.0,暂不进入核心,版本与原始数据可访问，但未找到在v5上报告留出测试指标的实际AI实验；“可用于深度学习”不等于已经执行评测。
+C1640-03,智能制造,KM-IAD,https://zenodo.org/records/14998203,10.5281/zenodo.14998203,v1 · 2026-09-18 · 2385张图 · 2.8 GB,公开 · CC BY-NC-SA 4.0,待复核,已有关联IEEE Access论文10.1109/ACCESS.2026.3736478，但本轮未取得足以核对类别级指标、固定划分与训练配置的正式全文证据；暂不以二手摘要代替主清单证据。
+C1640-04,智能制造,Spatiotemporal Dynamics-Aware Industrial Anomaly Detection and Reasoning (MUSTARD),https://arxiv.org/abs/2611.08080,arXiv:2611.08080,2026-11-06首发；近期修订,论文公开；底层数据许可待逐源核验,暂不进入核心,论文有实际MLLM视频异常实验，但Phys-AD/IPAD原始数据的统一公开版本、许可和可再现划分尚未完成核验，不满足核心数据集条件。
