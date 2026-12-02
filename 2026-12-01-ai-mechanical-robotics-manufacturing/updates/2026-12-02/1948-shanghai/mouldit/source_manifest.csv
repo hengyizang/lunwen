@@ -1,0 +1,3 @@
+source_type,title,url,identifier,first_public_date,version_or_update_date,license,verified_facts
+dataset,FORinFPRO-HIMD,https://zenodo.org/records/20744054,10.5281/zenodo.20744054,2026-06-18,2026-07-30,CC BY 4.0,"v1；一个真实周期；三CSV共5.0 MB；12个模内传感器的布局说明"
+paper,MouldIt,https://arxiv.org/abs/2611.13646,arXiv:2611.13646v1,2026-11-10,2026-11-10,arXiv distribution,"模型、九档规模、60/20/20、逐故障留出、三种子、结果及作者自述限制"
