@@ -1,0 +1,7 @@
+event,date,source_or_interpretation
+dataset v1 published/available,2026-01-05,Zenodo record
+paper received,2026-01-07,publisher metadata
+paper accepted,2026-05-11,publisher metadata
+reference PDF created,2026-05-19,PDF technical metadata; not publication date
+peer-reviewed early-access published,2026-09-14,Scientific Data page; citable DOI but publisher states early unedited version
+repository verification snapshot,2026-12-02,this audit
