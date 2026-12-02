@@ -1,0 +1,5 @@
+split,label_files,object_rows,class_0_rows,class_1_rows,class_2_rows,files_with_nonzero_class,all_rows_in_nonzero_class_files,zero_area_rows,valid_rows_after_cleaning,acquisition_dates
+train,8888,13024,12963,50,11,50,105,3,13021,76
+val,2518,3668,3654,10,4,11,23,0,3668,74
+test,1248,1865,1856,8,1,8,15,0,1865,72
+TOTAL,12654,18557,18473,68,16,69,143,3,18554,76
