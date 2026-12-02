@@ -1,0 +1,6 @@
+item,official_url,identifier_or_hash,size,license,coverage_or_action
+Dataset landing page,https://zenodo.org/records/18151812,DOI 10.5281/zenodo.18151812; v1,ZIP 5.7 GB; README says ~15 GB uncompressed,CC BY 4.0,"verified dates, file counts, official MD5, license"
+Full raw archive,https://zenodo.org/records/18151812/files/Vibrational%20Signals%20Dataset.zip?download=1,MD5 426d7aec718cecfe534d5369f310d476,5.7 GB compressed,CC BY 4.0,not mirrored due size; official entrance retained
+Official README,https://zenodo.org/records/18151812/files/README.md?download=1,MD5 eb4e34a40c10dcb6e5c4d807ef068b86; SHA-256 e59034afa43920168c0cbde7a7fdfb1bd19c102db797d7b4b0281da72b70904d,"5,329 bytes",CC BY 4.0,downloaded byte-for-byte and mirrored as official_README.md with attribution
+Paper landing page,https://www.nature.com/articles/s41597-026-07435-5,DOI 10.1038/s41597-026-07435-5,17-page reference PDF,CC BY-NC-ND 4.0,facts and tables independently structured; PDF not redistributed
+Reference PDF,https://www.nature.com/articles/s41597-026-07435-5_reference.pdf,SHA-256 380e8d87b3d3b370b8f49db4c8079d6af9657dddec892724ccc2cb9009166e4e,"3,705,990 bytes",CC BY-NC-ND 4.0,downloaded for verification only; not uploaded
