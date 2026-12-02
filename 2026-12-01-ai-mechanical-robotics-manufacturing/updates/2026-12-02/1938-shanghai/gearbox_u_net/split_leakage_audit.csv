@@ -1,0 +1,11 @@
+audit_item,observed_evidence,risk,severity,recommended_control
+split unit,The 80/20 split is applied to generated images rather than source files or trials,The test set is not independent at the experiment or operating-condition level,critical,Split by original source file before any feature extraction or image synthesis
+raw-row reuse,Each block randomly samples class-specific rows from the global raw pool and no without-replacement rule is stated,The same source rows may occur in train and test images,critical,Record source row IDs and enforce disjoint pools
+load leakage,Models are evaluated on images created within the same ten load regimes used for training,Reported score does not establish unseen-load transfer,high,Leave one load level out and report macro metrics
+temporal leakage,Rows from continuous recordings are randomly resampled without contiguous grouping,Nearby autocorrelated observations can cross partitions,high,Use blocked temporal splits within each recording
+synthetic spatial structure,Random rows are placed into 64 x 64 image blocks,Image adjacency has no physical or temporal meaning,high,Compare against 1D models and order-preserving time-frequency encodings
+normalization scope,Paper does not state that normalization bounds are fit on training data only,Global min-max statistics may leak test distribution,medium,Fit normalization on training recordings only
+randomness,No seed is reported for random class and sample selection,Exact image corpus and score are not deterministic,high,Publish seeds and generated image manifest
+count inconsistency,Methods describe 500 images while discussion reports 500 per load and 5000 overall,The precise experimental unit can be misread,medium,Release the generated-image index and per-load counts
+physical interpretation,Paper states segmentation is in artificial feature space and not component localization,Pixel metrics can be mistaken for fault localization,high,Report recording-level classification separately
+external validity,One simulator and one binary fault mode,No evidence for other gearboxes or compound faults,high,Use machine-held-out and fault-type-held-out validation
