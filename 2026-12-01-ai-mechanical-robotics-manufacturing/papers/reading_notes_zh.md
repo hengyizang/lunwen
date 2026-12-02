@@ -40,9 +40,14 @@ RoboFailAtlas 将机器人失败轨迹按事件、结果和恢复状态标注，
 
 ### P06 · RoboTrack: Point Tracking for Real-World Robotic Manipulation
 
-用实景操作视频上的人工核验点轨迹评估跟踪模型，另提供仿真训练数据。 实景标注与上游视频使用条件不同；仿真点轨迹数量不能作为实景测量的样本量。
+以 307 段真实机器人/人手操作视频、2,522 条人工核验点轨迹评测 Tracking Any Point。统一 TAP-Vid first 协议下，RoboTracker 将 AllTracker(Kubric+mix) 的 AJ 从 62.56 提高到 63.40，RoboTracker-Warp 将 CoWTracker 从 63.87 提高到 65.98。两者都在 Kubric/RoboTrack-15M 50/50 混合上微调 10,000 步并使用最终步；实机移液跟踪策略为 17/20，替代方案最多 8/20。
 
-2026-11-25 · arXiv · 数据 D06、D07 · [原文](https://arxiv.org/abs/2611.35306v1) · [PDF](https://arxiv.org/pdf/2611.35306v1)
+D06 的 307 段完整基准中，官方重分发 metadata 有 265 段，余下 42 段 Ego-Exo4D 只给片段索引并保留原许可。D07 是 300 个住宅、1,500 回合、两相机、3,000 视频、15M 轨迹的合成 train-only 数据；同宅、同回合双视角不得跨留出集合。仅 Franka 抓取、可见性深度规则标签噪声和非 DROID 子源的小样本使跨机器人结论仍需谨慎。
+
+日期分开记录：Ai2 项目/博客 2026-11-23 公开；arXiv v1 为 2026-11-25；训练集数据卡当前 revision `b2d8d2417b70c4ed87e76c8d7e682e491548dbb7` 于 2026-12-02 核验，无 DOI。
+
+2026-11-25 · arXiv · 数据 D06、D07 · [原文](https://arxiv.org/abs/2611.35306v1) · [Ai2 页面](https://allenai.org/papers/robotrack) · [PDF](https://arxiv.org/pdf/2611.35306v1)
+
 
 ### P07 · DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training
 
