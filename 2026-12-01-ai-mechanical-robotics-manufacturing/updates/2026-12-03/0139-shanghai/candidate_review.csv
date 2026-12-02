@@ -1,0 +1,5 @@
+candidate,domain,status,reason,primary_evidence
+THUD++,机器人,accepted,"官方CC BY 4.0原始数据可访问；Scientific Data当前VOR含六类实际算法基准；小型完整轨迹包已下载清洗并发现论文/实包计数差异",https://doi.org/10.1038/s41597-026-07993-8
+LingYu Real-World Robotics Dataset,机器人,hold,"2026-11-05新数据规模大且许可清楚，但发布页明确征集未来baseline，当前没有可核对的实际策略训练/评估结果；会话ID也未发布",https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-bimanual-first
+YUBI UMI Arena CoRL 2026,机器人,hold,"579.9小时和336543个PA episode，但仅竞赛参与者/NDA用途、train-only、禁止再分发；未核到公开固定测试集与可复核正式结果",https://huggingface.co/datasets/airoa-org/yubi-corl2026-umi-arena
+Wake Egocentric-100h,机器人,reject,"新近公开但没有机器人动作或机器人策略实验，属于人类第一视角视频而非满足本清单门槛的AI×机器人训练评测数据",https://huggingface.co/datasets/wake-inc/egocentric-100h

@@ -1,0 +1,7 @@
+task,data_scope,split_or_test_unit,reproducibility_status
+3d_object_detection,real Canteen + synthetic Supermarket,"same scenes annotations categories metric scripts and released baseline configs; no frame-level split manifest in article",partial
+semantic_segmentation,real Canteen + synthetic Supermarket,"article reports train/test ESANet comparison but no exact sample IDs or training hyperparameters",partial
+robot_relocalization,real and synthetic RGB-D,"two randomly selected test sequences; IDs and seed not stated",low
+rgbd_slam,"nine fixed synthetic sequences = 3 scenes x 5/10/15 pedestrians","same RGB-D frames/intrinsics/depth; GT Unity poses; ATE/RPE/coverage",high for evaluation inputs
+trajectory_prediction,Gym + Office + Supermarket synthetic trajectories,"uniform sampling then 70/15/15 train/validation/test; grouping unit and seed not stated",partial
+robot_navigation,Gym + Supermarket synthetic emulator,"500 randomly selected unseen cases; no fixed case manifest or seed",partial

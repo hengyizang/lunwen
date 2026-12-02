@@ -1,0 +1,27 @@
+task,scene,method,metric_1,value_1,metric_2,value_2,unit
+3d_object_detection,Supermarket,F-PointNet,dynamic_mAP,7.89,static_mAP,8.92,percent
+3d_object_detection,Supermarket,ImVoteNet,dynamic_mAP,17.49,static_mAP,17.29,percent
+3d_object_detection,Supermarket,DeMF,dynamic_mAP,34.51,static_mAP,38.24,percent
+3d_object_detection,Canteen,F-PointNet,dynamic_mAP,18.16,static_mAP,36.67,percent
+3d_object_detection,Canteen,ImVoteNet,dynamic_mAP,26.72,static_mAP,43.37,percent
+3d_object_detection,Canteen,DeMF,dynamic_mAP,28.56,static_mAP,45.43,percent
+semantic_segmentation,Supermarket,ACNet,MIoU,74.83,,,percent
+semantic_segmentation,Supermarket,RedNet,MIoU,76.92,,,percent
+semantic_segmentation,Supermarket,ESANet,MIoU,78.42,,,percent
+semantic_segmentation,Supermarket,SA-Gate,MIoU,83.19,,,percent
+semantic_segmentation,Canteen,ACNet,MIoU,51.85,,,percent
+semantic_segmentation,Canteen,RedNet,MIoU,59.83,,,percent
+semantic_segmentation,Canteen,ESANet,MIoU,65.97,,,percent
+semantic_segmentation,Canteen,SA-Gate,MIoU,58.34,,,percent
+trajectory_prediction,Gym,Social-GAN,ADE,1.47,FDE,2.98,position units
+trajectory_prediction,Gym,PECNet,ADE,1.69,FDE,3.06,position units
+trajectory_prediction,Gym,Social-STGCNN,ADE,1.18,FDE,2.17,position units
+trajectory_prediction,Office,Social-GAN,ADE,1.68,FDE,3.45,position units
+trajectory_prediction,Office,PECNet,ADE,1.94,FDE,3.49,position units
+trajectory_prediction,Office,Social-STGCNN,ADE,1.36,FDE,2.53,position units
+trajectory_prediction,Supermarket,Social-GAN,ADE,1.81,FDE,3.78,position units
+trajectory_prediction,Supermarket,PECNet,ADE,1.88,FDE,3.61,position units
+trajectory_prediction,Supermarket,Social-STGCNN,ADE,1.55,FDE,2.91,position units
+trajectory_prediction,ETH,Social-GAN,ADE,1.08,FDE,2.14,position units
+trajectory_prediction,ETH,PECNet,ADE,0.91,FDE,1.56,position units
+trajectory_prediction,ETH,Social-STGCNN,ADE,0.74,FDE,1.48,position units

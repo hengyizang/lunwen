@@ -1,0 +1,20 @@
+{
+  "title": "THUD++: A Large-Scale Dynamic Indoor Scene Dataset for Mobile Robots",
+  "concept_doi": "10.5281/zenodo.18459790",
+  "record_doi": "10.5281/zenodo.18459791",
+  "record_id": 18459791,
+  "created_utc": "2026-02-04T08:50:20.053488+00:00",
+  "updated_utc": "2026-02-04T08:50:20.321400+00:00",
+  "publication_date": "2026-02-04",
+  "record_revision": 4,
+  "semantic_version": null,
+  "access_right": "open",
+  "license": "CC BY 4.0",
+  "creators": ["Li, Zeshun", "Li, Fuhao", "Zeng, Long"],
+  "files": 4,
+  "total_bytes": 34635165949,
+  "paper_doi": "10.1038/s41597-026-07993-8",
+  "paper_first_published": "2026-08-06",
+  "paper_current_version_of_record": "2026-11-23",
+  "snapshot_date_asia_shanghai": "2026-12-03"
+}

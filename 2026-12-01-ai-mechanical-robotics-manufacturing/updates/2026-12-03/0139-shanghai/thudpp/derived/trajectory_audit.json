@@ -1,0 +1,10 @@
+{
+  "source_doi": "10.5281/zenodo.18459791",
+  "source_file": "Trajectory_Dataset.zip",
+  "scenes": 3,
+  "total_rows": 37549,
+  "summed_scene_unique_frames": 6343,
+  "summed_scene_unique_pedestrian_ids": 1259,
+  "anomalies": 0,
+  "note": "Pedestrian IDs restart within each scene, so scene + pedestrian_id is the track key. The paper reports 6,363 sampled frames and 1,257 tracks; the current official ZIP contains 6,343 scene-unique frame IDs and 1,259 scene-local pedestrian IDs. The abstract phrase over 6,000 pedestrian trajectories conflates frames with tracks."
+}

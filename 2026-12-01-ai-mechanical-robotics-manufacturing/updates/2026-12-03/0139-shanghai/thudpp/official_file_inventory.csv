@@ -1,0 +1,5 @@
+file,bytes,platform_md5,downloaded_this_batch,local_sha256,coverage_note
+README.md,6392,d57f07bee75d5795beecff2baf194570,yes,667b6ec298e630d59f1cf731ebe54b73024de0e2842d7721d1bc4217eca4e723,official record README
+Trajectory_Dataset.zip,419423,946fa5a8c0a77f3a381e51a1a1e38fef,yes,9cc52f1714e02dc8ae4cfe0879930ff90d0e3d052cf786106e40a707a61cbc72,complete three-scene trajectory package
+RGB-D.zip,20037654766,c063c70db371e0778c273ffa0f8c23b4,no,,official README says Zenodo hosts only an RGB-D demo subset
+Emulator_UnityProject.zip,14597085368,a05ab545512802166ffac80230ceb3eb,no,,Unity project

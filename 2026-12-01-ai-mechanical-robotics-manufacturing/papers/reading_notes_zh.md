@@ -455,4 +455,17 @@ TrussGraph 以五类对称二维桁架为对象，在每个 typology、panel 数
 
 2026-10-30 · Scientific Data · doi:10.1038/s41597-026-08450-2 · [论文](https://doi.org/10.1038/s41597-026-08450-2) · [数据](https://doi.org/10.5281/zenodo.21841194)
 
+## P60 · THUD++：动态室内移动机器人的六类 AI 基准与实包口径修正
+
+THUD++ 结合真实移动机器人和 Unity 仿真数据。RGB-D 部分共 90,175 帧，其中 PUDUbot2/Kinect V2 真实采集 5,191 帧，Unity 合成 84,984 帧；覆盖 13 个场景、91 个类别和超过 2,000 万标注。配套资源还包括三场景行人轨迹以及闭环导航仿真器。真实 RGB-D 约 15–30 fps，位姿来自 40 fps V-SLAM 与轮式里程计，论文实测时间对齐仍可能有 0–3 帧误差。
+
+AI 证据覆盖六类任务。3D 检测在真实 Canteen 与合成 Supermarket 比较 F-PointNet、ImVoteNet、DeMF；DeMF 动态/静态 mAP 分别为 28.56/45.43 与 34.51/38.24。RGB-D 分割比较 ACNet、RedNet、ESANet、SA-Gate；SA-Gate MIoU 为 Canteen 58.34%、Supermarket 83.19%。九条固定合成序列用于 ORB-SLAM3、RTAB-Map 与 DynaSLAM 的 ATE/RPE/coverage 评测。Social-GAN、PECNet、Social-STGCNN 在 Gym、Office、Supermarket 做 70%/15%/15% 轨迹预测；Social-STGCNN ADE 为 1.18、1.36、1.55。ORCA、DS-RNN 和 AttnGraph 在包含额外障碍的 500 个随机未见案例上评测成功率、碰撞率、导航时间和社会路径效率。
+
+本批完整下载 419,423-byte Trajectory_Dataset.zip，平台和实测 MD5 均为 946fa5a8c0a77f3a381e51a1a1e38fef。逐行解析三个原始 TXT 得到 37,549 个位置观测、6,343 个场景内唯一 frame ID、1,259 个场景内 pedestrian ID；无坏行、重复键、非有限数值或轨迹倒序。论文正文却写 6,363 frames / 1,257 tracks，摘要还把“over 6,000”描述为 pedestrian trajectories。当前数据包与文本口径不一致，应以固定文件校验和和实际计数报告。另有 307 行超出文件名编码的“valid range”，未擅自删除。
+
+评估独立性仍不足。论文只说轨迹均匀采样后按 70/15/15 划分，未说明是否按 scene+pedestrian_id、时间块或滑窗源分组，也没有 split manifest 或 seed；同一人的重叠/相邻窗口可能跨训练与测试。重定位的两条随机测试序列没有 ID，导航的 500 个随机未见案例也没有 case manifest。轨迹和导航均为 Unity 合成，不能视作真实行人分布或物理机器人安全验证。
+
+时间方面，预印本 2024-12-11 首发；当前 Zenodo 数据 2026-02-04 发布；Scientific Data 论文 2026-08-06 首发；当前 Version of Record 为 2026-11-23。Zenodo 记录为 CC BY 4.0，但官方 README 说明 20GB RGB-D.zip 只是一份 demo，完整 RGB-D 在外部 Google Drive 且没有 Zenodo 文件级校验和。
+
+2026-08-06（当前VOR 2026-11-23） · Scientific Data · doi:10.1038/s41597-026-07993-8 · [论文](https://doi.org/10.1038/s41597-026-07993-8) · [数据](https://doi.org/10.5281/zenodo.18459791)
 
