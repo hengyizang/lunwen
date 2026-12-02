@@ -1,0 +1,9 @@
+grouping,group,stations,images,image_bytes,annotation_bytes,note_zh
+split,train,12,5266,15354092171,1010365607,全部来自宁波；用于训练与训练站内部模型选择
+split,test,10,4799,15563981077,1148952213,全部独立站点；含同城与跨城测试
+evaluation_role,within_city_test,6,2439,8170435187,418912911,宁波 6 站
+evaluation_role,cross_city_test,4,2360,7393545890,730039302,绍兴 3 站加深圳 1 站
+city,Ningbo,18,7705,23524527358,1429278518,12 训练站加 6 测试站
+city,Shaoxing,3,1906,5754177900,663525543,全部为跨城测试
+city,Shenzhen,1,454,1639367990,66513759,单站跨城测试
+total,all,22,10065,30918073248,2159317820,图像数与论文/Zenodo 总数一致；字节只统计站点图像目录和 instances.json
