@@ -1,0 +1,3 @@
+paper_id,domain_zh,title,authors_bibtex,venue,publication_type,primary_date,date_type_zh,revision_date,identifier,dataset_ids,canonical_url,publisher_or_fulltext_url,pdf_url,method_zh,limitation_zh
+P65,机器人,RoboInF: A Benchmark for Instruction Fidelity in Robotic Manipulation,"Guo, Jiawei and Huang, Yu and Dong, Dijiang and Liu, Yue and Ren, Peiran and Shen, Wei",arXiv,preprint,2026-11-23,预印本首版,,arXiv:2611.30555v1,D66,https://arxiv.org/abs/2611.30555v1,https://arxiv.org/abs/2611.30555v1,https://arxiv.org/pdf/2611.30555v1,"保持同一初始场景与机器人状态，仅改变六至十二种指令分支；以任务终态TR和轨迹、接触、事件约束联合成功JR评测π0.5、OpenWAM及推理agent。","仿真双臂操作，未证明真实机器人安全或迁移；同场景兄弟分支和clear/random配对不是独立单位，71条指令文本跨split全部重复；隐藏测试动作、判断和checker使正式分数不能仅凭公开数据独立复算，且必须匹配资产、物理、渲染与策略设置。"
+

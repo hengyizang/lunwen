@@ -1,0 +1,8 @@
+source_type,url,checked_at_shanghai,used_for,local_copy_or_output
+paper,https://arxiv.org/abs/2611.30555v1,2026-12-03,首版日期、作者、任务与模型实验,papers_added.csv
+author_project,https://sjtu-deepvisionlab.github.io/RoboInF/,2026-12-03,任务定义、八任务等权JR/TR结果、版本入口,model_results.csv
+author_project,https://sjtu-deepvisionlab.github.io/RoboInF/tasks/,2026-12-03,任务分支、场景与评测协议,split_leakage_audit.csv
+author_project,https://sjtu-deepvisionlab.github.io/RoboInF/usage/scoring/,2026-12-03,隐藏测试判断与复现边界,roboinf/README.md
+dataset,https://huggingface.co/datasets/JGuo666/RoboInF-4K,2026-12-03,版本、许可、规模、公开文件,roboinf/raw/
+dataset_revision,https://huggingface.co/datasets/JGuo666/RoboInF-4K/tree/1893df2369cd9316f4ef56928252ae309d90471d,2026-12-03,固定revision与原始字节校验,roboinf/cleaned/audit.json
+

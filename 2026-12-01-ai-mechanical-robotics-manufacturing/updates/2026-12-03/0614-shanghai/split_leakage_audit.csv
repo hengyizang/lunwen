@@ -1,0 +1,9 @@
+issue,observed_evidence,risk_level,interpretation,recommended_control
+Exact initial-scene overlap,"task+scene_id intersections are 0 for train-val, train-test and val-test",low,Exact initial state is held out across splits,Keep scene-key split manifest fixed
+Instruction text overlap,"all three split pairs share 71 exact instruction strings",high for unseen-language claims,Measures execution of known instruction forms in unseen scenes rather than novel language,Add held-out paraphrase/template split before claiming language generalization
+Sibling branch dependence,"861 cases arise from 115 task-scene units; each scene has 6-12 branches",high for naive uncertainty,Branches share initial geometry and robot state,Aggregate by task and cluster/bootstrap by task-scene
+Appearance pairing,"test_clear and test_random reuse the same 861 cases and 115 scenes",paired by design,Useful paired robustness test but not 1722 independent cases,Report paired deltas and do not double-count sample size
+Hidden test evidence,"expert test recordings, reference actions, individual judgments and hidden checker are not public",medium reproducibility risk,Reduces direct label tuning but prevents independent score reconstruction,Use validation for development and disclose official test execution environment
+Simulator dependency,"official comparison requires matched assets, dynamics, rendering, cameras and policy settings",high portability risk,Same seed alone does not recreate the complete initial state,Freeze dependency/asset hashes and publish container plus rollout evidence
+Simulation-to-real,"all released demonstrations and benchmark rollouts are simulation",high external-validity risk,Does not establish real-robot safety or transfer,Add held-out physical robot trials and safety criteria
+

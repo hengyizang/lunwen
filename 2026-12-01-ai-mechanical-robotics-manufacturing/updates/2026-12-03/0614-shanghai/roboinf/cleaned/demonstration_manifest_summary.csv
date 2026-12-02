@@ -1,0 +1,17 @@
+split,task,demonstrations,task_scene_units,synchronized_samples,transitions,duration_sec,all_task_success
+train,open_laptop,342,38,119646,119304,6312.272300,True
+train,place_bottle,296,37,92450,92154,4876.388232,True
+train,place_fan,296,37,44300,44004,2364.136112,True
+train,place_via_divider,336,56,94783,94447,5785.088275,True
+train,press_buttons,336,28,87752,87416,4503.532214,True
+train,shake_bottle,296,37,60649,60353,3132.696149,True
+train,stack_blocks,318,53,182009,181691,9650.252458,True
+train,turn_switch,300,50,29904,29604,1549.508074,True
+val,open_laptop,117,13,42770,42653,2257.196107,True
+val,place_bottle,104,13,32331,32227,1703.280081,True
+val,place_fan,104,13,15599,15495,832.312040,True
+val,place_via_divider,114,19,31989,31875,1953.764093,True
+val,press_buttons,108,9,28165,28057,1444.776069,True
+val,shake_bottle,104,13,21398,21294,1106.952053,True
+val,stack_blocks,108,18,61884,61776,3282.116156,True
+val,turn_switch,102,17,10152,10050,525.680025,True

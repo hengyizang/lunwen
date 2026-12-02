@@ -1,0 +1,28 @@
+{
+  "train": {
+    "demonstrations": 2520,
+    "task_scenes": 336,
+    "synchronized_samples": 711493,
+    "transitions": 708973,
+    "rgb_images": 2845972,
+    "native_jpeg_images": 2835892,
+    "terminal_rgb_images": 10080,
+    "actual_contact_rows": 159903185
+  },
+  "val": {
+    "demonstrations": 861,
+    "task_scenes": 115,
+    "synchronized_samples": 244288,
+    "transitions": 243427,
+    "rgb_images": 977152,
+    "native_jpeg_images": 973708,
+    "terminal_rgb_images": 3444,
+    "actual_contact_rows": 54105755
+  },
+  "test": {
+    "shared_base_scenes": 115,
+    "clear_cases": 861,
+    "randomized_appearance_cases": 861,
+    "published_demonstrations": 0
+  }
+}

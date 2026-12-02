@@ -1,0 +1,5 @@
+candidate,direction,decision,reason,external_evidence
+RoboInF-4K,AI × 机器人,accepted,"2026-11-23新公开；数据可访问、CC BY 4.0、固定版本和场景划分明确，并有多模型TR/JR实测",https://sjtu-deepvisionlab.github.io/RoboInF/
+RoboProcessBench,AI × 机器人,not selected this round,"数据质量较高但论文首版为2026-06；本轮优先更新的11月首发条目",https://arxiv.org/abs/2606.13040
+RoboDojo,AI × 机器人,not selected this round,"数据页11月更新但论文首版为2026-07且数据7.89TB；留待单独版本审计",https://arxiv.org/abs/2607.04434
+

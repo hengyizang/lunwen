@@ -1,0 +1,80 @@
+{
+  "dataset": "RoboInF-4K",
+  "benchmark_version": "1.0.0",
+  "repository_revision": "1893df2369cd9316f4ef56928252ae309d90471d",
+  "source_files": {
+    "CITATION.cff": {
+      "bytes": 549,
+      "sha256": "6ffa9c28fb85be1123a01d809ea71002268a30a0f54f8dbb5c2f287fa1c2c0e0"
+    },
+    "LICENSE": {
+      "bytes": 17023,
+      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+    },
+    "README.md": {
+      "bytes": 4332,
+      "sha256": "3450d17c10871e4f5ee59756d87de12677b276e07d2b1302c46d4810a7b47fe0"
+    },
+    "SHA256SUMS": {
+      "bytes": 30780,
+      "sha256": "df59b7399c764848534bd707e7aaa64ee67e0579b10adb75a78489f1056c9901"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "bytes": 780,
+      "sha256": "895cf997de4124e6c0990fadf91a5e1292a2122ec2cd4e36e9c1986ad951e7e3"
+    },
+    "manifests/train.jsonl": {
+      "bytes": 1229463,
+      "sha256": "381e1a0b71b93b7a1afff9fd2d7d4d9ac9002bdcf2239cb62b5032f1c16bef7c"
+    },
+    "manifests/val.jsonl": {
+      "bytes": 415646,
+      "sha256": "59670d68ff9f3cd0121653d783d12fb63822cc6e4b66218b724957ad3a424b95"
+    },
+    "statistics.json": {
+      "bytes": 674,
+      "sha256": "00ba2cd2272504b60e3286cc07f8ad5cafc6670c20c6eb68d4b6a7504e9445fe"
+    },
+    "test-cases.jsonl": {
+      "bytes": 141868,
+      "sha256": "9a88101906acce3ecc55011121bd012e85047ba4a9b75f9e7a670309d7d0951b"
+    },
+    "test-scenes.jsonl": {
+      "bytes": 59232,
+      "sha256": "597f6f1bcabe7630cf3bf767c0ddeee44513ab64dc4f527ef0772941e135421c"
+    },
+    "val-cases.jsonl": {
+      "bytes": 141920,
+      "sha256": "520b60edcb73abb623e865b1324b32d4d9a9b63265097394ef55c21f10edb9a1"
+    },
+    "val-scenes.jsonl": {
+      "bytes": 6448,
+      "sha256": "1f18aa23b15b0a9180d9bc0adf0b4cf4a94a9173dfb66a4eb240cd7dbdff0504"
+    }
+  },
+  "counts": {
+    "train_demonstrations": 2520,
+    "validation_demonstrations": 861,
+    "public_labeled_demonstrations": 3381,
+    "validation_cases": 861,
+    "test_clear_cases": 861,
+    "test_random_cases": 861,
+    "expanded_public_evaluation_rows": 2583,
+    "train_task_scene_units": 336,
+    "validation_task_scene_units": 115,
+    "test_task_scene_units": 115,
+    "unique_case_ids_across_val_and_test": 1722
+  },
+  "split_checks": {
+    "train_validation_scene_overlap": 0,
+    "train_test_scene_overlap": 0,
+    "validation_test_scene_overlap": 0,
+    "train_validation_instruction_text_overlap": 71,
+    "train_test_instruction_text_overlap": 71,
+    "validation_test_instruction_text_overlap": 71,
+    "test_clear_random_share_same_cases_and_scenes": true,
+    "test_reference_actions_and_judgments_public": false
+  },
+  "unit_note": "The independent scene unit is task+scene_id. Sibling instruction branches share one initial state; clear/random test rows are paired appearances, not independent cases.",
+  "leakage_note": "Scene-disjoint splitting prevents exact initial-scene leakage. Instruction texts/templates intentionally recur across splits, so this is not unseen-language generalization. Hidden test judgments prevent public test-label tuning, but official paper comparison is only reproducible with matching simulator assets and dynamics."
+}
