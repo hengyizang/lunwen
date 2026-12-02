@@ -1,0 +1,8 @@
+issue,severity,evidence,impact,recommended_protocol
+augmentation_before_random_split,critical,"先生成原图+3次旋转+水平/垂直镜像六变体，随后对109722对随机70/10/20划分；未说明按源拓扑分组",同一基础结构的几何等价近重复可能跨训练/验证/测试，IoU可能偏高,按原始TopoDiff拓扑ID分组后再划分
+independent_unit_inflation,high,"109722对来自约18287个基础拓扑的六变体；18287为109722/6推算",样本对数不是独立结构数,同时报告pair count和source-topology count
+synthetic_preference_labels,high,"最长构件与最复杂节点由骨架化规则自动生成，不是工程师标注",指标只检验规则拟合，不能证明真实人类偏好预测,收集真实工程师选择并做外部测试
+early_stopping_wording,medium,"方法段先写based on test loss，后写validation set用于监控和终止",复现实验无法确定实际监控分区；若按字面使用test会泄漏,发布训练日志和固定split并统一术语
+repository_split_mismatch,medium,"DataCite描述称training/testing且用户可自行拆validation；论文称固定70/10/20",仓储文件与论文实验划分的对应关系未闭环,公开manifest列出每个source ID与split
+single_demo_claim,high,"39%屈曲载荷提升来自单个数值L形支架",不能外推为一般结构性能或安全提升,多结构/载荷外部测试和实体实验
+no_human_study,high,"论文明确真实用户调查属于未来工作",human-in-the-loop价值未由真实工程师效率或偏好验证,预注册用户研究并记录调整次数和设计质量
