@@ -1,0 +1,5 @@
+candidate,domain,decision,reason,primary_data,primary_paper
+PCB-IND,智能制造,include,"真实量产AOI；有11模型实测、开放原始数据和CC BY 4.0；本轮发现批次跨split及标注格式不一致",https://doi.org/10.5281/zenodo.19723114,https://doi.org/10.1038/s41597-026-07684-4
+Ceramic substrate surface defect dataset,智能制造,hold,"2,892图/7,689框且有AI实验，但本轮优先更晚且可完成原包审计的PCB-IND",https://doi.org/10.17632/55yb7hh55r.1,https://doi.org/10.1016/j.dib.2026.113192
+Longitudinal turning process dataset,智能制造,reject,"453次切削与公开原始信号可用，但配套Data in Brief未核到在该数据上的实际AI模型评测",https://doi.org/10.25835/9xffqwnc,https://doi.org/10.1016/j.dib.2026.113325
+HWD welding defect dataset,智能制造,hold,"有YOLO混合实验，但数据混合自采与修改的第三方来源；重分发许可链和原样本归属需进一步逐项核清",https://doi.org/10.5281/zenodo.23468201,https://doi.org/10.3390/ma19214534

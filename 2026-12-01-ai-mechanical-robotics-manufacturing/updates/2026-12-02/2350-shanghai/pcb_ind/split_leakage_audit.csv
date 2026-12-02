@@ -1,0 +1,11 @@
+check,result,count,interpretation
+official_split_images,train/val/test,3833/478/478,8:1:1 image-level split
+unique_batch_ids,total,685,BatchID is first filename field
+batch_overlap,train-val,54,production groups cross subsets
+batch_overlap,train-test,63,production groups cross subsets
+batch_overlap,val-test,8,production groups cross subsets
+multi_split_batches,total,125,18.25% of 685 batch IDs
+images_in_multi_split_batches,total,1233,25.75% of 4789 images
+exact_image_sha256_across_splits,total,0,no byte-identical cross-split image
+adjacent_sequence_cross_split_same_batch_side,total,0,no sequence-distance-1 pair found
+assessment,risk,high,"reported results are valid for official image-level split but not evidence of unseen-production-batch generalization"

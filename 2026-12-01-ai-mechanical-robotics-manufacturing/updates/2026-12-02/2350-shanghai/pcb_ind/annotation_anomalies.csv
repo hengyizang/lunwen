@@ -1,0 +1,4 @@
+format,file,issue,detail
+YOLO,5799_t_038.jpg,invalid_box,1 0.871162 0.000000 0.257676 0.000000; invalid class or non-positive/out-of-range normalized box
+VOC,5799_t_038.xml,zero_height_box,contains ymin=0 and ymax=0
+VOC,6194_b_017.xml,corrupt_or_non_xml,bytes=249; sha256=9fb3871386d4d5abf3149a8fce19470ba4385fdc156f5da4642ba86489f1414e

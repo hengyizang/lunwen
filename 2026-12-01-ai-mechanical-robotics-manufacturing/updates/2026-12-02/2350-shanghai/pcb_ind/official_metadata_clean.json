@@ -1,0 +1,26 @@
+{
+  "title": "PCB-IND: Industrial Printed Circuit Board Surface Defect Dataset for Object Detection",
+  "creator": "Hao Yan",
+  "concept_doi": "10.5281/zenodo.17988285",
+  "current_record_doi": "10.5281/zenodo.19723114",
+  "version": "v4",
+  "zenodo_revision": 3,
+  "first_public_release": "2025-12-19",
+  "current_version_release": "2026-04-24",
+  "paper_publication": "2026-06-27",
+  "license": "CC BY 4.0",
+  "current_file": {
+    "name": "PCB-IND_v4.zip",
+    "bytes": 101336845,
+    "official_md5": "1325f8dffeb73bef4db34fbd22b31ec5",
+    "verified_sha256": "29cf919c64cab7e60e90e16bf3f42cce674688f99295d66a8e10d0066836e3c9"
+  },
+  "paper": {
+    "doi": "10.1038/s41597-026-07684-4",
+    "venue": "Scientific Data",
+    "published": "2026-06-27",
+    "pmcid": "PMC13619565",
+    "pmid": "42373668"
+  },
+  "source_scope": "Metadata transcribed from the official Zenodo record/API and publisher/PMC article; archive checksum and contents verified against the downloaded official v4 file on 2026-12-02."
+}

@@ -428,3 +428,16 @@ ME-AD 记录 Mitsubishi Electric RV-7FM-D1-S15 六自由度机械臂的循环拾
 数据 v1 于 2026-08-07 发布，CC BY 4.0；论文于 2026-09-14 发布为可引用的已接受同行评审 Article in Press。论文 Data availability 一处把 DOI 误排为 3174634339，表 7、参考文献和 Figshare 官方 API 均确认正确条目为 31746343。
 
 2026-09-14 · Scientific Data · doi:10.1038/s41597-026-08143-w · [论文](https://doi.org/10.1038/s41597-026-08143-w) · [数据](https://doi.org/10.6084/m9.figshare.31746343.v1)
+
+## P58 · PCB-IND：真实量产 PCB AOI 数据的检测基准与批次审计
+
+论文在真实量产 PCB 外层蚀刻 AOI ROI 上评测 YOLOv3-tiny、YOLOv5n、YOLOv8n/s/m/l、YOLO11n、YOLO26n、Faster R-CNN、RT-DETR-r18 和 D-FINE-n。YOLOv8n 的 mAP@0.5 为 0.762，YOLOv8l 的 mAP@0.5:0.95 为 0.581，RT-DETR-r18 的 precision 为 0.806。硬件为 RTX 4090 24 GB，主软件环境为 PyTorch 2.3.1；出版方正文没有报告 epoch、batch size、optimizer 或随机种子，所以只算部分可复现。
+
+数据时间需分开：Zenodo v1 在 2025-12-19 首发，当前 v4 / revision 3 于 2026-04-24 发布，论文于 2026-06-27 上线。官方 v4 ZIP 为 101,336,845 bytes，MD5 `1325f8dffeb73bef4db34fbd22b31ec5`；本轮实际下载并核对一致。
+
+官方称 4,789 张图和 5,932 个实例。逐文件审计表明 YOLO 的确有 5,932 条原始行，但 `5799_t_038` 有一个零高度框；有效 YOLO 框、COCO annotations 和可解析 VOC objects 均为 5,931。`6194_b_017.xml` 还是 249 个 NUL 字节，而对应 YOLO/COCO 标注有效。三份图像副本逐字节一致，但“标注语义严格一致”不成立。
+
+官方 pHash 去重移除了 57 张近重复图，本轮也没有发现逐字节相同图跨 split；但 685 个 BatchID 中有 125 个横跨集合，涉及 1,233 张图。54 个批次跨 train/val，63 个跨 train/test，8 个跨 val/test。因此论文结果只说明官方图像级划分，不能解释为未见生产批次泛化；严格研究应按 BatchID 分组重新划分。
+
+2026-06-27 · Scientific Data · doi:10.1038/s41597-026-07684-4 · [论文](https://doi.org/10.1038/s41597-026-07684-4) · [数据](https://doi.org/10.5281/zenodo.19723114)
+

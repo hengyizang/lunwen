@@ -1,0 +1,79 @@
+{
+  "dataset_doi": "10.5281/zenodo.19723114",
+  "version": "v4",
+  "zenodo_revision": 3,
+  "total_images": 4789,
+  "total_boxes": 5931,
+  "raw_yolo_annotation_lines": 5932,
+  "valid_yolo_boxes": 5931,
+  "coco_annotations": 5931,
+  "voc_objects": 5931,
+  "corrupt_voc_xml_files": 1,
+  "total_unique_batches": 685,
+  "split_stats": {
+    "train": {
+      "images": 3833,
+      "boxes": 4746,
+      "zero_annotation": 115,
+      "invalid_label_lines": 0,
+      "unique_batches": 600,
+      "class_instances": {
+        "mouse_bite": 654,
+        "missing_copper": 1364,
+        "scratch": 280,
+        "spurious_copper": 576,
+        "copper_burr": 1023,
+        "stain": 493,
+        "short": 255,
+        "open": 101
+      }
+    },
+    "val": {
+      "images": 478,
+      "boxes": 638,
+      "zero_annotation": 3,
+      "invalid_label_lines": 1,
+      "unique_batches": 101,
+      "class_instances": {
+        "mouse_bite": 99,
+        "missing_copper": 218,
+        "scratch": 91,
+        "spurious_copper": 41,
+        "copper_burr": 75,
+        "stain": 39,
+        "short": 58,
+        "open": 17
+      }
+    },
+    "test": {
+      "images": 478,
+      "boxes": 547,
+      "zero_annotation": 9,
+      "invalid_label_lines": 0,
+      "unique_batches": 109,
+      "class_instances": {
+        "mouse_bite": 91,
+        "missing_copper": 132,
+        "scratch": 92,
+        "spurious_copper": 43,
+        "copper_burr": 76,
+        "stain": 52,
+        "short": 47,
+        "open": 14
+      }
+    }
+  },
+  "batches_shared_train_val": 54,
+  "batches_shared_train_test": 63,
+  "batches_shared_val_test": 8,
+  "batches_present_in_multiple_splits": 125,
+  "images_from_multi_split_batches": 1233,
+  "cross_split_adjacent_sequence_pairs": 0,
+  "exact_cross_split_duplicate_hash_groups": 0,
+  "yolo_voc_identical_image_bytes": 4789,
+  "yolo_coco_identical_image_bytes": 4789,
+  "format_image_mismatches": 0,
+  "representative_images": 16,
+  "representative_boxes": 22,
+  "leakage_interpretation": "Exact image duplication was not observed after pHash cleaning, but 54 production batches span train/val and 63 span train/test. The official split is therefore image-level, not BatchID-grouped; it does not establish cross-batch generalization."
+}
