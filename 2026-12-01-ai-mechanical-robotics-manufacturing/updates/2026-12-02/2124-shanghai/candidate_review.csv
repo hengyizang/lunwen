@@ -1,0 +1,4 @@
+candidate,direction,decision,reason,primary_source
+HiTopAI Dataset + Communications Engineering paper,AI × 机械,accept,"公开DOI、大小、日期、许可字段、109722对、U-Net实验和测试指标可核；补充关键的扩增后随机划分泄漏审计。",https://doi.org/10.1038/s44172-026-00818-x
+Rotating machinery fault detection 10.3389/fmech.2026.1979480,AI × 机械,hold,"论文实验和按replication留出设计很强，但Data availability仅写原始数据将由作者无保留提供，未给可访问的持久数据入口，不满足主清单原始数据门槛。",https://doi.org/10.3389/fmech.2026.1979480
+ME-AD progressive robot mechanical faults,AI × 机器人,defer,"方向属于下一轮机器人；需继续核验正式数据入口、版本、许可与具体切分后再决定。",https://doi.org/10.1016/j.rcim.2026.103453
