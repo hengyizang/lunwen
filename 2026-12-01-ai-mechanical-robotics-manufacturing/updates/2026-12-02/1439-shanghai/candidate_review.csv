@@ -1,0 +1,4 @@
+candidate,direction,latest_public_signal,decision,reason,next_check
+ManiUnit,AI×机器人,2026-10-08,暂缓主清单,实际机器人操作单元测试基准强，但相对当前轮次更旧；优先核其数据版本和许可后再收入,数据卡固定版本、原始任务数、策略评测协议
+RoboInF-4K,AI×机器人,2026-11-23,暂缓主清单,论文时间较新，但本轮未完成数据入口、许可与固定版本三项共同核验,作者/机构数据页、许可、去重/划分
+AUTH robotic facial expressions v4,AI×机器人,2026-11-09,排除本轮,与机器人相关但机械操控/机电实验关联弱，且 AI 实验与划分证据未达到主清单门槛,仅在具身交互专题轮次复核
