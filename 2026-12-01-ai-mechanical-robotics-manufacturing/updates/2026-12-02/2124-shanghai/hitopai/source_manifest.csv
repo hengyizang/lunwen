@@ -1,0 +1,5 @@
+source_type,title,url,identifier,date,verified_fields
+dataset_doi,HiTopAI Dataset,https://doi.org/10.6084/m9.figshare.33472327,10.6084/m9.figshare.33472327,2026-09-09,"题名、作者、日期、状态、234587534 Bytes、CC BY 4.0、版本null"
+journal,AI-guided human-in-the-loop inverse design of high performance engineering structures,https://doi.org/10.1038/s44172-026-00818-x,10.1038/s44172-026-00818-x,2026-11-10,"正式上线、109722对、U-Net、划分、IoU、数值演示与Data availability"
+preprint,AI-Guided Human-In-the-Loop Inverse Design of High Performance Engineering Structures,https://arxiv.org/abs/2601.10859,arXiv:2601.10859v1,2026-01-15,首发时间
+held_candidate,Machine learning condition monitoring systems for rotating machinery fault detection,https://doi.org/10.3389/fmech.2026.1979480,10.3389/fmech.2026.1979480,2026-11-12,"AI与按recording留出实验可核；原始数据没有持久公开入口"
