@@ -1,0 +1,5 @@
+source_type,title,url,checked_date,what_verified_zh
+official_dataset,Zenodo ME-AD v1,https://zenodo.org/records/20817531,2026-12-02,"2026-06-23发布日期/版本、约17,000循环、7任务/3运动族、24路信号、约280 Hz、10.8 GB ZIP、CC BY-SA 4.0、MD5"
+institution_release,MERL Software & Data Downloads — ME-AD,https://www.merl.com/research/downloads/ME-AD,2026-12-02,真实关节3缺润滑渐进故障、6-DoF RV-7FM-D1-S15、数据用途与Zenodo DOI
+publisher_article,Robotics and Computer-Integrated Manufacturing article,https://doi.org/10.1016/j.rcim.2026.103453,2026-12-02,GPR/UACE方法、ME-AD与voraus-AD实验、online-first日期与未来卷期分离
+persistent_dataset_doi,Zenodo concept DOI,https://doi.org/10.5281/zenodo.20817530,2026-12-02,官方机构页给出的版本集合入口
