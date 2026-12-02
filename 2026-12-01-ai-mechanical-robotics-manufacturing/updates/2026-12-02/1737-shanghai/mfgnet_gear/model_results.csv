@@ -1,0 +1,7 @@
+task,model,data_scope,metric,value,evidence_date,evidence_url,interpretation
+gear design classification,PointNet++ adaptation,subset spanning 12 designs,accuracy,up to 1.00,2024-10,https://doi.org/10.1016/j.mfglet.2024.09.159,Design classification largely reads tooth count and inner/outer geometry; it does not establish defect transfer
+four-class quality inspection,PointNet++ adaptation,one gear design and four quality classes,accuracy,up to 0.85,2024-10,https://doi.org/10.1016/j.mfglet.2024.09.159,Actual defect-learning evidence but only a single design
+sampling-resolution study,PointNet++ adaptation,prior-study subset,optimal point spacing_mm,0.681,2024-10,https://doi.org/10.1016/j.mfglet.2024.09.159,Utility evidence for measurement planning; not a full 12-design benchmark
+point-cloud structural validation,parser checks,all 24000 released point clouds,pass_fraction,1.0000,2026-11-03,https://doi.org/10.1109/IEEEDATA.2026.3749527,Data validation rather than an AI score
+mesh structural validation,closed-surface checks,all 24000 released meshes,pass_fraction,0.9996,2026-11-03,https://doi.org/10.1109/IEEEDATA.2026.3749527,Ten P0 meshes have a near-zero triangle or one open edge
+outside-diameter recovery,geometric validation,all 24000 generated parts,MAE_mm,0.0067,2026-11-03,https://doi.org/10.1109/IEEEDATA.2026.3749527,Confirms geometry against nominal CAD specification
