@@ -1,0 +1,6 @@
+file_id,name,bytes,mimetype,figshare_md5,download_url,downloaded_this_batch,local_sha256,verification
+62827030,LOAD_5KG.zip,26964209,application/zip,b00fbafdd5ae255b203da8ef3258f4f0,https://ndownloader.figshare.com/files/62827030,yes,84b50eef5160be38addfcd2eb2d323fa72e9e682b82309aee2bd615c62138481,local MD5 equals Figshare supplied/computed MD5
+62827033,NO LOAD.zip,25918198,application/zip,3fe1a90a2c58e03b59fb33a26a6e823b,https://ndownloader.figshare.com/files/62827033,yes,58601397e888ea3687b0330a3cd242c474c76565bf7dabbae329ec4c5d100cbf,local MD5 equals Figshare supplied/computed MD5
+62827039,README.txt,1479,text/plain,6567beb21d2e25004937157d44e1ec93,https://ndownloader.figshare.com/files/62827039,yes,9cd5f84f39f37cc9c4580ad2177673ba5245544cc522f43960735d09949d1581,local MD5 equals Figshare supplied/computed MD5
+62827045,FFT_Visualization.zip,3136052,application/zip,54a228e9088b445afb9453134073f83f,https://ndownloader.figshare.com/files/62827045,no,,Figshare API metadata only
+

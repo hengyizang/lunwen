@@ -1,0 +1,9 @@
+issue,severity,evidence,impact,recommended_control
+rolling windows split after extraction,critical,"paper extracts 100-sample rolling-window features then applies stratified random 80:20",adjacent or overlapping windows from one 10-second source file can appear in both train and test,assign whole source files or whole speeds before any windowing
+preprocessing before split,high,"paper describes IQR removal and StandardScaler normalization before the split paragraph",test-set distribution can affect outlier thresholds and scaling,fit IQR thresholds and scaler on training files only then transform validation/test
+cross-speed claim without cross-speed test,critical,"all 10–50 Hz data are combined before random split; no leave-one-speed result is reported",headline metrics do not evidence speed-invariant generalization,use 10/20/30 Hz train 40 Hz validation 50 Hz blind test or five-fold leave-one-speed-out
+load encoded as class rather than held out,high,"12 classes are six faults times two loads",model can exploit load signatures and no cross-load result is reported,run leave-one-load-out as a separate stress test
+single rig and single file per condition,high,"60 files equal 5 speeds x 2 loads x 6 states with no replicate identifier",no independent device/assembly repetition is available,collect repeated reassembly and multiple-motor test sets
+size/schema mismatch,high,"official package has six columns without label and 136,668,734 uncompressed CSV bytes; paper states seven columns and 1.72 GB",reproduction scripts following the paper may fail or silently use wrong assumptions,derive labels from path and assert six numeric channels against manifest
+one anomalously long record,medium,"LOAD_5KG/10HZ/HORIZONTAL MIS 3MM.csv has 78,684 rows versus intended about 40,000",this condition can contribute roughly double the windows and bias random splits,cap by duration or weight/group samples per source file
+

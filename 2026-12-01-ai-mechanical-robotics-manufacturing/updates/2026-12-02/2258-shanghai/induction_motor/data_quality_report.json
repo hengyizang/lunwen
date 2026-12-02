@@ -1,0 +1,63 @@
+{
+  "source_dataset_doi": "10.6084/m9.figshare.31746343.v1",
+  "source_dataset_version": 1,
+  "csv_files": 60,
+  "raw_csv_bytes_uncompressed": 136668734,
+  "valid_data_rows": 2383824,
+  "invalid_data_rows": 0,
+  "rows_per_file_min": 36663,
+  "rows_per_file_max": 78684,
+  "original_headers": [
+    "0,1,2,3,4,5"
+  ],
+  "observed_columns": 6,
+  "observed_label_column": false,
+  "channel_order_from_author_readme": [
+    "X1",
+    "Y1",
+    "Z1",
+    "X2",
+    "Y2",
+    "Z2"
+  ],
+  "channel_unit_from_author_readme": "g",
+  "value_min_by_channel": {
+    "X1": -3.562685,
+    "Y1": -2.405172,
+    "Z1": -1.650121,
+    "X2": -11.374188,
+    "Y2": -20.117937,
+    "Z2": -7.130381
+  },
+  "value_max_by_channel": {
+    "X1": 3.213768,
+    "Y1": 2.51119,
+    "Z1": 1.752811,
+    "X2": 13.704093,
+    "Y2": 20.970018,
+    "Z2": 10.301849
+  },
+  "rows_by_load": {
+    "load_5kg": 1214980,
+    "no_load": 1168844
+  },
+  "rows_by_speed_hz": {
+    "10": 506609,
+    "20": 467043,
+    "30": 469247,
+    "40": 467657,
+    "50": 473268
+  },
+  "rows_by_fault": {
+    "horizontal_misalignment_3mm": 430268,
+    "horizontal_misalignment_5mm": 390316,
+    "loose": 392536,
+    "normal": 384135,
+    "vertical_misalignment_3mm": 390822,
+    "vertical_misalignment_5mm": 395747
+  },
+  "representative_subset_rows": 6000,
+  "representative_subset_method": "100 deterministic evenly spaced rows from each of 60 source CSV files; no interpolation or value changes; provenance columns added",
+  "recommended_split": "whole-file grouped cross-speed split: 10/20/30 Hz train, 40 Hz validation, 50 Hz test",
+  "leakage_warning": "The paper reports a stratified random 80:20 split after 100-sample rolling-window feature extraction. Adjacent windows from the same 10-second source file can therefore enter both train and test sets. Scaling/outlier handling is also described before the split. Treat headline metrics as high leakage risk, not cross-speed generalization evidence."
+}

@@ -1,0 +1,8 @@
+model,input_or_features,task,split_reported,accuracy_percent,precision_percent,recall_percent,f1_percent,roc_auc_percent,training_time_seconds,source_table,interpretation
+Random Forest,42 rolling-window features,12-class load-fault classification,stratified random 80:20 after preprocessing,99.79,99.79,99.79,99.79,99.99,257.21,Table 12,"critical adjacent-window/source-file leakage risk"
+XGBoost,42 rolling-window features,12-class load-fault classification,stratified random 80:20 after preprocessing,96.73,96.79,96.73,96.73,99.91,208.41,Table 12,"critical adjacent-window/source-file leakage risk"
+MLP,42 rolling-window features,12-class load-fault classification,stratified random 80:20 after preprocessing,92.96,93.0,92.96,92.96,95.75,156.48,Table 12,"critical adjacent-window/source-file leakage risk"
+ResNet,raw 200x6 segments,12-class load-fault classification,segment split not independently specified,96.32,96.31,96.31,96.31,,303.73,Table 14,"source-file isolation not demonstrated"
+DenseNet,raw 200x6 segments,12-class load-fault classification,segment split not independently specified,95.53,95.55,95.53,95.53,,291.06,Table 14,"source-file isolation not demonstrated"
+CNN,raw 200x6 segments,12-class load-fault classification,segment split not independently specified,93.66,93.79,93.66,93.66,,148.91,Table 14,"source-file isolation not demonstrated"
+

@@ -1,0 +1,8 @@
+candidate,domain_zh,latest_publication_or_release,decision,reason,primary_source
+Synchronized Vibration Data Collection for Fault Diagnosis of Induction Motors under Varying Rotating Speeds and Loading Conditions,机电一体化,论文2026-09-14；数据v1 2026-08-07,纳入D59/P57,"有非GitHub原始数据、CC BY 4.0、六类实际AI模型与可核对指标；完成原始ZIP下载、逐行质量审计和高风险泄漏标注",https://doi.org/10.1038/s41597-026-08143-w
+Multi-Sensor Condition-Monitoring Dataset of a Brushed DC Servo Motor,机电一体化,Data in Brief 2026；Mendeley v13 2026-10-12,暂不纳入主清单,"公开386个原始文件且许可清楚，但配套论文没有在新数据上执行可核对的AI基准实验，只提出分组划分建议",https://doi.org/10.1016/j.dib.2026.113451
+Artificial Intelligence for Fault Diagnosis in Harmonic Drives of Industrial Robots: A Comprehensive Real-World Dataset and a Review,机电一体化,IEEE early access 2026-06-25,暂不纳入主清单,"论文有12状态/多复合故障的AI证据，但本轮只定位到GitHub原始包；不以GitHub作为选题或事实来源",https://doi.org/10.1109/TMECH.2026.3699839
+A Hydraulic Actuator Condition Monitoring Dataset for Machine Learning,机电一体化,2026-02-28,暂不纳入主清单,"有CNN/基线和按执行器留出证据，但原始数据仅定位到GitHub，未形成独立机构存档闭环",https://doi.org/10.36001/ijphm.2026.v17i1.4337
+Rotating Electromechanical System Dataset for Condition Monitoring,机电一体化,论文2026-04-15；数据2025-09-04,暂不纳入主清单,"CORA Dataverse原始数据可访问且规模明确，但论文主要做信号技术验证，未找到在该数据上的实际AI模型基准",https://doi.org/10.1038/s41597-026-07224-0
+Rail-VIVID,机电一体化,2026,暂不纳入主清单,"多模态铁路振动/视觉数据可访问，但未闭环实际AI模型、固定划分与评估证据",https://doi.org/10.57967/hf/8411
+
