@@ -1,0 +1,9 @@
+robot,compact_category,task_count
+agilex,分阶段协作,30
+agilex,协同搬运与交接,93
+agilex,协同物料与柔性操作,78
+agilex,协同装配与稳定操作,99
+franka,复合与专项操作,19
+franka,搬运与姿态调整,45
+franka,清洁、内容物与柔性操作,68
+franka,装配与机构操作,68
