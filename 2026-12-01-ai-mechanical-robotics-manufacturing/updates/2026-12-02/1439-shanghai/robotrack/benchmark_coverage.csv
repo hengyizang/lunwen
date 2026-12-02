@@ -1,0 +1,6 @@
+source,redistributed_metadata_rows,full_benchmark_clips,tracks,frames_in_redistributed_rows,embodiments,video_access,notes
+DROID,167,167,1300,31164,Franka,直接公开,含 12 组双相机同步回合；总表的 24 个 paired clips 对应 12 对
+MolmoAct2,48,48,520,14140,YAM; SO-100,直接公开,YAM 24、SO-100 24
+EgoVerse,50,50,506,12326,EVA; Human,直接公开,EVA 25、人手 25
+Ego-Exo4D,0,42,196,,Human,仅片段 ID/相机/帧范围；原视频按 Ego-Exo4D 许可获取,21 组同步 ego–exo 对
+TOTAL,265,307,2522,57630,Franka; YAM; SO-100; EVA; Human,混合,265 条 metadata.jsonl + 42 条单独索引；不可把 265 当成完整 307
