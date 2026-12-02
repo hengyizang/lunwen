@@ -1,0 +1,6 @@
+artifact,official_value,redistributed,status_zh
+ME-AD.zip,10.8 GB; md5:c74dedb954931034d1870db8cd13e33b,no,Zenodo单体ZIP；网页预览返回文件过多，未下载、未截取、未伪造内部校验和。
+raw CSV,逐循环、按operation code组织,no,完整ZIP内覆盖；通过官方数据页结构说明核验。
+cleaned PKL,逐循环Pandas DataFrame；含原始及低通信号,no,完整ZIP内覆盖；通过官方数据页结构说明核验。
+Tasks,7个预设train/healthy/faulty任务,no,完整ZIP内覆盖；通过官方数据页结构说明核验。
+processing scripts,数据处理与任务生成脚本,no,完整ZIP内覆盖；通过官方数据页结构说明核验。
