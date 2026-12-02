@@ -358,3 +358,11 @@ MFGNet-Gear 是机械齿轮质量检验的合成三维基准：12 种齿轮设�
 本批从固定作者 revision 实际下载 T20ID10 的四类首个 PLY，记录原文件 SHA-256，并解析二进制小端 float32 顶点与三角面。四个样本均无越界面索引；P0 样本网格显著更密（168,246 个顶点），且有 4,070 个重复坐标。按原顶点序号等距抽取每类 64 点，生成 256 行、保留毫米单位的 CC BY 4.0 代表性子集。全量论文验证另报告 24,000 点云全部通过、23,990/24,000 网格通过严格闭合检查，10 个失败网格全部属于 P0；OD 恢复 MAE 为 0.0067 mm。
 
 2026-04-24 · 数据 DOI 记录；2026-11-03 · IEEE 正式描述；2024-10 · 实际 AI 实验 · [数据](https://doi.org/10.7302/qrdj-n812) · [正式描述](https://doi.org/10.1109/IEEEDATA.2026.3749527) · [AI 实验](https://doi.org/10.1016/j.mfglet.2024.09.159) · [本批证据](../updates/2026-12-02/1737-shanghai/mfgnet_gear/)
+
+### P52 · RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments
+
+论文把多源真实机器人视频经分层去重、Real2Sim 与独立 QA 转成 10,807 个 Isaac Sim 交互任务，并在 500 个专家核验留出任务上评测 11 个具身 coding agent。单次尝试成功率中 GPT-6.2 Astra 为 85.8%，最佳开源基线 DeepSeek V4.1 Flash 为 10.0%；以约 17K 条 GPT-6 Astra 轨迹微调 Qwen3.6-35B-A3B 后从 0.8% 升至 21.2%。
+
+论文于 2026-11-23 首发，固定数据 revision 于 2026-11-26 发布。测试任务未用于收集 SFT 轨迹，但训练与测试仍来自相同上游域和构建流水线；GPT 系列与其余模型使用不同 harness，每任务只运行一次。公开任务包含 oracle、verifier 与 tests，复现评测必须在受控环境中隐藏这些文件。约 17K 条教师轨迹未随环境包发布，真实 Franka 仅有一次绘图展示，不能视作统计性实机验证。
+
+2026-11-23 · arXiv:2611.31002 · [论文](https://arxiv.org/abs/2611.31002) · [项目页](https://lab.einsia.ai/robo-universe/) · [固定数据](https://huggingface.co/datasets/Einsia/RoboUniverse-10K)
