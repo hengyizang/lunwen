@@ -1,0 +1,7 @@
+source_id,role,url,fixed_revision_or_id,observed_date_shanghai,observed_scale,license_or_terms,coverage_note
+S1,论文全文,https://arxiv.org/abs/2611.35306v1,arXiv:2611.35306v1,2026-12-02,307 clips; 2522 tracks; 15M synthetic tracks,论文版权/引用,AI 实验、训练协议、消融、实机 20 次试验
+S2,Ai2 项目/出版页,https://allenai.org/papers/robotrack,2611.35306,2026-12-02,项目论文与作者页,Ai2 页面条款,核对题名、作者、项目归属
+S3,Ai2 发布博客,https://allenai.org/blog/robotrack,2026-11-23,2026-12-02,发布说明与结果摘要,Ai2 页面条款,项目首次公开日；不等同 arXiv v1 日期
+S4,基准数据卡,https://huggingface.co/datasets/allenai/RoboTrack-Bench,e2553502951f3844a05e11bc217843844fc3d5ed,2026-12-02,307 clips；页面文件 921 MB；265 viewer rows,混合许可，见 license_matrix.csv,当前 main 固定；42 条 Ego-Exo4D 不在重分发视频 metadata 中
+S5,基准官方元数据,https://huggingface.co/datasets/allenai/RoboTrack-Bench/blob/e2553502951f3844a05e11bc217843844fc3d5ed/metadata.jsonl,249f21e7c3965c45b7289fd83e3bb826aea6bfdc file commit / e255350 tree,2026-12-02,73.2 kB; 265 JSONL rows,随各视频来源许可；元数据随数据卡,实际解析 265 行；本批保存 9 行确定性代表子集及按源汇总
+S6,训练集数据卡,https://huggingface.co/datasets/allenai/RoboTrack-15M,b2d8d2417b70c4ed87e76c8d7e682e491548dbb7,2026-12-02,18.8 GB; 3000 videos; 15M tracks; viewer 3600 rows incl. 600 previews,ODC-BY 1.0,当前 main 22 commits；页面约 9 小时前更新，只记录上海日期不反推精确时刻
