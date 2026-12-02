@@ -1,0 +1,26 @@
+artifact,split_or_role,size,official_md5,official_url,local_status
+archive_manifest.csv,metadata,3.6 kB,d1a669f8bd73106486bb2b55d72c836a,https://zenodo.org/records/23886365/files/archive_manifest.csv?download=1,官方 429，本批未下载
+file_manifest.csv,metadata,1.5 MB,725273a3d84f17b048e4380b62c0e769,https://zenodo.org/records/23886365/files/file_manifest.csv?download=1,未下载；官方页保留
+station_splits.csv,metadata,2.2 kB,0b7461c58efdd80d9781cf4f4d64eebb,https://zenodo.org/records/23886365/files/station_splits.csv?download=1,已读取全部 22 行；去 BOM 并规范城市大小写后保存为 station_splits_clean.csv
+PVDataset_train_009.zip,train,201.4 MB,ce09b14247f312e9d19fabf5f4a1efa7,https://zenodo.org/records/23886365/files/PVDataset_train_009.zip?download=1,未下载
+PVDataset_train_010.zip,train,1.0 GB,4a5e03f5f379845104ca8368fffbe21e,https://zenodo.org/records/23886365/files/PVDataset_train_010.zip?download=1,未下载
+PVDataset_train_012.zip,train,3.3 GB,96d92c78dd6fc3538708dad452d69cbb,https://zenodo.org/records/23886365/files/PVDataset_train_012.zip?download=1,未下载
+PVDataset_train_016.zip,train,910.6 MB,8cff1cf74427feea5f79d5dc16352290,https://zenodo.org/records/23886365/files/PVDataset_train_016.zip?download=1,未下载
+PVDataset_train_017.zip,train,1.4 GB,75cb5e4445ab5cc500184e395559c21e,https://zenodo.org/records/23886365/files/PVDataset_train_017.zip?download=1,未下载
+PVDataset_train_018.zip,train,576.6 MB,6323be4634b36b22522819dd63b37a5c,https://zenodo.org/records/23886365/files/PVDataset_train_018.zip?download=1,未下载
+PVDataset_train_019.zip,train,1.4 GB,f5449c2c8580d03a222f9133fb30677c,https://zenodo.org/records/23886365/files/PVDataset_train_019.zip?download=1,未下载
+PVDataset_train_020.zip,train,1.4 GB,f1db3bceda76a55827e406888e0e873b,https://zenodo.org/records/23886365/files/PVDataset_train_020.zip?download=1,未下载
+PVDataset_train_021.zip,train,2.5 GB,b53e89949ffaf7a8782cd1570cde4305,https://zenodo.org/records/23886365/files/PVDataset_train_021.zip?download=1,未下载
+PVDataset_train_029.zip,train,830.9 MB,86d11baaa83cab4e65518e9cff61dba5,https://zenodo.org/records/23886365/files/PVDataset_train_029.zip?download=1,未下载
+PVDataset_train_033.zip,train,392.4 MB,c3be5959ce9463e6a478ee520643c8c5,https://zenodo.org/records/23886365/files/PVDataset_train_033.zip?download=1,未下载
+PVDataset_train_034.zip,train,1.5 GB,0f8aa5a2d19ee454f600bed910b14d90,https://zenodo.org/records/23886365/files/PVDataset_train_034.zip?download=1,未下载
+PVDataset_test_004.zip,cross_city_test,2.1 GB,67d7a8da52cd60a48cef98cf149bf380,https://zenodo.org/records/23886365/files/PVDataset_test_004.zip?download=1,未下载
+PVDataset_test_005.zip,cross_city_test,2.2 GB,0513023bde08c2abac343cd10af4e728,https://zenodo.org/records/23886365/files/PVDataset_test_005.zip?download=1,未下载
+PVDataset_test_006.zip,cross_city_test,1.6 GB,2d3b230aa143593c417c6f333520c1d2,https://zenodo.org/records/23886365/files/PVDataset_test_006.zip?download=1,未下载
+PVDataset_test_013.zip,within_city_test,4.3 GB,3997b7b43dba168f5d208bbc1137f622,https://zenodo.org/records/23886365/files/PVDataset_test_013.zip?download=1,未下载
+PVDataset_test_022.zip,within_city_test,780.5 MB,b561225fa3d3510d1d17c51bef8a0ee5,https://zenodo.org/records/23886365/files/PVDataset_test_022.zip?download=1,未下载
+PVDataset_test_024.zip,within_city_test,251.2 MB,8b7aa34ac1a39e45057069bd90fde32c,https://zenodo.org/records/23886365/files/PVDataset_test_024.zip?download=1,未下载
+PVDataset_test_028.zip,within_city_test,562.1 MB,a34cc98523ab6397fb2c11075693039e,https://zenodo.org/records/23886365/files/PVDataset_test_028.zip?download=1,未下载
+PVDataset_test_030.zip,within_city_test,381.8 MB,a00890c682fa1fb894c22996dc9807a2,https://zenodo.org/records/23886365/files/PVDataset_test_030.zip?download=1,未下载
+PVDataset_test_031.zip,cross_city_test,1.7 GB,f2baccf9c55bfa0f4a67f76f7af877e8,https://zenodo.org/records/23886365/files/PVDataset_test_031.zip?download=1,未下载
+PVDataset_test_032.zip,within_city_test,2.0 GB,54900ab03489c26ba82825e971135cad,https://zenodo.org/records/23886365/files/PVDataset_test_032.zip?download=1,未下载
