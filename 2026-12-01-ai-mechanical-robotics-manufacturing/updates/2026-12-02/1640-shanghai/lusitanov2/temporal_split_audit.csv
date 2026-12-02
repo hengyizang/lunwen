@@ -1,0 +1,10 @@
+measure,threshold_seconds,total_adjacent_pairs,cross_split_adjacent_pairs,mixed_bursts,records_in_mixed_bursts,notes
+adjacent_pair_threshold,0.1,0,0,,,Adjacent among defect-image label timestamps only
+adjacent_pair_threshold,0.5,10,3,,,Adjacent among defect-image label timestamps only
+adjacent_pair_threshold,1.0,6634,3029,,,Adjacent among defect-image label timestamps only
+adjacent_pair_threshold,2.0,7833,3571,,,Adjacent among defect-image label timestamps only
+adjacent_pair_threshold,5.0,8834,4016,,,Adjacent among defect-image label timestamps only
+adjacent_pair_threshold,10.0,9440,4290,,,Adjacent among defect-image label timestamps only
+adjacent_pair_threshold,60.0,10569,4822,,,Adjacent among defect-image label timestamps only
+burst_gap_le_1s,1.0,,,1300,6725,6020 bursts total; maximum mixed burst 88
+acquisition_date_overlap,,76,74,72,,Columns are total dates / dates in >1 split / dates in all 3 splits
