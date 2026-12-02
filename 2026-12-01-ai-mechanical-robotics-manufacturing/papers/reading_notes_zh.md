@@ -322,3 +322,15 @@ HTC 的城市级 Mask AP 在宁波、绍兴、深圳分别为 72.72%、57.98%、
 完整 ZIP 体量较大，本批未镜像；实际下载并逐字节核验了官方 README，SHA-256 为 `e59034afa43920168c0cbde7a7fdfb1bd19c102db797d7b4b0281da72b70904d`。论文许可为 CC BY-NC-ND 4.0，故原 PDF 只用于核验，没有上传。
 
 2026-01-05 · 数据 v1；2026-09-14 · 同行评审 early-access · [论文](https://doi.org/10.1038/s41597-026-07435-5) · [数据](https://doi.org/10.5281/zenodo.18151812) · [本批证据表](../updates/2026-12-02/1416-shanghai/vibration_ai/)
+
+## P48 · NeuralActuator：用执行器遥测联合学习动力学、外力与电机状态
+
+NAD 在三种真实机械臂上记录状态、命令与执行器遥测。当前官方 revision `88838bce278e381a830a71af83e27dfbb1dac414` 有 417,146 行、3.31 GB，MIT 许可。任务表合计 485 个轨迹分配；OMX 两个名义 no-force 任务复用 20 条已有轨迹，因此是 465 条独立轨迹。430 个视频覆盖 OMX 与 SO-101；数据卡“430 of 450”是 Franka 加入前没有更新的旧句。
+
+模型是使用九帧历史的 1.44M 参数 Transformer，联合输出可微模拟中的等效力矩代理、三维外力与接触门、以及 Joint 3 电机状态。OMX 在约十秒/600 步滚动中的 J1–J4 MAE 为 3.1/2.8/3.2/3.1 度，推力计聚合 MAE 从 0.08 N@100 到 0.10 N@600。SO-101 在 500 步的力 MAE 为 0.47–0.73 N；Franka 五载荷的平均力 MAE 为 0.28 N@500。电机状态四条留出轨迹上 accuracy/precision/recall/AUC 为 91.0%/84.5%/96.2%/0.95。冻结 NeuralActuator 后，两项真实行为克隆任务分别从 80% 提升到 92.5%、从 85% 提升到 95%，但每任务只有 40 次试验。
+
+划分限制决定了指标含义。OMX/SO-101 的 validation/test 是与训练相同命令轨迹的重复执行；Franka 也共享 lift-and-hold 任务和相同载荷值，只留一条重复 trial。尤其 Franka 输入使用记录的未来位置 q(t+5)，0.28 N 只能称为 future-conditioned offline 结果，不能当作因果在线力估计。任何再训练都应按完整 trajectory 分组，不能随机拆行或重叠九帧窗口。
+
+本批实际下载 Franka 200 g 测试轨迹 `200_006.csv`：929 行、72 列、1,020,944 字节，SHA-256 为 `86d49d30d60821021a6da1a884937f49be601999bba47cda00cb9d3ff7234cf9`。仓库保存前 100 行原始样本及清洗版；清洗只把 force_x/y 的 `-999` 哨兵置空并增加 missing 标记，force_z 的 −1.962 N 保持不变。
+
+2026-07-13 · arXiv v1 / RSS 2026 · [论文 DOI](https://doi.org/10.15607/RSS.2026.XXII.159) · [数据](https://huggingface.co/datasets/frankzydou/NAD) · [本批证据表](../updates/2026-12-02/1601-shanghai/neural_actuator/)
