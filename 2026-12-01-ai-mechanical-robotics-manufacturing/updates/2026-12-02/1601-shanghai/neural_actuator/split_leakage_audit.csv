@@ -1,0 +1,7 @@
+scope,official_split,grouping_unit,what_is_held_out,leakage_or_overclaim_risk,recommended_use
+OpenManipulator-X,每任务 8 train/1 validation/1 test,完整轨迹,同一命令轨迹的重复执行,训练与测试共享任务、命令轨迹、装置和实验条件；只能测重复性与噪声稳健性,报告为 in-command repeatability；若研究泛化应按任务或命令族整组留出
+SO-101,每任务-载荷 8 train/1 validation/1 test,完整轨迹,同一命令轨迹的重复执行,训练与测试共享任务、载荷、命令与硬件；不支持新任务/新载荷结论,至少留一任务或留一载荷并保持完整轨迹分组
+Franka,每载荷 6 train/1 test,完整轨迹,相同 lift-and-hold 任务及相同载荷值的新试验,只测同载荷硬件重复；q(t+5) 使用未来记录位置会造成因果部署信息前视,将论文结果标为 future-conditioned offline；在线任务必须移除未来输入并重新评测
+motor_condition,NeuralActuator 32 train；四条公共测试,完整轨迹,同装置 Joint 3 的正常/受限状态,可能学习装置与任务特有信号；类别不等于通用故障诊断,按硬件实例/任务/日期外部留出再主张跨域故障诊断
+row_level_data,Parquet/CSV 保持轨迹内时间顺序,轨迹而非单行,官方没有建议逐行随机划分,相邻帧和九帧窗口高度重叠；随机行划分将严重泄漏,任何重建实验必须用 trajectory 字段整组划分
+force_sentinel,OMX loader 可把 -999 映射为 0；SO-101 可掩码,完整力通道语义,-999 表示无读数而非零力,不处理会制造巨大伪力或把缺失误作真实零值,在数值建模前显式掩码；本批清洗版置空并增加 missing 标志
