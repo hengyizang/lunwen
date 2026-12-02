@@ -1,0 +1,22 @@
+{
+  "doi": "10.6084/m9.figshare.33472327",
+  "title": "HiTopAI Dataset - Longest Member segmentation and Most Complex Node segmentation",
+  "creator": "Dat Ha",
+  "creator_orcid": "https://orcid.org/0000-0002-7936-0759",
+  "publisher": "figshare",
+  "resource_type": "Dataset",
+  "state": "findable",
+  "created_date": "2026-09-09",
+  "issued_date": "2026-09-09",
+  "updated_date": "2026-09-09",
+  "datacite_record_created_utc": "2026-09-09T02:15:25.000Z",
+  "datacite_record_updated_utc": "2026-09-09T03:42:01.000Z",
+  "size_bytes": 234587534,
+  "version": null,
+  "rights": "Creative Commons Attribution 4.0 International",
+  "rights_identifier": "cc-by-4.0",
+  "landing_url": "https://figshare.com/articles/dataset/HiTopAI_Dataset_-_Longest_Member_segmentation_and_Most_Complex_Node_segmentation/33472327",
+  "snapshot_date": "2026-12-02",
+  "note": "字段从 DataCite 公共 DOI 元数据清洗；不包含 Figshare 文件清单或文件校验和。"
+}
+
