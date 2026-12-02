@@ -1,0 +1,7 @@
+benchmark,model_or_score,task_or_scenario,metric,value,unit,source_zh,caveat_zh
+ME-AD,SP GPR + aUACE,cross-motion OOD scenario 5,AUROC,0.989,cycle-level,论文正文实验,同一机器人和同一连续故障寿命
+ME-AD,SP GPR + aUACE,cross-motion OOD scenario 6,AUROC,0.972,cycle-level,论文正文实验,同一机器人和同一连续故障寿命
+ME-AD,SP GPR + aUACE,seven benchmark scenarios,minimum AUROC,0.972,cycle-level,论文正文汇总,场景留出不等于跨机器人留出
+ME-AD,SP GPR online scoring,cycle processing,median time,0.647,seconds/cycle,论文计算成本实验,硬件配置应与原文一起引用
+ME-AD,SP GPR online scoring,stream throughput,throughput,1134,samples/second,论文计算成本实验,高于约280 Hz采样率但不是闭环安全认证
+voraus-AD,RBF GPR score,Axis friction / Miss can / Lose can / Entangled / Wobbling station,AUROC range,0.98-1.00,event/cycle-level,论文外部基准实验,旧数据集用于方法外部比较，不是ME-AD规模
