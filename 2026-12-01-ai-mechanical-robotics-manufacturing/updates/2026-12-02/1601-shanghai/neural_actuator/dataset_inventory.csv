@@ -1,0 +1,5 @@
+platform,actuator_or_interface,task_or_condition_count,trajectory_assignments,distinct_trajectories,approx_frames,approx_minutes,sampling_rate_hz,csv_columns,video_count,split,force_reference,notes
+OpenManipulator-X,Dynamixel XM430-W350,35,350,330,319000,90,58.8,44,330,每任务 8 train/1 validation/1 test,六轴 F/T 仅 force_sensor 子集；载荷任务用砝码；无读数为 -999,两个 no-force 名义任务复用已有 20 条轨迹；所以分配数比独立轨迹多 20
+SO-101,Feetech STS3215,10,100,100,66000,18,62.3,46,100,每任务-载荷 8 train/1 validation/1 test,无末端力传感器；force_z 为已知载荷；force_x/y=-999,测试是同一命令轨迹的重复执行
+Franka Panda,libfranka robot state,5 payloads × 1 lift-and-hold task,35,35,33000,9,62.5,72,0,每载荷 6 train/1 test,force_z=-mg；force_x/y=-999；含关节力矩传感器读数,测试共享任务和载荷值；论文离线输入含 q(t+5)
+TOTAL,,45 task rows plus 5 Franka payload conditions,485,465,417146,117,,,430,,,当前数据卡视频段落的 430/450 为未随 Franka 更新的旧句
