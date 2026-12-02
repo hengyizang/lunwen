@@ -1,0 +1,9 @@
+artifact,official_url,version_or_date,size_bytes_or_human,coverage,license,local_or_reported_sha256,redistributed,notes
+dataset_record,https://zenodo.org/records/22150068,v1 · 2026-09-23,37.6 GB,25120张RGB图与18557原始框,CC BY 4.0,Zenodo分文件校验和见official_SHA256SUMS.txt,no,完整图像保留官方入口
+paper,https://doi.org/10.3390/electronics15194403,2026-09-24,22 pages,数据说明与全部AI实验表,CC BY 4.0,,no,论文日与数据日分开
+labels_archive,https://zenodo.org/records/22150068/files/LUSITANOv2_labels.tar.zst?download=1,v1,457000 bytes,train/val/test全部12654个标签文件,CC BY 4.0,b878d857886f11c09cbbabd448f3125ed6ba6e5ca9f1ec95e17ff2de23909c0b,no,本批实际下载并与官方SHA256匹配
+metadata_archive,https://zenodo.org/records/22150068/files/LUSITANOv2_metadata.tar.zst?download=1,v1,151 bytes,dataset.yaml,CC BY 4.0,d9b01a965c3735c0873bc89f2ff55c7cb72679d190652f8705ad09d3b8b5550d,yes,解包后原样保存official_dataset.yaml
+readme_archive,https://zenodo.org/records/22150068/files/LUSITANOv2_readme.tar.zst?download=1,v1,765 bytes,发布包README,CC BY 4.0,4488cb4daaf0c3b806ca906a7c271c79e38f15f38864ac6c00f505e27740e96e,yes,README仍有最终许可/引用占位语
+official_checksum_file,https://zenodo.org/records/22150068/files/SHA256SUMS.txt?download=1,v1,581 bytes,六个发布分包SHA256,CC BY 4.0,01a0f5fac793efd487544cd0aad9005d7983a171ed6c73175fd501841c23ae54,yes,内容另列标签包等官方SHA256
+derived_label_audit,label_split_audit.csv,derived 2026-12-02,,12654文件/18557行完整标签统计,本批分析文件,由本批SHA256SUMS固定,yes,不含图像像素
+representative_clean_subset,representative_clean_labels.csv,derived 2026-12-02,,最近十组跨分区时间邻接文件的25个框,沿用源数据CC BY 4.0,由本批SHA256SUMS固定,yes,保留原始YOLO行并给出显式清洗动作
