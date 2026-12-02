@@ -1,0 +1,5 @@
+candidate,direction,decision,reason,primary_source
+MouldIt + FORinFPRO-HIMD,AI × 智能制造,accept,"论文含实际时序VAE、五组基线、九档规模、60/20/20划分、逐故障留出和三种子；真实原始周期及CC BY 4.0数据可访问。",https://arxiv.org/abs/2611.13646
+LIBAD,AI × 智能制造,hold,"论文较新且含多模态电池电极异常检测，但本轮未从机构/作者数据页完成许可与原始文件版本闭环。",https://arxiv.org/abs/2608.07958
+VAND 4.0 challenge,AI × 智能制造,hold,"有最新挑战评测，但本轮未完成私有测试集可访问性、版本和许可核验。",https://arxiv.org/abs/2610.04392
+ICME 2026 high-precision manufacturing challenge,AI × 智能制造,hold,"有真实AI竞赛结果；数据公开范围、许可及永久入口尚未完成闭环。",https://arxiv.org/abs/2607.04675
