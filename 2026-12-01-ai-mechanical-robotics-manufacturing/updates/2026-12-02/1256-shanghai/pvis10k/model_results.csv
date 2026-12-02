@@ -1,0 +1,16 @@
+city,evaluation_role,model,training_mode,mask_ap_percent,mask_ap50_percent,mask_ap75_percent,foreground_iou_percent,foreground_f1_percent,paper_table
+Ningbo,within_city_test,Mask R-CNN,supervised,65.37,79.88,68.17,90.77,95.16,Table 6
+Ningbo,within_city_test,HTC,supervised,72.72,85.87,75.57,90.42,94.97,Table 6
+Ningbo,within_city_test,SOLOv2,supervised,68.93,83.59,73.6,91.87,95.76,Table 6
+Ningbo,within_city_test,Mask2Former,supervised,65.18,79.59,66.89,92.65,96.18,Table 6
+Ningbo,within_city_test,SAM 3,zero-shot text prompt,4.75,7.68,4.95,89.49,94.45,Table 6
+Shaoxing,cross_city_test,Mask R-CNN,supervised,55.3,68.75,60.86,90.14,94.81,Table 6
+Shaoxing,cross_city_test,HTC,supervised,57.98,72.09,63.89,90.95,95.26,Table 6
+Shaoxing,cross_city_test,SOLOv2,supervised,54.49,69.91,60.41,89.65,94.54,Table 6
+Shaoxing,cross_city_test,Mask2Former,supervised,49.24,62.8,53.44,89.03,94.19,Table 6
+Shaoxing,cross_city_test,SAM 3,zero-shot text prompt,33.37,38.4,36.74,86.36,92.68,Table 6
+Shenzhen,cross_city_test,Mask R-CNN,supervised,88.57,97.8,91.91,93.33,96.55,Table 6
+Shenzhen,cross_city_test,HTC,supervised,90.49,98.91,94.15,94.8,97.33,Table 6
+Shenzhen,cross_city_test,SOLOv2,supervised,88.54,97.9,94.03,94.58,97.21,Table 6
+Shenzhen,cross_city_test,Mask2Former,supervised,87.42,98.71,89.85,92.86,96.3,Table 6
+Shenzhen,cross_city_test,SAM 3,zero-shot text prompt,2.46,3.77,2.3,90.28,94.89,Table 6
