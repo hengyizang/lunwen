@@ -1,0 +1,6 @@
+model,training_data,DROID_AJ,YAM_AJ,SO100_AJ,EVA_AJ,EgoVerse_human_AJ,EgoExo4D_human_AJ,all_307_AJ,evidence_note
+CoTracker3 offline,Kubric,60,68.32,58.09,61.78,58.28,54.67,59.77,作者统一协议重评
+AllTracker,Kubric+mix,61.97,68.88,61.41,66.21,62.87,59.6,62.56,RoboTracker 的直接基线
+CoWTracker,Kubric,64.42,69.22,63.22,66.43,60.95,59.2,63.87,RoboTracker-Warp 的直接基线
+RoboTracker,Kubric+mix+RoboTrack-15M,63.16,69.75,61.2,67.39,62.37,60.26,63.4,AllTracker 微调 10k 步；+0.84 AJ
+RoboTracker-Warp,Kubric+RoboTrack-15M,66.82,71.25,64.2,69.37,62.41,60.75,65.98,CoWTracker 微调 10k 步；+2.11 AJ
