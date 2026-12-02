@@ -1,0 +1,7 @@
+target,test_pairs,metric,value,protocol,interpretation
+longest_topological_member,21944,mean_IoU,0.58,随机20%测试集,算法生成最长构件掩码的像素重合
+most_complex_node,21944,mean_IoU,0.45,随机20%测试集,算法生成最复杂节点掩码的像素重合
+longest_topological_member,21944,share_IoU_0.3_to_0.5,38%,随机20%测试集,最常见区间
+longest_topological_member,21944,share_IoU_le_0.20,16.0%,随机20%测试集,含骨架化标签错误或歧义
+L_bracket_demo,1,predicted_linear_buckling_gain,39%,单个数值拓扑优化演示,无实体制造或统计重复
+HiTopAI_demo,1,added_design_time,15_seconds,相对简化常规拓扑优化对照,不是用户研究
