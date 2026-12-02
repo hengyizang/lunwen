@@ -1,0 +1,3 @@
+candidate,status,reason_zh,official_url
+ME-AD,accepted,真实机器人完整退化数据、明确CC BY-SA 4.0、原始CSV/处理后数据/七任务划分、同行评审GPR异常检测实验均可核对；纳入D58/P56。,https://zenodo.org/records/20817531
+A Pilot-Real-Calibrated Indoor Robotic IoT Benchmark Dataset,deferred,主体为物理约束合成多场景数据，仅部分分布由TurtleBot3/LD08/Jetson Nano试测校准；虽然有RF验证与CC BY 4.0，但真实采集覆盖不足，不与本轮真实run-to-failure数据并列。,https://doi.org/10.5281/zenodo.20346694
