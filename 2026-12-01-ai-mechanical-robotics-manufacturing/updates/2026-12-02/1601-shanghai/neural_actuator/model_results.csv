@@ -1,0 +1,10 @@
+experiment,platform,train_or_input,evaluation_unit,metric,neuralactuator_result,comparison_or_context,interpretation_limit
+long_rollout,OpenManipulator-X,九帧历史；低成本臂真实轨迹,600 步约 10 秒的留出重复轨迹,关节 MAE J1/J2/J3/J4,3.1/2.8/3.2/3.1 deg,夹爪 MAE 0.2 mm,同一命令族重复；不是新命令或新任务
+force_gauge,OpenManipulator-X,前/上方向与多个位置,100–600 步聚合,分量力 MAE,0.08 N@100；0.10 N@600,所有设置不高于 0.12 N,只覆盖论文规定接触方向与高度
+force_estimation,SO-101,已知载荷与相同命令重复,500 步,力 MAE,0.47–0.73 N,最大关节 MAE 约 9.77 deg,无直接末端力传感器；载荷标签不是任意接触真值
+offline_payload_force,Franka Panda,记录的未来位置 q(t+5) 与机器人状态,五载荷的留出试验,平均力 MAE,0.34 N@100；0.28 N@500,7-DoF 工业臂,未来状态条件的离线基准；不是可在线因果部署结果
+motor_condition,OpenManipulator-X,NeuralActuator 32 条训练轨迹,四条留出轨迹,accuracy/precision/recall/AUC,91.0%/84.5%/96.2%/0.95,阈值、SVM 与 RF 基线更低,任务与装置有限；只监督 Joint 3
+architecture_ablation,OpenManipulator-X,相同任务与输入,留出重复轨迹,force MAE,Transformer 0.23 N,MLP 0.47；GRU 0.49；LSTM 0.41,固定数据协议内架构比较
+online_adaptation,OpenManipulator-X,12 条新轨迹/7810 帧；70 epochs,适配后轨迹,平均跟踪误差变化,约降低 44%,采集 356 秒,适配集很小且来自同一装置
+behavior_cloning,OpenManipulator-X,冻结 NeuralActuator 作为力反馈模块,每任务 40 次真实试验,success rate,Pick-and-Place 80→92.5%；Go Up-and-Stay 85→95%,无力模块对照,每任务仅 40 次且未检验新物体/新任务
+runtime,GPU,1.44M 参数；5.46M FLOPs,batch 1,latency/throughput,mean 0.25 ms；P95 0.31 ms；4019 Hz,控制率约 60 Hz,硬件依赖；不能直接套用于 CPU/嵌入式延迟
