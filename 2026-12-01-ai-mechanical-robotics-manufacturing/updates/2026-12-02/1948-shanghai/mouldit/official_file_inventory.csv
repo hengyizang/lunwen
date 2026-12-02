@@ -1,0 +1,4 @@
+filename,official_size,official_md5,redistributed_here,notes
+cycle_001_machine_data.csv,4.9 MB,d2a7d96d133f3d7b43a5089ad4bf0b09,no,完整原件从Zenodo下载；MD5为平台给出值
+cycle_001_pt.csv,21.3 kB,40d8511c11e8e0575dc3930ddd258c19,10-row subset,本批仅重分发官方预览的前10行；完整原件从Zenodo下载
+cycle_001_us_rms.csv,87.4 kB,c767196cfd1b6dec0d09ed0a2dba2551,no,完整原件从Zenodo下载；MD5为平台给出值
