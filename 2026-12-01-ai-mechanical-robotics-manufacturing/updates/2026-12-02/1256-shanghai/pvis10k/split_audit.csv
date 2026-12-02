@@ -1,0 +1,9 @@
+issue,author_protocol_or_fact,audit_interpretation_zh
+physical split,12 个宁波站 train；6 个宁波、3 个绍兴、1 个深圳站 test,站点不跨集，因物理组件隶属站点，能阻断同一组件多视角跨训练/测试；优于逐图随机划分
+model selection,训练站内部 station-disjoint Mask R-CNN 预验证选定 10 epochs,测试站不参与 epoch 选择；选定 schedule 后四个监督模型都从原预训练权重重新初始化
+final supervised fit,四模型各只在全部 12 个训练站训练一次并用第 10 epoch 测试,没有多随机种子方差；单次结果不反映训练随机性
+zero-shot prompt,SAM 3 不在 PVIS-10K 训练/微调；提示 individual solar panel 在 10 张训练图上比较后固定,属于训练图开发调参，不是测试泄漏，但也不是完全不看本域数据的盲提示
+window inference,512×512 窗、stride 448；跨窗拼接、bbox NMS IoU 0.50、50% mask containment 过滤,相邻窗重叠不构成数据 split 泄漏，但后处理是结果的一部分，复现时必须一致
+metric unit,Mask AP 是实例匹配；IoU/F1 是每图实例掩码并集后的前景覆盖,SAM 3 可在低 Mask AP 下保持高 IoU；不能用覆盖分数替代组件识别
+city aggregation,城市 AP 从该市全部预测重新计算；不是站点 AP 简单平均,与站点级波动并存；深圳仅一站，不能推广为城市总体
+identity coverage,"3,516,675 个 image-level polygon observations 对应 63,632 个 physical components",发布 COCO 不含跨图持久 physical ID；不能直接评测同一组件跨视角跟踪
