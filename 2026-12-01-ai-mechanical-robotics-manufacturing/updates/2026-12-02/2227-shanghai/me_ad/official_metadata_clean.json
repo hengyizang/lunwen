@@ -1,0 +1,52 @@
+{
+  "title": "ME-AD: Progressive Robotics Anomaly Detection Dataset",
+  "creators": [
+    "Giulio Giacomuzzo",
+    "Alberto Dalla Libera",
+    "Daichi Arimizu",
+    "Yuto Hachiya",
+    "Shinya Tsuruta",
+    "Koji Wakimoto",
+    "Toshiyuki Kuriyama",
+    "Diego Romeres"
+  ],
+  "publisher": "Zenodo",
+  "community": "Mitsubishi Electric Research Laboratories (MERL)",
+  "doi": "10.5281/zenodo.20817531",
+  "concept_doi": "10.5281/zenodo.20817530",
+  "version": "v1",
+  "published": "2026-06-23",
+  "created": "2026-06-23",
+  "modified": "2026-06-23",
+  "license": "CC-BY-SA-4.0",
+  "file": {
+    "name": "ME-AD.zip",
+    "size_bytes_display": "10.8 GB",
+    "md5": "c74dedb954931034d1870db8cd13e33b"
+  },
+  "coverage": {
+    "robot": "Mitsubishi Electric RV-7FM-D1-S15",
+    "dof": 6,
+    "cycles_approx": 17000,
+    "tasks": 7,
+    "motion_families": 3,
+    "sampling_hz_approx": 280,
+    "signals_per_sample": 24,
+    "signal_groups": [
+      "joint positions (rad)",
+      "joint velocities (rad/s)",
+      "joint accelerations (rad/s^2)",
+      "joint torques (Nm)"
+    ]
+  },
+  "origin": "single real run-to-failure; joint 3 gearbox lubricant removed",
+  "package_contents": [
+    "raw per-cycle CSV",
+    "cleaned per-cycle Pandas PKL",
+    "raw and low-pass filtered signals",
+    "7 configured train/healthy/faulty task splits",
+    "processing and task-generation scripts"
+  ],
+  "snapshot_date": "2026-12-02",
+  "redistribution_note": "No raw subset redistributed because the official release is a single 10.8 GB ZIP and the web preview cannot enumerate its many internal files."
+}
