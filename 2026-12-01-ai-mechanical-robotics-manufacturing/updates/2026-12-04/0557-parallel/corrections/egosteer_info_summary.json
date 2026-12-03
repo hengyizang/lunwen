@@ -1,0 +1,38 @@
+{
+  "ego4d": {
+    "total_episodes": 584042,
+    "total_frames": 13770599
+  },
+  "egocentric_100k": {
+    "total_episodes": 1952994,
+    "total_frames": 869292000
+  },
+  "egocentric_10k": {
+    "total_episodes": 194225,
+    "total_frames": 47860714
+  },
+  "egodex": {
+    "total_episodes": 147588,
+    "total_frames": 37061953
+  },
+  "epic_kitchens": {
+    "total_episodes": 108077,
+    "total_frames": 4936621
+  },
+  "holoassist": {
+    "total_episodes": 11426,
+    "total_frames": 1148545
+  },
+  "oakink2": {
+    "total_episodes": 887,
+    "total_frames": 169881
+  },
+  "taco": {
+    "total_episodes": 1977,
+    "total_frames": 304054
+  },
+  "TOTAL": {
+    "total_episodes": 3001216,
+    "total_frames": 974544367
+  }
+}

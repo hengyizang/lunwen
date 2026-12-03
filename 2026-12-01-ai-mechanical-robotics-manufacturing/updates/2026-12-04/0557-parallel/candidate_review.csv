@@ -1,0 +1,17 @@
+candidate,decision,reason
+RCT,纳入D156/P150,真实机器人press、CC BY 4.0、固定共享文件、六类物理单位留出和frame泄漏实验证据齐全；代表press已实际提取
+InspecSafe-V1,纳入D157/P151并中高风险警告,真实41机器人/2239点位、CC BY 4.0、固定v1.0.1、15 VLM实验和完整代表样本；point级互斥未证实
+AdditiveLLM2-OA + Additive-Manufacturing-Benchmark,暂缓,OA许可other且基准上游权利未统一；缺Peregrine config、固定评测manifest/seed并存在18/464训练污染；不上传抽取CSV
+EgoSteer-Egocentric,修正D141,相对固定版新增308个RGB MP4但语义episode/frame总数不变；固定cut-off不追移动head
+SimSure-100K,修正D139,相对固定版新增113条visual placement但index/object/articulation/grasp总数不变
+OpenNeoData_OXT,暂缓,auto-gated移动仓；新增episode文件内容、split与论文实验映射不能直接核验
+SUDA-400K,暂缓,manual gate且无声明许可；新增part的episode单位和固定评估映射不能核验
+so101_push_v2,排除主清单,59个train-only episode但无论文、模型、固定划分或评估结果
+CRAFT-AD,暂缓,artifact有可复现实验但论文仍称submitted且无公开全文/预印本
+CoinDefect6k,暂缓,固定数据可取但无绑定该release的真实AI实验论文
+SoliDAIR,暂缓,数据已发布但无固定release上的训练/评估闭环
+Digital Machining Database,暂缓,数据库/仿真资源描述未给实际ML模型与指标
+MONOCAB wheel-flat,暂缓,数据embargo至2026-12-16且旧AI任务标签与当前release未闭环
+Hydraulic Actuator / GD-HDD,暂缓,官方数据版本/许可/split或发布链不完整
+PI-DeepONet / cold-formed steel,暂缓,公开原始数据或开放访问不足
+SAGE-LabBench / SafeCasa,暂缓,有实际VLA/VLM实验但没有独立可访问且许可明确的原始数据release

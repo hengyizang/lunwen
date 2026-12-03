@@ -955,3 +955,17 @@ v1 2026-04-12、v2 2026-08-25、论文2026-10-01 · [论文](https://doi.org/10.
 三模态数据含312,674个normal和246,375个defect patch，其中真实缺陷711个。ConvNeXt-Tiny仅注入10个真实缺陷即达MCC 0.96，无监督方法在ASM上最佳image AUROC约85.5%、pixel PRO低至4.0–4.5%。原始采集样本先分组是积极控制，但test patch以stride 160重叠、无validation且optimal-F1阈值来源不清；559,049不能解释为独立生产件。
 
 数据2025-03-10、论文2026-01-31 · [论文](https://doi.org/10.1007/s10845-025-02778-z) · [数据](https://doi.org/10.5281/zenodo.14911043) · [证据包](../updates/2026-12-04/0524-parallel/isp_ad/)
+
+## P150 · RCT：机器人按压才是独立单位，frame-random高估17.7个百分点
+
+RCT公开29,279个触觉帧，但它们嵌套在1,832次完整robot press、122种材料和3个DIGIT中。同一encoder从frame-random 80.01%降到sequence-disjoint 62.33%；K=20材料留出三seed只有25.13±6.14%，sensor d3留出text/vision R@1为21.51/13.00%。外部TVL/HCT审计还发现279/279测试press在训练中出现，原像素最近邻98.3%即可找回同sequence。主指标因此必须按press/material解释，不把帧数当独立试验数。
+
+当前Figshare仍是可访问shared-link，无正式数据DOI或语义版本；本批按file ID 65037834和平台修改时间固定，并保存一个完整16帧按压、静息帧、材料图和逐帧元数据。数据记录修改2026-05-28、论文v1 2026-06-30，两者不混写。 · [论文](https://arxiv.org/abs/2606.31694v1) · [项目与数据](https://faerber-lab.github.io/RCT/) · [证据包](../updates/2026-12-04/0557-parallel/rct/)
+
+## P151 · InspecSafe-V1：真实巡检覆盖广，但点位级互斥尚未证实
+
+v1.0.1含41台轮式/轨道式巡检机器人、2,239个点位、5,013个RGB实例和234类，Zenodo两文件共24.09 GB。15个VLM在1,250帧test上做四级安全分类和场景描述：Doubao accuracy 0.8128，Qwen3-VL-235B-thinking SemSim 0.6575；GPT-5.2把约31.0%的999个正常帧误报为异常。数据许可CC BY 4.0与论文CC BY-NC-ND 4.0分别记录。
+
+官方3763/1250没有validation，也未声明inspection-point、robot、site或route分组互斥；“点位内均匀采样”不是point-disjoint证据，同点位/同视频近邻可能跨split。闭源API alias、推理日期/seed和BGE-M3 digest未冻结，SemSim脚本还可能把等级文本一起比较。本批只把开放数据、协议和代表样本固定，不把闭源数值称为位级可复现。
+
+arXiv v1 2026-01-29、数据v1.0.1 2026-04-30、arXiv v2 2026-06-30、Nature VoR 2026-08-17 · [论文](https://doi.org/10.1038/s41597-026-07796-x) · [数据](https://doi.org/10.5281/zenodo.19885643) · [证据包](../updates/2026-12-04/0557-parallel/inspecsafe/)

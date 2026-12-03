@@ -1,0 +1,3 @@
+dataset_id,old_revision,new_revision,verified_delta,semantic_delta,evidence_directory
+D139,a7249542ea2023905988ee7626f25f9b62b75496,30ec04ed3905ce49d55141075f07061885e59c5a,Objaverse-Art +88 and SimReady +25 visual placements; live tree +152420 bytes,none: index still 85879 objects/19585 articulated/17802 has_grasps,corrections/
+D141,2eb86b5844cba37b012a8aae34b9cdc48ad3dea8,38a7319f759f7f0b9da53514cfb1f08438835c19,+308 egocentric_100k RGB MP4; live tree +99499336445 bytes; video coverage 2522/7812,none: 3001216 episodes/974544367 frames unchanged,corrections/
