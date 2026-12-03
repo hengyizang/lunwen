@@ -1,0 +1,29 @@
+{
+  "dataset_id": "rs4vz8n3t5",
+  "version": 2,
+  "doi": "10.17632/rs4vz8n3t5.2",
+  "publish_date": "2026-06-30T04:24:31.08Z",
+  "created_on": "2026-01-01T10:23:35.472Z",
+  "modified_on": "2026-06-29T11:46:58.032Z",
+  "license": {
+    "id": "01d9c749-3c4d-4431-9df3-620b2dcfe144",
+    "description": "You can share, copy and modify this dataset so long as you give appropriate credit, provide a link to the CC BY license, and indicate if changes were made, but you may not do so in a way that suggests the rights holder has endorsed you or your use of the dataset. Note that further permission may be required for any content within the dataset that is identified as belonging to a third party.",
+    "url": "http://creativecommons.org/licenses/by/4.0",
+    "category": "Creative",
+    "short_name": "CC BY 4.0",
+    "full_name": "Creative Commons Attribution 4.0 International"
+  },
+  "official_files": 72,
+  "official_total_bytes": 319189044,
+  "downloaded_csv_files": 36,
+  "downloaded_csv_bytes": 186480510,
+  "all_csv_sha256_verified": true,
+  "raw_rows": 3239964,
+  "windows": 32328,
+  "window_samples": 200,
+  "step_samples": 100,
+  "random_test_windows_with_adjacent_training_window": 5476,
+  "random_test_windows": 6466,
+  "random_adjacent_overlap_fraction": 0.8468914321064027,
+  "experimental_unit_warning": "one 15-minute recording per class×speed×load; windows are not independent experiments"
+}

@@ -1,0 +1,9 @@
+source,record_or_version,file,bytes,platform_checksum,local_sha256,retrieved_or_coverage
+Zenodo,23572538 (first record; 2026-10-22),record metadata JSON,6964,,6856d3010e1c0a15edf4a630fe093713f6595cb398572ce59605c084b18a2896,complete API metadata snapshot
+Zenodo,24647511 (rendered v2; 2026-11-29),record metadata JSON,7491,,0b956324deb6e2ae4e65ca10dfeff7b73f614ca41744bb3087ce4dd1a8c0672f,complete API metadata snapshot
+Zenodo,24647511,README.md,1937,md5:aabee8605fda51dcad4dd14f39d32686,1e67520ded6397a178367c091c431ea83a53a3bd910fb6ac80c47997b75e214f,complete publisher file retained
+Zenodo,24647511,SHA256SUMS.txt,530,md5:483add8840a26f711ecb0ae34e93ad9d,82fb4c16580d43aa614321ef7c0f07b7c890b0b99c0df530de4ba36fea681f8d,complete publisher file retained
+Zenodo,24647511,orchardworld_prediction_dumps.tar,62197760,md5:3e90c30ff7a4b2aac9eb98b9d1f7e59f,177e93be49de90467fdd7a38f5bcca670a87eca001f86bb6eac95e95975deefb,complete archive downloaded and all 288 NPZ load-tested; 12 original NPZ retained
+Zenodo,24647511,orchardworld_dataset_arrays.tar,3957841920,md5:842729b0cf6aa2255d1103449cb0baf5,,official entry only; not downloaded
+Zenodo,24647511,orchardworld_model_checkpoints.tar,1677885440,md5:02de7f13815b3e6cb7415bc0e2cf72e0,,official entry only; not downloaded
+Zenodo,24647511,orchardworld_twostep_counterfactual_rollouts.tar,139274240,md5:7d3ceeecc3d9771165d2b7f2012a7eec,,official entry only; not downloaded

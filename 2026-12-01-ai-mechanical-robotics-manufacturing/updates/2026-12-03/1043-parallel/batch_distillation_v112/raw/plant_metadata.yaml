@@ -1,0 +1,16 @@
+plant:
+  id: M-202210        
+  title: Batch distillation plant for vacuum distillation experiments
+  process:
+    type: distillation
+    mode: batch
+    subtype: vacuum
+  status:
+    state: operational      
+    since: 2022-10-01      
+  scale: laboratory
+  site:
+    organization: RPTU Kaiserslautern-Landau
+    unit: Laboratory of Engineering Thermodynamics
+    city: Kaiserslautern
+    country: DE

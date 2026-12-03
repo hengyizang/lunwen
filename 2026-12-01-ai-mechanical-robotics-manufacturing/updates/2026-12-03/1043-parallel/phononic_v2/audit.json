@@ -1,0 +1,134 @@
+{
+  "files": {
+    "grid": {
+      "path": "grid_12005_labels.csv",
+      "bytes": 598260,
+      "sha256": "f1c043053ebfa9ac9644703ffedcbd95570a4766adf84d6de6e69287252113ab",
+      "rows": 12005,
+      "columns": 17,
+      "positive_rows": 1542,
+      "total_gaps": 2195,
+      "duplicate_parameter_rows": 0
+    },
+    "offgrid_concentrated": {
+      "path": "offgrid_1100_labels.csv",
+      "bytes": 76184,
+      "sha256": "5f205fada62fdae0fca353e8c72eda4514e6e9b5cb4f30c45abf1f1a7754cfba",
+      "rows": 1100,
+      "columns": 17,
+      "positive_rows": 680,
+      "total_gaps": 886,
+      "duplicate_parameter_rows": 0
+    },
+    "offgrid_independent": {
+      "path": "offgrid_independent_1000_labels.csv",
+      "bytes": 117551,
+      "sha256": "22e6ea357c4e53e067d4497b5ac80a53abb74b98b32108829f4a510b18a582a5",
+      "rows": 1000,
+      "columns": 17,
+      "positive_rows": 99,
+      "total_gaps": 123,
+      "duplicate_parameter_rows": 0
+    }
+  },
+  "cross_dataset_parameter_overlap": {
+    "grid__offgrid_concentrated": 0,
+    "grid__offgrid_independent": 0,
+    "offgrid_concentrated__offgrid_independent": 0
+  },
+  "experiment": {
+    "features": [
+      "R",
+      "E1",
+      "E2",
+      "Rho1",
+      "Rho2"
+    ],
+    "target": "Bandgap",
+    "random_seed": 42,
+    "random_split_train_n": 9604,
+    "random_split_test_n": 2401,
+    "model_results": [
+      {
+        "protocol": "grid_stratified_80_20",
+        "model": "logistic",
+        "n": 2401,
+        "positive_n": 308,
+        "positive_prevalence": 0.1282798833819242,
+        "f1": 0.44543828264758495,
+        "balanced_accuracy": 0.770202623463493,
+        "roc_auc": 0.817615614199465
+      },
+      {
+        "protocol": "grid_full_to_offgrid_concentrated",
+        "model": "logistic",
+        "n": 1100,
+        "positive_n": 680,
+        "positive_prevalence": 0.6181818181818182,
+        "f1": 0.7908847184986595,
+        "balanced_accuracy": 0.6695378151260505,
+        "roc_auc": 0.7201680672268908
+      },
+      {
+        "protocol": "grid_full_to_offgrid_independent",
+        "model": "logistic",
+        "n": 1000,
+        "positive_n": 99,
+        "positive_prevalence": 0.099,
+        "f1": 0.4521276595744681,
+        "balanced_accuracy": 0.8227446496036951,
+        "roc_auc": 0.893608672742968
+      },
+      {
+        "protocol": "grid_leave_one_radius_out_oof",
+        "model": "logistic",
+        "n": 12005,
+        "positive_n": 1542,
+        "positive_prevalence": 0.12844648063306954,
+        "f1": 0.43848748446653646,
+        "balanced_accuracy": 0.7639730230905695,
+        "roc_auc": 0.8002910137420816
+      },
+      {
+        "protocol": "grid_stratified_80_20",
+        "model": "random_forest",
+        "n": 2401,
+        "positive_n": 308,
+        "positive_prevalence": 0.1282798833819242,
+        "f1": 0.861198738170347,
+        "balanced_accuracy": 0.9305205663901316,
+        "roc_auc": 0.990737523346219
+      },
+      {
+        "protocol": "grid_full_to_offgrid_concentrated",
+        "model": "random_forest",
+        "n": 1100,
+        "positive_n": 680,
+        "positive_prevalence": 0.6181818181818182,
+        "f1": 0.8938053097345132,
+        "balanced_accuracy": 0.8622549019607844,
+        "roc_auc": 0.9291351540616247
+      },
+      {
+        "protocol": "grid_full_to_offgrid_independent",
+        "model": "random_forest",
+        "n": 1000,
+        "positive_n": 99,
+        "positive_prevalence": 0.099,
+        "f1": 0.7619047619047619,
+        "balanced_accuracy": 0.8868372963822464,
+        "roc_auc": 0.9813450823439724
+      },
+      {
+        "protocol": "grid_leave_one_radius_out_oof",
+        "model": "random_forest",
+        "n": 12005,
+        "positive_n": 1542,
+        "positive_prevalence": 0.12844648063306954,
+        "f1": 0.7206188634335019,
+        "balanced_accuracy": 0.8636170903261979,
+        "roc_auc": 0.9092522064967865
+      }
+    ]
+  }
+}

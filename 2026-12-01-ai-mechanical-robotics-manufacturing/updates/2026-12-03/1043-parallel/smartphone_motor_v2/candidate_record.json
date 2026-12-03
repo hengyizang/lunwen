@@ -1,0 +1,17 @@
+{
+  "decision": "include",
+  "domain_zh": "机电一体化",
+  "dataset_title": "A smartphone-based vibration dataset for induction motor fault diagnosis under different speed and load conditions",
+  "dataset_doi": "10.17632/rs4vz8n3t5.2",
+  "dataset_version": "v2",
+  "first_release_date": "2026-01-02",
+  "version_release_date": "2026-06-30",
+  "paper_title": "A smartphone-based vibration dataset for induction motor fault diagnosis under different speed and load conditions",
+  "paper_doi": "10.1016/j.dib.2026.112916",
+  "paper_online_date": "2026-06-01",
+  "data_license": "CC BY 4.0",
+  "official_scale": "72 files / 319189044 bytes; 36 CSV + 36 MAT; 3239964 raw rows in CSV",
+  "model_evidence": "Paper RF/KNN/SVM on 32328 overlapping windows; RF accuracy/F1 98.08%. Independent 100-tree RF audit included.",
+  "critical_split_finding": "Random window split places 50%-overlapping windows from the same one-off recording into train/test; 5476/6466 random-test windows have an adjacent training window. Independent leave-speed Macro-F1 is 0.209-0.402.",
+  "redistribution": "6000 raw rows, six classes at 30Hz/unloaded, CC BY 4.0, attributed and hashed"
+}

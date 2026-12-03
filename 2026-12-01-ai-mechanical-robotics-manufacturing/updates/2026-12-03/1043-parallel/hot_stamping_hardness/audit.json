@@ -1,0 +1,90 @@
+{
+  "official_workbook": "raw/Experimental and OFAT-Augmented Dataset for Vicker/database.xlsx",
+  "official_workbook_bytes": 12212,
+  "official_workbook_sha256": "b5d39e681507387dfb0ad5de4f95655a8b6c12d855d9e5ed71a58af8fc10521e",
+  "sheet_count": 1,
+  "rows_in_workbook": 88,
+  "unique_complete_rows": 40,
+  "unique_feature_vectors": 40,
+  "first_44_rows_equal_last_44_rows": true,
+  "description_claims": {
+    "initial_records": 23,
+    "expanded_records": 93,
+    "expanded_unique_parameter_combinations": 89,
+    "python_code_and_hyperparameters": true
+  },
+  "files_actually_present": [
+    "database.xlsx"
+  ],
+  "code_or_hyperparameter_file_present": false,
+  "provenance_or_original_augmented_flag_present": false,
+  "validation_warning": "Random row folds split exact duplicates. Group by the complete feature vector at minimum; source-study grouping cannot be performed because no source labels are deposited.",
+  "model_results": [
+    {
+      "split": "random_row_5fold",
+      "model": "extra_trees",
+      "rows": 88,
+      "folds": 5,
+      "exact_feature_overlap_test_rows": 78,
+      "exact_feature_overlap_fraction": 0.8863636363636364,
+      "mae_hv": 6.310454545454545,
+      "rmse_hv": 34.9017634954297,
+      "r2": 0.8560094364424506
+    },
+    {
+      "split": "random_row_5fold",
+      "model": "one_nearest_neighbor",
+      "rows": 88,
+      "folds": 5,
+      "exact_feature_overlap_test_rows": 78,
+      "exact_feature_overlap_fraction": 0.8863636363636364,
+      "mae_hv": 9.363636363636363,
+      "rmse_hv": 43.68742277922685,
+      "r2": 0.7743932237714093
+    },
+    {
+      "split": "exact_feature_group_5fold",
+      "model": "extra_trees",
+      "rows": 88,
+      "folds": 5,
+      "exact_feature_overlap_test_rows": 0,
+      "exact_feature_overlap_fraction": 0.0,
+      "mae_hv": 44.48068181818182,
+      "rmse_hv": 73.99253954100557,
+      "r2": 0.3528348007704878
+    },
+    {
+      "split": "exact_feature_group_5fold",
+      "model": "one_nearest_neighbor",
+      "rows": 88,
+      "folds": 5,
+      "exact_feature_overlap_test_rows": 0,
+      "exact_feature_overlap_fraction": 0.0,
+      "mae_hv": 57.63636363636363,
+      "rmse_hv": 87.99870866821131,
+      "r2": 0.08464009100880221
+    },
+    {
+      "split": "unique_rows_random_5fold",
+      "model": "extra_trees",
+      "rows": 40,
+      "folds": 5,
+      "exact_feature_overlap_test_rows": 0,
+      "exact_feature_overlap_fraction": 0.0,
+      "mae_hv": 48.73685,
+      "rmse_hv": 78.86484877244108,
+      "r2": 0.28905319343290314
+    },
+    {
+      "split": "unique_rows_random_5fold",
+      "model": "one_nearest_neighbor",
+      "rows": 40,
+      "folds": 5,
+      "exact_feature_overlap_test_rows": 0,
+      "exact_feature_overlap_fraction": 0.0,
+      "mae_hv": 55.375,
+      "rmse_hv": 88.41450672825133,
+      "r2": 0.10645338349855704
+    }
+  ]
+}

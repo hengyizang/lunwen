@@ -1,0 +1,4 @@
+source,version_or_date,scope,license_or_terms,url
+Mendeley Data,2026-12-02 v1,"official metadata, DOI, description and license",CC BY 4.0,https://data.mendeley.com/datasets/76gyw5fkrt/1
+Mendeley public files API,2026-12-03 snapshot,"database.xlsx metadata and platform SHA-256",CC BY 4.0,"https://data.mendeley.com/public-api/datasets/76gyw5fkrt/files?folder_id=root&version=1&$start=0&$limit=1000"
+Mendeley public download,2026-12-02 v1,official database.xlsx,CC BY 4.0,https://data.mendeley.com/public-files/datasets/76gyw5fkrt/files/b4f915ec-e704-451b-93b9-48f0a2c15cad/file_downloaded

@@ -1,0 +1,20 @@
+{
+  "release": "Zenodo record 24647511, rendered version v2",
+  "publication_date": "2026-11-29",
+  "official_prediction_archive_bytes": 62197760,
+  "official_prediction_archive_md5": "3e90c30ff7a4b2aac9eb98b9d1f7e59f",
+  "official_prediction_archive_sha256": "177e93be49de90467fdd7a38f5bcca670a87eca001f86bb6eac95e95975deefb",
+  "subset_files": 12,
+  "subset_split_file_counts": {
+    "cf": 4,
+    "test": 4,
+    "val": 4
+  },
+  "validation_rows": 2156,
+  "test_rows": 1767,
+  "counterfactual_rows": 3697,
+  "validation_test_idx_overlap": 0,
+  "validation_counterfactual_idx_overlap": 310,
+  "test_counterfactual_idx_overlap": 253,
+  "scope_warning": "The prediction dumps contain no procedural tree-seed field. They verify disjoint val/test idx sets, but cannot independently verify the publisher's claim that closed-loop evaluation used 16 unseen tree seeds. Counterfactual idx values are not treated as globally comparable because their target arrays differ for shared integers."
+}

@@ -1,0 +1,183 @@
+{
+  "created": "2026-10-01T16:37:53.565608+00:00",
+  "modified": "2026-10-01T16:37:53.823563+00:00",
+  "id": 23087026,
+  "conceptrecid": "21839053",
+  "doi": "10.5281/zenodo.23087026",
+  "conceptdoi": "10.5281/zenodo.21839053",
+  "doi_url": "https://doi.org/10.5281/zenodo.23087026",
+  "metadata": {
+    "title": "Sequence models versus conditional gradient boosting for predicting the complete bandgap spectrum of two-dimensional phononic crystals",
+    "doi": "10.5281/zenodo.23087026",
+    "publication_date": "2026-10-01",
+    "description": "<p>Submitted to Engineering Applications of Artificial Science, Elsevier</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Belkaid, Mohamed",
+        "affiliation": "University of Calabria",
+        "orcid": "0009-0002-3977-0136"
+      },
+      {
+        "name": "Ferrari, Costanza",
+        "affiliation": "University of Calabria"
+      },
+      {
+        "name": "Imran, Hafiz Muhammad",
+        "affiliation": "University of Calabria",
+        "orcid": "0009-0009-0481-1437"
+      },
+      {
+        "name": "Zito, Rocco",
+        "affiliation": "University of Calabria",
+        "orcid": "0009-0009-3125-4816"
+      },
+      {
+        "name": "Ricci, Marco",
+        "affiliation": "University of Calabria",
+        "orcid": "0000-0003-1938-1758"
+      },
+      {
+        "name": "Carnì, Domenico Luca",
+        "affiliation": "University of Calabria",
+        "orcid": "0000-0002-9619-2742"
+      },
+      {
+        "name": "Tagarelli, Andrea",
+        "affiliation": "University of Calabria",
+        "orcid": "0000-0002-8142-503X"
+      },
+      {
+        "name": "Laureti, Stefano",
+        "affiliation": "University of Calabria",
+        "orcid": "0000-0002-7283-2004"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.21836311.",
+        "relation": "hasMetadata",
+        "resource_type": "dataset",
+        "scheme": "doi"
+      }
+    ],
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "grants": [
+      {
+        "code": "101119738",
+        "internal_id": "10.13039/501100000780::101119738",
+        "funder": {
+          "name": "European Commission",
+          "doi": "10.13039/501100000780",
+          "acronym": "EC"
+        },
+        "title": "Acoustic and mechanical metamaterials for biomedical and energy harvesting applications",
+        "acronym": "MetacMed",
+        "program": "HORIZON.1.2",
+        "url": "https://cordis.europa.eu/projects/101119738",
+        "doi": "10.3030/101119738"
+      }
+    ],
+    "communities": [
+      {
+        "id": "metacmed"
+      },
+      {
+        "id": "eu"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "21839053"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Sequence models versus conditional gradient boosting for predicting the complete bandgap spectrum of two-dimensional phononic crystals",
+  "links": {
+    "self": "https://zenodo.org/api/records/23087026",
+    "self_html": "https://zenodo.org/records/23087026",
+    "preview_html": "https://zenodo.org/records/23087026?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.23087026",
+    "self_doi": "https://doi.org/10.5281/zenodo.23087026",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23087026",
+    "reserve_doi": "https://zenodo.org/api/records/23087026/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/21839053",
+    "parent_html": "https://zenodo.org/records/21839053",
+    "parent_doi": "https://doi.org/10.5281/zenodo.21839053",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.21839053",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:23087026/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:23087026/sequence/default",
+    "files": "https://zenodo.org/api/records/23087026/files",
+    "media_files": "https://zenodo.org/api/records/23087026/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:23087026:Belkaid_et_al_Mat_Des.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:23087026:Belkaid_et_al_Mat_Des.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:23087026:Belkaid_et_al_Mat_Des.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:23087026:Belkaid_et_al_Mat_Des.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:23087026:Belkaid_et_al_Mat_Des.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:23087026:Belkaid_et_al_Mat_Des.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/23087026/versions/latest",
+    "latest_html": "https://zenodo.org/records/23087026/latest",
+    "versions": "https://zenodo.org/api/records/23087026/versions",
+    "draft": "https://zenodo.org/api/records/23087026/draft",
+    "access_links": "https://zenodo.org/api/records/23087026/access/links",
+    "access_grants": "https://zenodo.org/api/records/23087026/access/grants",
+    "access_users": "https://zenodo.org/api/records/23087026/access/users",
+    "access_request": "https://zenodo.org/api/records/23087026/access/request",
+    "access": "https://zenodo.org/api/records/23087026/access",
+    "communities": "https://zenodo.org/api/records/23087026/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/23087026/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/23087026/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/23087026/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/23087026/quota-increase",
+    "requests": "https://zenodo.org/api/records/23087026/requests"
+  },
+  "updated": "2026-10-01T16:37:53.823563+00:00",
+  "recid": "23087026",
+  "revision": 4,
+  "files": [
+    {
+      "id": "58373392-ea4f-4a41-be08-538a56204f0d",
+      "key": "Belkaid_et_al_Mat_Des.pdf",
+      "size": 5698822,
+      "checksum": "md5:d282f95ea47156b1a3199ff5ac6f6c3d",
+      "links": {
+        "self": "https://zenodo.org/api/records/23087026/files/Belkaid_et_al_Mat_Des.pdf/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1276043"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 82,
+    "unique_downloads": 76,
+    "views": 108,
+    "unique_views": 100,
+    "version_downloads": 57,
+    "version_unique_downloads": 52,
+    "version_unique_views": 57,
+    "version_views": 64
+  },
+  "state": "done",
+  "submitted": true
+}

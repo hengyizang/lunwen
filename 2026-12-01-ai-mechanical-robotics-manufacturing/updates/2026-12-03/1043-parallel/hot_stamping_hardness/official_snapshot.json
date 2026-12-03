@@ -1,0 +1,21 @@
+{
+  "id": "76gyw5fkrt",
+  "version": 1,
+  "doi": "10.17632/76gyw5fkrt.1",
+  "title": "Experimental and OFAT-Augmented Dataset for Vickers Hardness Prediction in Hot-Stamped 22MnB5 Steel",
+  "contributor": "Peterson Duarte Diehl",
+  "institution": "Universidade Federal do Rio Grande do Sul",
+  "publish_date_utc": "2026-12-02T11:57:56.059Z",
+  "last_modification_date_utc": "2026-12-02T11:33:58.245Z",
+  "license": "CC BY 4.0",
+  "official_url": "https://data.mendeley.com/datasets/76gyw5fkrt/1",
+  "description_claims": {
+    "initial_experimental_records": 23,
+    "expanded_records": 93,
+    "expanded_unique_parameter_combinations": 89,
+    "model": "XGBoost regression",
+    "evaluation": "nested 5-fold cross-validation",
+    "reproducible_python_source_and_hyperparameters_included": true
+  }
+}
+

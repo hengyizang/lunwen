@@ -1,0 +1,173 @@
+{
+  "created": "2026-11-20T15:24:44.855043+00:00",
+  "modified": "2026-11-20T15:24:45.113045+00:00",
+  "id": 24400464,
+  "conceptrecid": "21836310",
+  "doi": "10.5281/zenodo.24400464",
+  "conceptdoi": "10.5281/zenodo.21836310",
+  "doi_url": "https://doi.org/10.5281/zenodo.24400464",
+  "metadata": {
+    "title": "Phononic crystal datasets (version 2, corrected bandgap labels) related to the paper \"Machine learning prediction of the bandgap spectrum of two-dimensional phononic crystals: sequence models versus gradient boosting\"",
+    "doi": "10.5281/zenodo.24400464",
+    "publication_date": "2026-11-20",
+    "description": "<p>Version 2. Finite element datasets of the bandgaps of two-dimensional phononic crystals with circular inclusions on a square lattice: a factorial grid of 12005 configurations and two off-grid sets of 1100 and 1000 configurations. This version corrects the bandgap labels of version 1, which should no longer be used, and adds the second off-grid set with independent sampling. Full details, the bandgap identification rule and the description of every column are given in the README.txt file.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Belkaid, Mohamed",
+        "affiliation": "University of Calabria",
+        "orcid": "0009-0002-3977-0136"
+      },
+      {
+        "name": "Laureti, Stefano",
+        "affiliation": "University of Calabria",
+        "orcid": "0000-0002-7283-2004"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.21839053",
+        "relation": "isMetadataFor",
+        "resource_type": "publication-preprint",
+        "scheme": "doi"
+      }
+    ],
+    "version": "v2",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "grants": [
+      {
+        "code": "101119738",
+        "internal_id": "10.13039/501100000780::101119738",
+        "funder": {
+          "name": "European Commission",
+          "doi": "10.13039/501100000780",
+          "acronym": "EC"
+        },
+        "title": "Acoustic and mechanical metamaterials for biomedical and energy harvesting applications",
+        "acronym": "MetacMed",
+        "program": "HORIZON.1.2",
+        "url": "https://cordis.europa.eu/projects/101119738",
+        "doi": "10.3030/101119738"
+      }
+    ],
+    "communities": [
+      {
+        "id": "eu"
+      },
+      {
+        "id": "metacmed"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "21836310"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Phononic crystal datasets (version 2, corrected bandgap labels) related to the paper \"Machine learning prediction of the bandgap spectrum of two-dimensional phononic crystals: sequence models versus gradient boosting\"",
+  "links": {
+    "self": "https://zenodo.org/api/records/24400464",
+    "self_html": "https://zenodo.org/records/24400464",
+    "preview_html": "https://zenodo.org/records/24400464?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.24400464",
+    "self_doi": "https://doi.org/10.5281/zenodo.24400464",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.24400464",
+    "reserve_doi": "https://zenodo.org/api/records/24400464/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/21836310",
+    "parent_html": "https://zenodo.org/records/21836310",
+    "parent_doi": "https://doi.org/10.5281/zenodo.21836310",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.21836310",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:24400464/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:24400464/sequence/default",
+    "files": "https://zenodo.org/api/records/24400464/files",
+    "media_files": "https://zenodo.org/api/records/24400464/media-files",
+    "latest": "https://zenodo.org/api/records/24400464/versions/latest",
+    "latest_html": "https://zenodo.org/records/24400464/latest",
+    "versions": "https://zenodo.org/api/records/24400464/versions",
+    "draft": "https://zenodo.org/api/records/24400464/draft",
+    "access_links": "https://zenodo.org/api/records/24400464/access/links",
+    "access_grants": "https://zenodo.org/api/records/24400464/access/grants",
+    "access_users": "https://zenodo.org/api/records/24400464/access/users",
+    "access_request": "https://zenodo.org/api/records/24400464/access/request",
+    "access": "https://zenodo.org/api/records/24400464/access",
+    "communities": "https://zenodo.org/api/records/24400464/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/24400464/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/24400464/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/24400464/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/24400464/quota-increase",
+    "requests": "https://zenodo.org/api/records/24400464/requests"
+  },
+  "updated": "2026-11-20T15:24:45.113045+00:00",
+  "recid": "24400464",
+  "revision": 4,
+  "files": [
+    {
+      "id": "d5c952d9-404b-4636-b692-2ef9705e6f65",
+      "key": "grid_12005_labels.csv",
+      "size": 598260,
+      "checksum": "md5:94b251d346804f2f4c42b66aafe5d67b",
+      "links": {
+        "self": "https://zenodo.org/api/records/24400464/files/grid_12005_labels.csv/content"
+      }
+    },
+    {
+      "id": "56a24996-92a6-4145-ac5a-585dd3b5e92e",
+      "key": "README.txt",
+      "size": 15494,
+      "checksum": "md5:56ed650a8caf75cf051260cf0c48d778",
+      "links": {
+        "self": "https://zenodo.org/api/records/24400464/files/README.txt/content"
+      }
+    },
+    {
+      "id": "2315055e-7085-4eef-88dc-98880b1dca5d",
+      "key": "offgrid_independent_1000_labels.csv",
+      "size": 117551,
+      "checksum": "md5:4716276c81377466b5dac855abee437c",
+      "links": {
+        "self": "https://zenodo.org/api/records/24400464/files/offgrid_independent_1000_labels.csv/content"
+      }
+    },
+    {
+      "id": "97d1f717-e5d1-4240-a9af-75c69447a39f",
+      "key": "offgrid_1100_labels.csv",
+      "size": 76184,
+      "checksum": "md5:4dadb3ba15c9d33654e48cff97f1dfa6",
+      "links": {
+        "self": "https://zenodo.org/api/records/24400464/files/offgrid_1100_labels.csv/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1276043"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 149,
+    "unique_downloads": 142,
+    "views": 151,
+    "unique_views": 149,
+    "version_downloads": 70,
+    "version_unique_downloads": 65,
+    "version_unique_views": 59,
+    "version_views": 59
+  },
+  "state": "done",
+  "submitted": true
+}

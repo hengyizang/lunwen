@@ -1,0 +1,20 @@
+{
+  "decision": "include_with_version_correction",
+  "domain_zh": "机械",
+  "dataset_title": "Phononic crystal datasets (version 2, corrected bandgap labels)",
+  "dataset_doi": "10.5281/zenodo.24400464",
+  "dataset_version": "v2",
+  "dataset_release_date": "2026-11-20",
+  "dataset_license": "CC BY 4.0",
+  "count": 14105,
+  "unit_zh": "FEM配置；12005网格、1100集中off-grid、1000独立off-grid",
+  "paper_title": "Sequence models versus conditional gradient boosting for predicting the complete bandgap spectrum of two-dimensional phononic crystals",
+  "paper_current_version_doi": "10.5281/zenodo.23087026",
+  "paper_concept_doi": "10.5281/zenodo.21839053",
+  "paper_release_date": "2026-10-01",
+  "paper_status": "preprint submitted to Elsevier",
+  "paper_authors": "Belkaid, Mohamed; Ferrari, Costanza; Imran, Hafiz Muhammad; Zito, Rocco; Ricci, Marco; Carnì, Domenico Luca; Tagarelli, Andrea; Laureti, Stefano",
+  "version_warning_zh": "v2重算标签；预印本当前PDF仍报告v1的1100集正例率37.6%及相关指标，不能作为v2成绩。",
+  "independent_v2_result_zh": "Random Forest在网格随机80/20、留一半径、集中off-grid、独立off-grid的F1分别为0.8612、0.7206、0.8938、0.7619。",
+  "leakage_risk_zh": "随机网格切分共享其他四个因子水平并可能高估插值泛化；三数据集参数精确交集为0，留一半径和两个off-grid协议更严格。"
+}

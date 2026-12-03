@@ -1,0 +1,7 @@
+artifact,official_url,release_or_version,bytes,sha256,license,coverage
+grid_12005_labels.csv,https://zenodo.org/api/records/24400464/files/grid_12005_labels.csv/content,2026-11-20 v2,598260,f1c043053ebfa9ac9644703ffedcbd95570a4766adf84d6de6e69287252113ab,CC BY 4.0,complete
+offgrid_1100_labels.csv,https://zenodo.org/api/records/24400464/files/offgrid_1100_labels.csv/content,2026-11-20 v2,76184,5f205fada62fdae0fca353e8c72eda4514e6e9b5cb4f30c45abf1f1a7754cfba,CC BY 4.0,complete
+offgrid_independent_1000_labels.csv,https://zenodo.org/api/records/24400464/files/offgrid_independent_1000_labels.csv/content,2026-11-20 v2,117551,22e6ea357c4e53e067d4497b5ac80a53abb74b98b32108829f4a510b18a582a5,CC BY 4.0,complete
+README.txt,https://zenodo.org/api/records/24400464/files/README.txt/content,2026-11-20 v2,15494,3af83dd5a100a252653518d445ce9993995ab421bdfab0607aa115d2c18754a9,CC BY 4.0,complete
+Belkaid_et_al_Mat_Des.pdf,https://zenodo.org/api/records/23087026/files/Belkaid_et_al_Mat_Des.pdf/content,2026-10-01 current preprint version,5698822,432e041a1e7ea6f9be48d104c65b647ca34a50caaa836f1a55e4fad8ebc01431,CC BY 4.0,complete
+
