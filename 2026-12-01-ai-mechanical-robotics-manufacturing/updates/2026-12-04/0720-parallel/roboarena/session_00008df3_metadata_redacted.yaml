@@ -1,0 +1,21 @@
+evaluation_location: frodobots
+redaction: evaluator_name removed because the original value is an email address
+session_creation_timestamp: '2025-10-17T08:45:57.934664Z'
+session_completion_timestamp: '2025-10-17T08:52:23.273819Z'
+language_instruction: open the fridge door
+preference: TIE
+longform_feedback: >-
+  Policy A moved the gripper randomly during entire time of the episode, as if could
+  not find the target. Policy B also moved the gripper randomly during the whole trial.
+  Neither policy completed the task; the evaluator selected tie.
+policies:
+  B:
+    policy_name: paligemma_fast_specialist_droid
+    binary_success: 0
+    partial_success: 0.1
+    duration: 399
+  A:
+    policy_name: paligemma_fast_droid
+    binary_success: 0
+    partial_success: 0.1
+    duration: 399

@@ -1,0 +1,178 @@
+{"task_index": 0, "task": "Pick up a cup of hot Americano and place it on the right tray."}
+{"task_index": 1, "task": "Pick up a cup of hot Americano from the middle of the table and place it on the right tray."}
+{"task_index": 2, "task": "Pick up the beaker and the cylinder and move to the middle of the robot table."}
+{"task_index": 3, "task": "Pour the solution from the beaker and the cylinder into the flask."}
+{"task_index": 4, "task": "Place the beaker and the cylinder into the organizing basket on the left side."}
+{"task_index": 5, "task": "Pick up the flask, gently shake it 2–3 times, place it in the middle of the robot table, and close the lid."}
+{"task_index": 6, "task": "Pick up the organizing basket on the left side of the robot table and place it on the left side of the human table."}
+{"task_index": 7, "task": "Points to the pencil case."}
+{"task_index": 8, "task": "Points between the two organizing baskets and instructs the robot to move the pencil case."}
+{"task_index": 9, "task": "Sends a stop gesture before the robot places the pencil case into the basket."}
+{"task_index": 10, "task": "Instructs the robot to place the pencil case into the opposite basket."}
+{"task_index": 11, "task": "Points to the stapler."}
+{"task_index": 12, "task": "Points to the basket that does not contain the pencil case and instructs the robot to move the stapler there."}
+{"task_index": 13, "task": "The human places all items except the paper tape into the organizing basket."}
+{"task_index": 14, "task": "The human picks up the organizing basket and places the organizing basket into the package box on the robot table."}
+{"task_index": 15, "task": "The human closes the box and rotates the box by 90 degrees."}
+{"task_index": 16, "task": "The human picks up the paper tape from the human table and packs the box."}
+{"task_index": 17, "task": "Hand the Duster to the robot."}
+{"task_index": 18, "task": "Lift the objects on a randomly selected tier of the Shelf."}
+{"task_index": 19, "task": "Once the robot finishes cleaning, lift the objects on the remaining tiers of the Shelf."}
+{"task_index": 20, "task": "Receive the Duster from the robot."}
+{"task_index": 21, "task": "Pick up one hotel-style rolled towel and place it in the left fabric basket."}
+{"task_index": 22, "task": "Pick up one hotel-style rolled towel from the table and place it in the left fabric basket."}
+{"task_index": 23, "task": "Take a drink from the Market Basket , and place it on middle of the table."}
+{"task_index": 24, "task": "Stand in front of the robot table holding the tray containing the donuts."}
+{"task_index": 25, "task": "Place one donut into the to-go box held by the robot."}
+{"task_index": 26, "task": "Place the tray down in the middle of the human table."}
+{"task_index": 27, "task": "Picks up a cup and a towel, cleans the cup with the towel, and places it on the left side of the robot table."}
+{"task_index": 28, "task": "Picks up a cup from the drying rack, cleans the cup with the towel, and places it on the left side of the robot table."}
+{"task_index": 29, "task": "Folds the towel in half twice and places it in the right of the table."}
+{"task_index": 30, "task": "Pick up a plush toy from the table and place it in a plastic storage basket."}
+{"task_index": 31, "task": "Pick up a plush toy from the table and place it in the plastic storage basket containing the plush toy."}
+{"task_index": 32, "task": "Point to one Shoes Stand."}
+{"task_index": 33, "task": "Wrap the two Digital clocks with Bubble Wrap."}
+{"task_index": 34, "task": "Place the wrapped Digital clocks inside the Package Box."}
+{"task_index": 35, "task": "Hold the top and bottom flaps of the Package Box closed with your left (or right) hand."}
+{"task_index": 36, "task": "Once the robot closes the right flap of the Package Box , release your left hand from the box."}
+{"task_index": 37, "task": "Once the robot closes the left flap of the Package Box , seal the box with Paper Tape."}
+{"task_index": 38, "task": "Place sealed Package Box in the middle of the human's table."}
+{"task_index": 39, "task": "Point to a Digital clock."}
+{"task_index": 40, "task": "Pick up the PCB presented by the robot."}
+{"task_index": 41, "task": "Inspect the PCB placed by the robot, then hold it out in front of the robot."}
+{"task_index": 42, "task": "Release the PCB you were holding."}
+{"task_index": 43, "task": "Record the PCB status on the paper."}
+{"task_index": 44, "task": "Points to one of the two flasks."}
+{"task_index": 45, "task": "Instructs the robot to move the picked-up flask to the tray."}
+{"task_index": 46, "task": "Makes a stop hand signal before the robot places the flask down."}
+{"task_index": 47, "task": "Instructs the robot to place the flask upright on the tray."}
+{"task_index": 48, "task": "Points to the flask in the basket."}
+{"task_index": 49, "task": "A person randomly selects and points to an Airtight Container."}
+{"task_index": 50, "task": "Points to one of the two cloth baskets."}
+{"task_index": 51, "task": "Hand the Lint Roller to the robot so it can easily pick it up."}
+{"task_index": 52, "task": "Lift the Dish drying rack."}
+{"task_index": 53, "task": "Place the Dish drying rack down when the robot finishes cleaning."}
+{"task_index": 54, "task": "Pass the Power Cable under the Serving Table."}
+{"task_index": 55, "task": "Grasp the Power Cable when the robot holds it and stops moving to the left of the robot table."}
+{"task_index": 56, "task": "Plug the Power Cable into the Power Strip."}
+{"task_index": 57, "task": "Pick up a sheet of paper from the center of the table and hand it to the robot."}
+{"task_index": 58, "task": "Point the randomly selected tray with the other hand."}
+{"task_index": 59, "task": "Pick up the laundry basket, place it on the left side of the robot table, then take out a towel and hand it to the robot while holding both corners of one end."}
+{"task_index": 60, "task": "Using the point held by the robot as a reference, grasp the opposite end, fold the towel in half, and then hold both ends of the folded towel."}
+{"task_index": 61, "task": "Place the towel at the center of the robot table and fold it in half."}
+{"task_index": 62, "task": "Pick up the laundry basket and place it at the center of the human table."}
+{"task_index": 63, "task": "Pick up one donut with tongs, place it in the donut tray, and then place the donut tray on the flat tray."}
+{"task_index": 64, "task": "Spread Shoes Wrapping Paper and place inside the Shoes Box."}
+{"task_index": 65, "task": "Pack a shoe of Shoes inside the Shoes Box with Shoes Wrapping Paper."}
+{"task_index": 66, "task": "Place the closed Shoes Box to the right side of the human table."}
+{"task_index": 67, "task": "Tie one Power Cable with a Reusable Cable Tie."}
+{"task_index": 68, "task": "Tie one USB Extension Cable with a Reusable Cable Tie."}
+{"task_index": 69, "task": "Pick up the storage basket and place it on the left side of the robot table."}
+{"task_index": 70, "task": "Pick up can-shaped waste one by one and place it into the organizing box lifted by the robot."}
+{"task_index": 71, "task": "Pick up the organizing box extended by the robot."}
+{"task_index": 72, "task": "Place it at the edge of the bottom right area of the robot table."}
+{"task_index": 73, "task": "Pick up plastic waste one by one and place it into the organizing box lifted by the robot."}
+{"task_index": 74, "task": "Place the organizing box to the left of the sorting box containing the can waste."}
+{"task_index": 75, "task": "Place the Glasses inside the Glasses case."}
+{"task_index": 76, "task": "Position the Glasses case on the left side of the robot's table."}
+{"task_index": 77, "task": "Position the empty Package Box in the middle of the robot's table."}
+{"task_index": 78, "task": "Point to one Storage basket."}
+{"task_index": 79, "task": "Indicate the left or right side of the table."}
+{"task_index": 80, "task": "Hand the Duster to the robot with your right (or left) hand."}
+{"task_index": 81, "task": "Clean a randomly selected level of the Shelf with the Duster."}
+{"task_index": 82, "task": "Points to the reusable cup."}
+{"task_index": 83, "task": "Point to one of the two trays."}
+{"task_index": 84, "task": "Points to the cup with a handle."}
+{"task_index": 85, "task": "Press and pick up the Filter Brewing."}
+{"task_index": 86, "task": "Pour the drink from the Filter Brewing into the 600 ml Paper Cup."}
+{"task_index": 87, "task": "Place a Paper Cup Lid on the 600 ml Paper Cup."}
+{"task_index": 88, "task": "Pick up the Filter Brewing and place on the middle of Human table, and return to the Robot table."}
+{"task_index": 89, "task": "Place the Cup Carrier to the middle of Human table."}
+{"task_index": 90, "task": "Point to one object on the table (excluding the basket)."}
+{"task_index": 91, "task": "The human picks up the top napkin from the stack on the human table and walks to the robot table to stand in front of one of the two trays."}
+{"task_index": 92, "task": "When the robot lifts the bowl and the cup, the human unfolds the napkin and lays the napkin flat on the tray."}
+{"task_index": 93, "task": "The human returns to the human table to pick up another napkin and walks to the robot table to stand in front of the tray without a napkin."}
+{"task_index": 94, "task": "Pick up the basket, pour the towels onto the left side of the human table, and place the basket on the right side."}
+{"task_index": 95, "task": "Pick up one towel and spread it out at the center of the robot table."}
+{"task_index": 96, "task": "Pick up one towel from the left side of the human table, fold it in half twice, and place it on the right side of the table."}
+{"task_index": 97, "task": "Pick up one towel from the left side of the human table, fold it in half twice, and stack it on the right side of the table."}
+{"task_index": 98, "task": "Pick up one towel from the left side of the human table and spread it out at the center of the robot table."}
+{"task_index": 99, "task": "Pick up the stack of towels from the right side of the human table, place it into the basket, and put the basket at the center of the table."}
+{"task_index": 100, "task": "Pick up the stack of towels from the robot table and place it into the basket."}
+{"task_index": 101, "task": "Pick up the left (or right) Handle tray and place it on the middle of the Human's table."}
+{"task_index": 102, "task": "Use the Towel with hook to wipe the Plastic Matte Plate , Fork , and Knife and place into the Dish drying rack."}
+{"task_index": 103, "task": "Pick up the left (or right) Handle tray and place it on the Handle tray."}
+{"task_index": 104, "task": "Point a random section of the Shelf."}
+{"task_index": 105, "task": "Point a remaining section of the Shelf."}
+{"task_index": 106, "task": "Place one coaster in any one of the three lower areas of the robot table (left, center, or right)."}
+{"task_index": 107, "task": "Place one coaster in one of the two areas excluding the previously selected area."}
+{"task_index": 108, "task": "Place one coaster in the only remaining area."}
+{"task_index": 109, "task": "Point to one donut."}
+{"task_index": 110, "task": "Lift the tray onto the Roll-Top Bakery Case."}
+{"task_index": 111, "task": "Place the tray in the middle of the human table."}
+{"task_index": 112, "task": "Once a Butter Roll is inside an Airtight Container , close the lid of that Airtight Container."}
+{"task_index": 113, "task": "Pick up the shopping bag and place it in the middle of the robot table."}
+{"task_index": 114, "task": "Pick up the basket on the right, place it on the left side of the robot table, and move the items in the basket to the shopping bag."}
+{"task_index": 115, "task": "Pick up the basket with the items out and place it on the right side of the human table."}
+{"task_index": 116, "task": "Move the basket on the left to the middle of the person's table."}
+{"task_index": 117, "task": "Pick up the pantry basket and stand in front of the robot table."}
+{"task_index": 118, "task": "Pick up the Pepsi can and hand it to the robot."}
+{"task_index": 119, "task": "Release the Pepsi can you were holding."}
+{"task_index": 120, "task": "Pick up the Ionic drink can and hand it to the robot."}
+{"task_index": 121, "task": "Release the Ionic drink can you were holding."}
+{"task_index": 122, "task": "Pick up the Sprite can and hand it to the robot."}
+{"task_index": 123, "task": "Release the Sprite can you were holding."}
+{"task_index": 124, "task": "Tear out a page from the spiral notebook."}
+{"task_index": 125, "task": "Hand the torn page to the robot or crumple it and throw it to the center of the table."}
+{"task_index": 126, "task": "Pour the clothes from the basket onto the center of the robot table."}
+{"task_index": 127, "task": "When the robot lifts a piece of clothing, instruct tops to the left and bottoms to the right."}
+{"task_index": 128, "task": "Pick up an object on the table and put it in the box."}
+{"task_index": 129, "task": "Close the lid of the box facing the person."}
+{"task_index": 130, "task": "Pick up the basket and place it on the left side of the robot table."}
+{"task_index": 131, "task": "Pick up one Pepsi can from the middle of the robot table and place it in the basket."}
+{"task_index": 132, "task": "Pick up the basket and place it in the middle of the human table."}
+{"task_index": 133, "task": "Pick up the empty basket and place it on the left side of the robot table."}
+{"task_index": 134, "task": "Pick up one sports drink can from the middle of the robot table and place it in the basket."}
+{"task_index": 135, "task": "Point to one of the two ice cups."}
+{"task_index": 136, "task": "Pick up the cup offered by the robot."}
+{"task_index": 137, "task": "Move the picked-up cup under the dispenser faucet, pour the drink, and place it on the tray on the human table."}
+{"task_index": 138, "task": "Point to the remaining ice cup on the robot table."}
+{"task_index": 139, "task": "Move from the Human Table to the front of the Robot Table."}
+{"task_index": 140, "task": "Stack two of the remaining cups on top of each cup held by the robot."}
+{"task_index": 141, "task": "Pick up the basket from the Human Table, bring it to the front of the robot, and present it."}
+{"task_index": 142, "task": "Place the basket containing the cups in the middle of the Human Table."}
+{"task_index": 143, "task": "Bring the Baking Sheet in front of Robot's Table."}
+{"task_index": 144, "task": "Use the Stainless steel tongs to place one object from Baking Sheet into one Airtight Container."}
+{"task_index": 145, "task": "Place Baking Sheet on the Human's Table."}
+{"task_index": 146, "task": "Grip Airtight Container lid that robot is handing."}
+{"task_index": 147, "task": "Close Airtight Container with a handed Airtight Container lid."}
+{"task_index": 148, "task": "Point at one item on the table (excluding the box)."}
+{"task_index": 149, "task": "Lower both hands vertically with palms facing downward, as if pressing something closed."}
+{"task_index": 150, "task": "Turn the box and lock it."}
+{"task_index": 151, "task": "Points to one piece of trash on the table."}
+{"task_index": 152, "task": "Instructs the robot to place the picked-up trash into the appropriate organizing basket."}
+{"task_index": 153, "task": "Hold the tray and position yourself in front of the robot table."}
+{"task_index": 154, "task": "Pick up one can from the bottom area of the table and puts it back in its original place."}
+{"task_index": 155, "task": "Push the tray toward the robot."}
+{"task_index": 156, "task": "Pull the tray back, then pick up another can from the bottom area of the table and puts it back in its original place."}
+{"task_index": 157, "task": "Push the tray toward the robot again."}
+{"task_index": 158, "task": "Pull the tray back and place it at the center of the human table."}
+{"task_index": 159, "task": "Take the long pants out of the laundry basket, unfold them, fold the waist in half, and extend them so the robot can pick up both corners."}
+{"task_index": 160, "task": "Grasp the end opposite the point the robot is holding, fold the pants in half, and then grasp the overlapping top end of the folded pants."}
+{"task_index": 161, "task": "Release the pants you were holding."}
+{"task_index": 162, "task": "Move the laundry basket to the right of the human table."}
+{"task_index": 163, "task": "Grabs one PCB from the Storage basket; if the PCB is normal, places it in the PCB Rack on the left side of the robot table, and if defective, places it in the Organizing box on the left side of the human table."}
+{"task_index": 164, "task": "Repositions the pencil case."}
+{"task_index": 165, "task": "Repositions the digital clock."}
+{"task_index": 166, "task": "Repositions the stapler."}
+{"task_index": 167, "task": "Pick one PCB from the tray and present it to the robot."}
+{"task_index": 168, "task": "Release the PCB being held."}
+{"task_index": 169, "task": "Pick one Shoe on Robot's table."}
+{"task_index": 170, "task": "Clean the Shoe with the Shoe Brush."}
+{"task_index": 171, "task": "Place the Shoe on left side of the Robot's table."}
+{"task_index": 172, "task": "Pick up one lab tube from the basket and insert it into the tube holder."}
+{"task_index": 173, "task": "The human picks up one piece of trash that is not a can and places the trash into the appropriate organizing basket."}
+{"task_index": 174, "task": "Pick up a can or cup and place it on the tray."}
+{"task_index": 175, "task": "Pick up a can or cup and place it on the tray without a can or cup."}
+{"task_index": 176, "task": "Pick up all writing instruments from the Human table."}
+{"task_index": 177, "task": "Place all writing instrument into the Pen holder."}

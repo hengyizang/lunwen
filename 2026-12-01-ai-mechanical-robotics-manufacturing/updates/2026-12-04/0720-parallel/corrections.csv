@@ -1,0 +1,4 @@
+target,field,old_value,new_value,evidence
+D88,dataset_title,Bi³ bidirectional influence in social-robot navigation dataset,Bi3 Dataset for Social Robot Navigation,Zenodo 10.5281/zenodo.24715011 official title
+P79,title,Bi³: A Dataset for Bidirectional Influence in Social Robot Navigation,"Bi3: A Biplatform, Bicultural, Biperson Dataset for Social Robot Navigation",arXiv:2605.06863v1 + ICRA program + LAAS/HAL
+P79,identifier/canonical_url,arXiv:2605.06863v1 / arXiv URL,10.1109/ICRA57385.2026.11695969 / DOI URL,LAAS/HAL institutional record; IEEE ICRA proceedings

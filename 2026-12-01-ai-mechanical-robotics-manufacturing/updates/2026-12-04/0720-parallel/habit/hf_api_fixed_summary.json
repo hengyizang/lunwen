@@ -1,0 +1,71 @@
+{
+  "id": "configinc/HABIT",
+  "sha": "bae97d251907743f8fb6db7e70c61d361df4dc1e",
+  "lastModified": "2026-07-01T13:57:58.000Z",
+  "private": false,
+  "gated": false,
+  "tags": [
+    "task_categories:robotics",
+    "language:en",
+    "license:cc-by-4.0",
+    "size_categories:1M<n<10M",
+    "format:parquet",
+    "modality:tabular",
+    "modality:text",
+    "modality:timeseries",
+    "modality:video",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "library:lerobot",
+    "arxiv:2606.31682",
+    "region:us",
+    "robot-manipulation-dataset",
+    "human-robot-interaction",
+    "vision-language-action-model",
+    "LeRobot"
+  ],
+  "downloads": 113534,
+  "likes": 9,
+  "cardData": {
+    "license": "cc-by-4.0",
+    "task_categories": [
+      "robotics"
+    ],
+    "language": [
+      "en"
+    ],
+    "tags": [
+      "robot-manipulation-dataset",
+      "human-robot-interaction",
+      "vision-language-action-model",
+      "LeRobot"
+    ],
+    "size_categories": [
+      "10K<n<100K"
+    ],
+    "pretty_name": "HABIT",
+    "configs": [
+      {
+        "config_name": "full",
+        "data_files": [
+          {
+            "split": "train",
+            "path": "full/data/chunk-*/episode_*.parquet"
+          }
+        ]
+      },
+      {
+        "config_name": "sample",
+        "data_files": [
+          {
+            "split": "train",
+            "path": "sample/data/chunk-*/episode_*.parquet"
+          }
+        ]
+      }
+    ]
+  },
+  "usedStorage": 250134941418
+}

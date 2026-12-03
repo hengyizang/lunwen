@@ -1,0 +1,31 @@
+{
+  "id": "RoboArena/DataDump_07-17-2026",
+  "sha": "7931db81f3f6a48a3245427f7213a4c461f92ccc",
+  "createdAt": "2026-07-17T20:12:52.000Z",
+  "lastModified": "2026-07-17T20:33:40.000Z",
+  "private": false,
+  "gated": false,
+  "tags": [
+    "license:mit",
+    "size_categories:10K<n<100K",
+    "modality:video",
+    "library:datasets",
+    "library:mlcroissant",
+    "arxiv:2506.18123",
+    "region:us",
+    "robotics",
+    "robot-learning",
+    "preference-data"
+  ],
+  "cardData": {
+    "license": "mit",
+    "tags": [
+      "robotics",
+      "robot-learning",
+      "preference-data"
+    ],
+    "pretty_name": "RoboArena Dataset Snapshot — 2026-07-17"
+  },
+  "usedStorage": 21676174280,
+  "siblings_count": 41817
+}

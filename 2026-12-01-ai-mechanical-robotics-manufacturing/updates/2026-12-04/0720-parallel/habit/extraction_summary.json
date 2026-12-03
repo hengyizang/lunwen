@@ -1,0 +1,19 @@
+{
+  "fixed_revision": "bae97d251907743f8fb6db7e70c61d361df4dc1e",
+  "hf_api_last_modified": "2026-07-01T13:57:58Z",
+  "hf_api_storage_bytes": 250134941418,
+  "sample": {
+    "episodes": 60,
+    "frames": 35529,
+    "task_strings": 58,
+    "videos_referenced": 300,
+    "fps": 10.0,
+    "representative_rows": 50,
+    "source_parquet": "sample/data/chunk-000/episode_000012.parquet",
+    "source_rows": 279,
+    "source_columns": 124,
+    "source_sha256": "7cda5e9cd722ca255157384f707afd76133a4439bca37aeaef2af59df9e0161e",
+    "representative_csv": "representative_episode_000012_50.csv"
+  },
+  "warning": "The sample card says one episode per 60 tasks, while the fixed sample metadata contains 60 episodes but 58 unique high-level instruction strings; do not treat instruction strings as scenario IDs."
+}

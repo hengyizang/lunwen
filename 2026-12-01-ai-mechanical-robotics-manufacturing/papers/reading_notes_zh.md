@@ -969,3 +969,24 @@ v1.0.1含41台轮式/轨道式巡检机器人、2,239个点位、5,013个RGB实�
 官方3763/1250没有validation，也未声明inspection-point、robot、site或route分组互斥；“点位内均匀采样”不是point-disjoint证据，同点位/同视频近邻可能跨split。闭源API alias、推理日期/seed和BGE-M3 digest未冻结，SemSim脚本还可能把等级文本一起比较。本批只把开放数据、协议和代表样本固定，不把闭源数值称为位级可复现。
 
 arXiv v1 2026-01-29、数据v1.0.1 2026-04-30、arXiv v2 2026-06-30、Nature VoR 2026-08-17 · [论文](https://doi.org/10.1038/s41597-026-07796-x) · [数据](https://doi.org/10.5281/zenodo.19885643) · [证据包](../updates/2026-12-04/0557-parallel/inspecsafe/)
+
+
+## P152 · HABIT：真实有人共域示范充分，但测试仍以已见任务和同实验室为主
+
+HABIT固定公开版含10,563个真实双臂episode、5,946,347帧、164.19小时和5路相机。π0.5与GR00T N1.6只在六个代表任务微调并每cell做20次真机trial；π0.5的Box Packaging从Robot-only 10%升至HABIT 85%。论文还用未见衣着和两名未进训练的人体轮廓做OOD，并证明发布的人脸匿名版重训π0.5与原始版最多相差一次trial。
+
+公开full/sample都只有train split；六个测试任务语义已见，ID初态固定且同一操作员执行，不能宣称跨任务、跨机器人或跨实验室泛化。固定sample实际为60个episode/58个唯一高层instruction；本批保存全部sample metadata和一条episode的50行等距代表CSV，不把instruction字符串数当独立任务ID。
+
+论文v1 2026-06-30、数据2026-07-01、camera-ready v2 2026-11-10 · [论文](https://doi.org/10.48550/arXiv.2606.31682) · [数据](https://huggingface.co/datasets/configinc/HABIT) · [证据包](../updates/2026-12-04/0720-parallel/habit/)
+
+## P153 · RoboArena VLM裁判：真实视频有效，但模型偏置足以改变榜单
+
+2026-07-17固定快照实际含3,883个session、10,783个policy episode、27,148个MP4和10,783个NPZ；论文则写release 3,884、可双策略分析3,879，二者不混写。Qwen3.7 Flash全量双顺序进度投票与决定性人票一致77.5%；250会话上Gemini 3.8为86.8%，清晰盲复评的人票92.9%、Qwen85.3%。judge-only九策略榜相对人榜Kendall tau只有0.67。
+
+1000/250会话子集虽在调用前固定，seed和清单未公开；榜单prior在同一人票上拟合再评分，论文自己标为optimistic。57% leaderboard sessions来自单站，session bootstrap也不是site holdout；托管VLM版本未冻结，judge outputs和分析代码目前仍只是“will release”。代表metadata中的evaluator邮箱已删除并记录清洗。
+
+数据2026-07-17、论文v1 2026-12-01 22:19:15 UTC · [论文](https://arxiv.org/abs/2612.02846v1) · [数据](https://huggingface.co/datasets/RoboArena/DataDump_07-17-2026) · [证据包](../updates/2026-12-04/0720-parallel/roboarena/)
+
+## P79/D88 元数据纠错 · Bi3并非“Bidirectional Influence”缩写
+
+正式题名为 *Bi3: A Biplatform, Bicultural, Biperson Dataset for Social Robot Navigation*，数据页题名为 *Bi3 Dataset for Social Robot Navigation*。本轮补入IEEE DOI `10.1109/ICRA57385.2026.11695969`，同时保留2026-05-07为arXiv首次公开日；ICRA会议月份不冒充首发日。

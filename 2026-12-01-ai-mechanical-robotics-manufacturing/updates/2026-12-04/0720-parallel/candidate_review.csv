@@ -1,0 +1,7 @@
+candidate,decision,reason
+HABIT,纳入D158/P152（历史漏收）,253GB真实双臂HRI数据、CC BY 4.0、NeurIPS Oral、两VLA真机实验与OOD/匿名化复核
+RoboArena + Judging the Robot Arena,纳入D159/P153（旧数据+12月新论文）,固定MIT真实机器人快照与四VLM/人类盲复评；显式保留3883/3884口径差和复现缺口
+Bi3 metadata,实质修正D88/P79,纠正正式题名并补IEEE DOI，不把会议月误作首次公开
+EmbodiVerse,暂缓,公开树仍license=other且无数据授权正文；当前main是未发布98-task修正版
+AerialDojo-200K,暂缓,MIT标签与禁止修改/再上传附加条款冲突，且OOD test受限
+PhysVideo / Frontiers RL / FePt active learning / antenna surrogate,暂缓,原始任务包、数据固定版本、许可或匿名访问至少一项不足

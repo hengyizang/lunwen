@@ -112,3 +112,6 @@ D152–D155 于 2026-12-04 05:24 批次并行复核。D152固定OLBC的18个子D
 
 
 D156–D157 于 2026-12-04 05:57 批次并行复核。D156把RCT的29,279帧还原为1,832次独立机器人按压，并以sequence/material/sensor留出揭示frame-random的17.7个百分点高估；Figshare shared-link无正式数据DOI或语义版本，故只按file ID和平台修改日固定。D157固定InspecSafe‑V1 v1.0.1的41台机器人、2,239点位、5,013实例和24.09GB原件；15个VLM结果真实可核，但3763/1250未证明point/robot/site互斥，闭源API和SemSim权重也未完全冻结。两项均实际提取CC BY 4.0代表原件；AdditiveLLM2因许可链、Peregrine公开覆盖和训练污染问题经独立审计暂缓。D139只增加113条placement，D141只增加308个RGB视频；语义对象/episode总数均未虚增。完整证据、代表数据、split、许可和校验和见05:57批次。
+
+
+D158–D159 于 2026-12-04 07:20 批次并行复核。D158补齐HABIT的10,563个真实有人共域双臂episode、两类VLA真机对照和OOD/匿名化复核，同时明确full仅train、六个测试任务已见及sample的60 episode/58 instruction差异；D159把2026-07 RoboArena旧快照与12-01新VLM裁判论文分开，公开树3,883 sessions不冒充论文3,884/3,879口径，代表metadata已去除邮箱PII。P79/D88正式题名与IEEE DOI同步纠正；EmbodiVerse、AerialDojo及当日制造/机械候选因许可或原始数据固定版本不足继续暂缓。完整证据、原始代表数据、split与校验和见07:20批次。
