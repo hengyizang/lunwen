@@ -1,0 +1,766 @@
+{
+  "remote_size": 2122215278,
+  "members": 6930,
+  "gt_trials": 48,
+  "scalars": {
+    "pose_success": {
+      "true": 48
+    },
+    "grasp_success": {
+      "true": 48
+    },
+    "grasp_offset_success": {
+      "false": 48
+    },
+    "grasp_final_success": {
+      "true": 48
+    },
+    "placement_success": {
+      "true": 38,
+      "false": 10
+    }
+  },
+  "rows": [
+    {
+      "object_id": "101",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 5.187823589124457,
+      "placement_rotation_error_deg": 0.7776476983697496,
+      "name": "Robotic_Experiments/results/ground_truth/101/4D/charuco_gt_pose_place_run_20261118_141846_500636/trial_0000_obj_101/trial_results.json"
+    },
+    {
+      "object_id": "101",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 3.811742527488309,
+      "placement_rotation_error_deg": 1.2625009640551923,
+      "name": "Robotic_Experiments/results/ground_truth/101/4D/charuco_gt_pose_place_run_20261118_142221_910068/trial_0000_obj_101/trial_results.json"
+    },
+    {
+      "object_id": "101",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 4.9089359811324345,
+      "placement_rotation_error_deg": 0.895910626656354,
+      "name": "Robotic_Experiments/results/ground_truth/101/4D/charuco_gt_pose_place_run_20261118_142649_432518/trial_0000_obj_101/trial_results.json"
+    },
+    {
+      "object_id": "101",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 4.343800510033103,
+      "placement_rotation_error_deg": 0.7068545849480369,
+      "name": "Robotic_Experiments/results/ground_truth/101/6D/charuco_gt_pose_place_run_20261118_143539_379085/trial_0000_obj_101/trial_results.json"
+    },
+    {
+      "object_id": "101",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 4.801985759508589,
+      "placement_rotation_error_deg": 8.916765136903331,
+      "name": "Robotic_Experiments/results/ground_truth/101/6D/charuco_gt_pose_place_run_20261118_144049_105883/trial_0000_obj_101/trial_results.json"
+    },
+    {
+      "object_id": "101",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 3.660019212244296,
+      "placement_rotation_error_deg": 1.0275072771816545,
+      "name": "Robotic_Experiments/results/ground_truth/101/6D/charuco_gt_pose_place_run_20261118_145028_971151/trial_0000_obj_101/trial_results.json"
+    },
+    {
+      "object_id": "165",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 4.109551413513859,
+      "placement_rotation_error_deg": 2.5828636829926386,
+      "name": "Robotic_Experiments/results/ground_truth/165/4D/charuco_gt_pose_place_run_20261118_145833_432930/trial_0000_obj_165/trial_results.json"
+    },
+    {
+      "object_id": "165",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 5.812055492398559,
+      "placement_rotation_error_deg": 2.6089272397419494,
+      "name": "Robotic_Experiments/results/ground_truth/165/4D/charuco_gt_pose_place_run_20261118_150135_742312/trial_0000_obj_165/trial_results.json"
+    },
+    {
+      "object_id": "165",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 3.538169507208867,
+      "placement_rotation_error_deg": 3.0552732964040907,
+      "name": "Robotic_Experiments/results/ground_truth/165/4D/charuco_gt_pose_place_run_20261118_150441_523707/trial_0000_obj_165/trial_results.json"
+    },
+    {
+      "object_id": "165",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 3.5398546291166104,
+      "placement_rotation_error_deg": 2.318760034382022,
+      "name": "Robotic_Experiments/results/ground_truth/165/6D/charuco_gt_pose_place_run_20261118_151350_024631/trial_0000_obj_165/trial_results.json"
+    },
+    {
+      "object_id": "165",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 8.180034467020644,
+      "placement_rotation_error_deg": 2.868464482813927,
+      "name": "Robotic_Experiments/results/ground_truth/165/6D/charuco_gt_pose_place_run_20261119_080320_487967/trial_0000_obj_165/trial_results.json"
+    },
+    {
+      "object_id": "165",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 7.02565232774452,
+      "placement_rotation_error_deg": 4.822234798247895,
+      "name": "Robotic_Experiments/results/ground_truth/165/6D/charuco_gt_pose_place_run_20261119_081121_792027/trial_0000_obj_165/trial_results.json"
+    },
+    {
+      "object_id": "174",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 3.7534958037121164,
+      "placement_rotation_error_deg": 1.8081332674930615,
+      "name": "Robotic_Experiments/results/ground_truth/174/4D/charuco_gt_pose_place_run_20261119_081543_239532/trial_0000_obj_174/trial_results.json"
+    },
+    {
+      "object_id": "174",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 4.534548353559358,
+      "placement_rotation_error_deg": 1.627882174546794,
+      "name": "Robotic_Experiments/results/ground_truth/174/4D/charuco_gt_pose_place_run_20261119_082311_995418/trial_0000_obj_174/trial_results.json"
+    },
+    {
+      "object_id": "174",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 4.6148595137531725,
+      "placement_rotation_error_deg": 0.7975766807709841,
+      "name": "Robotic_Experiments/results/ground_truth/174/4D/charuco_gt_pose_place_run_20261119_082553_891734/trial_0000_obj_174/trial_results.json"
+    },
+    {
+      "object_id": "174",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": false,
+      "failure_reason": "placement_retreat_failed",
+      "placement_translation_error_mm": 9.452285382987046,
+      "placement_rotation_error_deg": 7.360494401754122,
+      "name": "Robotic_Experiments/results/ground_truth/174/6D/charuco_gt_pose_place_run_20261119_083350_740879/trial_0000_obj_174/trial_results.json"
+    },
+    {
+      "object_id": "174",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 4.111102074032671,
+      "placement_rotation_error_deg": 1.3802962873543319,
+      "name": "Robotic_Experiments/results/ground_truth/174/6D/charuco_gt_pose_place_run_20261119_084405_205363/trial_0000_obj_174/trial_results.json"
+    },
+    {
+      "object_id": "174",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": false,
+      "failure_reason": "placement_retreat_failed",
+      "placement_translation_error_mm": 9.311884124233172,
+      "placement_rotation_error_deg": 8.843411587266417,
+      "name": "Robotic_Experiments/results/ground_truth/174/6D/charuco_gt_pose_place_run_20261119_084745_576389/trial_0000_obj_174/trial_results.json"
+    },
+    {
+      "object_id": "176",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": false,
+      "failure_reason": "place_motion_failed_object_attached",
+      "placement_translation_error_mm": 0.49746818865016484,
+      "placement_rotation_error_deg": 2.396839863980331,
+      "name": "Robotic_Experiments/results/ground_truth/176/4D/charuco_gt_pose_place_run_20261119_090634_750683/trial_0000_obj_176/trial_results.json"
+    },
+    {
+      "object_id": "176",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": false,
+      "failure_reason": "place_motion_failed_object_attached",
+      "placement_translation_error_mm": 0.9031535646544689,
+      "placement_rotation_error_deg": 1.1339615470743634,
+      "name": "Robotic_Experiments/results/ground_truth/176/4D/charuco_gt_pose_place_run_20261119_091445_289742/trial_0000_obj_176/trial_results.json"
+    },
+    {
+      "object_id": "176",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": false,
+      "failure_reason": "place_motion_failed_object_attached",
+      "placement_translation_error_mm": 9.45603327764354,
+      "placement_rotation_error_deg": 0.8542606777453351,
+      "name": "Robotic_Experiments/results/ground_truth/176/4D/charuco_gt_pose_place_run_20261119_092044_262507/trial_0000_obj_176/trial_results.json"
+    },
+    {
+      "object_id": "176",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": false,
+      "failure_reason": "place_motion_failed_object_attached",
+      "placement_translation_error_mm": 0.37641720491111824,
+      "placement_rotation_error_deg": 0.6826293710360617,
+      "name": "Robotic_Experiments/results/ground_truth/176/6D/charuco_gt_pose_place_run_20261119_092703_228370/trial_0000_obj_176/trial_results.json"
+    },
+    {
+      "object_id": "176",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 8.214604494224021,
+      "placement_rotation_error_deg": 3.3092304875118685,
+      "name": "Robotic_Experiments/results/ground_truth/176/6D/charuco_gt_pose_place_run_20261119_094106_055482/trial_0000_obj_176/trial_results.json"
+    },
+    {
+      "object_id": "176",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 4.051894359037132,
+      "placement_rotation_error_deg": 4.230792776199613,
+      "name": "Robotic_Experiments/results/ground_truth/176/6D/charuco_gt_pose_place_run_20261119_095138_448020/trial_0000_obj_176/trial_results.json"
+    },
+    {
+      "object_id": "180",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 3.243399857659338,
+      "placement_rotation_error_deg": 3.179883645569872,
+      "name": "Robotic_Experiments/results/ground_truth/180/4D/charuco_gt_pose_place_run_20261119_100132_408843/trial_0000_obj_180/trial_results.json"
+    },
+    {
+      "object_id": "180",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 3.7736309995366364,
+      "placement_rotation_error_deg": 2.6549398370269843,
+      "name": "Robotic_Experiments/results/ground_truth/180/4D/charuco_gt_pose_place_run_20261119_100616_579394/trial_0000_obj_180/trial_results.json"
+    },
+    {
+      "object_id": "180",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 3.470794415523756,
+      "placement_rotation_error_deg": 2.637059604819357,
+      "name": "Robotic_Experiments/results/ground_truth/180/4D/charuco_gt_pose_place_run_20261119_100928_342009/trial_0000_obj_180/trial_results.json"
+    },
+    {
+      "object_id": "180",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 3.101001601880906,
+      "placement_rotation_error_deg": 3.200471332944935,
+      "name": "Robotic_Experiments/results/ground_truth/180/6D/charuco_gt_pose_place_run_20261119_101242_228442/trial_0000_obj_180/trial_results.json"
+    },
+    {
+      "object_id": "180",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 3.4086150428047053,
+      "placement_rotation_error_deg": 3.0060726535499427,
+      "name": "Robotic_Experiments/results/ground_truth/180/6D/charuco_gt_pose_place_run_20261119_101528_533545/trial_0000_obj_180/trial_results.json"
+    },
+    {
+      "object_id": "180",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 3.72034264809457,
+      "placement_rotation_error_deg": 2.474957064214642,
+      "name": "Robotic_Experiments/results/ground_truth/180/6D/charuco_gt_pose_place_run_20261119_101821_577465/trial_0000_obj_180/trial_results.json"
+    },
+    {
+      "object_id": "25",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": false,
+      "failure_reason": "place_motion_failed_object_attached",
+      "placement_translation_error_mm": 8.67815489893269,
+      "placement_rotation_error_deg": 0.52979906814106,
+      "name": "Robotic_Experiments/results/ground_truth/25/4D/charuco_gt_pose_place_run_20261118_112214_236126/trial_0000_obj_25/trial_results.json"
+    },
+    {
+      "object_id": "25",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": false,
+      "failure_reason": "place_motion_failed_object_attached",
+      "placement_translation_error_mm": 0.5906040426740773,
+      "placement_rotation_error_deg": 0.7494168013897687,
+      "name": "Robotic_Experiments/results/ground_truth/25/4D/charuco_gt_pose_place_run_20261118_121220_398514/trial_0000_obj_25/trial_results.json"
+    },
+    {
+      "object_id": "25",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": false,
+      "failure_reason": "place_motion_failed_object_attached",
+      "placement_translation_error_mm": 0.6595637865478338,
+      "placement_rotation_error_deg": 0.5462263731451612,
+      "name": "Robotic_Experiments/results/ground_truth/25/4D/charuco_gt_pose_place_run_20261118_121932_874300/trial_0000_obj_25/trial_results.json"
+    },
+    {
+      "object_id": "25",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 2.9993988063563477,
+      "placement_rotation_error_deg": 0.9681001833927443,
+      "name": "Robotic_Experiments/results/ground_truth/25/6D/charuco_gt_pose_place_run_20261119_102347_656224/trial_0000_obj_25/trial_results.json"
+    },
+    {
+      "object_id": "25",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 8.509293914345774,
+      "placement_rotation_error_deg": 1.2704730423784654,
+      "name": "Robotic_Experiments/results/ground_truth/25/6D/charuco_gt_pose_place_run_20261119_102824_875153/trial_0000_obj_25/trial_results.json"
+    },
+    {
+      "object_id": "25",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 9.551852025669328,
+      "placement_rotation_error_deg": 1.7320249384193576,
+      "name": "Robotic_Experiments/results/ground_truth/25/6D/charuco_gt_pose_place_run_20261119_103218_851355/trial_0000_obj_25/trial_results.json"
+    },
+    {
+      "object_id": "35",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 2.5320071606745596,
+      "placement_rotation_error_deg": 0.8152929619655531,
+      "name": "Robotic_Experiments/results/ground_truth/35/4D/charuco_gt_pose_place_run_20261118_134818_061309/trial_0000_obj_35/trial_results.json"
+    },
+    {
+      "object_id": "35",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 1.3606690746387382,
+      "placement_rotation_error_deg": 1.3487899446915468,
+      "name": "Robotic_Experiments/results/ground_truth/35/4D/charuco_gt_pose_place_run_20261118_135344_430987/trial_0000_obj_35/trial_results.json"
+    },
+    {
+      "object_id": "35",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 1.255175227147839,
+      "placement_rotation_error_deg": 1.5248086562358703,
+      "name": "Robotic_Experiments/results/ground_truth/35/4D/charuco_gt_pose_place_run_20261118_140240_464064/trial_0000_obj_35/trial_results.json"
+    },
+    {
+      "object_id": "35",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 2.910800117378182,
+      "placement_rotation_error_deg": 0.8684188262148601,
+      "name": "Robotic_Experiments/results/ground_truth/35/6D/charuco_gt_pose_place_run_20261118_140816_335639/trial_0000_obj_35/trial_results.json"
+    },
+    {
+      "object_id": "35",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 2.025124253905914,
+      "placement_rotation_error_deg": 0.8874490205873653,
+      "name": "Robotic_Experiments/results/ground_truth/35/6D/charuco_gt_pose_place_run_20261118_141153_095710/trial_0000_obj_35/trial_results.json"
+    },
+    {
+      "object_id": "35",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 2.753768040856195,
+      "placement_rotation_error_deg": 0.7320112001649611,
+      "name": "Robotic_Experiments/results/ground_truth/35/6D/charuco_gt_pose_place_run_20261118_141517_029170/trial_0000_obj_35/trial_results.json"
+    },
+    {
+      "object_id": "55",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 1.7756728902466692,
+      "placement_rotation_error_deg": 0.3334089782729583,
+      "name": "Robotic_Experiments/results/ground_truth/55/4D/charuco_gt_pose_place_run_20261119_105114_231774/trial_0000_obj_55/trial_results.json"
+    },
+    {
+      "object_id": "55",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 7.171381738600665,
+      "placement_rotation_error_deg": 5.819012860573147,
+      "name": "Robotic_Experiments/results/ground_truth/55/4D/charuco_gt_pose_place_run_20261119_105447_602583/trial_0000_obj_55/trial_results.json"
+    },
+    {
+      "object_id": "55",
+      "dof": "4D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 1.407284308837529,
+      "placement_rotation_error_deg": 0.33739848940971734,
+      "name": "Robotic_Experiments/results/ground_truth/55/4D/charuco_gt_pose_place_run_20261119_105915_610534/trial_0000_obj_55/trial_results.json"
+    },
+    {
+      "object_id": "55",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": false,
+      "failure_reason": "placement_retreat_failed",
+      "placement_translation_error_mm": 16.197241982042655,
+      "placement_rotation_error_deg": 5.4019097795773865,
+      "name": "Robotic_Experiments/results/ground_truth/55/6D/charuco_gt_pose_place_run_20261119_110452_063363/trial_0000_obj_55/trial_results.json"
+    },
+    {
+      "object_id": "55",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 8.558792838945804,
+      "placement_rotation_error_deg": 0.4881354699426878,
+      "name": "Robotic_Experiments/results/ground_truth/55/6D/charuco_gt_pose_place_run_20261119_135404_782424/trial_0000_obj_55/trial_results.json"
+    },
+    {
+      "object_id": "55",
+      "dof": "6D",
+      "grasp_success": true,
+      "placement_success": true,
+      "failure_reason": "",
+      "placement_translation_error_mm": 11.48988061866937,
+      "placement_rotation_error_deg": 0.6140420037072881,
+      "name": "Robotic_Experiments/results/ground_truth/55/6D/charuco_gt_pose_place_run_20261119_140327_448476/trial_0000_obj_55/trial_results.json"
+    }
+  ],
+  "first": [
+    "Robotic_Experiments/results/ground_truth/101/4D/charuco_gt_pose_place_run_20261118_141846_500636/trial_0000_obj_101/trial_results.json",
+    {
+      "trial_id": 0,
+      "object_id": "101",
+      "gt_initial_board_id": 0,
+      "gt_target_board_id": null,
+      "gt_final_board_id": 0,
+      "target_id": "target_A",
+      "method": "charuco_gt",
+      "control_pose_source": "charuco_gt_initial",
+      "control_pose_activated_at": "2026-11-18T14:19:31.428701",
+      "execution_attempted": true,
+      "registration_performed": false,
+      "icp_performed": false,
+      "initial_error_is_independent": false,
+      "use_segmentation": null,
+      "multi_view": null,
+      "num_gt_images": 3,
+      "pose_success": true,
+      "score": null,
+      "method_time_s": null,
+      "icp_time_s": null,
+      "total_time_s": null,
+      "pose_estimation_time_s": null,
+      "grasp_success": true,
+      "grasp_offset_attempted": false,
+      "grasp_offset_success": false,
+      "grasp_final_success": true,
+      "grasp_extra_offset_enabled": false,
+      "grasp_extra_offset_dist_m": 0.005,
+      "placement_success": true,
+      "selected_grasp_roll_deg": 0.0,
+      "selected_grasp_name": "SUC_1",
+      "failure_reason": "",
+      "initial_translation_error_mm": null,
+      "initial_rotation_error_deg": null,
+      "placement_translation_error_mm": 5.187823589124457,
+      "placement_rotation_error_deg": 0.7776476983697496,
+      "gt_initial_pose": {
+        "translation_m": [
+          -0.13545840665118822,
+          0.12603566552448497,
+          0.04897305096617958
+        ],
+        "rotation_quat_xyzw": [
+          -0.005396424846540102,
+          0.03659316982699402,
+          0.8817099091850488,
+          -0.4703397225046823
+        ],
+        "rotation_rvec": [
+          0.013222169962918735,
+          -0.08965956623016393,
+          -2.1603410792812054
+        ],
+        "matrix": [
+          [
+            -0.5575028480661879,
+            0.8290114434497123,
+            -0.04393860520672377,
+            -0.13545840665118822
+          ],
+          [
+            -0.8298013326131845,
+            -0.5548829707124621,
+            0.059452814960225794,
+            0.12603566552448497
+          ],
+          [
+            0.024906280161256525,
+            0.06960542681958197,
+            0.9972636370417762,
+            0.04897305096617958
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "estimated_initial_pose": {
+        "translation_m": [
+          -0.13545840665118822,
+          0.12603566552448497,
+          0.04897305096617958
+        ],
+        "rotation_quat_xyzw": [
+          -0.005396424846540102,
+          0.03659316982699402,
+          0.8817099091850488,
+          -0.4703397225046823
+        ],
+        "rotation_rvec": [
+          0.013222169962918735,
+          -0.08965956623016393,
+          -2.1603410792812054
+        ],
+        "matrix": [
+          [
+            -0.5575028480661879,
+            0.8290114434497123,
+            -0.04393860520672377,
+            -0.13545840665118822
+          ],
+          [
+            -0.8298013326131845,
+            -0.5548829707124621,
+            0.059452814960225794,
+            0.12603566552448497
+          ],
+          [
+            0.024906280161256525,
+            0.06960542681958197,
+            0.9972636370417762,
+            0.04897305096617958
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "control_initial_pose": {
+        "translation_m": [
+          -0.13545840665118822,
+          0.12603566552448497,
+          0.04897305096617958
+        ],
+        "rotation_quat_xyzw": [
+          -0.005396424846540102,
+          0.03659316982699402,
+          0.8817099091850488,
+          -0.4703397225046823
+        ],
+        "rotation_rvec": [
+          0.013222169962918735,
+          -0.08965956623016393,
+          -2.1603410792812054
+        ],
+        "matrix": [
+          [
+            -0.5575028480661879,
+            0.8290114434497123,
+            -0.04393860520672377,
+            -0.13545840665118822
+          ],
+          [
+            -0.8298013326131845,
+            -0.5548829707124621,
+            0.059452814960225794,
+            0.12603566552448497
+          ],
+          [
+            0.024906280161256525,
+            0.06960542681958197,
+            0.9972636370417762,
+            0.04897305096617958
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "gt_target_pose": {
+        "translation_m": [
+          0.19109163757328995,
+          -0.23014373734825969,
+          0.24426319117296788
+        ],
+        "rotation_quat_xyzw": [
+          -0.00909289431047365,
+          0.030268025038271085,
+          0.8470608844999427,
+          -0.5305553919088146
+        ],
+        "rotation_rvec": [
+          0.021701951537751257,
+          -0.07224049792015938,
+          -2.0216746876479315
+        ],
+        "matrix": [
+          [
+            -0.4368565907790855,
+            0.8982749911876691,
+            -0.047522197967560076,
+            0.19109163757328995
+          ],
+          [
+            -0.8993758869983082,
+            -0.4351896455535335,
+            0.041629151913011087,
+            -0.23014373734825969
+          ],
+          [
+            0.016713257578382847,
+            0.0609262883309262,
+            0.9980023318666824,
+            0.24426319117296788
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "gt_final_pose": {
+        "translation_m": [
+          0.19502071380453567,
+          -0.2328972709520539,
+          0.24228988778683783
+        ],
+        "rotation_quat_xyzw": [
+          -0.00586458790200869,
+          0.03452453468475248,
+          0.8491774789628039,
+          -0.526945227073856
+        ],
+        "rotation_rvec": [
+          0.014018634759021742,
+          -0.08252699934891447,
+          -2.0298628176566424
+        ],
+        "matrix": [
+          [
+            -0.4445886685456436,
+            0.894535094619249,
+            -0.046345229477719206,
+            0.19502071380453567
+          ],
+          [
+            -0.8953449832929876,
+            -0.4422735683377671,
+            0.05245428144448685,
+            -0.2328972709520539
+          ],
+          [
+            0.026424925598585218,
+            0.06481554785936108,
+            0.9975473262270815,
+            0.24228988778683783
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  ]
+}

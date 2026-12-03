@@ -1,0 +1,5 @@
+source,train_images,train_instances,val_images,val_instances
+heridal,788,2340,197,552
+ladd,800,2608,200,926
+nomad,800,800,200,200
+sard,800,2044,200,510

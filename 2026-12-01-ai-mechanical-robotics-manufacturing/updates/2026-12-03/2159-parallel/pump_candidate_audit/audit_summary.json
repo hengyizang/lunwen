@@ -1,0 +1,60 @@
+{
+  "candidate_status": "CONDITIONAL_ONLY_PENDING_FULLTEXT_METHOD_TABLE_VERIFICATION",
+  "dataset": {
+    "title": "Experimental Data for Aviation Piston Pumps",
+    "doi_version": "10.17632/xw8gjjk9km.1",
+    "version": 1,
+    "published_utc": "2025-10-11T10:43:30.279Z",
+    "license": "CC BY 4.0",
+    "archive_bytes": 196394316,
+    "archive_sha256": "65499ab3d3fb79c012cb3792024105290d6860d773778c9028b02e93c68ab8d9",
+    "csv_files": 11,
+    "uncompressed_csv_bytes": 803579005,
+    "physical_lines_including_headers": 8881597,
+    "data_rows": 8881586,
+    "columns_per_csv": 22,
+    "time_value_channel_pairs": 11,
+    "state_run_counts": {
+      "healthy": 2,
+      "regulation_valve_wear": 3,
+      "servo_piston_wear": 3,
+      "swashplate_bearing_bush_wear": 3
+    }
+  },
+  "ai_paper": {
+    "title": "Multimodal Sensor Data Fusion for Hydraulic Piston Pump Fault Diagnosis Using a Spectrographic Residual Attention Network",
+    "doi": "10.1016/j.rineng.2026.111655",
+    "pii": "S2590123026026782",
+    "earliest_public_date_supported": "2026-06-30",
+    "issue_month_separate": "2026-12",
+    "license": "CC BY 4.0",
+    "task": "four-class pump-state classification",
+    "model": "Res-MSCNN-SE-BiLSTM on pressure/vibration STFT RGB spectrograms",
+    "publisher_abstract_results": {
+      "accuracy_percent": 99.60,
+      "macro_g_mean_percent": 99.73,
+      "auc": 0.9999
+    },
+    "public_abstract_split_claim": "strict sequence-based/chronological train-test split intended to prevent sliding-window leakage",
+    "unverified_from_accessible_primary_fulltext": [
+      "exact train/validation/test ratios and counts",
+      "window length and stride/overlap",
+      "whether split happened before windowing",
+      "whether a boundary gap or buffer was discarded",
+      "whether grouping was by independent CSV recording/run",
+      "normalization fitting scope",
+      "baseline model names and exact results",
+      "random seeds and released training code/configuration"
+    ]
+  },
+  "audit_findings": [
+    "Regulation-valve-wear runs 2 and 3 each contain exactly 1,048,575 control-port-pressure values, equal to the Excel worksheet data-row limit after one header row, ending at 524.287 s while other channels continue to 549.149 s and 594.599 s respectively; this strongly indicates export truncation and the channels should be treated as truncated.",
+    "Healthy runs use 3 kHz output pressure and 100 Hz inlet pressure, whereas the nine fault runs use 1 kHz output pressure and 1 kHz inlet pressure. This conflicts with the data paper's single 1 kHz/100 Hz table and can create class-correlated acquisition provenance.",
+    "The 11 CSVs contain no temperature channel despite temperature being listed in the repository description and data-paper narrative.",
+    "Swashplate-bearing-bush run 2 exposes raw headers with vibration in m/s2 and flow in L/h, whereas the data-paper table reports g and L/min; the other generic headers omit units. Do not convert without author clarification.",
+    "Observed recording durations range from about 252.0 s to 594.6 s, not the stated 110 s duration of one standard procedure; likely concatenation/repetition or retained multi-cycle segments is undocumented.",
+    "The data paper and archive describe 11 recordings from four states but do not document pump serial identities. The paper uses the singular test pump; physical-pump generalization is therefore unsupported and should be treated as n=1/unknown.",
+    "Chronological splitting within a recording can prevent literal sample/window overlap if applied before windowing, but does not constitute independent-run holdout. Adjacent temporal neighborhoods, identical pump hardware, artificial fault part, and repeated operating program remain shared across train/test.",
+    "A three-way run-grouped train/validation/test split cannot represent the healthy class in all three partitions because healthy has only two runs. A two-way grouped split or grouped cross-validation is possible, but no cross-pump claim is possible."
+  ]
+}

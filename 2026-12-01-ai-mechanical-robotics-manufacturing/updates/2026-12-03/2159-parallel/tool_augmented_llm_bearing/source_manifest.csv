@@ -1,0 +1,5 @@
+source,official_url,role,version_or_date,license,local_coverage
+Publisher article,https://doi.org/10.3390/info17121197,peer-reviewed experiment and tables,2026-11-23,CC BY 4.0,facts independently structured; article not redistributed
+Zenodo fixed record,https://doi.org/10.5281/zenodo.24069799,code and analysis artifact,filename v1.3; API version blank; 2026-11-09,MIT code and CC BY 4.0 results,record JSON plus selected result tables and provenance
+Paderborn Bearing DataCenter,https://mb.uni-paderborn.de/en/kat/research/bearing-datacenter,raw vibration input,provider current page,CC BY-NC 4.0,official entry only; raw signals not mirrored
+XJTU-SY author data page,https://biaowang.tech/xjtu-sy-bearing-datasets/,raw vibration input,author-hosted public release,public research-use statement; no explicit standard license found on provider page,official entry only; raw signals not mirrored

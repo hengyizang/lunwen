@@ -1,0 +1,183 @@
+{
+  "members": 12595,
+  "uncompressed_bytes": 5814425140,
+  "member_compressed_bytes": 5690609018,
+  "extensions": {
+    ".jpg": 660,
+    ".mp4": 5,
+    ".png": 11920,
+    ".stl": 10
+  },
+  "top_level": [
+    {
+      "depth": 3,
+      "prefix": "Representative_Dataset/Physical_Parts_Dataset/Large_Parts",
+      "members": 5985,
+      "uncompressed_bytes": 1144563576,
+      "compressed_bytes": 1115052285
+    },
+    {
+      "depth": 3,
+      "prefix": "Representative_Dataset/Physical_Parts_Dataset/Small_Parts",
+      "members": 2640,
+      "uncompressed_bytes": 3499789396,
+      "compressed_bytes": 3463094791
+    },
+    {
+      "depth": 3,
+      "prefix": "Representative_Dataset/Synthetic_CAD_Dataset/ABC",
+      "members": 1985,
+      "uncompressed_bytes": 512736486,
+      "compressed_bytes": 488452060
+    },
+    {
+      "depth": 3,
+      "prefix": "Representative_Dataset/Synthetic_CAD_Dataset/Held_Out",
+      "members": 1985,
+      "uncompressed_bytes": 657335682,
+      "compressed_bytes": 624009882
+    }
+  ],
+  "part_or_model_groups": [
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Physical_Parts_Dataset/Large_Parts/Large_Part1",
+      "members": 1197,
+      "uncompressed_bytes": 248292719,
+      "compressed_bytes": 243257780
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Physical_Parts_Dataset/Large_Parts/Large_Part2",
+      "members": 1197,
+      "uncompressed_bytes": 218840952,
+      "compressed_bytes": 212130309
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Physical_Parts_Dataset/Large_Parts/Large_Part3",
+      "members": 1197,
+      "uncompressed_bytes": 288032748,
+      "compressed_bytes": 282502471
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Physical_Parts_Dataset/Large_Parts/Large_Part4",
+      "members": 1197,
+      "uncompressed_bytes": 160354257,
+      "compressed_bytes": 153237490
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Physical_Parts_Dataset/Large_Parts/Large_Part5",
+      "members": 1197,
+      "uncompressed_bytes": 229042900,
+      "compressed_bytes": 223924235
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Physical_Parts_Dataset/Small_Parts/Small_Part1",
+      "members": 528,
+      "uncompressed_bytes": 697264319,
+      "compressed_bytes": 688923874
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Physical_Parts_Dataset/Small_Parts/Small_Part2",
+      "members": 528,
+      "uncompressed_bytes": 849059894,
+      "compressed_bytes": 843710211
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Physical_Parts_Dataset/Small_Parts/Small_Part3",
+      "members": 528,
+      "uncompressed_bytes": 806990848,
+      "compressed_bytes": 802488163
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Physical_Parts_Dataset/Small_Parts/Small_Part4",
+      "members": 528,
+      "uncompressed_bytes": 603162851,
+      "compressed_bytes": 594161088
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Physical_Parts_Dataset/Small_Parts/Small_Part5",
+      "members": 528,
+      "uncompressed_bytes": 543311484,
+      "compressed_bytes": 533811455
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Synthetic_CAD_Dataset/ABC/ABC_1",
+      "members": 397,
+      "uncompressed_bytes": 60764622,
+      "compressed_bytes": 57277079
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Synthetic_CAD_Dataset/ABC/ABC_2",
+      "members": 397,
+      "uncompressed_bytes": 70086608,
+      "compressed_bytes": 66725089
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Synthetic_CAD_Dataset/ABC/ABC_3",
+      "members": 397,
+      "uncompressed_bytes": 121611045,
+      "compressed_bytes": 118761479
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Synthetic_CAD_Dataset/ABC/ABC_4",
+      "members": 397,
+      "uncompressed_bytes": 178736114,
+      "compressed_bytes": 167692617
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Synthetic_CAD_Dataset/ABC/ABC_5",
+      "members": 397,
+      "uncompressed_bytes": 81538097,
+      "compressed_bytes": 77995796
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Synthetic_CAD_Dataset/Held_Out/Held_Out1",
+      "members": 397,
+      "uncompressed_bytes": 59385889,
+      "compressed_bytes": 53901336
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Synthetic_CAD_Dataset/Held_Out/Held_Out2",
+      "members": 397,
+      "uncompressed_bytes": 86508101,
+      "compressed_bytes": 83109191
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Synthetic_CAD_Dataset/Held_Out/Held_Out3",
+      "members": 397,
+      "uncompressed_bytes": 88279704,
+      "compressed_bytes": 84947695
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Synthetic_CAD_Dataset/Held_Out/Held_Out4",
+      "members": 397,
+      "uncompressed_bytes": 318574954,
+      "compressed_bytes": 300117812
+    },
+    {
+      "depth": 4,
+      "prefix": "Representative_Dataset/Synthetic_CAD_Dataset/Held_Out/Held_Out5",
+      "members": 397,
+      "uncompressed_bytes": 104587034,
+      "compressed_bytes": 101933848
+    }
+  ]
+}

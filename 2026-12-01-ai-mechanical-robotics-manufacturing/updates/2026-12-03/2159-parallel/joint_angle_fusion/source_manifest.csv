@@ -1,0 +1,6 @@
+item,official_url,bytes,md5,sha256,license,coverage
+Sensors_fusion_data_v1.zip,https://zenodo.org/api/records/24374607/files/Sensors_fusion_data_v1.zip/content,9371416,c7e85ac77a66f7f9ef394cc40823f363,b5c2bdce716d196f98b440ff11e5025fb6069ae6007bbdd555594f7c04be032d,CC BY 4.0,"complete official ZIP verified locally; not duplicated in prepared directory"
+raw/metadata,https://zenodo.org/records/24374607,,,,CC BY 4.0,"complete README plus participant/recording/repetition tables"
+raw/representative/S01,https://zenodo.org/records/24374607,,,,CC BY 4.0,"all six 120-Hz signal files for one coded participant"
+code,https://zenodo.org/records/24374607,,,,CC BY 4.0,"all seven public analysis scripts"
+derived,local rerun,,,,CC BY 4.0-derived,"complete CSV outputs from e3_methods.py and s0_stress_reps.py; pred.pkl omitted"

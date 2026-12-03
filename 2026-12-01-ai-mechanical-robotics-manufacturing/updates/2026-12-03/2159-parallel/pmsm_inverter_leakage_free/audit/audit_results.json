@@ -1,0 +1,190 @@
+{
+  "archive": {
+    "filename": "PMSM-inverter-fault-diagnosis-3.0.zip",
+    "bytes": 1058798,
+    "md5": "828b25aa7fc9247614634d501956a16b",
+    "sha256": "88d8940ef9606fbb2aaec888e5b08596fe618600e83879fbaf7dfe8763cd6e83",
+    "file_members": 25,
+    "uncompressed_bytes": 5684647,
+    "zip_crc_test": "PASS"
+  },
+  "processed": {
+    "rows": 10892,
+    "columns": 26,
+    "column_names": [
+      "Ia",
+      "Ib",
+      "VDC",
+      "IDC",
+      "T1",
+      "T2",
+      "T3",
+      "VD",
+      "FDD",
+      "Timestamp",
+      "Ia_original",
+      "Ia_arduino",
+      "Ib_original",
+      "Ib_arduino",
+      "IDC_original",
+      "IDC_arduino",
+      "Power_DC",
+      "Power_AC",
+      "Current_Imbalance",
+      "Temp_Diff_Max",
+      "Ia_Normalized",
+      "Ib_Normalized",
+      "VDC_RateOfChange",
+      "IDC_RateOfChange",
+      "VDC_MovingAvg",
+      "IDC_MovingAvg"
+    ],
+    "class_counts": {
+      "F0": 4295,
+      "F1": 692,
+      "F2": 1122,
+      "F3": 407,
+      "F4": 341,
+      "F5": 412,
+      "F6": 854,
+      "F7": 1735,
+      "F8": 1034
+    },
+    "contiguous_class_runs": [
+      {
+        "label": "F0",
+        "start_row_zero_based": 0,
+        "end_row_zero_based_inclusive": 4294,
+        "samples": 4295,
+        "processed_time_start_s": 0.0,
+        "processed_time_end_s": 429.40000000000003
+      },
+      {
+        "label": "F1",
+        "start_row_zero_based": 4295,
+        "end_row_zero_based_inclusive": 4986,
+        "samples": 692,
+        "processed_time_start_s": 429.5,
+        "processed_time_end_s": 498.6
+      },
+      {
+        "label": "F2",
+        "start_row_zero_based": 4987,
+        "end_row_zero_based_inclusive": 6108,
+        "samples": 1122,
+        "processed_time_start_s": 498.70000000000005,
+        "processed_time_end_s": 610.8000000000001
+      },
+      {
+        "label": "F3",
+        "start_row_zero_based": 6109,
+        "end_row_zero_based_inclusive": 6515,
+        "samples": 407,
+        "processed_time_start_s": 610.9,
+        "processed_time_end_s": 651.5
+      },
+      {
+        "label": "F4",
+        "start_row_zero_based": 6516,
+        "end_row_zero_based_inclusive": 6856,
+        "samples": 341,
+        "processed_time_start_s": 651.6,
+        "processed_time_end_s": 685.6
+      },
+      {
+        "label": "F5",
+        "start_row_zero_based": 6857,
+        "end_row_zero_based_inclusive": 7268,
+        "samples": 412,
+        "processed_time_start_s": 685.7,
+        "processed_time_end_s": 726.8000000000001
+      },
+      {
+        "label": "F6",
+        "start_row_zero_based": 7269,
+        "end_row_zero_based_inclusive": 8122,
+        "samples": 854,
+        "processed_time_start_s": 726.9000000000001,
+        "processed_time_end_s": 812.2
+      },
+      {
+        "label": "F7",
+        "start_row_zero_based": 8123,
+        "end_row_zero_based_inclusive": 9857,
+        "samples": 1735,
+        "processed_time_start_s": 812.3000000000001,
+        "processed_time_end_s": 985.7
+      },
+      {
+        "label": "F8",
+        "start_row_zero_based": 9858,
+        "end_row_zero_based_inclusive": 10891,
+        "samples": 1034,
+        "processed_time_start_s": 985.8000000000001,
+        "processed_time_end_s": 1089.1000000000001
+      }
+    ]
+  },
+  "raw_recordings": [
+    {
+      "file": "HB1&2_OVER_TEMP.csv",
+      "samples": 1735,
+      "first_wall_clock": "13:54:44.222",
+      "last_wall_clock": "13:57:41.492"
+    },
+    {
+      "file": "HB1_LOW_SIDE_SC.csv",
+      "samples": 407,
+      "first_wall_clock": "14:25:04.696",
+      "last_wall_clock": "14:25:46.209"
+    },
+    {
+      "file": "HB1_OVER_TEMP.csv",
+      "samples": 854,
+      "first_wall_clock": "13:51:54.116",
+      "last_wall_clock": "13:53:21.304"
+    },
+    {
+      "file": "HB2_HIGH_SIDE_OC.csv",
+      "samples": 692,
+      "first_wall_clock": "13:40:58.340",
+      "last_wall_clock": "13:42:08.963"
+    },
+    {
+      "file": "HB2_HIGH_SIDE_SC.csv",
+      "samples": 341,
+      "first_wall_clock": "14:27:43.060",
+      "last_wall_clock": "14:28:17.815"
+    },
+    {
+      "file": "HB3_HIGH_SIDE_SC.csv",
+      "samples": 412,
+      "first_wall_clock": "14:31:39.395",
+      "last_wall_clock": "14:32:21.411"
+    },
+    {
+      "file": "HB3_LOW_SIDE_OC.csv",
+      "samples": 1122,
+      "first_wall_clock": "13:45:24.126",
+      "last_wall_clock": "13:47:18.708"
+    },
+    {
+      "file": "HB3_OVER_TEMP.csv",
+      "samples": 1034,
+      "first_wall_clock": "14:21:14.698",
+      "last_wall_clock": "14:23:00.286"
+    },
+    {
+      "file": "NORMAL_OP.csv",
+      "samples": 4295,
+      "first_wall_clock": "13:24:31.018",
+      "last_wall_clock": "13:31:49.973"
+    }
+  ],
+  "audit_flags": [
+    "Every class is exactly one contiguous processed block and one raw recording.",
+    "Fault label, recording session, order, and thermal history are inseparable.",
+    "Processed Timestamp removes the real gaps between recordings.",
+    "Zenodo metadata says version 2.0 while the description and archive filename say 3.0."
+  ]
+}

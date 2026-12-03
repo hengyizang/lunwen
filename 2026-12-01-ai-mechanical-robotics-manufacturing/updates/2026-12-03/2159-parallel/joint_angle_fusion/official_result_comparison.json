@@ -1,0 +1,14 @@
+{
+  "comparison_target": "Zenodo ZIP results/*.csv versus full local rerun derived/*.csv",
+  "methods_summary": {
+    "same_shape": true,
+    "max_abs_diff_rmse_med": 0.0,
+    "max_abs_diff_rom_ratio": 0.0
+  },
+  "stress_summary": {
+    "same_shape": true,
+    "max_abs_diff_rmse_med": 0.0,
+    "max_abs_diff_rom_ratio": 0.0
+  },
+  "paper_narrative_note": "The paper describes gradient-boosting knee ROM overestimation as about +33% (95% CI 28-39%); both the official packaged result and the rerun give ROM ratio 1.358414513574978 (+35.84%). This is a reporting/summary difference, not a local rerun failure."
+}

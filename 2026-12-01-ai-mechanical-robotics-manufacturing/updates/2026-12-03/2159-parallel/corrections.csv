@@ -1,0 +1,8 @@
+record_id,field,old_value,new_value,evidence_url,reason
+P33,dataset_ids,,D121,https://www.kaggle.com/datasets/hosseinkabir/synthetic-real-dataset,论文URL用户名拼错；作者实际v1代表包可公开访问
+P33,limitation_zh,未核到作者开放的全量训练图像文件,代表包已定位但非全量，许可Unknown且页面规模冲突,https://doi.org/10.1038/s44334-026-00123-7,区分可访问代表包与>15TB请求式完整数据
+D119,version_or_revision,v1 fixed record 22874375,v3 fixed record 24756507,https://zenodo.org/api/records/22874375/versions,2026-12-02发布新版本，增加48个GT控制trial
+D119,doi,10.5281/zenodo.22874375,10.5281/zenodo.24756507,https://zenodo.org/records/24756507,主清单指向当前固定版本并保留版本链
+D119,version_release_date,2026-09-22,2026-12-02,https://zenodo.org/records/24756507,首发日不变；当前v3日期单列
+D119,unit_zh,另有96次实体trial,实体trial 144（PPF/GMCNet/GT各48）,https://zenodo.org/records/24756507,v3新增48个GT控制试验
+D119,tested_protocol_or_result_zh,PPF/GMCNet placement 18/48、8/48,另增GT：Completed/grasp 48/48但placement 38/48,https://zenodo.org/records/24756507,48个GT trial_results.json经Range+CRC逐文件重算

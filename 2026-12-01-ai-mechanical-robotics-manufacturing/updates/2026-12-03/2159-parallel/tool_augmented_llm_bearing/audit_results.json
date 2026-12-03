@@ -1,0 +1,63 @@
+{
+  "official_all_cases_rows": 3120,
+  "unique_case_ids": 360,
+  "main_qwen3_8b_or_classical": {
+    "B0": {
+      "cases": 360,
+      "correct": 206,
+      "accuracy": 0.5722222222222222
+    },
+    "B1": {
+      "cases": 360,
+      "correct": 186,
+      "accuracy": 0.5166666666666667
+    },
+    "B2": {
+      "cases": 360,
+      "correct": 102,
+      "accuracy": 0.2833333333333333
+    },
+    "B3": {
+      "cases": 360,
+      "correct": 126,
+      "accuracy": 0.35
+    },
+    "MAS": {
+      "cases": 360,
+      "correct": 205,
+      "accuracy": 0.5694444444444444
+    }
+  },
+  "mas_by_group": {
+    "seen": {
+      "cases": 120,
+      "correct": 90,
+      "accuracy": 0.75
+    },
+    "unseen": {
+      "cases": 60,
+      "correct": 26,
+      "accuracy": 0.43333333333333335
+    },
+    "real": {
+      "cases": 100,
+      "correct": 58,
+      "accuracy": 0.58
+    },
+    "xjtu": {
+      "cases": 80,
+      "correct": 31,
+      "accuracy": 0.3875
+    }
+  },
+  "mas_e1_seen_plus_real": {
+    "cases": 220,
+    "correct": 148,
+    "accuracy": 0.6727272727272727
+  },
+  "statement_audit": {
+    "checked": 271,
+    "contradicted": 151
+  },
+  "interpretation": "The paper's 0.673 principal accuracy is the 148/220 E1 result (seen + real damage), not the full 360-case suite. The official all_cases.csv gives 205/360 = 0.5694 for MAS across all groups."
+}

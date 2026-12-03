@@ -1,0 +1,31 @@
+{
+  "participants": 30,
+  "recordings": 180,
+  "valid_suspect_unusable": [
+    162,
+    16,
+    2
+  ],
+  "repetitions": 754,
+  "representative_signal_rows": 24607,
+  "fusion_rmse_deg": [
+    7.892730348802006,
+    6.877679323788665,
+    8.15766643092703
+  ],
+  "stress_fusion_rom_ratio": [
+    0.979807382271766,
+    0.9927942827433168,
+    1.005550311562856
+  ],
+  "stress_gradient_boosting_rom_ratio": [
+    1.358414513574978,
+    1.077311657377835,
+    1.1785217400508674
+  ],
+  "stress_neural_network_rom_ratio": [
+    1.068154944084996,
+    1.0075447186210418,
+    1.2176462903908856
+  ]
+}

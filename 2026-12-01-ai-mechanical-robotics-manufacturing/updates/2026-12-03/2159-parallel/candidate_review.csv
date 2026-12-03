@@ -1,0 +1,13 @@
+candidate,status,reason,evidence_package
+Single-image 3D inspection representative data,include_dataset_and_correct_P33,"作者代表包可访问但许可Unknown；只保留ZIP64清单/校验和并修正论文错链",single_image_3d_inspection_kaggle/
+Swarm-Steward SAR v3,include_dataset_only,"125个实际AI评测与现场摘要公开；论文仍accepted/in press无正式DOI",swarm_steward_sar/
+Tool-augmented LLM bearing diagnosis,include,"公开逐case结果可复算；旧原始数据与新工件/论文分开",tool_augmented_llm_bearing/
+PMSM inverter leakage-free evaluation,include,"完整CC BY原件与blocked实验；session/thermal捷径明确",pmsm_inverter_leakage_free/
+Joint-angle fusion,include,"今日Sensors论文、原始信号/代码公开且完整复跑逐值一致",joint_angle_fusion/
+Hydraulic piston pump Res-MSCNN-SE-BiLSTM,defer,"公开摘要只有chronological/sequence split，缺精确窗口/stride/run划分；采样协议与类别混杂且两文件疑被Excel行限截断",pump_candidate_audit/
+Industrial Foundation Model for action recognition,defer,"数据329GB、代码与权重均只按请求，原始数据不可直接访问",-
+CFRP hybrid AM AI readiness,defer,"真实23 print与entity split有价值，但数据因法律/竞争原因仅按请求",-
+Hammer straightening AI,defer,"数据和脚本仅按请求，未满足公开原始数据门槛",-
+KESK/Paderborn explainable diagnosis,defer,"AI实验与Zenodo特征公开，但所依赖Paderborn入口未核得明确可再分发许可链",-
+NASA IMS PIDT bearing RUL,defer,"旧NASA数据配新论文，但官方归档端点当前不可核且Set3 4448/6324快照冲突未解决",-
+Physics-informed metal AM data synthesis,reject,"32条生产记录仅按请求，公开补充材料不是原始数据",-

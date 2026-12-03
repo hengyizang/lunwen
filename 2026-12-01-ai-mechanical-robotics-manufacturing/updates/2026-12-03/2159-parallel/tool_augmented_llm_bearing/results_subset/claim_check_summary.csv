@@ -1,0 +1,5 @@
+category,contradicted,supported,checked,contradicted_share
+CNN probability,2,45,47,0.043
+frequency match,78,37,115,0.678
+high kurtosis,70,8,78,0.897
+peak-matcher support,1,30,31,0.032

@@ -1,0 +1,29 @@
+{
+  "ref": "hosseinkabir/synthetic-real-dataset",
+  "title": "Synthetic_Real_Dataset",
+  "description": "This is a representative dataset used in the paper \"Deep Learning Enables 3D Manufacturing Inspection from a Single Image\". The full study uses 488,400 synthetic CAD-rendered views and 9,940 images of 50 physical parts; this dataset is prepared to allow testing and reproduction of the image-selection and 3D-reconstruction workflow without accessing the complete dataset.\n\nThe dataset currently contains 2,990 physical-part images and 1,320 CAD-rendered views, with a total size of 5.4 GB:\n\n-Small objects (5): each photographed with a digital camera on a robotic stage at 132 regularly spaced rotational positions (12 azimuth × 11 polar angles)\n\n-Large objects (5): each captured as a 13 s smartphone video sampled at 23 fps into 299 frames,\n\n-CAD models (10): 5 from the ABC CAD dataset and 5 held-out models, each rendered over the same 132-position pose grid with co-registered depth and surface-normal maps",
+  "totalBytes": 5814425140,
+  "lastUpdated": "2026-07-13T17:45:11.493Z",
+  "currentVersionNumber": 1,
+  "licenseName": "Unknown",
+  "versions": [
+    {
+      "creatorNameNullable": "Hossein Kabir",
+      "creatorRefNullable": "synthetic-real-dataset",
+      "versionNotesNullable": "Initial release",
+      "statusNullable": "Ready",
+      "versionNumber": 1,
+      "creationDate": "2026-07-13T17:45:11.493Z",
+      "creatorName": "Hossein Kabir",
+      "hasCreatorName": true,
+      "creatorRef": "synthetic-real-dataset",
+      "hasCreatorRef": true,
+      "versionNotes": "Initial release",
+      "hasVersionNotes": true,
+      "status": "Ready",
+      "hasStatus": true
+    }
+  ],
+  "downloadCount": 13,
+  "viewCount": 79
+}

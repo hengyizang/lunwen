@@ -697,3 +697,22 @@ SmolVLA两个配置和π0.5一个配置各在800配对LIBERO episode上满足原
 开发用563条切削路径/11个实验做5×3成组外层，另有192/3历史验证、172/5冻结内部和1585/37跨机器。HBAF的MCC/PR-AUC从开发0.6383/0.8552降至内部0.4587/0.5820，再降至跨机0.1040/0.2809；XGBoost跨机为0.4068/0.8138。没有实验跨分区，但目标机结构与历史结果曾被查看，不能称严格source-only独立确认；作者当前产物也只复现开发阶段而不声称现行最终Internal/External输出。
 
 2026-10-24 · [论文](https://doi.org/10.3390/a19110915) · [数据](https://doi.org/10.34740/kaggle/ds/8392825) · [证据包](../updates/2026-12-03/2006-parallel/hbaf_msm/)
+
+
+### P108 · Bearing Fault Diagnosis with Tool-Augmented LLM Agents
+
+在Paderborn与XJTU-SY旧轴承数据上比较峰值匹配、CNN、三种开源LLM、单/多Agent和固定规则。完整轴承划分避免窗口跨集合，但unseen-speed仍复用相同六个轴承。官方逐行结果显示论文摘要中的0.673只属于220-case E1；全360 case的MAS为0.5694，XJTU为0.3875。rules-only已有0.664，且271条受检陈述中151条被工具输出反驳。
+
+2026-11-23 · Information · 数据 D123 · [原文](https://doi.org/10.3390/info17121197) · [审计包](../updates/2026-12-03/2159-parallel/tool_augmented_llm_bearing/)
+
+### P109 · Leakage-Free Evaluation of ML/DL Models for Inverter-Driven PMSM Fault Diagnosis
+
+以连续块五折、guard band和时间内验证评估18种分析模型、19种深度模型及两种集成，正确避免重叠窗口的直接随机泄漏。CatBoost为98.99%，但九类各自只有一条记录；标签、采集顺序和热历史仍完全混杂。温度单独达99.24%，而1°C偏置令CatBoost降到47.41%，所以结论只适用于九条已见记录内部。
+
+2026-11-23 · Electronics · 数据 D124 · [原文](https://doi.org/10.3390/electronics15235458) · [审计包](../updates/2026-12-03/2159-parallel/pmsm_inverter_leakage_free/)
+
+### P110 · Mobile Markerless + IMU Joint-Angle Fusion
+
+30名参与者LOSO下，融合把膝/肩/肘RMSE复现为7.89°/6.88°/8.16°；公开代码与作者结果表逐值一致。仍须注意：主分析先用持出OMC参考筛选162/180条记录，逐记录对齐也使用OMC，MLP含未来±0.5秒，而半幅ROM是健康信号的人为压缩。
+
+2026-12-03 · Sensors · 数据 D125 · [原文](https://doi.org/10.3390/s26237633) · [审计包](../updates/2026-12-03/2159-parallel/joint_angle_fusion/)

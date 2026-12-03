@@ -1,0 +1,6 @@
+,n,human_contra,checker_contra,TP,FP,FN,precision,recall,accuracy,kappa
+CNN probability,14.0,0.0,0.0,0.0,0.0,0.0,,,1.0,
+frequency match,25.0,18.0,14.0,14.0,0.0,4.0,1.0,0.778,0.84,0.662
+high kurtosis,22.0,20.0,20.0,20.0,0.0,0.0,1.0,1.0,1.0,1.0
+peak-matcher support,9.0,2.0,1.0,1.0,0.0,1.0,1.0,0.5,0.889,0.609
+All,70.0,40.0,35.0,35.0,0.0,5.0,1.0,0.875,0.929,0.857

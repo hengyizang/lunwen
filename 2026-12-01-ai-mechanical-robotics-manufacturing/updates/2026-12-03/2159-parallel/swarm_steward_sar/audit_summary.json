@@ -1,0 +1,96 @@
+{
+  "fixed_record": {
+    "doi": "10.5281/zenodo.23391026",
+    "version": "3.0",
+    "publication_date": "2026-10-15",
+    "official_total_bytes": 1163433997,
+    "official_files": 8
+  },
+  "dataset_definition": {
+    "rows": 3985,
+    "unique_bundle_filenames": 3985,
+    "source_split_counts": {
+      "heridal_train": 788,
+      "heridal_val": 197,
+      "ladd_train": 800,
+      "ladd_val": 200,
+      "nomad_train": 800,
+      "nomad_val": 200,
+      "sard_train": 800,
+      "sard_val": 200
+    },
+    "original_id_overlap_across_splits": {
+      "heridal": 0,
+      "ladd": 0,
+      "nomad": 0,
+      "sard": 0
+    },
+    "nomad_unique_actors": 100,
+    "nomad_actors_in_both_splits": 88,
+    "labels": {
+      "train": {
+        "files": 3188,
+        "person_boxes": 7792
+      },
+      "val": {
+        "files": 797,
+        "person_boxes": 2188
+      }
+    }
+  },
+  "ai_experiment": {
+    "specialist_sweep_rows": 125,
+    "mixed_validation_map50_95": {
+      "YOLO26l": {
+        "all_four_sources": 0.5022361302259946,
+        "single_source_min": 0.07070019749391236,
+        "single_source_max": 0.2345006796739058
+      },
+      "YOLO26m": {
+        "all_four_sources": 0.48743379474421966,
+        "single_source_min": 0.13053169367887807,
+        "single_source_max": 0.2355782275465376
+      },
+      "YOLO26n": {
+        "all_four_sources": 0.41186229674450947,
+        "single_source_min": 0.09315839427555982,
+        "single_source_max": 0.17602064381989627
+      },
+      "YOLO26s": {
+        "all_four_sources": 0.468591976736604,
+        "single_source_min": 0.14044979359704357,
+        "single_source_max": 0.2276457187023872
+      },
+      "YOLO26x": {
+        "all_four_sources": 0.5001429136688444,
+        "single_source_min": 0.10903189510764535,
+        "single_source_max": 0.26169997695075164
+      }
+    },
+    "important_comparison_limit": "all-four models train on 3188 images; single-source specialists train on 788-800, and checkpoint selection uses the same validation slice later reported"
+  },
+  "field_evidence": {
+    "reported_cases": 12,
+    "telemetry_summary_rows": 46,
+    "victim_locations": [
+      "A",
+      "B river",
+      "C difficult",
+      "D"
+    ],
+    "drone_count_distribution": {
+      "2": 3,
+      "4": 5,
+      "1": 4
+    },
+    "retrospective_selection": true,
+    "raw_event_logs_in_release": false,
+    "operator_confirmation_measured": false,
+    "ugv_navigation_quantitatively_measured": false
+  },
+  "redistributed_archive_sha256": {
+    "B_aerialperson_mix.zip": "6eae1cc023bc2a0f6c98212d6a15d06d9cb2294472222160d53eb336b30aef22",
+    "C_search_experiments.zip": "8f65797e8fa14c7bb47ac86068ef04d91e4bedd3990b03d9cf2d6aa3f7295ec5",
+    "D_release_metadata.zip": "7f4d10c3a2454aa43f243def683ab4e2857d46ef8e73830f27de9648529a1f74"
+  }
+}

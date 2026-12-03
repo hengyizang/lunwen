@@ -1,0 +1,5 @@
+source,status,reason,images,instances,yaml
+heridal,not available for now,dataset folder contains images but no labels/XML annotations or validation split,0,0,
+ladd,available,LaDD validation IDs; XML Pedestrian boxes converted to YOLO person labels,66,203,/app/evaluation_runs/full_source_val/prepared_datasets/ladd/ladd.yaml
+nomad,not available for now,no NOMAD dataset folder found under datasets/,0,0,
+sard,available,SARD test split; original pose classes remapped to person,797,2533,/app/evaluation_runs/full_source_val/prepared_datasets/sard/sard.yaml

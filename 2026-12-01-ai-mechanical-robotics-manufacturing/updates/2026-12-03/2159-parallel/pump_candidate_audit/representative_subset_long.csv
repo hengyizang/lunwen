@@ -1,0 +1,727 @@
+source_entry,state,run,canonical_channel,paper_unit,raw_time_header,raw_value_header,position,source_row_number,time,value
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,inlet_pressure,MPa,Time,Inlet pressure,head,2,0,0.833374967
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,inlet_pressure,MPa,Time,Inlet pressure,head,3,0.01,0.835232981
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,inlet_pressure,MPa,Time,Inlet pressure,head,4,0.02,0.828851118
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,inlet_pressure,MPa,Time,Inlet pressure,tail,27049,270.47,0.745725723
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,inlet_pressure,MPa,Time,Inlet pressure,tail,27050,270.48,0.733204488
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,inlet_pressure,MPa,Time,Inlet pressure,tail,27051,270.49,0.743786999
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,control_port_pressure,MPa,Time,Control port pressure,head,2,0,0.695754521
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,control_port_pressure,MPa,Time,Control port pressure,head,3,0.0005,0.692375371
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,control_port_pressure,MPa,Time,Control port pressure,head,4,0.001,0.696720247
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,control_port_pressure,MPa,Time,Control port pressure,tail,541018,270.508,2.668769224
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,control_port_pressure,MPa,Time,Control port pressure,tail,541019,270.5085,2.690493248
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,control_port_pressure,MPa,Time,Control port pressure,tail,541020,270.509,2.67890703
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,drain_pressure,MPa,Time,Drain pressure,head,2,0,0.023981088
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,drain_pressure,MPa,Time,Drain pressure,head,3,0.01,0.019516942
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,drain_pressure,MPa,Time,Drain pressure,head,4,0.02,0.016432638
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,drain_pressure,MPa,Time,Drain pressure,tail,27049,270.47,0.029338057
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,drain_pressure,MPa,Time,Drain pressure,tail,27050,270.48,0.028769883
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,drain_pressure,MPa,Time,Drain pressure,tail,27051,270.49,0.029216295
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,output_pressure,MPa,Time,Output pressure,head,2,0,7.902947221
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,output_pressure,MPa,Time,Output pressure,head,3,0.000333333,7.865759553
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,output_pressure,MPa,Time,Output pressure,head,4,0.000666667,7.7245395
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,output_pressure,MPa,Time,Output pressure,tail,811529,270.509,12.21381775
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,output_pressure,MPa,Time,Output pressure,tail,811530,270.5093333,11.14788393
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,output_pressure,MPa,Time,Output pressure,tail,811531,270.5096667,10.84763408
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,x_vibration,g,Time,X vibration,head,2,0,5.628652252
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,x_vibration,g,Time,X vibration,head,3,0.001,5.632514405
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,x_vibration,g,Time,X vibration,head,4,0.002,5.60547648
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,x_vibration,g,Time,X vibration,tail,270508,270.506,25.13352773
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,x_vibration,g,Time,X vibration,tail,270509,270.507,25.1060561
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,x_vibration,g,Time,X vibration,tail,270510,270.508,25.19239799
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,y_vibration,g,Time,Y vibration,head,2,0,5.127837036
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,y_vibration,g,Time,Y vibration,head,3,0.001,5.142447608
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,y_vibration,g,Time,Y vibration,head,4,0.002,5.094963926
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,y_vibration,g,Time,Y vibration,tail,270508,270.506,9.280707539
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,y_vibration,g,Time,Y vibration,tail,270509,270.507,9.207660087
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,y_vibration,g,Time,Y vibration,tail,270510,270.508,9.258793033
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,z_vibration,g,Time,Z vibration,head,2,0,6.175118453
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,z_vibration,g,Time,Z vibration,head,3,0.001,6.183032544
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,z_vibration,g,Time,Z vibration,head,4,0.002,6.258228124
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,z_vibration,g,Time,Z vibration,tail,270508,270.506,23.74926585
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,z_vibration,g,Time,Z vibration,tail,270509,270.507,23.69287705
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,z_vibration,g,Time,Z vibration,tail,270510,270.508,23.71704283
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,output_flow,L/min,Time,Output flow,head,2,0,872.157342
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,output_flow,L/min,Time,Output flow,head,3,0.01,855.8111174
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,output_flow,L/min,Time,Output flow,head,4,0.02,851.9050562
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,output_flow,L/min,Time,Output flow,tail,27049,270.47,756.5026524
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,output_flow,L/min,Time,Output flow,tail,27050,270.48,756.5013839
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,output_flow,L/min,Time,Output flow,tail,27051,270.49,756.5064579
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,drain_flow,L/min,Time,Drain flow,head,2,0,367.4043284
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,drain_flow,L/min,Time,Drain flow,head,3,0.01,362.0917878
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,drain_flow,L/min,Time,Drain flow,head,4,0.02,357.0322325
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,drain_flow,L/min,Time,Drain flow,tail,27049,270.47,3596.163065
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,drain_flow,L/min,Time,Drain flow,tail,27050,270.48,3596.146243
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,drain_flow,L/min,Time,Drain flow,tail,27051,270.49,3596.163065
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,speed,rev/min,Time,Speed,head,2,0,2014.328557
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,speed,rev/min,Time,Speed,head,3,0.1,2014.328557
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,speed,rev/min,Time,Speed,head,4,0.2,2014.328557
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,speed,rev/min,Time,Speed,tail,2703,270.1,3996
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,speed,rev/min,Time,Speed,tail,2704,270.2,3996
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,speed,rev/min,Time,Speed,tail,2705,270.3,3996
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,torque,Nm,Time,Torque,head,2,0,10.77654517
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,torque,Nm,Time,Torque,head,3,0.1,10.77654517
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,torque,Nm,Time,Torque,head,4,0.2,10.77654517
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,torque,Nm,Time,Torque,tail,2703,270.1,37.1473851
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,torque,Nm,Time,Torque,tail,2704,270.2,37.1473851
+Experimental Data Processing_Retaining Valid Segments/Healthy state/1.csv,healthy,1,torque,Nm,Time,Torque,tail,2705,270.3,37.1473851
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,inlet_pressure,MPa,Time,Inlet pressure,head,2,0,0.818591688
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,inlet_pressure,MPa,Time,Inlet pressure,head,3,0.01,0.838706638
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,inlet_pressure,MPa,Time,Inlet pressure,head,4,0.02,0.823519448
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,inlet_pressure,MPa,Time,Inlet pressure,tail,25199,251.97,0.785632422
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,inlet_pressure,MPa,Time,Inlet pressure,tail,25200,251.98,0.787086525
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,inlet_pressure,MPa,Time,Inlet pressure,tail,25201,251.99,0.771576254
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,control_port_pressure,MPa,Time,Control port pressure,head,2,0,0.694306467
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,control_port_pressure,MPa,Time,Control port pressure,head,3,0.0005,0.698650986
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,control_port_pressure,MPa,Time,Control port pressure,head,4,0.001,0.701064766
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,control_port_pressure,MPa,Time,Control port pressure,tail,503999,251.9985,2.677941304
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,control_port_pressure,MPa,Time,Control port pressure,tail,504000,251.999,2.677941304
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,control_port_pressure,MPa,Time,Control port pressure,tail,504001,251.9995,2.650907034
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,drain_pressure,MPa,Time,Drain pressure,head,2,0,0.040782479
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,drain_pressure,MPa,Time,Drain pressure,head,3,0.01,0.043217454
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,drain_pressure,MPa,Time,Drain pressure,head,4,0.02,0.0476816
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,drain_pressure,MPa,Time,Drain pressure,tail,25199,251.97,0.028688728
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,drain_pressure,MPa,Time,Drain pressure,tail,25200,251.98,0.027755298
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,drain_pressure,MPa,Time,Drain pressure,tail,25201,251.99,0.028891645
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,output_pressure,MPa,Time,Output pressure,head,2,0,5.836903704
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,output_pressure,MPa,Time,Output pressure,head,3,0.000333333,5.982359731
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,output_pressure,MPa,Time,Output pressure,head,4,0.000666667,6.344352824
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,output_pressure,MPa,Time,Output pressure,tail,755999,251.999,12.24629024
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,output_pressure,MPa,Time,Output pressure,tail,756000,251.9993333,11.19918011
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,output_pressure,MPa,Time,Output pressure,tail,756001,251.9996667,11.3554231
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,x_vibration,g,Time,X vibration,head,2,0,5.420067442
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,x_vibration,g,Time,X vibration,head,3,0.001,5.485732607
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,x_vibration,g,Time,X vibration,head,4,0.002,5.466418987
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,x_vibration,g,Time,X vibration,tail,251999,251.997,24.60762233
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,x_vibration,g,Time,X vibration,tail,252000,251.998,24.61547054
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,x_vibration,g,Time,X vibration,tail,252001,251.999,24.53304984
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,y_vibration,g,Time,Y vibration,head,2,0,5.120533102
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,y_vibration,g,Time,Y vibration,head,3,0.001,5.215497763
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,y_vibration,g,Time,Y vibration,head,4,0.002,5.168014081
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,y_vibration,g,Time,Y vibration,tail,251999,251.997,9.273403605
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,y_vibration,g,Time,Y vibration,tail,252000,251.998,9.269751637
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,y_vibration,g,Time,Y vibration,tail,252001,251.999,9.26609967
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,z_vibration,g,Time,Z vibration,head,2,0,6.064303607
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,z_vibration,g,Time,Z vibration,head,3,0.001,6.163244388
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,z_vibration,g,Time,Z vibration,head,4,0.002,6.020770249
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,z_vibration,g,Time,Z vibration,tail,251999,251.997,23.41496316
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,z_vibration,g,Time,Z vibration,tail,252000,251.998,23.41496316
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,z_vibration,g,Time,Z vibration,tail,252001,251.999,23.36663161
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,output_flow,L/min,Time,Output flow,head,2,0,683.7438001
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,output_flow,L/min,Time,Output flow,head,3,0.01,683.7461368
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,output_flow,L/min,Time,Output flow,head,4,0.02,683.7480062
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,output_flow,L/min,Time,Output flow,tail,25199,251.97,758.5878746
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,output_flow,L/min,Time,Output flow,tail,25200,251.98,767.0319796
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,output_flow,L/min,Time,Output flow,tail,25201,251.99,767.0372539
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,drain_flow,L/min,Time,Drain flow,head,2,0,356.235288
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,drain_flow,L/min,Time,Drain flow,head,3,0.01,356.235288
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,drain_flow,L/min,Time,Drain flow,head,4,0.02,356.235288
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,drain_flow,L/min,Time,Drain flow,tail,25199,251.97,3451.256377
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,drain_flow,L/min,Time,Drain flow,tail,25200,251.98,3457.447419
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,drain_flow,L/min,Time,Drain flow,tail,25201,251.99,3457.455596
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,speed,rev/min,Time,Speed,head,2,0,2014.328557
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,speed,rev/min,Time,Speed,head,3,0.1,2014.328557
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,speed,rev/min,Time,Speed,head,4,0.2,2014.328557
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,speed,rev/min,Time,Speed,tail,2518,251.6,3995
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,speed,rev/min,Time,Speed,tail,2519,251.7,3995
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,speed,rev/min,Time,Speed,tail,2520,251.8,3995
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,torque,Nm,Time,Torque,head,2,0,11.43159007
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,torque,Nm,Time,Torque,head,3,0.1,10.37506603
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,torque,Nm,Time,Torque,head,4,0.2,10.37506603
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,torque,Nm,Time,Torque,tail,2518,251.6,37.06286318
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,torque,Nm,Time,Torque,tail,2519,251.7,37.06286318
+Experimental Data Processing_Retaining Valid Segments/Healthy state/2.csv,healthy,2,torque,Nm,Time,Torque,tail,2520,251.8,37.06286318
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,inlet_pressure,MPa,Time,Inlet pressure,head,2,0,0.762367016
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,inlet_pressure,MPa,Time,Inlet pressure,head,3,0.001,0.874170198
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,inlet_pressure,MPa,Time,Inlet pressure,head,4,0.002,0.791933455
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,inlet_pressure,MPa,Time,Inlet pressure,tail,403780,403.778,0.780866203
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,inlet_pressure,MPa,Time,Inlet pressure,tail,403781,403.779,0.824165729
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,inlet_pressure,MPa,Time,Inlet pressure,tail,403782,403.78,0.821338353
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,control_port_pressure,MPa,Time,Control port pressure,head,2,0,0.622859137
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,control_port_pressure,MPa,Time,Control port pressure,head,3,0.0005,0.647479269
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,control_port_pressure,MPa,Time,Control port pressure,head,4,0.001,0.707340738
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,control_port_pressure,MPa,Time,Control port pressure,tail,807561,403.7795,2.008360538
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,control_port_pressure,MPa,Time,Control port pressure,tail,807562,403.78,1.990016021
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,control_port_pressure,MPa,Time,Control port pressure,tail,807563,403.7805,2.016567248
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,drain_pressure,MPa,Time,Drain pressure,head,2,0,-0.009824567
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,drain_pressure,MPa,Time,Drain pressure,head,3,0.01,-0.024677943
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,drain_pressure,MPa,Time,Drain pressure,head,4,0.02,0.028648121
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,drain_pressure,MPa,Time,Drain pressure,tail,40377,403.75,0.051374656
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,drain_pressure,MPa,Time,Drain pressure,tail,40378,403.76,0.068460119
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,drain_pressure,MPa,Time,Drain pressure,tail,40379,403.77,0.06419892
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,output_pressure,MPa,Time,Output pressure,head,2,0,7.394556077
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,output_pressure,MPa,Time,Output pressure,head,3,0.001,7.956611259
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,output_pressure,MPa,Time,Output pressure,head,4,0.002,6.944064945
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,output_pressure,MPa,Time,Output pressure,tail,403780,403.778,10.61280011
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,output_pressure,MPa,Time,Output pressure,tail,403781,403.779,10.94457997
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,output_pressure,MPa,Time,Output pressure,tail,403782,403.78,10.52244179
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,x_vibration,g,Time,X vibration,head,2,0,5.852688531
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,x_vibration,g,Time,X vibration,head,3,0.001,5.914491544
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,x_vibration,g,Time,X vibration,head,4,0.002,5.856550683
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,x_vibration,g,Time,X vibration,tail,403780,403.778,18.90623945
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,x_vibration,g,Time,X vibration,tail,403781,403.779,18.90237498
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,x_vibration,g,Time,X vibration,tail,403782,403.78,18.75164066
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,y_vibration,g,Time,Y vibration,head,2,0,5.310459721
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,y_vibration,g,Time,Y vibration,head,3,0.001,5.32872226
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,y_vibration,g,Time,Y vibration,head,4,0.002,5.303155787
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,y_vibration,g,Time,Y vibration,tail,403780,403.778,8.440636161
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,y_vibration,g,Time,Y vibration,tail,403781,403.779,8.367588709
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,y_vibration,g,Time,Y vibration,tail,403782,403.78,8.331063632
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,z_vibration,g,Time,Z vibration,head,2,0,6.032644314
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,z_vibration,g,Time,Z vibration,head,3,0.001,5.993068001
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,z_vibration,g,Time,Z vibration,head,4,0.002,6.020770249
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,z_vibration,g,Time,Z vibration,tail,403780,403.778,14.64614737
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,z_vibration,g,Time,Z vibration,tail,403781,403.779,14.60652238
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,z_vibration,g,Time,Z vibration,tail,403782,403.78,14.65803311
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,output_flow,L/min,Time,Output flow,head,2,0,702.4834268
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,output_flow,L/min,Time,Output flow,head,3,0.01,706.3318712
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,output_flow,L/min,Time,Output flow,head,4,0.02,710.6343736
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,output_flow,L/min,Time,Output flow,tail,40377,403.75,686.7275245
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,output_flow,L/min,Time,Output flow,tail,40378,403.76,691.2466743
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,output_flow,L/min,Time,Output flow,tail,40379,403.77,709.7259237
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,drain_flow,L/min,Time,Drain flow,head,2,0,369.946941
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,drain_flow,L/min,Time,Drain flow,head,3,0.01,369.9468526
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,drain_flow,L/min,Time,Drain flow,head,4,0.02,369.8575533
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,drain_flow,L/min,Time,Drain flow,tail,40377,403.75,3609.636682
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,drain_flow,L/min,Time,Drain flow,tail,40378,403.76,3609.636682
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,drain_flow,L/min,Time,Drain flow,tail,40379,403.77,3609.636682
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,speed,rev/min,Time,Speed,head,2,0,2001.332889
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,speed,rev/min,Time,Speed,head,3,0.1,2001.332889
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,speed,rev/min,Time,Speed,head,4,0.2,2001.332889
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,speed,rev/min,Time,Speed,tail,4036,403.4,3999
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,speed,rev/min,Time,Speed,tail,4037,403.5,3999
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,speed,rev/min,Time,Speed,tail,4038,403.6,3999
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,torque,Nm,Time,Torque,head,2,0,10.60750132
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,torque,Nm,Time,Torque,head,3,0.1,10.60750132
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,torque,Nm,Time,Torque,head,4,0.2,10.60750132
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,torque,Nm,Time,Torque,tail,4036,403.4,38.28843106
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,torque,Nm,Time,Torque,tail,4037,403.5,38.28843106
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/1.csv,regulation_valve_wear,1,torque,Nm,Time,Torque,tail,4038,403.6,37.67564712
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,inlet_pressure,MPa,Time,Inlet pressure,head,2,0,0.859467749
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,inlet_pressure,MPa,Time,Inlet pressure,head,3,0.001,0.778685109
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,inlet_pressure,MPa,Time,Inlet pressure,head,4,0.002,0.771091514
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,inlet_pressure,MPa,Time,Inlet pressure,tail,549149,549.147,0.782966587
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,inlet_pressure,MPa,Time,Inlet pressure,tail,549150,549.148,0.86471859
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,inlet_pressure,MPa,Time,Inlet pressure,tail,549151,549.149,0.750815024
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,control_port_pressure,MPa,Time,Control port pressure,head,2,0,0.715547449
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,control_port_pressure,MPa,Time,Control port pressure,head,3,0.0005,0.762374289
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,control_port_pressure,MPa,Time,Control port pressure,head,4,0.001,0.744029772
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,control_port_pressure,MPa,Time,Control port pressure,tail,1048574,524.286,2.411460443
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,control_port_pressure,MPa,Time,Control port pressure,tail,1048575,524.2865,2.437529343
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,control_port_pressure,MPa,Time,Control port pressure,tail,1048576,524.287,2.456839587
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,drain_pressure,MPa,Time,Drain pressure,head,2,0,0.100561388
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,drain_pressure,MPa,Time,Drain pressure,head,3,0.01,0.060302918
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,drain_pressure,MPa,Time,Drain pressure,head,4,0.02,-0.008931744
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,drain_pressure,MPa,Time,Drain pressure,tail,54914,549.12,0.032422361
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,drain_pressure,MPa,Time,Drain pressure,tail,54915,549.13,0.091470756
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,drain_pressure,MPa,Time,Drain pressure,tail,54916,549.14,0.052957385
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,output_pressure,MPa,Time,Output pressure,head,2,0,7.698178145
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,output_pressure,MPa,Time,Output pressure,head,3,0.001,6.752005883
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,output_pressure,MPa,Time,Output pressure,head,4,0.002,7.532951101
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,output_pressure,MPa,Time,Output pressure,tail,549149,549.147,12.37053163
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,output_pressure,MPa,Time,Output pressure,tail,549150,549.148,12.27311625
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,output_pressure,MPa,Time,Output pressure,tail,549151,549.149,11.66743818
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,x_vibration,g,Time,X vibration,head,2,0,5.767709746
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,x_vibration,g,Time,X vibration,head,3,0.001,5.771571898
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,x_vibration,g,Time,X vibration,head,4,0.002,5.752258278
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,x_vibration,g,Time,X vibration,tail,549149,549.147,20.28654821
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,x_vibration,g,Time,X vibration,tail,549150,549.148,20.2786971
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,x_vibration,g,Time,X vibration,tail,549151,549.149,20.26299778
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,y_vibration,g,Time,Y vibration,head,2,0,5.314114391
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,y_vibration,g,Time,Y vibration,head,3,0.001,5.32872226
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,y_vibration,g,Time,Y vibration,head,4,0.002,5.314114391
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,y_vibration,g,Time,Y vibration,tail,549149,549.147,9.499858004
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,y_vibration,g,Time,Y vibration,tail,549150,549.148,9.503509971
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,y_vibration,g,Time,Y vibration,tail,549151,549.149,9.496206037
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,z_vibration,g,Time,Z vibration,head,2,0,6.19490661
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,z_vibration,g,Time,Z vibration,head,3,0.001,6.218651811
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,z_vibration,g,Time,Z vibration,head,4,0.002,6.183032544
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,z_vibration,g,Time,Z vibration,tail,549149,549.147,16.37378763
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,z_vibration,g,Time,Z vibration,tail,549150,549.148,16.29453765
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,z_vibration,g,Time,Z vibration,tail,549151,549.149,16.34605131
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,output_flow,L/min,Time,Output flow,head,2,0,695.3920824
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,output_flow,L/min,Time,Output flow,head,3,0.01,695.389946
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,output_flow,L/min,Time,Output flow,head,4,0.02,696.41156
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,output_flow,L/min,Time,Output flow,tail,54914,549.12,749.8074821
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,output_flow,L/min,Time,Output flow,tail,54915,549.13,749.8074821
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,output_flow,L/min,Time,Output flow,tail,54916,549.14,749.8100191
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,drain_flow,L/min,Time,Drain flow,head,2,0,369.534396
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,drain_flow,L/min,Time,Drain flow,head,3,0.01,367.7582541
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,drain_flow,L/min,Time,Drain flow,head,4,0.02,367.7582541
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,drain_flow,L/min,Time,Drain flow,tail,54914,549.12,3657.603415
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,drain_flow,L/min,Time,Drain flow,tail,54915,549.13,3657.603415
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,drain_flow,L/min,Time,Drain flow,tail,54916,549.14,3657.603415
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,speed,rev/min,Time,Speed,head,2,0,2000.333222
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,speed,rev/min,Time,Speed,head,3,0.1,2000.333222
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,speed,rev/min,Time,Speed,head,4,0.2,2000.333222
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,speed,rev/min,Time,Speed,tail,5489,548.7,3998
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,speed,rev/min,Time,Speed,tail,5490,548.8,3998
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,speed,rev/min,Time,Speed,tail,5491,548.9,3998
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,torque,Nm,Time,Torque,head,2,0,10.71315372
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,torque,Nm,Time,Torque,head,3,0.1,10.71315372
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,torque,Nm,Time,Torque,head,4,0.2,10.71315372
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,torque,Nm,Time,Torque,tail,5489,548.7,38.71104068
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,torque,Nm,Time,Torque,tail,5490,548.8,38.71104068
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/2.csv,regulation_valve_wear,2,torque,Nm,Time,Torque,tail,5491,548.9,38.71104068
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,inlet_pressure,MPa,Time,Inlet pressure,head,2,0,0.860356401
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,inlet_pressure,MPa,Time,Inlet pressure,head,3,0.001,0.773111068
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,inlet_pressure,MPa,Time,Inlet pressure,head,4,0.002,0.761639905
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,inlet_pressure,MPa,Time,Inlet pressure,tail,594599,594.597,0.841857094
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,inlet_pressure,MPa,Time,Inlet pressure,tail,594600,594.598,0.73910161
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,inlet_pressure,MPa,Time,Inlet pressure,tail,594601,594.599,0.848966068
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,control_port_pressure,MPa,Time,Control port pressure,head,2,0,0.750305744
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,control_port_pressure,MPa,Time,Control port pressure,head,3,0.0005,0.752236483
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,control_port_pressure,MPa,Time,Control port pressure,head,4,0.001,0.707823423
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,control_port_pressure,MPa,Time,Control port pressure,tail,1048574,524.286,2.318771774
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,control_port_pressure,MPa,Time,Control port pressure,tail,1048575,524.2865,2.300909584
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,control_port_pressure,MPa,Time,Control port pressure,tail,1048576,524.287,2.300909584
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,drain_pressure,MPa,Time,Drain pressure,head,2,0,0.064929404
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,drain_pressure,MPa,Time,Drain pressure,head,3,0.01,0.000727017
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,drain_pressure,MPa,Time,Drain pressure,head,4,0.02,-0.014897435
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,drain_pressure,MPa,Time,Drain pressure,tail,59459,594.57,0.012414933
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,drain_pressure,MPa,Time,Drain pressure,tail,59460,594.58,0.009533516
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,drain_pressure,MPa,Time,Drain pressure,tail,59461,594.59,0.01403824
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,output_pressure,MPa,Time,Output pressure,head,2,0,7.58237812
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,output_pressure,MPa,Time,Output pressure,head,3,0.001,6.650327863
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,output_pressure,MPa,Time,Output pressure,head,4,0.002,7.446807078
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,output_pressure,MPa,Time,Output pressure,tail,594599,594.597,12.08675312
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,output_pressure,MPa,Time,Output pressure,tail,594600,594.598,11.99357156
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,output_pressure,MPa,Time,Output pressure,tail,594601,594.599,12.78702333
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,x_vibration,g,Time,X vibration,head,2,0,5.682730961
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,x_vibration,g,Time,X vibration,head,3,0.001,5.69817957
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,x_vibration,g,Time,X vibration,head,4,0.002,5.767709746
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,x_vibration,g,Time,X vibration,tail,594599,594.597,20.18450409
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,x_vibration,g,Time,X vibration,tail,594600,594.598,20.2786971
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,x_vibration,g,Time,X vibration,tail,594601,594.599,20.14133314
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,y_vibration,g,Time,Y vibration,head,2,0,5.273937346
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,y_vibration,g,Time,Y vibration,head,3,0.001,5.24836817
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,y_vibration,g,Time,Y vibration,head,4,0.002,5.292199885
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,y_vibration,g,Time,Y vibration,tail,594599,594.597,9.543687016
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,y_vibration,g,Time,Y vibration,tail,594600,594.598,9.514468576
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,y_vibration,g,Time,Y vibration,tail,594601,594.599,9.52177251
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,z_vibration,g,Time,Z vibration,head,2,0,6.004939138
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,z_vibration,g,Time,Z vibration,head,3,0.001,5.854550908
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,z_vibration,g,Time,Z vibration,head,4,0.002,6.008899112
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,z_vibration,g,Time,Z vibration,tail,594599,594.597,16.75418697
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,z_vibration,g,Time,Z vibration,tail,594600,594.598,16.76607564
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,z_vibration,g,Time,Z vibration,tail,594601,594.599,16.78985004
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,output_flow,L/min,Time,Output flow,head,2,0,698.9240681
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,output_flow,L/min,Time,Output flow,head,3,0.01,698.9219317
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,output_flow,L/min,Time,Output flow,head,4,0.02,698.9196617
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,output_flow,L/min,Time,Output flow,tail,59459,594.57,745.2423991
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,output_flow,L/min,Time,Output flow,tail,59460,594.58,745.2449361
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,output_flow,L/min,Time,Output flow,tail,59461,594.59,763.3163945
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,drain_flow,L/min,Time,Drain flow,head,2,0,369.0733701
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,drain_flow,L/min,Time,Drain flow,head,3,0.01,368.6376014
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,drain_flow,L/min,Time,Drain flow,head,4,0.02,368.6376014
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,drain_flow,L/min,Time,Drain flow,tail,59459,594.57,3640.326251
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,drain_flow,L/min,Time,Drain flow,tail,59460,594.58,3640.326251
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,drain_flow,L/min,Time,Drain flow,tail,59461,594.59,3630.038454
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,speed,rev/min,Time,Speed,head,2,0,2001.332889
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,speed,rev/min,Time,Speed,head,3,0.1,2001.332889
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,speed,rev/min,Time,Speed,head,4,0.2,2001.332889
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,speed,rev/min,Time,Speed,tail,5944,594.2,3999
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,speed,rev/min,Time,Speed,tail,5945,594.3,3999
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,speed,rev/min,Time,Speed,tail,5946,594.4,3999
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,torque,Nm,Time,Torque,head,2,0,10.6286318
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,torque,Nm,Time,Torque,head,3,0.1,10.6286318
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,torque,Nm,Time,Torque,head,4,0.2,10.6286318
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,torque,Nm,Time,Torque,tail,5944,594.2,38.6899102
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,torque,Nm,Time,Torque,tail,5945,594.3,38.6899102
+Experimental Data Processing_Retaining Valid Segments/Wear of the regulation valve/3.csv,regulation_valve_wear,3,torque,Nm,Time,Torque,tail,5946,594.4,38.6899102
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,inlet_pressure,MPa,Time,Inlet pressure,head,2,0,0.818995599
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,inlet_pressure,MPa,Time,Inlet pressure,head,3,0.001,0.823438618
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,inlet_pressure,MPa,Time,Inlet pressure,head,4,0.002,0.820853612
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,inlet_pressure,MPa,Time,Inlet pressure,tail,328916,328.914,0.806393534
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,inlet_pressure,MPa,Time,Inlet pressure,tail,328917,328.915,0.791610255
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,inlet_pressure,MPa,Time,Inlet pressure,tail,328918,328.916,0.798476858
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,control_port_pressure,MPa,Time,Control port pressure,head,2,0,0.696720247
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,control_port_pressure,MPa,Time,Control port pressure,head,3,0.0005,0.697202932
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,control_port_pressure,MPa,Time,Control port pressure,head,4,0.001,0.696720247
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,control_port_pressure,MPa,Time,Control port pressure,tail,657832,328.915,2.848353989
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,control_port_pressure,MPa,Time,Control port pressure,tail,657833,328.9155,2.846905935
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,control_port_pressure,MPa,Time,Control port pressure,tail,657834,328.916,2.843526428
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,drain_pressure,MPa,Time,Drain pressure,head,2,0,0.225598416
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,drain_pressure,MPa,Time,Drain pressure,head,3,0.01,0.225598416
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,drain_pressure,MPa,Time,Drain pressure,head,4,0.02,0.224827326
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,drain_pressure,MPa,Time,Drain pressure,tail,32890,328.88,0.258673873
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,drain_pressure,MPa,Time,Drain pressure,tail,32891,328.89,0.260621889
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,drain_pressure,MPa,Time,Drain pressure,tail,32892,328.9,0.261961094
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,output_pressure,MPa,Time,Output pressure,head,2,0,7.496234097
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,output_pressure,MPa,Time,Output pressure,head,3,0.001,6.712464895
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,output_pressure,MPa,Time,Output pressure,head,4,0.002,6.071327737
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,output_pressure,MPa,Time,Output pressure,tail,328916,328.914,12.63878126
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,output_pressure,MPa,Time,Output pressure,tail,328917,328.915,11.49801868
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,output_pressure,MPa,Time,Output pressure,tail,328918,328.916,12.72490368
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,x_vibration,g,Time,X vibration,head,2,0,4.849292382
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,x_vibration,g,Time,X vibration,head,3,0.001,4.856970654
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,x_vibration,g,Time,X vibration,head,4,0.002,4.926086467
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,x_vibration,g,Time,X vibration,tail,328916,328.914,16.7495539
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,x_vibration,g,Time,X vibration,tail,328917,328.915,16.71090349
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,x_vibration,g,Time,X vibration,tail,328918,328.916,16.74182496
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,y_vibration,g,Time,Y vibration,head,2,0,5.138795641
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,y_vibration,g,Time,Y vibration,head,3,0.001,5.138795641
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,y_vibration,g,Time,Y vibration,head,4,0.002,5.149751542
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,y_vibration,g,Time,Y vibration,tail,328916,328.914,9.77744535
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,y_vibration,g,Time,Y vibration,tail,328917,328.915,9.806666493
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,y_vibration,g,Time,Y vibration,tail,328918,328.916,9.744574943
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,z_vibration,g,Time,Z vibration,head,2,0,5.098649782
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,z_vibration,g,Time,Z vibration,head,3,0.001,5.086778645
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,z_vibration,g,Time,Z vibration,head,4,0.002,5.098649782
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,z_vibration,g,Time,Z vibration,tail,328916,328.914,13.31078925
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,z_vibration,g,Time,Z vibration,tail,328917,328.915,13.36230291
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,z_vibration,g,Time,Z vibration,tail,328918,328.916,13.35437615
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,output_flow,L/min,Time,Output flow,head,2,0,638.6041107
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,output_flow,L/min,Time,Output flow,head,3,0.01,638.6041107
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,output_flow,L/min,Time,Output flow,head,4,0.02,635.2937795
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,output_flow,L/min,Time,Output flow,tail,32890,328.88,691.4659922
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,output_flow,L/min,Time,Output flow,tail,32891,328.89,691.4659922
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,output_flow,L/min,Time,Output flow,tail,32892,328.9,691.712416
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,drain_flow,L/min,Time,Drain flow,head,2,0,369.8497433
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,drain_flow,L/min,Time,Drain flow,head,3,0.01,369.551136
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,drain_flow,L/min,Time,Drain flow,head,4,0.02,368.8561636
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,drain_flow,L/min,Time,Drain flow,tail,32890,328.88,3779.609158
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,drain_flow,L/min,Time,Drain flow,tail,32891,328.89,3779.605654
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,drain_flow,L/min,Time,Drain flow,tail,32892,328.9,3778.001529
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,speed,rev/min,Time,Speed,head,2,0,2009.330223
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,speed,rev/min,Time,Speed,head,3,0.1,2009.330223
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,speed,rev/min,Time,Speed,head,4,0.2,2009.330223
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,speed,rev/min,Time,Speed,tail,3287,328.5,3998
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,speed,rev/min,Time,Speed,tail,3288,328.6,3998
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,speed,rev/min,Time,Speed,tail,3289,328.7,3998
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,torque,Nm,Time,Torque,head,2,0,10.10036978
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,torque,Nm,Time,Torque,head,3,0.1,10.10036978
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,torque,Nm,Time,Torque,head,4,0.2,10.10036978
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,torque,Nm,Time,Torque,tail,3287,328.5,39.21817221
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,torque,Nm,Time,Torque,tail,3288,328.6,39.21817221
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/1.csv,servo_piston_wear,1,torque,Nm,Time,Torque,tail,3289,328.7,39.21817221
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,inlet_pressure,MPa,Time,Inlet pressure,head,2,0,0.800092501
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,inlet_pressure,MPa,Time,Inlet pressure,head,3,0.001,0.800334872
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,inlet_pressure,MPa,Time,Inlet pressure,head,4,0.002,0.800254042
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,inlet_pressure,MPa,Time,Inlet pressure,tail,275980,275.978,0.800334872
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,inlet_pressure,MPa,Time,Inlet pressure,tail,275981,275.979,0.783128128
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,inlet_pressure,MPa,Time,Inlet pressure,tail,275982,275.98,0.791125633
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,control_port_pressure,MPa,Time,Control port pressure,head,2,0,0.69913367
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,control_port_pressure,MPa,Time,Control port pressure,head,3,0.0005,0.696237205
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,control_port_pressure,MPa,Time,Control port pressure,head,4,0.001,0.694789151
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,control_port_pressure,MPa,Time,Control port pressure,tail,551960,275.979,2.827113007
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,control_port_pressure,MPa,Time,Control port pressure,tail,551961,275.9795,2.834354348
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,control_port_pressure,MPa,Time,Control port pressure,tail,551962,275.98,2.832905937
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,drain_pressure,MPa,Time,Drain pressure,head,2,0,0.240289572
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,drain_pressure,MPa,Time,Drain pressure,head,3,0.01,0.242805762
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,drain_pressure,MPa,Time,Drain pressure,head,4,0.02,0.243049257
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,drain_pressure,MPa,Time,Drain pressure,tail,27597,275.95,0.258795636
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,drain_pressure,MPa,Time,Drain pressure,tail,27598,275.96,0.261595868
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,drain_pressure,MPa,Time,Drain pressure,tail,27599,275.97,0.265410685
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,output_pressure,MPa,Time,Output pressure,head,2,0,6.668686888
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,output_pressure,MPa,Time,Output pressure,head,3,0.001,6.197012748
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,output_pressure,MPa,Time,Output pressure,head,4,0.002,6.623496889
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,output_pressure,MPa,Time,Output pressure,tail,275980,275.978,12.69101852
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,output_pressure,MPa,Time,Output pressure,tail,275981,275.979,11.4514279
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,output_pressure,MPa,Time,Output pressure,tail,275982,275.98,12.23923109
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,x_vibration,g,Time,X vibration,head,2,0,4.845453246
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,x_vibration,g,Time,X vibration,head,3,0.001,4.845453246
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,x_vibration,g,Time,X vibration,head,4,0.002,4.868490903
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,x_vibration,g,Time,X vibration,tail,275980,275.978,16.68384934
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,x_vibration,g,Time,X vibration,tail,275981,275.979,16.59881958
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,x_vibration,g,Time,X vibration,tail,275982,275.98,16.71476795
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,y_vibration,g,Time,Y vibration,head,2,0,5.051134914
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,y_vibration,g,Time,Y vibration,head,3,0.001,5.036524342
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,y_vibration,g,Time,Y vibration,head,4,0.002,5.054786881
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,y_vibration,g,Time,Y vibration,tail,275980,275.978,9.729964371
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,y_vibration,g,Time,Y vibration,tail,275981,275.979,9.558297588
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,y_vibration,g,Time,Y vibration,tail,275982,275.98,9.726312404
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,z_vibration,g,Time,Z vibration,head,2,0,5.735824899
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,z_vibration,g,Time,Z vibration,head,3,0.001,5.727907879
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,z_vibration,g,Time,Z vibration,head,4,0.002,5.719993788
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,z_vibration,g,Time,Z vibration,tail,275980,275.978,13.14040354
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,z_vibration,g,Time,Z vibration,tail,275981,275.979,13.14832737
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,z_vibration,g,Time,Z vibration,tail,275982,275.98,13.12059105
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,output_flow,L/min,Time,Output flow,head,2,0,652.5831043
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,output_flow,L/min,Time,Output flow,head,3,0.01,649.1288312
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,output_flow,L/min,Time,Output flow,head,4,0.02,649.1280301
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,output_flow,L/min,Time,Output flow,tail,27597,275.95,689.3040588
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,output_flow,L/min,Time,Output flow,tail,27598,275.96,689.3042591
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,output_flow,L/min,Time,Output flow,tail,27599,275.97,688.8293708
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,drain_flow,L/min,Time,Drain flow,head,2,0,350.6262326
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,drain_flow,L/min,Time,Drain flow,head,3,0.01,352.0373969
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,drain_flow,L/min,Time,Drain flow,head,4,0.02,352.0373969
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,drain_flow,L/min,Time,Drain flow,tail,27597,275.95,3753.820743
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,drain_flow,L/min,Time,Drain flow,tail,27598,275.96,3753.836163
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,drain_flow,L/min,Time,Drain flow,tail,27599,275.97,3746.173934
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,speed,rev/min,Time,Speed,head,2,0,2224.25858
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,speed,rev/min,Time,Speed,head,3,0.1,2224.25858
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,speed,rev/min,Time,Speed,head,4,0.2,2224.25858
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,speed,rev/min,Time,Speed,tail,2758,275.6,3996
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,speed,rev/min,Time,Speed,tail,2759,275.7,3998
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,speed,rev/min,Time,Speed,tail,2760,275.8,3998
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,torque,Nm,Time,Torque,head,2,0,8.325409403
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,torque,Nm,Time,Torque,head,3,0.1,8.431061807
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,torque,Nm,Time,Torque,head,4,0.2,8.431061807
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,torque,Nm,Time,Torque,tail,2758,275.6,39.32382462
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,torque,Nm,Time,Torque,tail,2759,275.7,39.32382462
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/2.csv,servo_piston_wear,2,torque,Nm,Time,Torque,tail,2760,275.8,39.32382462
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,inlet_pressure,MPa,Time,Inlet pressure,head,2,0,0.795326282
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,inlet_pressure,MPa,Time,Inlet pressure,head,3,0.001,0.79952705
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,inlet_pressure,MPa,Time,Inlet pressure,head,4,0.002,0.800334872
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,inlet_pressure,MPa,Time,Inlet pressure,tail,306983,306.981,0.797992117
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,inlet_pressure,MPa,Time,Inlet pressure,tail,306984,306.982,0.797749747
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,inlet_pressure,MPa,Time,Inlet pressure,tail,306985,306.983,0.803566158
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,control_port_pressure,MPa,Time,Control port pressure,head,2,0,0.700582082
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,control_port_pressure,MPa,Time,Control port pressure,head,3,0.0005,0.69913367
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,control_port_pressure,MPa,Time,Control port pressure,head,4,0.001,0.703478547
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,control_port_pressure,MPa,Time,Control port pressure,tail,613967,306.9825,2.826629965
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,control_port_pressure,MPa,Time,Control port pressure,tail,613968,306.983,2.828561061
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,control_port_pressure,MPa,Time,Control port pressure,tail,613969,306.9835,2.831457526
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,drain_pressure,MPa,Time,Drain pressure,head,2,0,0.238422741
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,drain_pressure,MPa,Time,Drain pressure,head,3,0.01,0.240411335
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,drain_pressure,MPa,Time,Drain pressure,head,4,0.02,0.243658008
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,drain_pressure,MPa,Time,Drain pressure,tail,30697,306.95,0.262935132
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,drain_pressure,MPa,Time,Drain pressure,tail,30698,306.96,0.260175448
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,drain_pressure,MPa,Time,Drain pressure,tail,30699,306.97,0.259607304
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,output_pressure,MPa,Time,Output pressure,head,2,0,6.285981799
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,output_pressure,MPa,Time,Output pressure,head,3,0.001,6.633381875
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,output_pressure,MPa,Time,Output pressure,head,4,0.002,6.527466835
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,output_pressure,MPa,Time,Output pressure,tail,306983,306.981,11.89615618
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,output_pressure,MPa,Time,Output pressure,tail,306984,306.982,11.58131577
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,output_pressure,MPa,Time,Output pressure,tail,306985,306.983,12.58089543
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,x_vibration,g,Time,X vibration,head,2,0,11.30760049
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,x_vibration,g,Time,X vibration,head,3,0.001,11.35011537
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,x_vibration,g,Time,X vibration,head,4,0.002,11.28827528
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,x_vibration,g,Time,X vibration,tail,306983,306.981,16.41716093
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,x_vibration,g,Time,X vibration,tail,306984,306.982,16.31667043
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,x_vibration,g,Time,X vibration,tail,306985,306.983,16.33599563
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,y_vibration,g,Time,Y vibration,head,2,0,5.04383098
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,y_vibration,g,Time,Y vibration,head,3,0.001,5.069397453
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,y_vibration,g,Time,Y vibration,head,4,0.002,5.025568441
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,y_vibration,g,Time,Y vibration,tail,306983,306.981,9.649610282
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,y_vibration,g,Time,Y vibration,tail,306984,306.982,9.762837481
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,y_vibration,g,Time,Y vibration,tail,306985,306.983,9.69709126
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,z_vibration,g,Time,Z vibration,head,2,0,5.929746487
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,z_vibration,g,Time,Z vibration,head,3,0.001,5.89412722
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,z_vibration,g,Time,Z vibration,head,4,0.002,5.929746487
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,z_vibration,g,Time,Z vibration,tail,306983,306.981,13.16813986
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,z_vibration,g,Time,Z vibration,tail,306984,306.982,13.18795236
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,z_vibration,g,Time,Z vibration,tail,306985,306.983,13.22757735
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,output_flow,L/min,Time,Output flow,head,2,0,651.4247588
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,output_flow,L/min,Time,Output flow,head,3,0.01,651.4250259
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,output_flow,L/min,Time,Output flow,head,4,0.02,642.3214317
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,output_flow,L/min,Time,Output flow,tail,30697,306.95,702.9314094
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,output_flow,L/min,Time,Output flow,tail,30698,306.96,702.9314094
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,output_flow,L/min,Time,Output flow,tail,30699,306.97,702.9314094
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,drain_flow,L/min,Time,Drain flow,head,2,0,350.2140413
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,drain_flow,L/min,Time,Drain flow,head,3,0.01,350.2140413
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,drain_flow,L/min,Time,Drain flow,head,4,0.02,350.2140413
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,drain_flow,L/min,Time,Drain flow,tail,30697,306.95,3775.910981
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,drain_flow,L/min,Time,Drain flow,tail,30698,306.96,3775.910981
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,drain_flow,L/min,Time,Drain flow,tail,30699,306.97,3778.130495
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,speed,rev/min,Time,Speed,head,2,0,2828.057314
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,speed,rev/min,Time,Speed,head,3,0.1,2726.091303
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,speed,rev/min,Time,Speed,head,4,0.2,2726.091303
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,speed,rev/min,Time,Speed,tail,3067,306.5,3997
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,speed,rev/min,Time,Speed,tail,3068,306.6,3997
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,speed,rev/min,Time,Speed,tail,3069,306.7,3997
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,torque,Nm,Time,Torque,head,2,0,7.797147385
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,torque,Nm,Time,Torque,head,3,0.1,7.797147385
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,torque,Nm,Time,Torque,head,4,0.2,7.797147385
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,torque,Nm,Time,Torque,tail,3067,306.5,39.38721606
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,torque,Nm,Time,Torque,tail,3068,306.6,39.38721606
+Experimental Data Processing_Retaining Valid Segments/Wear of the servo piston/3.csv,servo_piston_wear,3,torque,Nm,Time,Torque,tail,3069,306.7,39.38721606
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,inlet_pressure,MPa,Time,Inlet pressure,head,2,0,0.755338873
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,inlet_pressure,MPa,Time,Inlet pressure,head,3,0.001,0.778442738
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,inlet_pressure,MPa,Time,Inlet pressure,head,4,0.002,0.869323268
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,inlet_pressure,MPa,Time,Inlet pressure,tail,382259,382.257,0.830385932
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,inlet_pressure,MPa,Time,Inlet pressure,tail,382260,382.258,0.858983128
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,inlet_pressure,MPa,Time,Inlet pressure,tail,382261,382.259,0.772464787
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,control_port_pressure,MPa,Time,Control port pressure,head,2,0,0.675478908
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,control_port_pressure,MPa,Time,Control port pressure,head,3,0.0005,0.618031576
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,control_port_pressure,MPa,Time,Control port pressure,head,4,0.001,0.630583163
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,control_port_pressure,MPa,Time,Control port pressure,tail,764519,382.2585,2.711251545
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,control_port_pressure,MPa,Time,Control port pressure,tail,764520,382.259,2.691458617
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,control_port_pressure,MPa,Time,Control port pressure,tail,764521,382.2595,2.675044839
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,drain_pressure,MPa,Time,Drain pressure,head,2,0,-0.0435896
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,drain_pressure,MPa,Time,Drain pressure,head,3,0.01,-0.049758208
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,drain_pressure,MPa,Time,Drain pressure,head,4,0.02,-0.046065153
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,drain_pressure,MPa,Time,Drain pressure,tail,38225,382.23,0.028891645
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,drain_pressure,MPa,Time,Drain pressure,tail,38226,382.24,0.008518961
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,drain_pressure,MPa,Time,Drain pressure,tail,38227,382.25,0.003161992
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,output_pressure,MPa,Time,Output pressure,head,2,0,6.197012748
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,output_pressure,MPa,Time,Output pressure,head,3,0.001,7.603561128
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,output_pressure,MPa,Time,Output pressure,head,4,0.002,7.645927144
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,output_pressure,MPa,Time,Output pressure,tail,382259,382.257,12.43265336
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,output_pressure,MPa,Time,Output pressure,tail,382260,382.258,11.61661359
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,output_pressure,MPa,Time,Output pressure,tail,382261,382.259,11.82979854
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,x_vibration,g,Time,X vibration,head,2,0,5.570711392
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,x_vibration,g,Time,X vibration,head,3,0.001,5.543673467
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,x_vibration,g,Time,X vibration,head,4,0.002,5.512770532
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,x_vibration,g,Time,X vibration,tail,382259,382.257,18.67047537
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,x_vibration,g,Time,X vibration,tail,382260,382.258,18.83667043
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,x_vibration,g,Time,X vibration,tail,382261,382.259,18.80574895
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,y_vibration,g,Time,Y vibration,head,2,0,5.551524692
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,y_vibration,g,Time,Y vibration,head,3,0.001,5.529610186
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,y_vibration,g,Time,Y vibration,head,4,0.002,5.683014431
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,y_vibration,g,Time,Y vibration,tail,382259,382.257,9.744574943
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,y_vibration,g,Time,Y vibration,tail,382260,382.258,9.883368615
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,y_vibration,g,Time,Y vibration,tail,382261,382.259,9.876064681
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,z_vibration,g,Time,Z vibration,head,2,0,5.850593862
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,z_vibration,g,Time,Z vibration,head,3,0.001,5.933703533
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,z_vibration,g,Time,Z vibration,head,4,0.002,5.846636817
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,z_vibration,g,Time,Z vibration,tail,382259,382.257,16.88891252
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,z_vibration,g,Time,Z vibration,tail,382260,382.258,16.81362445
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,z_vibration,g,Time,Z vibration,tail,382261,382.259,16.79777387
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,output_flow,L/min,Time,Output flow,head,2,0,829.4382942
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,output_flow,L/min,Time,Output flow,head,3,0.01,829.4382942
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,output_flow,L/min,Time,Output flow,head,4,0.02,829.4352231
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,output_flow,L/min,Time,Output flow,tail,38225,382.23,780.0756176
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,output_flow,L/min,Time,Output flow,tail,38226,382.24,780.0784217
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,output_flow,L/min,Time,Output flow,tail,38227,382.25,780.081159
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,drain_flow,L/min,Time,Drain flow,head,2,0,369.8918878
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,drain_flow,L/min,Time,Drain flow,head,3,0.01,368.7056516
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,drain_flow,L/min,Time,Drain flow,head,4,0.02,367.618293
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,drain_flow,L/min,Time,Drain flow,tail,38225,382.23,3657.616264
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,drain_flow,L/min,Time,Drain flow,tail,38226,382.24,3657.603415
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,drain_flow,L/min,Time,Drain flow,tail,38227,382.25,3657.603415
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,speed,rev/min,Time,Speed,head,2,0,2000.333222
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,speed,rev/min,Time,Speed,head,3,0.1,2000.333222
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,speed,rev/min,Time,Speed,head,4,0.2,2000.333222
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,speed,rev/min,Time,Speed,tail,3821,381.9,3998
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,speed,rev/min,Time,Speed,tail,3822,382,3998
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,speed,rev/min,Time,Speed,tail,3823,382.1,3998
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,torque,Nm,Time,Torque,head,2,0,10.35393555
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,torque,Nm,Time,Torque,head,3,0.1,10.35393555
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,torque,Nm,Time,Torque,head,4,0.2,10.35393555
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,torque,Nm,Time,Torque,tail,3821,381.9,38.16164818
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,torque,Nm,Time,Torque,tail,3822,382,38.16164818
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/1.csv,swashplate_bearing_bush_wear,1,torque,Nm,Time,Torque,tail,3823,382.1,38.16164818
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,inlet_pressure,MPa,供油压力PT2_Time,供油压力PT2_MPa,head,2,0.0,0.8925886746051093
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,inlet_pressure,MPa,供油压力PT2_Time,供油压力PT2_MPa,head,3,0.0010000000000047748,0.8014657740314358
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,inlet_pressure,MPa,供油压力PT2_Time,供油压力PT2_MPa,head,4,0.001999999999995339,0.7753729922006518
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,inlet_pressure,MPa,供油压力PT2_Time,供油压力PT2_MPa,tail,475601,475.599,0.8438766482553088
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,inlet_pressure,MPa,供油压力PT2_Time,供油压力PT2_MPa,tail,475602,475.59999999999997,0.7722224161376885
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,inlet_pressure,MPa,供油压力PT2_Time,供油压力PT2_MPa,tail,475603,475.60100000000006,0.7870056952799669
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,control_port_pressure,MPa,控制口压力PT3_Time,控制口压力PT3_MPa,head,2,0.0,0.7560986745351164
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,control_port_pressure,MPa,控制口压力PT3_Time,控制口压力PT3_MPa,head,3,0.0005000000000023874,0.7614089200575304
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,control_port_pressure,MPa,控制口压力PT3_Time,控制口压力PT3_MPa,head,4,0.0010000000000047748,0.739202211422338
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,control_port_pressure,MPa,控制口压力PT3_Time,控制口压力PT3_MPa,tail,951203,475.60049999999995,2.6735967848904183
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,control_port_pressure,MPa,控制口压力PT3_Time,控制口压力PT3_MPa,tail,951204,475.60100000000006,2.681320810857482
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,control_port_pressure,MPa,控制口压力PT3_Time,控制口压力PT3_MPa,tail,951205,475.60150000000004,2.6542865413329464
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,drain_pressure,MPa,排油口压力PT4_Time,排油口压力PT4_MPa,head,2,0.0,0.0906996946846653
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,drain_pressure,MPa,排油口压力PT4_Time,排油口压力PT4_MPa,head,3,0.010000000000005116,0.1142379278258435
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,drain_pressure,MPa,排油口压力PT4_Time,排油口压力PT4_MPa,head,4,0.01999999999999602,0.0654569699380384
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,drain_pressure,MPa,排油口压力PT4_Time,排油口压力PT4_MPa,tail,47559,475.5700000000001,0.0104669470966054
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,drain_pressure,MPa,排油口压力PT4_Time,排油口压力PT4_MPa,tail,47560,475.5800000000001,-0.0030472084568262
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,drain_pressure,MPa,排油口压力PT4_Time,排油口压力PT4_MPa,tail,47561,475.5900000000001,0.0006864391066439
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,output_pressure,MPa,出油口压力PT5_Time,出油口压力PT5_MPa,head,2,0.0,8.24187534766357
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,output_pressure,MPa,出油口压力PT5_Time,出油口压力PT5_MPa,head,3,0.0010000000000047748,7.003376949215685
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,output_pressure,MPa,出油口压力PT5_Time,出油口压力PT5_MPa,head,4,0.001999999999995339,6.705403892321407
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,output_pressure,MPa,出油口压力PT5_Time,出油口压力PT5_MPa,tail,475601,475.599,12.456654042008273
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,output_pressure,MPa,出油口压力PT5_Time,出油口压力PT5_MPa,tail,475602,475.59999999999997,11.49801867987672
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,output_pressure,MPa,出油口压力PT5_Time,出油口压力PT5_MPa,tail,475603,475.60100000000006,12.46230052286281
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,x_vibration,g,振动X_Time,振动X_m/s2,head,2,0.0,5.311912884243547
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,x_vibration,g,振动X_Time,振动X_m/s2,head,3,0.0010000000000047748,5.396891669403719
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,x_vibration,g,振动X_Time,振动X_m/s2,head,4,0.001999999999995339,5.396891669403666
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,x_vibration,g,振动X_Time,振动X_m/s2,tail,475601,475.599,19.942068776186108
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,x_vibration,g,振动X_Time,振动X_m/s2,tail,475602,475.59999999999997,19.89568942595758
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,x_vibration,g,振动X_Time,振动X_m/s2,tail,475603,475.60100000000006,19.911150162850785
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,y_vibration,g,振动Y_Time,振动Y_m/s2,head,2,0.0,5.416382986401529
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,y_vibration,g,振动Y_Time,振动Y_m/s2,head,3,0.0010000000000047748,5.365247337185583
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,y_vibration,g,振动Y_Time,振动Y_m/s2,head,4,0.001999999999995339,5.343332831281023
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,y_vibration,g,振动Y_Time,振动Y_m/s2,tail,475601,475.599,9.868758043734683
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,y_vibration,g,振动Y_Time,振动Y_m/s2,tail,475602,475.59999999999997,9.887020582514786
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,y_vibration,g,振动Y_Time,振动Y_m/s2,tail,475603,475.60100000000006,9.981985243539883
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,z_vibration,g,振动Z_Time,振动Z_m/s2,head,2,0.0,6.040558404945879
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,z_vibration,g,振动Z_Time,振动Z_m/s2,head,3,0.0010000000000047748,6.0286872685688495
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,z_vibration,g,振动Z_Time,振动Z_m/s2,head,4,0.001999999999995339,6.052432470298223
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,z_vibration,g,振动Z_Time,振动Z_m/s2,tail,475601,475.599,16.674936981951976
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,z_vibration,g,振动Z_Time,振动Z_m/s2,tail,475602,475.59999999999997,16.702673303245405
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,z_vibration,g,振动Z_Time,振动Z_m/s2,tail,475603,475.60100000000006,16.56398876420113
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,output_flow,L/min,排油流量FM1_Time,排油流量FM1_L/h,head,2,0.0,730.90495260133
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,output_flow,L/min,排油流量FM1_Time,排油流量FM1_L/h,head,3,0.010000000000005116,730.9071557945056
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,output_flow,L/min,排油流量FM1_Time,排油流量FM1_L/h,head,4,0.01999999999999602,772.9594371678016
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,output_flow,L/min,排油流量FM1_Time,排油流量FM1_L/h,tail,47559,475.5700000000001,785.0752637827183
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,output_flow,L/min,排油流量FM1_Time,排油流量FM1_L/h,tail,47560,475.5800000000001,785.0816730719554
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,output_flow,L/min,排油流量FM1_Time,排油流量FM1_L/h,tail,47561,475.5900000000001,785.0829415771168
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,drain_flow,L/min,回油流量FM2_Time,回油流量FM2_L/h,head,2,0.0,369.8407544269373
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,drain_flow,L/min,回油流量FM2_Time,回油流量FM2_L/h,head,3,0.010000000000005116,369.8406660118149
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,drain_flow,L/min,回油流量FM2_Time,回油流量FM2_L/h,head,4,0.01999999999999602,368.2251743643961
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,drain_flow,L/min,回油流量FM2_Time,回油流量FM2_L/h,tail,47559,475.5700000000001,3650.6726904474526
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,drain_flow,L/min,回油流量FM2_Time,回油流量FM2_L/h,tail,47560,475.5800000000001,3650.689979292461
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,drain_flow,L/min,回油流量FM2_Time,回油流量FM2_L/h,tail,47561,475.5900000000001,3650.6726904474526
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,speed,rev/min,转速_Time,转速_RPM,head,2,0.0,2000.333222259247
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,speed,rev/min,转速_Time,转速_RPM,head,3,0.10000000000000853,2000.333222259247
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,speed,rev/min,转速_Time,转速_RPM,head,4,0.20000000000000284,2000.333222259247
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,speed,rev/min,转速_Time,转速_RPM,tail,4753,475.1,4000.0
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,speed,rev/min,转速_Time,转速_RPM,tail,4754,475.20000000000005,4000.0
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,speed,rev/min,转速_Time,转速_RPM,tail,4755,475.30000000000007,4000.0
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,torque,Nm,转矩_Time,转矩_N.M,head,2,0.0,10.375066032752258
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,torque,Nm,转矩_Time,转矩_N.M,head,3,0.10000000000000853,10.383518225039658
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,torque,Nm,转矩_Time,转矩_N.M,head,4,0.20000000000000284,10.459587955625976
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,torque,Nm,转矩_Time,转矩_N.M,tail,4753,475.1,38.034865293185405
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,torque,Nm,转矩_Time,转矩_N.M,tail,4754,475.20000000000005,37.9714738510301
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/2.csv,swashplate_bearing_bush_wear,2,torque,Nm,转矩_Time,转矩_N.M,tail,4755,475.30000000000007,37.9714738510301
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,inlet_pressure,MPa,Time,Inlet pressure,head,2,0,0.775938443
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,inlet_pressure,MPa,Time,Inlet pressure,head,3,0.001,0.841857094
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,inlet_pressure,MPa,Time,Inlet pressure,head,4,0.002,0.837494905
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,inlet_pressure,MPa,Time,Inlet pressure,tail,434928,434.926,0.776342354
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,inlet_pressure,MPa,Time,Inlet pressure,tail,434929,434.927,0.784986141
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,inlet_pressure,MPa,Time,Inlet pressure,tail,434930,434.928,0.857125114
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,control_port_pressure,MPa,Time,Control port pressure,head,2,0,0.663893048
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,control_port_pressure,MPa,Time,Control port pressure,head,3,0.0005,0.633962313
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,control_port_pressure,MPa,Time,Control port pressure,head,4,0.001,0.660030856
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,control_port_pressure,MPa,Time,Control port pressure,tail,869857,434.9275,2.651389719
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,control_port_pressure,MPa,Time,Control port pressure,tail,869858,434.928,2.692423987
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,control_port_pressure,MPa,Time,Control port pressure,tail,869859,434.9285,2.703044835
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,drain_pressure,MPa,Time,Drain pressure,head,2,0,0.046180026
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,drain_pressure,MPa,Time,Drain pressure,head,3,0.01,0.007423221
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,drain_pressure,MPa,Time,Drain pressure,head,4,0.02,-0.027031748
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,drain_pressure,MPa,Time,Drain pressure,tail,43491,434.89,0.06671505
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,drain_pressure,MPa,Time,Drain pressure,tail,43492,434.9,0.02300708
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,drain_pressure,MPa,Time,Drain pressure,tail,43493,434.91,0.010507525
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,output_pressure,MPa,Time,Output pressure,head,2,0,7.21661902
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,output_pressure,MPa,Time,Output pressure,head,3,0.001,8.254584316
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,output_pressure,MPa,Time,Output pressure,head,4,0.002,7.667110151
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,output_pressure,MPa,Time,Output pressure,tail,434928,434.926,11.5431968
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,output_pressure,MPa,Time,Output pressure,tail,434929,434.927,12.05851654
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,output_pressure,MPa,Time,Output pressure,tail,434930,434.928,11.97945327
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,x_vibration,g,Time,X vibration,head,2,0,5.60547648
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,x_vibration,g,Time,X vibration,head,3,0.001,5.508908379
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,x_vibration,g,Time,X vibration,head,4,0.002,5.58616286
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,x_vibration,g,Time,X vibration,tail,434928,434.926,19.5903506
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,x_vibration,g,Time,X vibration,tail,434929,434.927,19.54397125
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,x_vibration,g,Time,X vibration,tail,434930,434.928,19.56716092
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,y_vibration,g,Time,Y vibration,head,2,0,5.401772415
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,y_vibration,g,Time,Y vibration,head,3,0.001,5.277589314
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,y_vibration,g,Time,Y vibration,head,4,0.002,5.266630709
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,y_vibration,g,Time,Y vibration,tail,434928,434.926,9.89067255
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,y_vibration,g,Time,Y vibration,tail,434929,434.927,9.89432722
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,y_vibration,g,Time,Y vibration,tail,434930,434.928,9.901631154
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,z_vibration,g,Time,Z vibration,head,2,0,6.080134717
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,z_vibration,g,Time,Z vibration,head,3,0.001,6.032644314
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,z_vibration,g,Time,Z vibration,head,4,0.002,6.143456232
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,z_vibration,g,Time,Z vibration,tail,434928,434.926,16.13207577
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,z_vibration,g,Time,Z vibration,tail,434929,434.927,16.05282871
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,z_vibration,g,Time,Z vibration,tail,434930,434.928,16.03697813
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,output_flow,L/min,Time,Output flow,head,2,0,712.9353085
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,output_flow,L/min,Time,Output flow,head,3,0.01,814.6982642
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,output_flow,L/min,Time,Output flow,head,4,0.02,814.70227
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,output_flow,L/min,Time,Output flow,tail,43491,434.89,762.2625337
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,output_flow,L/min,Time,Output flow,tail,43492,434.9,762.2599299
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,output_flow,L/min,Time,Output flow,tail,43493,434.91,762.2625337
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,drain_flow,L/min,Time,Drain flow,head,2,0,367.5481798
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,drain_flow,L/min,Time,Drain flow,head,3,0.01,367.5481798
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,drain_flow,L/min,Time,Drain flow,head,4,0.02,367.3305312
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,drain_flow,L/min,Time,Drain flow,tail,43491,434.89,3633.461178
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,drain_flow,L/min,Time,Drain flow,tail,43492,434.9,3633.461178
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,drain_flow,L/min,Time,Drain flow,tail,43493,434.91,3633.461178
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,speed,rev/min,Time,Speed,head,2,0,2001.332889
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,speed,rev/min,Time,Speed,head,3,0.1,2001.332889
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,speed,rev/min,Time,Speed,head,4,0.2,2001.332889
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,speed,rev/min,Time,Speed,tail,4347,434.5,3998
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,speed,rev/min,Time,Speed,tail,4348,434.6,3998
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,speed,rev/min,Time,Speed,tail,4349,434.7,3998
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,torque,Nm,Time,Torque,head,2,0,10.41732699
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,torque,Nm,Time,Torque,head,3,0.1,10.41732699
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,torque,Nm,Time,Torque,head,4,0.2,10.41732699
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,torque,Nm,Time,Torque,tail,4347,434.5,37.84469097
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,torque,Nm,Time,Torque,tail,4348,434.6,37.84469097
+Experimental Data Processing_Retaining Valid Segments/Wear of the swashplate bearing bush/3.csv,swashplate_bearing_bush_wear,3,torque,Nm,Time,Torque,tail,4349,434.7,37.84469097

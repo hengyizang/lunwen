@@ -1,0 +1,5 @@
+source,images,instances,yaml,image_list
+heridal,197,552,/app/evaluation_runs/per_source_balanced_val/subsets/heridal_val.yaml,/app/evaluation_runs/per_source_balanced_val/subsets/heridal_val_images.txt
+ladd,200,926,/app/evaluation_runs/per_source_balanced_val/subsets/ladd_val.yaml,/app/evaluation_runs/per_source_balanced_val/subsets/ladd_val_images.txt
+nomad,200,200,/app/evaluation_runs/per_source_balanced_val/subsets/nomad_val.yaml,/app/evaluation_runs/per_source_balanced_val/subsets/nomad_val_images.txt
+sard,200,510,/app/evaluation_runs/per_source_balanced_val/subsets/sard_val.yaml,/app/evaluation_runs/per_source_balanced_val/subsets/sard_val_images.txt
