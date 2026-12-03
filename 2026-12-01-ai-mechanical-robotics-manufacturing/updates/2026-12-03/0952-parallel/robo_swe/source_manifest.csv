@@ -1,0 +1,6 @@
+source_file,bytes,sha256,pinned_url,redistribution
+data/test.jsonl,5669555,f83caf78867fd81c714342fc27c6196ddb2707ec0930149de84dbe4d0242de81,https://huggingface.co/datasets/vharatian/Robo-SWE/resolve/bbc22b944fa353cdd5016d044b23b63d2af6329b/data/test.jsonl,not redistributed; contains upstream issue and patch text
+results/complete-cycles.csv,784630,836bbe194ac7430b16ba915e72d02b18b0a35fb13c018493d79dbfb14e852628,https://huggingface.co/datasets/vharatian/Robo-SWE/resolve/bbc22b944fa353cdd5016d044b23b63d2af6329b/results/complete-cycles.csv,not redistributed; derived summary included
+results/summary.json,3243,5d1db5818f07c13184bd671818070acf697c05719876964456f6d7537ad346a5,https://huggingface.co/datasets/vharatian/Robo-SWE/resolve/bbc22b944fa353cdd5016d044b23b63d2af6329b/results/summary.json,not redistributed; derived summary included
+LICENSE,1252,f20213eaf1f3368ccd675a488fc36bcb8cee46ec2c049c7172a56bd4097bdd02,https://huggingface.co/datasets/vharatian/Robo-SWE/resolve/bbc22b944fa353cdd5016d044b23b63d2af6329b/LICENSE,redistributed as LICENSE-source.txt
+MANIFEST.json,66131,1d0b366c0a988bf36cb100512adf8ba33708daad8983f3c1f740c80ff38891fb,https://huggingface.co/datasets/vharatian/Robo-SWE/resolve/bbc22b944fa353cdd5016d044b23b63d2af6329b/MANIFEST.json,not redistributed; total package size cited

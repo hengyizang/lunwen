@@ -1,0 +1,16 @@
+{
+  "archive_sha256": "73e68cc119109a68557b969a6ded390ba01eb15f0519c876c1ffa691d4b688f6",
+  "upstream_member_sha256": {
+    "fault_dataset.csv": "d80d0bdb9bb338dbf5646b98a608c0f0c4b8a9dfd21bef497e3e887904b2ad01",
+    "fault_dataset_10800.csv": "dc90fe2ddad773df21a4c3af655be6745433139c05deed11b40c00a2b507166c",
+    "fault_dataset_manifest.csv": "61239dd8b0aaa6eb1c9ec1ca7ed708d312e0972ef6c436862a6a1db40e3b5875",
+    "README.md": "4dd9afba4345bba6c5dc20782671350dba8d1e2ff6aec8a5bc5db05b1eff684e"
+  },
+  "member_names": [
+    "README.md",
+    "fault_dataset.csv",
+    "fault_dataset_10800.csv",
+    "fault_dataset_manifest.csv",
+    "SHA256SUMS.txt"
+  ]
+}

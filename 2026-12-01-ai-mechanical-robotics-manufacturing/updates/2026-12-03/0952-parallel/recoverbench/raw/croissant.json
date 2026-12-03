@@ -1,0 +1,851 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "RecoverBench",
+  "description": "RecoverBench: 1,360 evaluation scenes (10 per task-subtype cell for all 136 feasible cells), 5,038 training scenes and a recovery corpus of 10,598 recovery trajectories in total (1,641 collected recovery trajectories and 8,957 trajectories augmented from human demonstrations). The release has four archives: eval_data.tar, training_scenes.tar, training_data.tar and recovery_mimicgen_generated.tar. Evaluation restores the stored post_sim_state, takes one neutral action to obtain the first observation (not counted), runs at most 500 environment steps and counts a scene as recovered as soon as the task-success predicate first holds (first-success rule), with one rollout per scene. Recovery-policy training data (successful recovery trajectories generated from training error scenes) can be regenerated with error_benchmark/scripts/augmentation/3c_generate_from_error_scene.py in the code repository. Camera images (256x256) are stored in demonstration NPZ files where present, with alignment and rendering provenance; evaluation scenes contain no images.",
+  "url": "https://huggingface.co/datasets/ErrorRecovery/ErrorRecoveryBenchmark",
+  "license": "https://opensource.org/licenses/MIT",
+  "version": "1.2.0",
+  "keywords": [
+    "robotics",
+    "manipulation",
+    "error recovery",
+    "benchmark",
+    "imitation learning",
+    "MuJoCo",
+    "robosuite",
+    "teleoperation"
+  ],
+  "creator": [
+    {
+      "@type": "Person",
+      "name": "Zijia Tang",
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "Duke University"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Ganlong Zhao",
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "The Chinese University of Hong Kong"
+        },
+        {
+          "@type": "Organization",
+          "name": "Centre for Perceptual and Interactive Intelligence"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Xingping Chen",
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "Sun Yat-sen University"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Junye Chen",
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "Sun Yat-sen University"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Zihao Mo",
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "Sun Yat-sen University"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Zedi Wang",
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "Sun Yat-sen University"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Guanbin Li",
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "Sun Yat-sen University"
+        },
+        {
+          "@type": "Organization",
+          "name": "Shenzhen Loop Area Institute"
+        },
+        {
+          "@type": "Organization",
+          "name": "Guangdong Key Laboratory of Big Data Analysis and Processing"
+        }
+      ]
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "eval_data.tar",
+      "name": "eval_data.tar",
+      "contentUrl": "https://huggingface.co/datasets/ErrorRecovery/ErrorRecoveryBenchmark/resolve/v1.2.0/eval_data.tar",
+      "encodingFormat": "application/x-tar",
+      "contentSize": "26173440 B",
+      "sha256": "0c2e732286d623a4f437b55996a78f3e3c0d6260d093c839d2524dd65d2182b0"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "training_scenes.tar",
+      "name": "training_scenes.tar",
+      "contentUrl": "https://huggingface.co/datasets/ErrorRecovery/ErrorRecoveryBenchmark/resolve/v1.2.0/training_scenes.tar",
+      "encodingFormat": "application/x-tar",
+      "contentSize": "99297280 B",
+      "sha256": "ddac00ac207f02d6360fb8990ad9c22cc182c0d8b8e88f196859803c80b61740"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "training_data.tar",
+      "name": "training_data.tar",
+      "contentUrl": "https://huggingface.co/datasets/ErrorRecovery/ErrorRecoveryBenchmark/resolve/v1.2.0/training_data.tar",
+      "encodingFormat": "application/x-tar",
+      "contentSize": "8908974080 B",
+      "sha256": "0f85d555232a90d1a19fb7231453349a549c1532faaad953787ca94928eba590"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "recovery_mimicgen_generated.tar",
+      "name": "recovery_mimicgen_generated.tar",
+      "contentUrl": "https://huggingface.co/datasets/ErrorRecovery/ErrorRecoveryBenchmark/resolve/v1.2.0/recovery_mimicgen_generated.tar",
+      "encodingFormat": "application/x-tar",
+      "contentSize": "126136320 B",
+      "sha256": "9f212d9b4c846578050a46d8cbb0e9c3cb9c880487a5b928c71ed58317fc6268"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "eval_scenes-index",
+      "name": "eval_scenes.csv",
+      "contentUrl": "https://huggingface.co/datasets/ErrorRecovery/ErrorRecoveryBenchmark/resolve/v1.2.0/eval_scenes.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "7e63bea4bbc179d460980adbb654f774a8463db2fbd17b6135e2baef416b316b"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "training_scenes-index",
+      "name": "training_scenes.csv",
+      "contentUrl": "https://huggingface.co/datasets/ErrorRecovery/ErrorRecoveryBenchmark/resolve/v1.2.0/training_scenes.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "aac0dc8a3006f1169707f9caaa91f761c106093debd987cc4a1c651ae28dc869"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "recovery_demos-index",
+      "name": "recovery_demos.csv",
+      "contentUrl": "https://huggingface.co/datasets/ErrorRecovery/ErrorRecoveryBenchmark/resolve/v1.2.0/recovery_demos.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "1186b95296f55ab252bad21cb38c15bf10b2b045a0f8b55e7b003db9634513db"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "mimicgen_generated-index",
+      "name": "mimicgen_generated.csv",
+      "contentUrl": "https://huggingface.co/datasets/ErrorRecovery/ErrorRecoveryBenchmark/resolve/v1.2.0/mimicgen_generated.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "59ee2395ba39cf0cbc1f651ffbc9a07d6ab5c25c87b6235140e4436b757833a5"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "repair_manifest.json",
+      "name": "repair_manifest.json",
+      "contentUrl": "https://huggingface.co/datasets/ErrorRecovery/ErrorRecoveryBenchmark/resolve/v1.2.0/repair_manifest.json",
+      "encodingFormat": "application/json",
+      "sha256": "7f066202e9a8c6b53084d6c54a04ae90ded127867e12368dd940e6e2564bd744"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "eval_scene_ids.tsv",
+      "name": "eval_scene_ids.tsv",
+      "contentUrl": "https://huggingface.co/datasets/ErrorRecovery/ErrorRecoveryBenchmark/resolve/v1.2.0/eval_scene_ids.tsv",
+      "encodingFormat": "text/plain",
+      "sha256": "58942027c1653d3826f83a3c2cd77c2fac4facd4c93a6906c81e2cfb9bc5fe4f"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "excluded_backfill_scene_ids.txt",
+      "name": "excluded_backfill_scene_ids.txt",
+      "contentUrl": "https://huggingface.co/datasets/ErrorRecovery/ErrorRecoveryBenchmark/resolve/v1.2.0/excluded_backfill_scene_ids.txt",
+      "encodingFormat": "text/plain",
+      "sha256": "808e91ed8d8054973b3db80ef5320d14ccb8dbf70d33ef6c50e59cf404d56438"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "eval_scenes",
+      "name": "eval_scenes",
+      "description": "Index of eval_data.tar: one row per NPZ file. Load arrays separately with NumPy. Empty fields mean absent metadata.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "eval_scenes/archive_member",
+          "name": "archive_member",
+          "description": "archive member",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "eval_scenes-index"
+            },
+            "extract": {
+              "column": "archive_member"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "eval_scenes/task_name",
+          "name": "task_name",
+          "description": "task name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "eval_scenes-index"
+            },
+            "extract": {
+              "column": "task_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "eval_scenes/scene_id",
+          "name": "scene_id",
+          "description": "scene id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "eval_scenes-index"
+            },
+            "extract": {
+              "column": "scene_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "eval_scenes/error_name",
+          "name": "error_name",
+          "description": "error name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "eval_scenes-index"
+            },
+            "extract": {
+              "column": "error_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "eval_scenes/degree",
+          "name": "degree",
+          "description": "degree",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "eval_scenes-index"
+            },
+            "extract": {
+              "column": "degree"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "eval_scenes/demo_id",
+          "name": "demo_id",
+          "description": "demo id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "eval_scenes-index"
+            },
+            "extract": {
+              "column": "demo_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "eval_scenes/num_steps",
+          "name": "num_steps",
+          "description": "num steps",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "eval_scenes-index"
+            },
+            "extract": {
+              "column": "num_steps"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "eval_scenes/success",
+          "name": "success",
+          "description": "success",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "eval_scenes-index"
+            },
+            "extract": {
+              "column": "success"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "eval_scenes/read_error",
+          "name": "read_error",
+          "description": "read error",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "eval_scenes-index"
+            },
+            "extract": {
+              "column": "read_error"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "training_scenes",
+      "name": "training_scenes",
+      "description": "Index of training_scenes.tar: one row per NPZ file. Load arrays separately with NumPy. Empty fields mean absent metadata.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "training_scenes/archive_member",
+          "name": "archive_member",
+          "description": "archive member",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "training_scenes-index"
+            },
+            "extract": {
+              "column": "archive_member"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "training_scenes/task_name",
+          "name": "task_name",
+          "description": "task name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "training_scenes-index"
+            },
+            "extract": {
+              "column": "task_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "training_scenes/scene_id",
+          "name": "scene_id",
+          "description": "scene id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "training_scenes-index"
+            },
+            "extract": {
+              "column": "scene_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "training_scenes/error_name",
+          "name": "error_name",
+          "description": "error name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "training_scenes-index"
+            },
+            "extract": {
+              "column": "error_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "training_scenes/degree",
+          "name": "degree",
+          "description": "degree",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "training_scenes-index"
+            },
+            "extract": {
+              "column": "degree"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "training_scenes/demo_id",
+          "name": "demo_id",
+          "description": "demo id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "training_scenes-index"
+            },
+            "extract": {
+              "column": "demo_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "training_scenes/num_steps",
+          "name": "num_steps",
+          "description": "num steps",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "training_scenes-index"
+            },
+            "extract": {
+              "column": "num_steps"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "training_scenes/success",
+          "name": "success",
+          "description": "success",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "training_scenes-index"
+            },
+            "extract": {
+              "column": "success"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "training_scenes/read_error",
+          "name": "read_error",
+          "description": "read error",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "training_scenes-index"
+            },
+            "extract": {
+              "column": "read_error"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "recovery_demos",
+      "name": "recovery_demos",
+      "description": "Index of training_data.tar: one row per NPZ file. Load arrays separately with NumPy. Empty fields mean absent metadata.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "recovery_demos/archive_member",
+          "name": "archive_member",
+          "description": "archive member",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "recovery_demos-index"
+            },
+            "extract": {
+              "column": "archive_member"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "recovery_demos/task_name",
+          "name": "task_name",
+          "description": "task name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "recovery_demos-index"
+            },
+            "extract": {
+              "column": "task_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "recovery_demos/scene_id",
+          "name": "scene_id",
+          "description": "scene id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "recovery_demos-index"
+            },
+            "extract": {
+              "column": "scene_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "recovery_demos/error_name",
+          "name": "error_name",
+          "description": "error name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "recovery_demos-index"
+            },
+            "extract": {
+              "column": "error_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "recovery_demos/degree",
+          "name": "degree",
+          "description": "degree",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "recovery_demos-index"
+            },
+            "extract": {
+              "column": "degree"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "recovery_demos/demo_id",
+          "name": "demo_id",
+          "description": "demo id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "recovery_demos-index"
+            },
+            "extract": {
+              "column": "demo_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "recovery_demos/num_steps",
+          "name": "num_steps",
+          "description": "num steps",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "recovery_demos-index"
+            },
+            "extract": {
+              "column": "num_steps"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "recovery_demos/success",
+          "name": "success",
+          "description": "success",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "recovery_demos-index"
+            },
+            "extract": {
+              "column": "success"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "recovery_demos/read_error",
+          "name": "read_error",
+          "description": "read error",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "recovery_demos-index"
+            },
+            "extract": {
+              "column": "read_error"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "mimicgen_generated",
+      "name": "mimicgen_generated",
+      "description": "Index of recovery_mimicgen_generated.tar: one row per NPZ file. Load arrays separately with NumPy. Empty fields mean absent metadata.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "mimicgen_generated/archive_member",
+          "name": "archive_member",
+          "description": "archive member",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "mimicgen_generated-index"
+            },
+            "extract": {
+              "column": "archive_member"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "mimicgen_generated/task_name",
+          "name": "task_name",
+          "description": "task name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "mimicgen_generated-index"
+            },
+            "extract": {
+              "column": "task_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "mimicgen_generated/scene_id",
+          "name": "scene_id",
+          "description": "scene id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "mimicgen_generated-index"
+            },
+            "extract": {
+              "column": "scene_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "mimicgen_generated/error_name",
+          "name": "error_name",
+          "description": "error name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "mimicgen_generated-index"
+            },
+            "extract": {
+              "column": "error_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "mimicgen_generated/degree",
+          "name": "degree",
+          "description": "degree",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "mimicgen_generated-index"
+            },
+            "extract": {
+              "column": "degree"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "mimicgen_generated/demo_id",
+          "name": "demo_id",
+          "description": "demo id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "mimicgen_generated-index"
+            },
+            "extract": {
+              "column": "demo_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "mimicgen_generated/num_steps",
+          "name": "num_steps",
+          "description": "num steps",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "mimicgen_generated-index"
+            },
+            "extract": {
+              "column": "num_steps"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "mimicgen_generated/success",
+          "name": "success",
+          "description": "success",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "mimicgen_generated-index"
+            },
+            "extract": {
+              "column": "success"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "mimicgen_generated/read_error",
+          "name": "read_error",
+          "description": "read error",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "mimicgen_generated-index"
+            },
+            "extract": {
+              "column": "read_error"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "dateModified": "2026-11-03",
+  "isLiveDataset": false,
+  "rai:dataCollection": "All data are generated in MuJoCo 2.3.2 simulation with robosuite 1.4.1 @ c848ca84 (local patch), following MimicGen task environments (Sawyer for pick_place, Panda for the other five tasks). Error scenes are created by injecting 12 Error Skills (24 subtypes, commanded degrees D0/D1) into clean MimicGen source demonstrations, followed by 20 further neutral-action settle steps and skill-specific validation. Each scene stores the pre-injection sim_state and the settled post-injection post_sim_state, with JSON metadata (RNG state, environment fingerprint, labels); evaluation restores post_sim_state directly. Recovery demonstrations were teleoperated by the authors with a SpaceMouse from training-pool error scenes; generated trajectories were produced with the MimicGen data generator from training error scenes, and augmented trajectories by MimicGen-style subtask warping or by replaying the recorded actions from the recorded error state, kept when the task succeeds. The released observations depict simulated scenes.",
+  "rai:personalSensitiveInformation": "None. The demonstrations were teleoperated by the authors and no operator identity is recorded. Scene JSON metadata keep the recorded generation-time source path of the clean demonstration file (dataset.dataset_path), an internal cluster path whose directory names include cluster account names and an author's home-directory name; it is provenance only and is not needed to load or restore a scene.",
+  "rai:dataBiases": "The error distribution follows the taxonomy, the commanded D0/D1 ranges and the quota scheduler, not natural failure frequencies. Human demonstrations come from a small group of operators (the authors) and reflect their teleoperation style. Two arms are used (Sawyer for pick_place, Panda for the other five tasks).",
+  "rai:dataLimitations": "Simulation-only (MuJoCo 2.3.2, robosuite 1.4.1) with six tasks, two arms and 12 injected error types. Evaluation and training scenes are different scenes (no shared scene ID and no identical stored post_sim_state, checked with a SHA-256 state hash) generated from a shared pool of clean source demonstrations, and the reported evaluation uses one rollout per scene.",
+  "rai:dataUseCases": "Intended for evaluating and comparing how manipulation policies recover from standardized, reproducible post-error simulator states, and for training and analysing recovery behaviour with the recovery corpus. Out of scope: estimating how often errors occur in real or natural policy rollouts, certifying the safety of physical robots, or claims about real-world performance without sim-to-real validation.",
+  "rai:dataSocialImpact": "Supports transparent, reproducible evaluation of robot failure recovery. Report Normal SR (clean-start success over 50 episodes per task following MimicGen's evaluation setting, per-task horizons capped at 500 steps) together with the Recovery Success Rate.",
+  "rai:dataReleaseMaintenancePlan": "Maintained by the authors. Data are hosted on Hugging Face and code on GitHub, in versioned releases with SHA256SUMS (this version: revision tag v1.2.0); errata and issues go through the GitHub issue tracker and the Hugging Face Community tab.",
+  "rai:hasSyntheticData": true,
+  "prov:wasDerivedFrom": [
+    {
+      "@id": "https://huggingface.co/datasets/amandlek/mimicgen_datasets"
+    }
+  ],
+  "prov:wasGeneratedBy": {
+    "@type": "prov:Activity",
+    "name": "RecoverBench simulation, teleoperation and augmentation pipeline",
+    "description": "Replay clean MimicGen source demonstrations, inject parameterized Error Skills, settle and validate, snapshot simulator states, collect SpaceMouse recoveries on training scenes, and generate and augment recovery trajectories with MimicGen-based tooling. See DATASHEET.md for collection and validation procedures; archive members and hashes are recorded in release_inventory.json (at the dataset root on Hugging Face; under metadata/ in the code repository)."
+  },
+  "citeAs": "Zijia Tang, Ganlong Zhao, Xingping Chen, Junye Chen, Zihao Mo, Zedi Wang, Guanbin Li. RecoverBench: A Systematic Benchmark for Error Recovery in Robotic Manipulation. NeurIPS 2026, Evaluations and Datasets Track (accepted).",
+  "funder": [
+    {
+      "@type": "Organization",
+      "name": "National Natural Science Foundation of China"
+    },
+    {
+      "@type": "Organization",
+      "name": "Shenzhen Loop Area Institute"
+    }
+  ],
+  "datePublished": "2026-10-21"
+}

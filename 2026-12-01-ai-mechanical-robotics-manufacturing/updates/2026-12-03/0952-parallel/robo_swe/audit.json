@@ -1,0 +1,39 @@
+{
+  "revision": "bbc22b944fa353cdd5016d044b23b63d2af6329b",
+  "tasks": 236,
+  "repositories": 28,
+  "domain_counts": {
+    "Algorithms": 32,
+    "ROS": 103,
+    "Simulation": 63,
+    "Learning": 38
+  },
+  "merge_year_counts": {
+    "2025": 50,
+    "2026": 153,
+    "2023": 8,
+    "2024": 23,
+    "2022": 2
+  },
+  "automated_review_counts": {
+    "unfair": 21,
+    "questionable": 13,
+    "not_reviewed": 188,
+    "minor_issues": 14
+  },
+  "not_clean_automated_review": 48,
+  "commercial_notice_tasks": 7,
+  "top_five_repository_tasks": 133,
+  "fail_to_pass_tests": 1075,
+  "pass_to_pass_tests": 18638,
+  "complete_cycle_attempts": 4248,
+  "complete_cycles_per_task": 18,
+  "complete_release_bytes": 2743793389,
+  "source_sha256": {
+    "data__test.jsonl": "f83caf78867fd81c714342fc27c6196ddb2707ec0930149de84dbe4d0242de81",
+    "results__complete-cycles.csv": "836bbe194ac7430b16ba915e72d02b18b0a35fb13c018493d79dbfb14e852628",
+    "results__summary.json": "5d1db5818f07c13184bd671818070acf697c05719876964456f6d7537ad346a5",
+    "LICENSE": "f20213eaf1f3368ccd675a488fc36bcb8cee46ec2c049c7172a56bd4097bdd02",
+    "MANIFEST.json": "1d0b366c0a988bf36cb100512adf8ba33708daad8983f3c1f740c80ff38891fb"
+  }
+}

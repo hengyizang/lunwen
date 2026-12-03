@@ -1,0 +1,5 @@
+source,role,version_or_date,url,verified_fact
+Zenodo record,official dataset landing page,v1 published 2026-09-18; modified 2026-09-24,https://zenodo.org/records/14998203,"13 products; official prose says 2385 images; CC BY-NC-SA 4.0"
+Zenodo API,official machine-readable metadata,record 14998203,https://zenodo.org/api/records/14998203,"ZIP 2789764159 bytes; MD5 1972b1a5e0bd74db68cc442a40ed0501"
+IEEE Access,version of record,Crossref record created 2026-09-24,https://doi.org/10.1109/ACCESS.2026.3736478,"volume 14 pages 147473-147489; DOI and authors"
+Semantic Scholar,publisher-licensed abstract snapshot,retrieved 2026-12-03,https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/ACCESS.2026.3736478,"paper abstract reports 2384 images and 94.1 percent image AUROC"

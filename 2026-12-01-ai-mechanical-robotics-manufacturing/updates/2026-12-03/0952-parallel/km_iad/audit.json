@@ -1,0 +1,12 @@
+{
+  "archive_bytes": 2789764159,
+  "archive_md5_verified": false,
+  "products": 13,
+  "train_good_images": 1603,
+  "test_good_images": 288,
+  "test_anomaly_images": 493,
+  "total_product_images": 2384,
+  "pixel_masks": 493,
+  "exact_train_or_test_duplicate_groups_by_size_and_crc32": 0,
+  "license_text": "The data is released under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).\r\n\r\nhttps://creativecommons.org/licenses/by-nc-sa/4.0/"
+}

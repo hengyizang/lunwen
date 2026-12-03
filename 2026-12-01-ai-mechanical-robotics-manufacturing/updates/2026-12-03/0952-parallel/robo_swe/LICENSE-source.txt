@@ -1,0 +1,21 @@
+ROBO-SWE — component-specific licensing
+
+1. Original ROBO-SWE metadata, annotations and documentation: Creative Commons
+Attribution 4.0 International (CC BY 4.0), to the extent the ROBO-SWE authors own
+and may license those rights. https://creativecommons.org/licenses/by/4.0/
+
+2. Original ROBO-SWE release tools and harness code: Apache License 2.0, to the
+extent the ROBO-SWE authors own and may license those rights.
+https://www.apache.org/licenses/LICENSE-2.0
+
+3. Third-party source code, reference patches, developer tests, documentation,
+issue text and other upstream material are excluded from those grants. Their
+applicable upstream permissions, copyright notices and license terms remain in
+force. The source inventory identifies pinned commits and retained license files.
+Repository-level labels do not establish that every issue, asset or vendored
+component has the same license. This release does not grant rights the authors
+do not hold or guarantee suitability for a particular downstream use.
+
+4. MowgliNext license files include a commercial-use notice in addition to GPLv3.
+Preserve the complete upstream text and flag this component separately; do not
+label it as unrestricted GPL-only or apply that restriction to unrelated tasks.

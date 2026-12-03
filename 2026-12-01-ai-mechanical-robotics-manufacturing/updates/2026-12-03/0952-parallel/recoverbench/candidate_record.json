@@ -1,0 +1,32 @@
+{
+  "domain_zh": "机器人",
+  "dataset_title": "RecoverBench: A Systematic Benchmark for Error Recovery in Robotic Manipulation",
+  "official_url": "https://huggingface.co/datasets/ErrorRecovery/ErrorRecoveryBenchmark",
+  "doi": "",
+  "version_or_revision": "v1.2.0 / f2f9cfe9ad2135f40c0b47a70269cc806541b58d",
+  "first_release_date": "2026-07-26",
+  "version_release_date": "2026-11-04",
+  "repository_snapshot_date": "2026-12-03",
+  "data_origin_zh": "MuJoCo/robosuite仿真错误状态与恢复轨迹",
+  "count": 10598,
+  "unit_zh": "恢复轨迹；另有1360个固定评估场景",
+  "dataset_license": "RecoverBench错误场景与恢复轨迹MIT；MimicGen来源数据CC BY 4.0；引入代码保留上游许可",
+  "relationship_zh": "论文直接训练及评估",
+  "access_zh": "Hugging Face固定v1.2.0公开下载；全包约9.2GB，本批完整核验评估与训练场景包并重分发12条代表场景",
+  "scope_note_zh": "六项仿真任务、12类错误技能、两个难度。10598条由973条人工、668条MimicGen生成与8957条增强轨迹组成。训练与评估错误后状态零重合，但106条基础干净轨迹跨两边共用；训练池有12组两两重复状态。",
+  "ai_model_zh": "BC-RNN、π0.5，均含Nominal FT与Recovery变体；另有OpenVLA-7B局部复核",
+  "tested_protocol_or_result_zh": "1360个场景各运行一次、最多500环境步、首次成功判据；π0.5 Recovery六任务非加权平均RSR 48.6%，pick_place 31.7%，stack 76.7%。",
+  "evidence_type_zh": "NeurIPS论文与官方评估协议；本轮完整场景包逐文件审计",
+  "ai_evidence_url": "https://neurips.cc/virtual/2026/poster/139223",
+  "paper": {
+    "title": "RecoverBench: A Systematic Benchmark for Error Recovery in Robotic Manipulation",
+    "authors_bibtex": "Tang, Zijia and Zhao, Ganlong and Chen, Xingping and Chen, Junye and Mo, Zihao and Wang, Zedi and Li, Guanbin",
+    "venue": "NeurIPS 2026 Evaluations and Datasets Track",
+    "publication_type": "conference",
+    "primary_date": "2026",
+    "date_type_zh": "会议接收年份；官方页面未给本轮可核验的精确上线日",
+    "canonical_url": "https://neurips.cc/virtual/2026/poster/139223",
+    "method_zh": "构造可恢复错误状态，评测BC-RNN与π0.5的常规及恢复监督变体。",
+    "limitation_zh": "仅仿真；每场景单次随机rollout；评估场景集中于109条基础轨迹，场景级样本不独立。"
+  }
+}

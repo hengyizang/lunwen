@@ -1,0 +1,7 @@
+candidate,direction,decision,reason,delivery
+Heat-exchanger manifold CFD,AI × 机械,include,"公开36个开发CFD工况和6个确认工况；可重算分组模型并保留失败的GPR确认结果",D71
+RecoverBench v1.2.0,AI × 机器人,include,"公开训练/评估场景、恢复轨迹、模型协议和固定版本；完成状态哈希与基础轨迹复用审计",D72/P68
+PMSM current-sampling channel,AI × 机电一体化,include_with_scope_exception,"可完整复算特征窗MLP，但没有原始电流波形或int8部署物；仅作为特征窗口基准",D73
+KM-IAD,AI × 智能制造,include,"真实工业图像、像素掩码、许可与配套AI实验齐全；纠正官方计数并披露本轮未全量复算2.79GB ZIP MD5",D74/P69
+Robo-SWE,AI × 机器人,include,"236项真实机器人软件修复任务和4248次固定评估；按组件许可只交付安全派生索引",D75/P70
+UMFDD v2,AI × 机械/故障诊断,defer,"约8.06GB；本轮未完成来源许可、源设备分组和source-held-out划分核验，不进入主清单",-

@@ -1,0 +1,7 @@
+task,evaluation_scenes,training_scenes,evaluation_source_trajectories,training_source_trajectories,shared_source_trajectories,max_eval_scenes_per_source,max_train_scenes_per_source
+Coffee,200,200,20,18,18,15,24
+PickPlace,240,2080,10,10,10,35,257
+Stack,240,2079,20,20,20,26,184
+StackThree,240,240,20,20,20,19,25
+Threading,200,199,19,19,18,20,21
+ThreePieceAssembly,240,240,20,20,20,24,26

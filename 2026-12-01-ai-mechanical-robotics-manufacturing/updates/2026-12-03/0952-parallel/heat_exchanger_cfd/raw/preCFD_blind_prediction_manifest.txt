@@ -1,0 +1,31 @@
+PRE-CFD BLIND PREDICTION MANIFEST
+=================================
+
+Prediction created: 2026-09-19 17:42:40
+
+These predictions were generated before inspection of the prospective CFD confirmation results.
+The six CFD confirmation cases must NOT be used to refit or tune the surrogate models before comparison.
+
+Unseen collector diameters:
+Dc = 19.50 mm
+Dc = 20.50 mm
+
+Mass-flow rates:
+0.076, 0.092, 0.106 kg/s
+
+Fixed predictive geometry:
+A = 60.0 mm
+Din = 14.30 mm
+N = 3
+
+Selected pressure-drop model: Additive RSM
+Development LOGO R2 = 0.99812
+Development LOGO RMSE = 12.992 Pa
+Development LOGO MAE = 8.848 Pa
+
+Selected maximum-deviation model: GPR
+Development LOGO R2 = 0.65517
+Development LOGO RMSE = 0.007069 dimensionless
+Development LOGO MAE = 0.005453 dimensionless
+
+These development metrics are NOT prospective CFD confirmation metrics.

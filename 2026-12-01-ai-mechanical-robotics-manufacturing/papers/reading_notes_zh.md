@@ -587,3 +587,28 @@ RoboInF-4K v1.0.0 于 2026-11-23 发布。原始设计的 4,242 个 clear 案例
 
 
 同批复查既有数据：[D67 跨反转模式的 56 个配对工况](../updates/2026-12-03/0900-parallel/servo/) 与 [D68 训练量相同、测试切削相同的材料留出](../updates/2026-12-03/0900-parallel/turning/)。
+
+
+### D71 · Data and MATLAB Code for Geometry-Grouped Machine Learning and Prospective CFD Validation of Heat Exchanger Manifold Designs
+
+开发集留一几何复算Additive RSM R² 0.99848。六例冻结预测中压降MAE 4.372 Pa、R² 0.99961；最大流量偏差GPR MAE 0.355百分点、R² -0.57855、MAPE 45.09%。 36个开发工况只来自12个几何体各3档流量，必须按几何分组。六例只改变到未见的19.5/20.5 mm集流管直径，不代表未见拓扑。盲测时间先后只有作者文件声明，没有独立可信时间戳。 [本轮证据](../updates/2026-12-03/0952-parallel/heat_exchanger_cfd/)
+
+
+### D72 · RecoverBench: A Systematic Benchmark for Error Recovery in Robotic Manipulation
+
+1360场景各运行一次、最多500环境步、首次成功判据；π0.5 Recovery六任务非加权平均RSR 48.6%，pick_place 31.7%，stack 76.7%。 六项仿真任务、12类错误技能、两个难度。10598条由973条人工、668条MimicGen生成与8957条增强轨迹组成。训练与评估错误后状态零重合，但106条基础干净轨迹跨两边共用；训练池有12组两两重复状态。 [本轮证据](../updates/2026-12-03/0952-parallel/recoverbench/)
+
+
+### D73 · Dataset for integer-cycle aligned windowing and int8 fault diagnosis of a PMSM current-sampling channel
+
+两周期窗LOCO Macro-F1 0.999111，复现发布页0.9991；留一速度0.999037，留一电流命令降至0.409142。固定256点窗LOCO 0.980252、留一电流0.335910。 54个连续采集条件；13500行只有4994个唯一十维向量，但精确重复都限于同一条件，LOCO折间零逐值重合。没有训练脚本、模型、int8权重、固件、延迟或flash记录，标题中的int8部署不可核验。 [本轮证据](../updates/2026-12-03/0952-parallel/pmsm_current/)
+
+
+### D74 · KM-IAD
+
+正常图训练、正常与真实异常图测试；论文摘要报告图像级AUROC 94.1%。本批未重训；2384产品图按ZIP CRC32与字节数无完全重复。 13产品类；压缩包实测1603正常训练、288正常测试、493异常测试。官方数据页写2385/1604，与压缩包及论文摘要各差1。493掩码中19对跨两个产品类逐字节相同，对应产品图不同。 [本轮证据](../updates/2026-12-03/0952-parallel/km_iad/)
+
+
+### D75 · Robo-SWE: An Executable Issue-Resolution Dataset Mined from Robot Software Repositories
+
+236项统一执行；当前固定版每任务18次、共4248次完整周期评估。七种设置平均解决率43.9%–56.5%；论文主要五设置的3540次实验另行表述。 103个ROS、63个模拟/物理、32个算法、38个机器人学习任务；五个仓库占133/236。48项带unfair/minor_issues/questionable自动标记，尚未人工双人核验。测试通过不等于真实机器人行为正确。 [本轮证据](../updates/2026-12-03/0952-parallel/robo_swe/)

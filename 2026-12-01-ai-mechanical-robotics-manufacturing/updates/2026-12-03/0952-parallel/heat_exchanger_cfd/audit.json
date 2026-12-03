@@ -1,0 +1,55 @@
+{
+  "official_release": {
+    "doi": "10.17632/ckxxmj37v3.1",
+    "version": 1,
+    "published": "2026-11-18",
+    "license": "CC BY 4.0",
+    "files": 10,
+    "bytes": 73636
+  },
+  "source_table": {
+    "rows": 44,
+    "geometries": 16
+  },
+  "development": {
+    "rows": 36,
+    "geometries": 12,
+    "runs_per_geometry": [
+      3
+    ],
+    "independent_numpy_logo_additive_rsm": {
+      "rmse": 11.692114764681994,
+      "mae": 7.887103435265971,
+      "mape_pct": 0.7211307628640055,
+      "max_ape_pct": 3.9704109901544595,
+      "r2": 0.9984772698129705
+    },
+    "author_manifest_logo_additive_rsm": {
+      "rmse_pa": 12.992,
+      "mae_pa": 8.848,
+      "r2": 0.99812
+    }
+  },
+  "prospective_confirmation": {
+    "rows": 6,
+    "new_collector_diameters_mm": [
+      19.5,
+      20.5
+    ],
+    "pressure_drop": {
+      "rmse": 5.206455070307099,
+      "mae": 4.372008266271034,
+      "mape_pct": 0.36258295711017297,
+      "max_ape_pct": 0.621621442619502,
+      "r2": 0.9996100324537937
+    },
+    "maximum_flow_deviation_pct": {
+      "rmse": 0.4155537995857409,
+      "mae": 0.3551938486189081,
+      "mape_pct": 45.093337656579834,
+      "max_ape_pct": 88.05340840696626,
+      "r2": -0.5785478529273715
+    }
+  },
+  "provenance_caveat": "The blind-prediction CSV and manifest state 2026-09-19, but the public repository file timestamps are 2026-11-17. This audit found no independently trusted pre-CFD timestamp, so prospective ordering relies on the authors' archived statement."
+}

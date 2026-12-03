@@ -1,0 +1,8 @@
+setup,complete_cycles,attempts,resolved,mean_resolve_rate,mean_known_cost_usd
+Sonnet 5.5 · Claude Code · Max · medium,3,708,324,0.4576271186440678,0.10450915324858757
+Opus 5.5 · Claude Code · Max · medium,3,708,400,0.5649717514124294,0.46631310536723164
+GPT-6.1 Sol · Codex · ChatGPT Pro · medium,3,708,372,0.5254237288135594,0.23230622102272724
+GPT-6 Astra · Codex · ChatGPT Pro · medium,3,708,364,0.5141242937853108,1.235534654338549
+GLM-5.3 · OpenCode · GLM Coding Plan,1,236,109,0.461864406779661,
+Kimi K3.1 Pro · OpenCode · Kimi Code plan,2,472,207,0.4385593220338983,
+GPT-6.1 Sol · Codex · ChatGPT Pro · max,3,708,383,0.5409604519774012,0.4299634918918919
