@@ -1,0 +1,24 @@
+{
+ "rank_global": [
+  "XGBoost",
+  "hybrid-ens3",
+  "RandomForest",
+  "CNN-BiGRU-ens3",
+  "Ridge(physics)"
+ ],
+ "rank_nested": [
+  "XGBoost",
+  "RandomForest",
+  "hybrid-ens3",
+  "CNN-BiGRU-ens3",
+  "Ridge(physics)"
+ ],
+ "c1_ranking_unchanged": false,
+ "c2_all_abs_dR2_below_0p03": true,
+ "max_abs_dR2": 0.029056000344858668,
+ "c3_all_gaps_at_least_0p15": false,
+ "min_gap_nested": 0.0741764506131306,
+ "verdict": "CLAIM NOT ALLOWED: nested numbers replace the global ones (rule failed: ranking, gap>=0.15)",
+ "n_tests": 1152,
+ "bootstrap": "material-cluster, 40 materials, B=2000, RandomState(0)"
+}

@@ -1,0 +1,5 @@
+model_or_method,task_scope,training_data,evaluation_unit,result,source,leakage_or_comparability_note
+GR00T N1.7,9 G1 Factory tasks,900 released demonstrations; 100/task,100 fresh simulator episodes/task; 900 total,69.4% mean success,official NVIDIA model card,All tasks and simulator families are seen during fine-tuning; evaluation seed manifest is not published
+GR00T 2,9 G1 Factory tasks,Same released 100 demonstrations/task,100 fresh simulator episodes/task; 900 total,84.7% mean success,GR00T 2 whitepaper Table 34,Newer model weights are not public as of 2026-12-03; no evaluation seed manifest or repeated-seed CI
+GR00T N1.7,PushButton paired DSRL evaluator,Frozen public G1 Factory checkpoint,300 fixed held-out episodes,61.3% (184/300),official NVIDIA DSRL model card,Evaluator and seed bank differ from the 42% result in the nine-task G1 Factory table
+GR00T N1.7 + DSRL steering actor,PushButton paired DSRL evaluator,72488 training environment steps; base frozen,Same 300 fixed held-out episodes,82.0% (246/300),official NVIDIA DSRL model card,Seeds 5050-5199 and 6000-6149 were not used for training or checkpoint choice; still same public simulator/task family

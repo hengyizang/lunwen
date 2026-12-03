@@ -1,0 +1,127 @@
+{
+ "status": "ok",
+ "model": "RandomForest",
+ "protocol": "lomo",
+ "fold": 20,
+ "material": "Haynes188",
+ "selected": {
+  "max_features": 0.5,
+  "min_samples_leaf": 3
+ },
+ "selected_index": 7,
+ "v4_selected": false,
+ "inner_rmse": [
+  0.5965787266992271,
+  0.5875880088710501,
+  0.5917217157020626,
+  0.574499728179817,
+  0.5669062526586562,
+  0.5698933195479263,
+  0.5786218867521117,
+  0.5616961545131032,
+  0.5715540654361926
+ ],
+ "grid": [
+  {
+   "max_features": 1.0,
+   "min_samples_leaf": 1
+  },
+  {
+   "max_features": 1.0,
+   "min_samples_leaf": 3
+  },
+  {
+   "max_features": 1.0,
+   "min_samples_leaf": 5
+  },
+  {
+   "max_features": 0.33,
+   "min_samples_leaf": 1
+  },
+  {
+   "max_features": 0.33,
+   "min_samples_leaf": 3
+  },
+  {
+   "max_features": 0.33,
+   "min_samples_leaf": 5
+  },
+  {
+   "max_features": 0.5,
+   "min_samples_leaf": 1
+  },
+  {
+   "max_features": 0.5,
+   "min_samples_leaf": 3
+  },
+  {
+   "max_features": 0.5,
+   "min_samples_leaf": 5
+  }
+ ],
+ "file": [
+  "Haynes188-760-A-0.00368.csv",
+  "Haynes188-760-A-0.00416.csv",
+  "Haynes188-760-A-0.00462.csv",
+  "Haynes188-760-A-0.006.csv",
+  "Haynes188-760-A-0.00768.csv",
+  "Haynes188-760-A-0.01106.csv",
+  "Haynes188-760-A-0.02784.csv",
+  "Haynes188-760-T-0.00727.csv",
+  "Haynes188-760-T-0.00972.csv",
+  "Haynes188-760-T-0.01314.csv",
+  "Haynes188-760-T-0.01321.csv",
+  "Haynes188-760-T-0.01966.csv",
+  "Haynes188-760-T-0.02917.csv",
+  "Haynes188-760-T-0.049.csv"
+ ],
+ "mat": [
+  "Haynes188",
+  "Haynes188",
+  "Haynes188",
+  "Haynes188",
+  "Haynes188",
+  "Haynes188",
+  "Haynes188",
+  "Haynes188",
+  "Haynes188",
+  "Haynes188",
+  "Haynes188",
+  "Haynes188",
+  "Haynes188",
+  "Haynes188"
+ ],
+ "y": [
+  5.286622611,
+  4.545381348,
+  4.282327499,
+  3.5627685430000002,
+  3.1522883439999996,
+  2.795880017,
+  1.9731278540000001,
+  5.1980354360000005,
+  4.256308749,
+  3.35564305,
+  3.693111115,
+  3.341236623,
+  2.992995098,
+  2.413299764
+ ],
+ "yp": [
+  4.153825859882936,
+  4.062744320355511,
+  4.000060674949745,
+  3.746578118613458,
+  3.6123673443662923,
+  3.3161978425627687,
+  3.071792503392,
+  4.3641302196664675,
+  4.284421559915579,
+  4.0477342065956465,
+  4.045262654864462,
+  3.6616898740112322,
+  3.5912567474234067,
+  3.4871131727229807
+ ],
+ "seconds": 43.8
+}

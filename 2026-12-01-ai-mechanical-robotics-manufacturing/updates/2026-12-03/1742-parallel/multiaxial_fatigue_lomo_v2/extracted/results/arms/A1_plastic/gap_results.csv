@@ -1,0 +1,7 @@
+R2_LOMO,R2_random,R2_random_sd,RMSE_LOMO,RMSE_random,model,subset,w3_LOMO,w3_random
+0.419,0.527,0.024,0.7,0.66,Ridge(physics),all-1167,54.9,56.5
+0.558,0.846,0.016,0.61,0.377,RandomForest,all-1167,60.9,84.7
+0.606,0.861,0.023,0.576,0.356,XGBoost,all-1167,66.8,90.1
+0.122,0.28,0.05,0.722,0.641,Ridge(physics),strain-914,53.8,58.6
+0.382,0.798,0.048,0.605,0.336,RandomForest,strain-914,60.9,87.9
+0.443,0.828,0.072,0.575,0.305,XGBoost,strain-914,66.8,94.4

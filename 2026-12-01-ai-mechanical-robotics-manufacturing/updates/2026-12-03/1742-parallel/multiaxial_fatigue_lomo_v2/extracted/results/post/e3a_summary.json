@@ -1,0 +1,86 @@
+{
+ "reproduction": {
+  "strain_n": 914,
+  "strain_yield": 582,
+  "stress_n": 253,
+  "stress_n_unflagged": 241,
+  "stress_exceed_vm_amp": 32,
+  "stress_exceed_vm_peak": 41,
+  "stress_unflagged_exceed_vm_amp": 21,
+  "stress_unflagged_exceed_vm_peak": 29,
+  "stress_unflagged_exceed_inphase": 35
+ },
+ "counts": {
+  "stress_criterion": "in-phase von Mises amplitude",
+  "elastic": 538,
+  "elastic_strain": 332,
+  "elastic_stress": 206,
+  "elastic_materials": 38,
+  "elastic_vm": 355,
+  "elastic_vm_materials": 25
+ },
+ "rules": {
+  "elastic": {
+   "rank_all": [
+    "XGBoost",
+    "hybrid-ens3",
+    "RandomForest",
+    "CNN-BiGRU-ens3",
+    "Ridge(physics)"
+   ],
+   "rank_elastic": [
+    "XGBoost",
+    "RandomForest",
+    "hybrid-ens3",
+    "CNN-BiGRU-ens3",
+    "Ridge(physics)"
+   ],
+   "R1_same_ranking": false,
+   "gap_RMSE_lomo_minus_random": {
+    "Ridge(physics)": 0.0014435695570603757,
+    "RandomForest": 0.17606303958252073,
+    "XGBoost": 0.1861498482561153,
+    "hybrid-ens3": 0.14583473546868425,
+    "CNN-BiGRU-ens3": 0.1697171108621499
+   },
+   "R2_gap_every_model": true,
+   "dRMSE_elastic_trained": {
+    "Ridge(physics)": -0.011751051133027435,
+    "RandomForest": -0.014198875687036594,
+    "XGBoost": 0.012847686536730074
+   },
+   "R3_no_contamination": true
+  },
+  "elastic_vm": {
+   "rank_all": [
+    "XGBoost",
+    "hybrid-ens3",
+    "RandomForest",
+    "CNN-BiGRU-ens3",
+    "Ridge(physics)"
+   ],
+   "rank_elastic": [
+    "XGBoost",
+    "RandomForest",
+    "Ridge(physics)",
+    "hybrid-ens3",
+    "CNN-BiGRU-ens3"
+   ],
+   "R1_same_ranking": false,
+   "gap_RMSE_lomo_minus_random": {
+    "Ridge(physics)": -0.006387410090373802,
+    "RandomForest": 0.16582970129692898,
+    "XGBoost": 0.17660598966965585,
+    "hybrid-ens3": 0.1552768053002177,
+    "CNN-BiGRU-ens3": 0.18556628079132842
+   },
+   "R2_gap_every_model": false,
+   "dRMSE_elastic_trained": {
+    "Ridge(physics)": -0.03570248415362243,
+    "RandomForest": -0.013764872250786486,
+    "XGBoost": 0.04430378257746348
+   },
+   "R3_no_contamination": false
+  }
+ }
+}

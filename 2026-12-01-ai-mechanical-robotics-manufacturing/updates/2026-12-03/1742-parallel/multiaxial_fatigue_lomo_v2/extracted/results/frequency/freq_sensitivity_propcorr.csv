@@ -1,0 +1,7 @@
+R2_with,R2_without,RMSE_with,RMSE_without,dR2,macroRMSE_with,macroRMSE_without,model,n_materials,n_tests,scope
+0.6408,0.6444,0.5506,0.5478,-0.0036,0.5026,0.5067,XGBoost,40,1152,all 40 materials
+0.5623,0.5842,0.6078,0.5924,-0.0219,0.5474,0.5381,RandomForest,40,1152,all 40 materials
+0.4057,0.4113,0.7083,0.7049,-0.0057,0.6875,0.682,Ridge(physics),40,1152,all 40 materials
+0.4326,0.4089,0.6695,0.6833,0.0238,0.5029,0.5067,XGBoost,16,386,single-value materials
+0.4154,0.4222,0.6795,0.6756,-0.0068,0.5458,0.5369,RandomForest,16,386,single-value materials
+0.2018,0.2292,0.794,0.7803,-0.0274,0.6724,0.6693,Ridge(physics),16,386,single-value materials

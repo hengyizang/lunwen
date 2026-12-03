@@ -1,0 +1,56 @@
+[full_mild_harmonic] train=3000 val=500 buckets=['ID', 'mid', 'far', 'xtm', 'ext']
+
+=== [full_mild_harmonic] seed 42: 训练 v15 物理分支 ===
+    [v15 s42] ep40 val_mae=0.0490
+    [v15 s42] ep80 val_mae=0.0350
+    [v15 s42] ep120 val_mae=0.0294
+    v15 用时 329s
+=== [full_mild_harmonic] seed 42: 训练 AttnLSTM 数据分支 ===
+    [attn s42] ep40 val_mae=0.0462
+    [attn s42] ep80 val_mae=0.0355
+    [attn s42] ep120 val_mae=0.0314
+    attn 用时 325s
+
+=== [full_mild_harmonic] seed 43: 训练 v15 物理分支 ===
+    [v15 s43] ep40 val_mae=0.0426
+    [v15 s43] ep80 val_mae=0.0344
+    [v15 s43] ep120 val_mae=0.0294
+    v15 用时 318s
+=== [full_mild_harmonic] seed 43: 训练 AttnLSTM 数据分支 ===
+    [attn s43] ep40 val_mae=0.0432
+    [attn s43] ep80 val_mae=0.0324
+    [attn s43] ep120 val_mae=0.0252
+    attn 用时 325s
+
+=== [full_mild_harmonic] seed 44: 训练 v15 物理分支 ===
+    [v15 s44] ep40 val_mae=0.0457
+    [v15 s44] ep80 val_mae=0.0360
+    [v15 s44] ep120 val_mae=0.0303
+    v15 用时 335s
+=== [full_mild_harmonic] seed 44: 训练 AttnLSTM 数据分支 ===
+    [attn s44] ep40 val_mae=0.0517
+    [attn s44] ep80 val_mae=0.0393
+    [attn s44] ep120 val_mae=0.0325
+    attn 用时 330s
+
+[full_mild_harmonic] 选 α: α_R=0.393 α_ψ=0.836 (val obj=0.0254, BO(GP+EI,30))
+
+============================================================================================
+变体 [full_mild_harmonic] 公平重训结果 (ε MAE, 3 seed mean±std; α_R=0.393 α_ψ=0.836)
+============================================================================================
+桶     | 融合(本方法)            | 物理v15              | 数据AttnLSTM         | far分通道
+--------------------------------------------------------------------------------------------
+ID    | 0.0227±0.0009   | 0.0261±0.0004   | 0.0269±0.0021   | 
+mid   | 0.0349±0.0016   | 0.0392±0.0008   | 0.0394±0.0037   | 
+far   | 0.0524±0.0007   | 0.0594±0.0014   | 0.0571±0.0026   | R=0.0866 ψ=0.0181
+xtm   | 0.0628±0.0009   | 0.0695±0.0025   | 0.0724±0.0033   | 
+ext   | 0.0795±0.0019   | 0.0862±0.0043   | 0.0917±0.0069   | 
+--------------------------------------------------------------------------------------------
+复制进对比表 (融合):
+  [full_mild_harmonic] ID=0.0227  mid=0.0349  far=0.0524  xtm=0.0628  ext=0.0795
+
+ckpt 存于 /Users/jingkai/Downloads/v2prime_pilot 4/matlab_eval/ckpt_kit_full_mild_harmonic
+判读:
+  · ideal 校准: 融合 far 应≈0.0492(±seed噪声), 对得上=超参对齐, 可信非理想结果
+  · 非理想变体: 看融合 MAE 比 ideal 升高多少 = 非理想真实代价(重训后, 公平)
+  · 看 α_ψ 是否仍≫α_R = 通道选择性在非理想下是否依然成立(成立=H1强证据)

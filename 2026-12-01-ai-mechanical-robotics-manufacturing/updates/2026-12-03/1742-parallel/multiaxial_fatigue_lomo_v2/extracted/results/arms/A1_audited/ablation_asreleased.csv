@@ -1,0 +1,13 @@
+MAE,config,family,macro_RMSE,median_domain_RMSE,n_eval,n_feats,pooled_R2,pooled_RMSE,within3
+0.561,FS only,ablation,0.693,0.653,1152,1,0.415,0.703,50.9
+0.575,SWT only,ablation,0.73,0.68,1152,1,0.37,0.729,50.4
+0.561,FS + SWT,ablation,0.693,0.679,1152,2,0.411,0.705,48.2
+0.572,Path only (no CP),ablation,0.719,0.686,1152,8,0.374,0.727,49.9
+0.655,Properties only,ablation,0.781,0.785,1152,6,0.2,0.822,43.6
+0.41,Physics backbone,ablation,0.493,0.486,1152,16,0.645,0.547,67.4
+0.546,FS-Basquin,classic,0.653,0.634,1152,1,0.414,0.703,53.6
+0.553,SWT-Basquin,classic,0.673,0.672,1152,1,0.413,0.704,53.0
+0.545,FS+SWT (OLS),classic,0.653,0.614,1152,2,0.419,0.7,53.7
+0.542,FS-Basquin + mode,classic,0.653,0.655,1152,2,0.426,0.696,53.3
+0.535,SWT-Basquin + mode,classic,0.66,0.649,1152,2,0.449,0.682,53.8
+0.539,FS+SWT (OLS) + mode,classic,0.653,0.641,1152,3,0.437,0.689,53.3

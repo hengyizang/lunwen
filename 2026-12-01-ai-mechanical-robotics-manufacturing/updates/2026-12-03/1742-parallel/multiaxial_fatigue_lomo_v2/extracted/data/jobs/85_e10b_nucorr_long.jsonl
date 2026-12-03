@@ -1,0 +1,6 @@
+{"arch": "hybrid", "deps": [], "hp": "v4_long", "id": "long.nucorr.hybrid.m03.k0", "kind": "lomo", "mat": "304SS", "member": 0, "seed": 0, "subset": "all", "variant": "nucorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4_long", "id": "long.nucorr.cnnbigru.m03.k0", "kind": "lomo", "mat": "304SS", "member": 0, "seed": 0, "subset": "all", "variant": "nucorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4_long", "id": "long.nucorr.hybrid.m20.k0", "kind": "lomo", "mat": "Haynes188", "member": 0, "seed": 0, "subset": "all", "variant": "nucorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4_long", "id": "long.nucorr.cnnbigru.m20.k0", "kind": "lomo", "mat": "Haynes188", "member": 0, "seed": 0, "subset": "all", "variant": "nucorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4_long", "id": "long.nucorr.hybrid.m23.k0", "kind": "lomo", "mat": "mild", "member": 0, "seed": 0, "subset": "all", "variant": "nucorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4_long", "id": "long.nucorr.cnnbigru.m23.k0", "kind": "lomo", "mat": "mild", "member": 0, "seed": 0, "subset": "all", "variant": "nucorr"}

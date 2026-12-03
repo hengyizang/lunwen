@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: If you use this archive, please cite both the archive and the article.
+title: >-
+  Audited leave-one-material-out benchmark of machine-learning models for multiaxial fatigue life prediction: code, predictions and uncertainty intervals
+type: dataset
+authors:
+  - family-names: Kuleyin
+    given-names: Hamdi
+    orcid: "https://orcid.org/0000-0001-7507-5531"
+    affiliation: Recep Tayyip Erdogan University
+  - family-names: Babu
+    given-names: Manoj
+    orcid: "https://orcid.org/0000-0003-2598-7625"
+    affiliation: WMG, University of Warwick
+  - family-names: Shekhar
+    given-names: Prashant
+    orcid: "https://orcid.org/0000-0003-2353-6740"
+    affiliation: Embry-Riddle Aeronautical University
+  - family-names: Ozkat
+    given-names: Erkan Caner
+    orcid: "https://orcid.org/0000-0003-0530-5439"
+    affiliation: Recep Tayyip Erdogan University
+license: CC-BY-4.0
+version: v2
+doi: "10.5281/zenodo.22973712"

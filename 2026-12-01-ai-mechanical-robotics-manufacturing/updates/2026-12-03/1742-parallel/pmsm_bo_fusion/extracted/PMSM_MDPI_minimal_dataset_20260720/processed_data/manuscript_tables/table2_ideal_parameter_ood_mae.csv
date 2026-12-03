@@ -1,0 +1,5 @@
+method,ID_pm10,mid_pm20,far_pm30,xtm_pm40,ext_pm50
+Physics LSTM (v15),0.0245,0.0387,0.0562,0.069,0.0889
+Attention-LSTM,0.0243,0.0375,0.0569,0.071,0.0914
+Proposed deployable fusion,0.021,0.0334,0.05,0.0612,0.0799
+SASEN adaptation,0.0211,0.0305,0.047,0.0614,0.0804

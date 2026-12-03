@@ -1,0 +1,13 @@
+{
+ "epochs": 170,
+ "best_epoch": 145,
+ "best_val": 0.07871663570404053,
+ "train_s": 21.54,
+ "n_train": 1037,
+ "n_val": 115,
+ "n_te": 326,
+ "arch": "hybrid",
+ "k": 1,
+ "seed": 101,
+ "wall_s": 21.6
+}

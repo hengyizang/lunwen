@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="975.09pt" height="385.358pt" viewBox="0 0 975.09 385.358" version="1.1">
+<rect x="0" y="0" width="100%" height="100%" fill="#ffffff" />
+<text x="92.000" y="20.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 17.5556px; font-weight: 700; text-anchor: start; fill: #333333">
+<tspan x="92.000" dy="0.000">A  Total MAE across</tspan>
+<tspan x="92.000" dy="21.945">offset buckets</tspan>
+</text>
+<rect x="92.000" y="137.000" width="273.000" height="148.000" fill="none" stroke="#333333" stroke-width="1.1" />
+<line x1="92.000" y1="261.000" x2="365.000" y2="261.000" stroke="#d3d3d3" stroke-width="1" />
+<text x="74.000" y="265.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333">0.030</text>
+<line x1="92.000" y1="231.000" x2="365.000" y2="231.000" stroke="#d3d3d3" stroke-width="1" />
+<text x="74.000" y="235.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333">0.045</text>
+<line x1="92.000" y1="201.000" x2="365.000" y2="201.000" stroke="#d3d3d3" stroke-width="1" />
+<text x="74.000" y="205.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333">0.060</text>
+<line x1="92.000" y1="171.000" x2="365.000" y2="171.000" stroke="#d3d3d3" stroke-width="1" />
+<text x="74.000" y="175.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333">0.075</text>
+<line x1="92.000" y1="141.000" x2="365.000" y2="141.000" stroke="#d3d3d3" stroke-width="1" />
+<text x="74.000" y="145.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333">0.090</text>
+<line x1="92.000" y1="285.000" x2="92.000" y2="291.000" stroke="#333333" stroke-width="1.1" />
+<text x="92.000" y="303.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: middle; fill: #333333">
+<tspan x="92.000" dy="0.000">ID</tspan>
+<tspan x="92.000" dy="18.810">10%</tspan>
+</text>
+<line x1="160.250" y1="285.000" x2="160.250" y2="291.000" stroke="#333333" stroke-width="1.1" />
+<text x="160.250" y="303.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: middle; fill: #333333">
+<tspan x="160.250" dy="0.000">mid</tspan>
+<tspan x="160.250" dy="18.810">20%</tspan>
+</text>
+<line x1="228.500" y1="285.000" x2="228.500" y2="291.000" stroke="#333333" stroke-width="1.1" />
+<text x="228.500" y="303.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: middle; fill: #333333">
+<tspan x="228.500" dy="0.000">far</tspan>
+<tspan x="228.500" dy="18.810">30%</tspan>
+</text>
+<line x1="296.750" y1="285.000" x2="296.750" y2="291.000" stroke="#333333" stroke-width="1.1" />
+<text x="296.750" y="303.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: middle; fill: #333333">
+<tspan x="296.750" dy="0.000">xtm</tspan>
+<tspan x="296.750" dy="18.810">40%</tspan>
+</text>
+<line x1="365.000" y1="285.000" x2="365.000" y2="291.000" stroke="#333333" stroke-width="1.1" />
+<text x="365.000" y="303.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: middle; fill: #333333">
+<tspan x="365.000" dy="0.000">ext</tspan>
+<tspan x="365.000" dy="18.810">50%</tspan>
+</text>
+<text x="228.500" y="354.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 16.3017px; font-weight: 400; text-anchor: middle; fill: #333333">Offset bucket</text>
+<text x="12.000" y="211.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 16.3017px; font-weight: 400; text-anchor: middle; fill: #333333" transform="rotate(-90 12.000 211.000)">MAE</text>
+<polyline points="92.000,271.900 160.250,243.520 228.500,208.620 296.750,182.960 365.000,143.100" fill="none" stroke="#d6604d" stroke-width="2.3" />
+<circle cx="92.000" cy="271.900" r="5.200" fill="#d6604d" />
+<circle cx="160.250" cy="243.520" r="5.200" fill="#d6604d" />
+<circle cx="228.500" cy="208.620" r="5.200" fill="#d6604d" />
+<circle cx="296.750" cy="182.960" r="5.200" fill="#d6604d" />
+<circle cx="365.000" cy="143.100" r="5.200" fill="#d6604d" />
+<polyline points="92.000,278.760 160.250,260.100 228.500,226.940 296.750,198.300 365.000,160.260" fill="none" stroke="#7570b3" stroke-width="2.3" />
+<rect x="86.800" y="273.560" width="10.400" height="10.400" fill="#7570b3" stroke="#7570b3" stroke-width="1" />
+<rect x="155.050" y="254.900" width="10.400" height="10.400" fill="#7570b3" stroke="#7570b3" stroke-width="1" />
+<rect x="223.300" y="221.740" width="10.400" height="10.400" fill="#7570b3" stroke="#7570b3" stroke-width="1" />
+<rect x="291.550" y="193.100" width="10.400" height="10.400" fill="#7570b3" stroke="#7570b3" stroke-width="1" />
+<rect x="359.800" y="155.060" width="10.400" height="10.400" fill="#7570b3" stroke="#7570b3" stroke-width="1" />
+<polyline points="92.000,279.000 160.250,254.200 228.500,221.000 296.750,198.600 365.000,161.200" fill="none" stroke="#2c7bb6" stroke-width="2.3" />
+<circle cx="92.000" cy="279.000" r="5.200" fill="#2c7bb6" />
+<circle cx="160.250" cy="254.200" r="5.200" fill="#2c7bb6" />
+<circle cx="228.500" cy="221.000" r="5.200" fill="#2c7bb6" />
+<circle cx="296.750" cy="198.600" r="5.200" fill="#2c7bb6" />
+<circle cx="365.000" cy="161.200" r="5.200" fill="#2c7bb6" />
+<polyline points="92.000,284.520 160.250,265.180 228.500,233.640 296.750,211.520 365.000,174.220" fill="none" stroke="#222222" stroke-width="2.3" />
+<polygon points="92.000,279.320 97.200,289.720 86.800,289.720" fill="#222222" />
+<polygon points="160.250,259.980 165.450,270.380 155.050,270.380" fill="#222222" />
+<polygon points="228.500,228.440 233.700,238.840 223.300,238.840" fill="#222222" />
+<polygon points="296.750,206.320 301.950,216.720 291.550,216.720" fill="#222222" />
+<polygon points="365.000,169.020 370.200,179.420 359.800,179.420" fill="#222222" />
+<line x1="60.000" y1="88.000" x2="90.000" y2="88.000" stroke="#d6604d" stroke-width="2.2" />
+<circle cx="75.000" cy="88.000" r="4.800" fill="#d6604d" />
+<text x="98.000" y="92.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 14.0445px; font-weight: 400; text-anchor: start; fill: #333333">PINN(v15)</text>
+<line x1="220.000" y1="88.000" x2="250.000" y2="88.000" stroke="#7570b3" stroke-width="2.2" />
+<rect x="230.200" y="83.200" width="9.600" height="9.600" fill="#7570b3" stroke="#7570b3" stroke-width="1" />
+<text x="258.000" y="92.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 14.0445px; font-weight: 400; text-anchor: start; fill: #333333">SASEN</text>
+<line x1="60.000" y1="108.000" x2="90.000" y2="108.000" stroke="#2c7bb6" stroke-width="2.2" />
+<circle cx="75.000" cy="108.000" r="4.800" fill="#2c7bb6" />
+<text x="98.000" y="112.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 14.0445px; font-weight: 400; text-anchor: start; fill: #333333">PINN(v15)+Attn</text>
+<line x1="220.000" y1="108.000" x2="250.000" y2="108.000" stroke="#222222" stroke-width="2.2" />
+<polygon points="235.000,103.200 239.800,112.800 230.200,112.800" fill="#222222" />
+<text x="258.000" y="112.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 14.0445px; font-weight: 400; text-anchor: start; fill: #333333">PINN(v15)+SASEN</text>
+<text x="470.000" y="20.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 17.5556px; font-weight: 700; text-anchor: start; fill: #333333">
+<tspan x="470.000" dy="0.000">B  Far-bucket</tspan>
+<tspan x="470.000" dy="21.945">resistance channel</tspan>
+</text>
+<rect x="455.000" y="137.000" width="195.000" height="148.000" fill="none" stroke="#333333" stroke-width="1.1" />
+<line x1="455.000" y1="271.844" x2="650.000" y2="271.844" stroke="#d3d3d3" stroke-width="1" />
+<text x="443.000" y="275.844" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333">0.064</text>
+<line x1="455.000" y1="245.533" x2="650.000" y2="245.533" stroke="#d3d3d3" stroke-width="1" />
+<text x="443.000" y="249.533" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333">0.072</text>
+<line x1="455.000" y1="219.222" x2="650.000" y2="219.222" stroke="#d3d3d3" stroke-width="1" />
+<text x="443.000" y="223.222" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333">0.080</text>
+<line x1="455.000" y1="192.911" x2="650.000" y2="192.911" stroke="#d3d3d3" stroke-width="1" />
+<text x="443.000" y="196.911" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333">0.088</text>
+<line x1="455.000" y1="166.600" x2="650.000" y2="166.600" stroke="#d3d3d3" stroke-width="1" />
+<text x="443.000" y="170.600" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333">0.096</text>
+<line x1="455.000" y1="140.289" x2="650.000" y2="140.289" stroke="#d3d3d3" stroke-width="1" />
+<text x="443.000" y="144.289" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333">0.10</text>
+<rect x="465.238" y="163.015" width="28.275" height="121.985" fill="#d6604d" stroke="#d6604d" stroke-width="0" />
+<text x="475.375" y="303.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333" transform="rotate(-28 475.375 303.000)">PINN(v15)</text>
+<rect x="513.987" y="193.898" width="28.275" height="91.102" fill="#d6604d" stroke="#d6604d" stroke-width="0" />
+<text x="524.125" y="303.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333" transform="rotate(-28 524.125 303.000)">Attn</text>
+<rect x="562.737" y="249.710" width="28.275" height="35.290" fill="#d6604d" stroke="#d6604d" stroke-width="0" />
+<text x="572.875" y="303.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333" transform="rotate(-28 572.875 303.000)">SASEN</text>
+<rect x="611.487" y="245.862" width="28.275" height="39.138" fill="#d6604d" stroke="#d6604d" stroke-width="0" />
+<text x="621.625" y="303.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333" transform="rotate(-28 621.625 303.000)">PINN(v15)+SASEN</text>
+<line x1="470.000" y1="119.000" x2="500.000" y2="119.000" stroke="#d6604d" stroke-width="2.2" />
+<circle cx="485.000" cy="119.000" r="4.800" fill="#d6604d" />
+<text x="508.000" y="123.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 14.0445px; font-weight: 400; text-anchor: start; fill: #333333">eps_R far MAE</text>
+<text x="760.000" y="20.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 17.5556px; font-weight: 700; text-anchor: start; fill: #333333">
+<tspan x="760.000" dy="0.000">C  Far-bucket</tspan>
+<tspan x="760.000" dy="21.945">flux channel</tspan>
+</text>
+<rect x="750.000" y="137.000" width="195.000" height="148.000" fill="none" stroke="#333333" stroke-width="1.1" />
+<line x1="750.000" y1="274.429" x2="945.000" y2="274.429" stroke="#d3d3d3" stroke-width="1" />
+<text x="738.000" y="278.429" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333">0.015</text>
+<line x1="750.000" y1="242.714" x2="945.000" y2="242.714" stroke="#d3d3d3" stroke-width="1" />
+<text x="738.000" y="246.714" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333">0.018</text>
+<line x1="750.000" y1="211.000" x2="945.000" y2="211.000" stroke="#d3d3d3" stroke-width="1" />
+<text x="738.000" y="215.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333">0.021</text>
+<line x1="750.000" y1="179.286" x2="945.000" y2="179.286" stroke="#d3d3d3" stroke-width="1" />
+<text x="738.000" y="183.286" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333">0.024</text>
+<line x1="750.000" y1="147.571" x2="945.000" y2="147.571" stroke="#d3d3d3" stroke-width="1" />
+<text x="738.000" y="151.571" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333">0.027</text>
+<rect x="760.237" y="271.469" width="28.275" height="13.531" fill="#2c7bb6" stroke="#2c7bb6" stroke-width="0" />
+<text x="770.375" y="303.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333" transform="rotate(-28 770.375 303.000)">PINN(v15)</text>
+<rect x="808.987" y="157.086" width="28.275" height="127.914" fill="#2c7bb6" stroke="#2c7bb6" stroke-width="0" />
+<text x="819.125" y="303.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333" transform="rotate(-28 819.125 303.000)">Attn</text>
+<rect x="857.737" y="186.369" width="28.275" height="98.631" fill="#2c7bb6" stroke="#2c7bb6" stroke-width="0" />
+<text x="867.875" y="303.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333" transform="rotate(-28 867.875 303.000)">SASEN</text>
+<rect x="906.487" y="269.566" width="28.275" height="15.434" fill="#2c7bb6" stroke="#2c7bb6" stroke-width="0" />
+<text x="916.625" y="303.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 15.0477px; font-weight: 400; text-anchor: end; fill: #333333" transform="rotate(-28 916.625 303.000)">PINN(v15)+SASEN</text>
+<line x1="765.000" y1="119.000" x2="795.000" y2="119.000" stroke="#2c7bb6" stroke-width="2.2" />
+<circle cx="780.000" cy="119.000" r="4.800" fill="#2c7bb6" />
+<text x="803.000" y="123.000" style="font-family: Arial, Helvetica, sans-serif; font-size: 14.0445px; font-weight: 400; text-anchor: start; fill: #333333">eps_psi far MAE</text>
+</svg>

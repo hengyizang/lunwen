@@ -1,0 +1,13 @@
+{
+ "epochs": 243,
+ "best_epoch": 218,
+ "best_val": 0.07620552182197571,
+ "train_s": 31.38,
+ "n_train": 1037,
+ "n_val": 115,
+ "n_te": 326,
+ "arch": "cnnbigru",
+ "k": 0,
+ "seed": 0,
+ "wall_s": 31.4
+}

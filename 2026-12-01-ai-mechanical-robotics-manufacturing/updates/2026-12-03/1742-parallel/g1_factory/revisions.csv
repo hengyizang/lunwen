@@ -1,0 +1,6 @@
+artifact,revision_or_version,first_release,current_release_or_commit,license,size_or_scope
+G1-Factory-Benchmark,c0964348 initial; current 1c5b2fb,2026-10-20,2026-11-09,Apache-2.0,900 episodes; 399896 frames; 1301623364 logical LFS bytes
+HF Parquet conversion,addbf27,2026-11-09,2026-11-09,Apache-2.0 derivative,275 MB conversion branch; representative file is byte-identical to original LFS object
+G1-Factory-GR00T-1.7,e0f5a056,2026-11-07,2026-11-07,NVIDIA Open Model License,3.144B parameters; two weight shards retained at official endpoint
+Isaac-RLPT DSRL PushButton,db50bb79,2026-11-07,2026-11-07,NVIDIA Open Model License,6.442M steering actor on frozen 3.144B base
+GR00T 2 technical report,November 2026; announced 2026-11-09,2026-11-09,2026-11-09,NVIDIA copyright; report not redistributed,135-page technical report; G1 Factory Table 34

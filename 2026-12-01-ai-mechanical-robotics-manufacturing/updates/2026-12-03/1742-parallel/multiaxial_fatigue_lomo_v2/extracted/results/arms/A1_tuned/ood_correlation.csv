@@ -1,0 +1,9 @@
+distance,model,n_domains,pearson,perm_p,spearman
+mahalanobis,hybrid-ens3,41,0.01,0.0704,-0.286
+mahalanobis,cnnbigru-ens3,41,0.329,0.7752,-0.045
+mahalanobis,XGBoost,41,0.152,0.3737,-0.143
+mahalanobis,RandomForest,41,0.16,0.3832,-0.14
+nn_euclidean,hybrid-ens3,41,0.158,0.1774,0.215
+nn_euclidean,cnnbigru-ens3,41,0.583,0.002,0.482
+nn_euclidean,XGBoost,41,0.228,0.1553,0.227
+nn_euclidean,RandomForest,41,0.324,0.1157,0.25

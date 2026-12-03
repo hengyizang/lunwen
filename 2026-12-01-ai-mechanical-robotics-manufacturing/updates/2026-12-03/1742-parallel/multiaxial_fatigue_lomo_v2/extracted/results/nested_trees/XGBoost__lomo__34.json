@@ -1,0 +1,309 @@
+{
+ "status": "ok",
+ "model": "XGBoost",
+ "protocol": "lomo",
+ "fold": 34,
+ "material": "5% chrome work roll steel",
+ "selected": {
+  "max_depth": 3,
+  "learning_rate": 0.05,
+  "n_estimators": 500
+ },
+ "selected_index": 9,
+ "v4_selected": false,
+ "inner_rmse": [
+  0.5226871298147837,
+  0.5217804911958062,
+  0.5248627534433541,
+  0.5246179514246556,
+  0.5318021923270961,
+  0.5276327043582654,
+  0.525581961837596,
+  0.5234683666356422,
+  0.5261219881272287,
+  0.5066805916425025,
+  0.5158943384377854,
+  0.5088644501354397,
+  0.5152915965166827,
+  0.5314764756242023,
+  0.5109346051574974,
+  0.5370947770048435,
+  0.53013214749246,
+  0.5413947956734438,
+  0.5540560347344987,
+  0.5557146621139691,
+  0.5544281095541065,
+  0.560249647350683,
+  0.5632281065988901,
+  0.5609823342224007,
+  0.5677890533247416,
+  0.5667887086849787,
+  0.5679041575842855
+ ],
+ "grid": [
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  }
+ ],
+ "file": [
+  "5% chrome work roll steel-3-A1.csv",
+  "5% chrome work roll steel-3-A2.csv",
+  "5% chrome work roll steel-3-A3.csv",
+  "5% chrome work roll steel-3-B1.csv",
+  "5% chrome work roll steel-3-B2.csv",
+  "5% chrome work roll steel-3-B3.csv",
+  "5% chrome work roll steel-3-C1.csv",
+  "5% chrome work roll steel-3-C2.csv",
+  "5% chrome work roll steel-3-C3.csv",
+  "5% chrome work roll steel-3-D1.csv",
+  "5% chrome work roll steel-3-D2.csv",
+  "5% chrome work roll steel-3-D3.csv",
+  "5% chrome work roll steel-3-E1.csv",
+  "5% chrome work roll steel-3-E3-1.csv",
+  "5% chrome work roll steel-3-F3.csv",
+  "5% chrome work roll steel-3-G1.csv",
+  "5% chrome work roll steel-3-E3-2.csv",
+  "5% chrome work roll steel-Ms-350+300.csv",
+  "5% chrome work roll steel-Ms-400+300.csv",
+  "5% chrome work roll steel-Ms-500+300.csv",
+  "5% chrome work roll steel-Ms-600+300.csv",
+  "5% chrome work roll steel-Ms-720-100.csv",
+  "5% chrome work roll steel-Ms-750-100.csv",
+  "5% chrome work roll steel-Ms-800-100.csv",
+  "5% chrome work roll steel-Ms-800-300.csv",
+  "5% chrome work roll steel-Ms-820-300.csv",
+  "5% chrome work roll steel-Ms-850-100.csv",
+  "5% chrome work roll steel-Ms-850-300.csv",
+  "5% chrome work roll steel-Ms-900-100.csv",
+  "5% chrome work roll steel-Ms-900-300.csv"
+ ],
+ "mat": [
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel",
+  "5% chrome work roll steel"
+ ],
+ "y": [
+  3.4834446480000003,
+  4.670190171000001,
+  4.65691234,
+  3.711554168,
+  3.781036939,
+  4.3140569189999995,
+  3.330210785,
+  4.137575634,
+  3.8382192219999998,
+  4.083860801,
+  4.660210698,
+  4.141198845,
+  4.304792016,
+  5.290230556,
+  3.9488529060000004,
+  5.094240469,
+  5.04220918,
+  6.378198879,
+  5.7156624560000004,
+  4.817281035,
+  3.541454429,
+  4.910827099,
+  5.488848135,
+  5.049365348,
+  6.417599057,
+  4.661045606,
+  3.365487985,
+  5.283549972,
+  3.534280005,
+  3.928703027
+ ],
+ "yp": [
+  3.643958806991577,
+  3.7086377143859863,
+  3.676858425140381,
+  3.539181709289551,
+  3.648730516433716,
+  3.608731746673584,
+  3.5589146614074707,
+  3.5989632606506348,
+  3.570429801940918,
+  3.7333567142486572,
+  3.770866632461548,
+  3.7371296882629395,
+  3.5898494720458984,
+  3.758222818374634,
+  3.482342481613159,
+  3.981388807296753,
+  3.75718355178833,
+  5.888528347015381,
+  5.545570373535156,
+  4.635500907897949,
+  4.301235675811768,
+  4.23703145980835,
+  4.204680919647217,
+  4.09101676940918,
+  4.239431858062744,
+  4.059729099273682,
+  3.900933265686035,
+  4.0096564292907715,
+  3.864093065261841,
+  3.9919939041137695
+ ],
+ "seconds": 117.1
+}

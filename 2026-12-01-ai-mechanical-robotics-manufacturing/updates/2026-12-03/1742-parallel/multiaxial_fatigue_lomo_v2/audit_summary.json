@@ -1,0 +1,43 @@
+{
+  "benchmark": {
+    "domains": 41,
+    "external_five_alloys": {
+      "hybrid_ens3_R2": 0.6651547265751425,
+      "hybrid_ens3_RMSE": 0.6043696043614021,
+      "n": 328
+    },
+    "nominal_materials": 40,
+    "random_forest_lomo": {
+      "R2": 0.5842,
+      "RMSE": 0.5924,
+      "n": 1152
+    },
+    "released_domain_map_tests_before_v2_removals": 1167,
+    "tests": 1152,
+    "v2_removed_records": 15,
+    "xgboost_lomo": {
+      "R2": 0.6444,
+      "RMSE": 0.5478,
+      "n": 1152
+    },
+    "xgboost_random": {
+      "R2": 0.8677,
+      "RMSE": 0.3483,
+      "n": 231
+    }
+  },
+  "candidate_status": "PASS",
+  "official_zip": {
+    "bytes": 3637607,
+    "md5": "9921e352308bceb539bd06fd2da5e9b5",
+    "sha256": "bcd06dc7a3eb87ae97830d126cacf562f3be17256aac2a7797d395965b6d286f"
+  },
+  "published_modified": "2026-11-23",
+  "record_doi": "10.5281/zenodo.24485312",
+  "release_version": "2",
+  "source_dataset_checksums": 1170,
+  "upstream_manifest": {
+    "entries_verified": 518,
+    "failures": []
+  }
+}

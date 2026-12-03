@@ -1,0 +1,4 @@
+macro_delta,macro_lomo,macro_loso,model,n_domains,n_tests,n_worse
+0.014792,0.631897,0.646689,Ridge(physics),9,323,8
+-0.012413,0.502415,0.490002,RandomForest,9,323,5
+-0.000748,0.398647,0.397899,XGBoost,9,323,5

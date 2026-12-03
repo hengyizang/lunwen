@@ -1,0 +1,100 @@
+========================================================================================
+评估 paired baselines (LSTM_paired + AttnLSTM_paired)
+========================================================================================
+Data dir: /Users/jingkai/Downloads/v2prime_pilot 4/data_matlab
+Ckpt dir: /Users/jingkai/Downloads/v2prime_pilot 4/matlab_eval/checkpoints
+Models:   ['lstm_paired', 'attn_lstm_paired']
+Seeds:    [42, 43, 44]
+
+Step 1: 加载评估数据
+  test_id       : N=500
+  test_ood_mid  : N=500
+  test_ood_far  : N=500
+
+Step 2: 评估
+
+--- Model: lstm_paired ---
+  seed 42: id=0.0425  ood_mid=0.0507  ood_far=0.0652  growth=1.5344
+  seed 43: id=0.0437  ood_mid=0.0527  ood_far=0.0668  growth=1.5291
+  seed 44: id=0.0462  ood_mid=0.0535  ood_far=0.0680  growth=1.4707
+
+--- Model: attn_lstm_paired ---
+  seed 42: id=0.0293  ood_mid=0.0377  ood_far=0.0518  growth=1.7670
+  seed 43: id=0.0334  ood_mid=0.0389  ood_far=0.0507  growth=1.5180
+  seed 44: id=0.0324  ood_mid=0.0401  ood_far=0.0526  growth=1.6260
+
+Saved paired-only results: /Users/jingkai/Downloads/v2prime_pilot 4/matlab_eval/eval_paired_results.pt
+
+========================================================================================
+Step 3: 整合已有 4 模型评估结果 → 完整 6 模型对照
+========================================================================================
+  加载已有结果: /Users/jingkai/Downloads/v2prime_pilot 4/matlab_eval/eval_results.pt
+  从 raw_results 字段提取 12 条结果
+  保存整合结果: /Users/jingkai/Downloads/v2prime_pilot 4/matlab_eval/eval_full_results.pt
+
+========================================================================================
+Step 4: 3 seeds 聚合 + 主对照表 (6 模型)
+========================================================================================
+
+【主对照表】3 seeds 平均 ± std
+
+  Model                  | test_id          | test_ood_mid     | test_ood_far     | OOD growth       | |Δ|       
+  ---------------------- | ---------------- | ---------------- | ---------------- | ---------------- | ----------
+  lstm                   | 0.0700 ± 0.0006 | 0.0938 ± 0.0008 | 0.1181 ± 0.0020 | 1.6873 ± 0.0425 | N/A
+  lstm_paired            | 0.0441 ± 0.0016 | 0.0523 ± 0.0012 | 0.0667 ± 0.0012 | 1.5114 ± 0.0289 | N/A
+  attn_lstm              | 0.0623 ± 0.0011 | 0.0879 ± 0.0004 | 0.1217 ± 0.0013 | 1.9532 ± 0.0435 | N/A
+  attn_lstm_paired       | 0.0317 ± 0.0017 | 0.0389 ± 0.0010 | 0.0517 ± 0.0008 | 1.6370 ± 0.1020 | N/A
+  pinn_scheme0           | 0.0692 ± 0.0007 | 0.0940 ± 0.0001 | 0.1185 ± 0.0006 | 1.7129 ± 0.0248 | 0.0561
+  pinn_scheme3_v2        | 0.0594 ± 0.0011 | 0.0729 ± 0.0012 | 0.0911 ± 0.0027 | 1.5347 ± 0.0564 | 0.0678
+
+========================================================================================
+【对比 1】paired vs 单输入 (X_ref 信息的价值)
+========================================================================================
+
+  lstm                vs  lstm_paired       :
+    test_id       : 0.0700 → 0.0441  (↓37.0%)
+    test_ood_mid  : 0.0938 → 0.0523  (↓44.3%)
+    test_ood_far  : 0.1181 → 0.0667  (↓43.6%)
+    growth        : 1.6873 → 1.5114  (↓10.4%)
+
+  attn_lstm           vs  attn_lstm_paired  :
+    test_id       : 0.0623 → 0.0317  (↓49.2%)
+    test_ood_mid  : 0.0879 → 0.0389  (↓55.7%)
+    test_ood_far  : 0.1217 → 0.0517  (↓57.5%)
+    growth        : 1.9532 → 1.6370  (↓16.2%)
+
+========================================================================================
+【对比 2】公平 baselines (paired) vs 方案 3 v2 PINN
+       (信息对等: 两组都看 X_ref + X_diag, 唯一差异 = 物理结构)
+========================================================================================
+
+  v2 vs lstm_paired:
+    test_id       :          lstm_paired=0.0441  v2=0.0594  → lstm_paired 赢 34.5%
+    test_ood_mid  :          lstm_paired=0.0523  v2=0.0729  → lstm_paired 赢 39.4%
+    test_ood_far  :          lstm_paired=0.0667  v2=0.0911  → lstm_paired 赢 36.6%
+    growth        :          lstm_paired=1.5114  v2=1.5347  → lstm_paired 赢 1.5%
+
+  v2 vs attn_lstm_paired:
+    test_id       :     attn_lstm_paired=0.0317  v2=0.0594  → attn_lstm_paired 赢 87.3%
+    test_ood_mid  :     attn_lstm_paired=0.0389  v2=0.0729  → attn_lstm_paired 赢 87.3%
+    test_ood_far  :     attn_lstm_paired=0.0517  v2=0.0911  → attn_lstm_paired 赢 76.2%
+    growth        :     attn_lstm_paired=1.6370  v2=1.5347  → v2 赢 6.2%
+
+========================================================================================
+【BO 融合可行性预分析】哪个数据分支适合做 BO 融合的另一分支?
+========================================================================================
+
+  AttnLSTM_paired vs PINN v2 (核心 BO 候选):
+    test_id       : 两者差距  46.6%  →  AttnLSTM_paired 强
+    test_ood_mid  : 两者差距  46.6%  →  AttnLSTM_paired 强
+    test_ood_far  : 两者差距  43.2%  →  AttnLSTM_paired 强
+
+  期望 BO 找到的 α* 曲线方向:
+    ID 上 AttnLSTM_paired 强 → BO 应给 α(ID) < 0.5 (数据分支主导)
+    OOD 上 PINN v2 强        → BO 应给 α(OOD) > 0.5 (PINN 主导)
+    若 α* 单调上升 → SQ2 论点成立
+
+========================================================================================
+完整结果保存到: /Users/jingkai/Downloads/v2prime_pilot 4/matlab_eval/eval_full_results.pt
+日志保存到:     /Users/jingkai/Downloads/v2prime_pilot 4/matlab_eval/eval_paired_log.txt
+========================================================================================

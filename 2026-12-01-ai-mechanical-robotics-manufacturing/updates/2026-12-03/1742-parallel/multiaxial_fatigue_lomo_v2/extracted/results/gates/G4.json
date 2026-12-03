@@ -1,0 +1,10 @@
+{
+ "gap_results_byte_identical": true,
+ "lomo_pred_tab.csv|RandomForest": 3.552713678800501e-15,
+ "lomo_pred_tab.csv|Ridge(physics)": 0.0,
+ "lomo_pred_tab.csv|XGBoost": 0.0,
+ "rand_pred_tab.csv|RandomForest": 4.440892098500626e-15,
+ "rand_pred_tab.csv|Ridge(physics)": 0.0,
+ "rand_pred_tab.csv|XGBoost": 0.0,
+ "G4": "PASS"
+}

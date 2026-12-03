@@ -1,0 +1,12 @@
+
+=== test_coupled_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.107 std=0.431 | heavy-fault ratio=0.000
+  X_ref: max|.|=1.749 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=0.861  p50=0.851  p90=0.931  worst=0.951
+  worst mean residual = 0.951 (limit 5) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/ideal/test_coupled.pt (5.75 MB)
+
+Done.

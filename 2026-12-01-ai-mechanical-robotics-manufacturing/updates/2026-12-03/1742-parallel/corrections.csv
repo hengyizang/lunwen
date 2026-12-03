@@ -1,0 +1,6 @@
+correction_id,target_id,field_zh,old_value,new_value,evidence_url,reason_zh
+C1,D100,ai_evidence_url,https://arxiv.org/abs/2610.25459v1,https://arxiv.org/abs/2610.25459v2,https://arxiv.org/abs/2610.25459v2,论文当前版本已从v1更新到v2
+C2,P91,title,BiDex-100: A Large-Scale Bimanual Dexterous Manipulation Benchmark,BiDex-100: A Comprehensive Benchmark for Bimanual Dexterous Manipulation Across 100+ Simulation Tasks,https://arxiv.org/abs/2610.25459v2,采用v2正式标题
+C3,P91,revision_date,,2026-10-27,https://arxiv.org/abs/2610.25459v2,补记arXiv v2修订日且保留v1首次公开日2026-10-18
+C4,P91,identifier_and_urls,arXiv:2610.25459v1,arXiv:2610.25459v2,https://arxiv.org/abs/2610.25459v2,canonical/html/pdf及identifier统一更新到v2
+C5,P22,publisher_or_fulltext_url,https://www.sciencedirect.com/science/article/pii/S0888327026013654,https://www.sciencedirect.com/science/article/pii/S0888327026014263,https://doi.org/10.1016/j.ymssp.2026.115269,原PII错误；出版方DOI关联的正确PII为S0888327026014263

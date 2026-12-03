@@ -1,0 +1,111 @@
+{
+ "status": "ok",
+ "model": "RandomForest",
+ "protocol": "lomo",
+ "fold": 23,
+ "material": "mild",
+ "selected": {
+  "max_features": 0.5,
+  "min_samples_leaf": 3
+ },
+ "selected_index": 7,
+ "v4_selected": false,
+ "inner_rmse": [
+  0.5846100798083594,
+  0.5755922233303076,
+  0.5780942673634647,
+  0.5701328025906076,
+  0.5683247173754651,
+  0.5708865488349109,
+  0.5715452096382488,
+  0.566026814933764,
+  0.5691992496903472
+ ],
+ "grid": [
+  {
+   "max_features": 1.0,
+   "min_samples_leaf": 1
+  },
+  {
+   "max_features": 1.0,
+   "min_samples_leaf": 3
+  },
+  {
+   "max_features": 1.0,
+   "min_samples_leaf": 5
+  },
+  {
+   "max_features": 0.33,
+   "min_samples_leaf": 1
+  },
+  {
+   "max_features": 0.33,
+   "min_samples_leaf": 3
+  },
+  {
+   "max_features": 0.33,
+   "min_samples_leaf": 5
+  },
+  {
+   "max_features": 0.5,
+   "min_samples_leaf": 1
+  },
+  {
+   "max_features": 0.5,
+   "min_samples_leaf": 3
+  },
+  {
+   "max_features": 0.5,
+   "min_samples_leaf": 5
+  }
+ ],
+ "file": [
+  "mild-0.0034-0.0062.csv",
+  "mild-0.0013-0.0029.csv",
+  "mild-0.001-0.0019.csv",
+  "mild-90-0.0025-0.0059.csv",
+  "mild-90-0.00235-0.0043.csv",
+  "mild-90-0.0013-0.0023.csv",
+  "mild-90-0.001-0.00185.csv",
+  "mild-90-0.00105-0.00184.csv",
+  "mild-90-0.00067-0.00105.csv",
+  "mild-130-0.00096-0.0018.csv"
+ ],
+ "mat": [
+  "mild",
+  "mild",
+  "mild",
+  "mild",
+  "mild",
+  "mild",
+  "mild",
+  "mild",
+  "mild",
+  "mild"
+ ],
+ "y": [
+  3.5290451710000004,
+  4.4535782269999995,
+  5.059086075,
+  3.48301642,
+  3.663700925,
+  4.188422215,
+  4.703274178,
+  4.377634034,
+  5.052501563,
+  4.95375003
+ ],
+ "yp": [
+  3.3899583750989466,
+  4.014321652789558,
+  4.181233112532371,
+  3.2694732650570404,
+  3.374649678022067,
+  3.9615942072141013,
+  4.1554441444324555,
+  4.115921446219335,
+  4.678558406711446,
+  4.140389745880863
+ ],
+ "seconds": 45.9
+}

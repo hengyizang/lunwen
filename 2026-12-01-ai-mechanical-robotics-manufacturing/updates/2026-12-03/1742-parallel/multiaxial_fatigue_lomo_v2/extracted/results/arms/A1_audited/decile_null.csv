@@ -1,0 +1,5 @@
+arch,excess_over_null,inside_null,null_hi,null_lo,null_mean,observed_top_decile_bias,rmse_deciles_1_9,rmse_top_decile
+hybrid-ens3,-0.015,True,0.496,0.35,0.423,0.408,0.543,0.859
+cnnbigru-ens3,0.216,False,0.682,0.498,0.592,0.808,0.615,1.044
+XGBoost,-0.158,False,0.373,0.236,0.306,0.148,0.543,0.58
+RandomForest,-0.331,False,0.408,0.272,0.34,0.009,0.592,0.602

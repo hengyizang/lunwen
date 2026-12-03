@@ -1,0 +1,21 @@
+kind,file,material,ctrl,quantity,released,corrected,reason,source
+removed,SNCM630-R01.csv,SNCM630,strain,record,,,strain amplitude stored in percent instead of absolute strain (revision re-audit),
+removed,SNCM630-R02.csv,SNCM630,strain,record,,,strain amplitude stored in percent instead of absolute strain (revision re-audit),
+removed,SNCM630-R03.csv,SNCM630,strain,record,,,strain amplitude stored in percent instead of absolute strain (revision re-audit),
+removed,5% chrome work roll steel-1-950.csv,5% chrome work roll steel,stress,record,,,stress amplitude stored at pi/2 times the nominal value (up to 1571 MPa on a 1400 MPa steel),
+removed,5% chrome work roll steel-1-850.csv,5% chrome work roll steel,stress,record,,,stress amplitude stored at pi/2 times the nominal value (up to 1571 MPa on a 1400 MPa steel),
+removed,5% chrome work roll steel-1-800.csv,5% chrome work roll steel,stress,record,,,stress amplitude stored at pi/2 times the nominal value (up to 1571 MPa on a 1400 MPa steel),
+removed,5% chrome work roll steel-1-700.csv,5% chrome work roll steel,stress,record,,,stress amplitude stored at pi/2 times the nominal value (up to 1571 MPa on a 1400 MPa steel),
+removed,5% chrome work roll steel-1-650.csv,5% chrome work roll steel,stress,record,,,stress amplitude stored at pi/2 times the nominal value (up to 1571 MPa on a 1400 MPa steel),
+removed,5% chrome work roll steel-1-600.csv,5% chrome work roll steel,stress,record,,,stress amplitude stored at pi/2 times the nominal value (up to 1571 MPa on a 1400 MPa steel),
+removed,5% chrome work roll steel-2-1000.csv,5% chrome work roll steel,stress,record,,,stress amplitude stored at pi/2 times the nominal value (up to 1571 MPa on a 1400 MPa steel),
+removed,5% chrome work roll steel-2-900.csv,5% chrome work roll steel,stress,record,,,stress amplitude stored at pi/2 times the nominal value (up to 1571 MPa on a 1400 MPa steel),
+removed,5% chrome work roll steel-2-850.csv,5% chrome work roll steel,stress,record,,,constant loading path at zero amplitude with a finite life (life 10^4.12),
+removed,5% chrome work roll steel-2-800.csv,5% chrome work roll steel,stress,record,,,stress amplitude stored at pi/2 times the nominal value (up to 1571 MPa on a 1400 MPa steel),
+removed,5% chrome work roll steel-2-700.csv,5% chrome work roll steel,stress,record,,,stress amplitude stored at pi/2 times the nominal value (up to 1571 MPa on a 1400 MPa steel),
+removed,5% chrome work roll steel-2-650.csv,5% chrome work roll steel,stress,record,,,stress amplitude stored at pi/2 times the nominal value (up to 1571 MPa on a 1400 MPa steel),
+"flagged, kept",PA38-T6-ASN2a,PA38,strain,record,,,shear strain 9.33 % with life 10^5.2; stored value agrees with its file name; retained,
+property corrected,(all 8 tests),304SS,strain,Poisson's ratio,0.10507,0.3,physically implausible value traced to its construction,"Jones & Kurath 1988, NASA CR-182126: released nu = E/(2G) - 1 = 183/(2 x 82.8) - 1 with E and G from different specimen types; handbook 0.30 adopted"
+property corrected,(all 10 tests),mild,strain,Poisson's ratio,0.40374,0.3,physically implausible value traced to its construction,"Doquet & Pineau 1991 (source not obtained): released nu = 210/(2 x 74.8) - 1, construction inferred; handbook 0.30 adopted"
+property corrected,(all 14 tests),Haynes188,strain,Poisson's ratio,0.5,0.34,physically implausible value traced to its construction,"Bonacuse & Kalluri 1995: released nu 0.50 is the plastic nu of the source's strain conversion; released E reproduced with the E(T) quadratic coefficient read as 8.44e-5 instead of 4.44e-5 (probable transcription slip); the source's fits give E 170.04 GPa, nu 0.339 at 760 C"
+property corrected,(all 14 tests),Haynes188,strain,Young's modulus [GPa],146.93456,170.0,physically implausible value traced to its construction,"Bonacuse & Kalluri 1995: released nu 0.50 is the plastic nu of the source's strain conversion; released E reproduced with the E(T) quadratic coefficient read as 8.44e-5 instead of 4.44e-5 (probable transcription slip); the source's fits give E 170.04 GPa, nu 0.339 at 760 C"

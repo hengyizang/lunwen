@@ -1,0 +1,84 @@
+{
+  "dataset": {
+    "title": "Dynamic rescheduling for wafer manufacturing",
+    "doi": "10.17632/z26spf23z4.1",
+    "issued_utc": "2026-11-23T17:52:33Z",
+    "version": null,
+    "rights": [
+      {
+        "rightsUri": "info:eu-repo/semantics/openAccess"
+      },
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "file_bytes": 1318197,
+    "file_sha256": "cf24bb0ed4a8f4af183d8d3413f56e7b4502acfb28250bb090fc2a3f38fed5bf"
+  },
+  "experiment": {
+    "llm_result_rows": 500,
+    "llm_result_counts": {
+      "claude-opus-5": {
+        "active_rows": 250,
+        "unique_run_ids": 250,
+        "by_prompt": {
+          "P01": 50,
+          "P02": 50,
+          "P03": 50,
+          "P04": 50,
+          "P05": 50
+        },
+        "status": {
+          "Completed": 250
+        }
+      },
+      "gpt-5.6": {
+        "active_rows": 250,
+        "unique_run_ids": 250,
+        "by_prompt": {
+          "P01": 50,
+          "P02": 50,
+          "P03": 50,
+          "P04": 50,
+          "P05": 50
+        },
+        "status": {
+          "Completed": 250
+        }
+      }
+    },
+    "validation_rows": 500,
+    "valid": 480,
+    "invalid": 20,
+    "classical_or_metaheuristic_baselines": {
+      "rows": 265,
+      "scenario_count": 5,
+      "methods": {
+        "FCFS": 5,
+        "LWR": 5,
+        "SPT": 5,
+        "Simulated_Annealing": 250
+      },
+      "feasibility_status": {
+        "PASSED": 265
+      }
+    }
+  },
+  "workbook": {
+    "sheets": 17,
+    "hidden_sheets": [
+      "Foglio1",
+      "Foglio2"
+    ],
+    "external_links": 1
+  },
+  "known_integrity_risk": {
+    "prompt": "P01",
+    "contradiction": "A3 O2-M1 is declared eligible only on M1-1..M1-7, while A3-10 O2-M1 is simultaneously required to resume on M1-10.",
+    "evaluator_symptom": "Validation marks outputs invalid for assigning the mandated interrupted operation to M1-10, so reported feasibility is not a clean ground-truth metric."
+  }
+}

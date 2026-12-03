@@ -1,0 +1,5 @@
+observed 0.1189
+boot_mean 0.1237
+ci_lo -0.0182
+ci_hi 0.2624
+p_le0 0.0395

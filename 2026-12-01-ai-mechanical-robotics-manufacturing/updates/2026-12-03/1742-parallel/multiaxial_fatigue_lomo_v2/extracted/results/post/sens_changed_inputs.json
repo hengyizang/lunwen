@@ -1,0 +1,69 @@
+{
+ "E1b_nucorr": {
+  "variant": "nucorr",
+  "changed_materials": [
+   "304SS",
+   "Haynes188",
+   "mild"
+  ],
+  "n_tests_changed_inputs": 32,
+  "n_tests_of_changed_materials": 32,
+  "per_column": {
+   "NU": 32,
+   "FS": 17,
+   "SWT": 17,
+   "logFS": 17,
+   "logSWT": 17
+  }
+ },
+ "E3b_plastic": {
+  "variant": "plastic",
+  "changed_materials": [
+   "1045HR",
+   "16MnR",
+   "1Cr18Ni9T",
+   "2024",
+   "2198",
+   "304SS",
+   "30CrMnSiA",
+   "410",
+   "45mild",
+   "5% chrome work roll steel",
+   "6061",
+   "6082",
+   "7075",
+   "AISI 316L",
+   "Al5083",
+   "BT9",
+   "CP",
+   "CuZn37",
+   "E235",
+   "E355",
+   "GH4169",
+   "HRB335",
+   "LY12CZ",
+   "PA38",
+   "S347",
+   "S45C",
+   "S460N",
+   "SA333",
+   "SM45C",
+   "SNCM630",
+   "TC4",
+   "X5CrNi",
+   "inconel718",
+   "mild",
+   "pureTi",
+   "q235b"
+  ],
+  "n_tests_changed_inputs": 1038,
+  "n_tests_of_changed_materials": 1040,
+  "per_column": {
+   "NU": 0,
+   "FS": 939,
+   "SWT": 1038,
+   "logFS": 939,
+   "logSWT": 1038
+  }
+ }
+}

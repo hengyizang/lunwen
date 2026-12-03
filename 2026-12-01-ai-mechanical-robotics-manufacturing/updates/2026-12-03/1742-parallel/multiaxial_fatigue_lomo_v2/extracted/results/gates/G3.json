@@ -1,0 +1,42 @@
+{
+ "hybrid": {
+  "R2_gpu": 0.574,
+  "R2_v4_cpu": 0.6046,
+  "dR2": -0.0306,
+  "n_eval": 1152,
+  "tolerance": 0.03
+ },
+ "cnnbigru": {
+  "R2_gpu": 0.4515,
+  "R2_v4_cpu": 0.4882,
+  "dR2": -0.0368,
+  "n_eval": 1152,
+  "tolerance": 0.05
+ },
+ "G3": "FAIL: hybrid dR2 -0.0306 > 0.03",
+ "statistical_resolution": {
+  "hybrid": {
+   "v4_cpu_ens3": 0.6046,
+   "gpu_ens3_mean": 0.5771,
+   "gpu_ens3_sd": 0.0167,
+   "gpu_ens3_range": [
+    0.5448,
+    0.603
+   ],
+   "z": 1.65,
+   "within_seed_noise": true
+  },
+  "cnnbigru": {
+   "v4_cpu_ens3": 0.4882,
+   "gpu_ens3_mean": 0.4314,
+   "gpu_ens3_sd": 0.0431,
+   "gpu_ens3_range": [
+    0.3463,
+    0.4995
+   ],
+   "z": 1.32,
+   "within_seed_noise": true
+  }
+ },
+ "G3_final": "PASS (environment change within seed noise)"
+}

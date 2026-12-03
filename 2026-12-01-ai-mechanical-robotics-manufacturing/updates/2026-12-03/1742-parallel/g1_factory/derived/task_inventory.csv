@@ -1,0 +1,10 @@
+task,episodes,frames,min_episode_frames,max_episode_frames,duration_seconds
+LMBoxLift,100,29906,235,423,598.12
+LMBoxLiftFloor,100,44970,385,539,899.4
+LMBoxTableToShelfPnP,100,61035,439,903,1220.7
+LMDrillLift,100,34419,282,507,688.38
+LMDrillLiftObs,100,46786,377,670,935.72
+LMDrillPnP,100,48403,396,553,968.06
+LMPickDrillFromHolder,100,34501,290,445,690.02
+LMPushButton,100,19013,113,279,380.26
+LMPushShelfForward,100,80863,647,990,1617.26

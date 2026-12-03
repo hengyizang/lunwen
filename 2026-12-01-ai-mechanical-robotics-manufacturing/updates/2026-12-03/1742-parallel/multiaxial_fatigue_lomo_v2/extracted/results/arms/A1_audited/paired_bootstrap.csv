@@ -1,0 +1,7 @@
+ci_hi,ci_lo,comparison,loss,metric,p_one_sided,pooled_rmse_comp,pooled_rmse_hybrid,tie,unit,value,win
+0.118,0.0375,hybrid-ens3 vs CNN-BiGRU-ens3,12,mean dRMSE (test-weighted),0.0004,0.6707,0.5822,0,"41 domains (per-test, audited)",0.077,29
+0.1621,0.0161,hybrid-ens3 vs CNN-BiGRU-ens3,12,mean dRMSE (domain-weighted),0.007,0.6707,0.5822,0,"41 domains (per-test, audited)",0.0853,29
+0.068,-0.0511,hybrid-ens3 vs RandomForest,18,mean dRMSE (test-weighted),0.3834,0.5926,0.5822,0,"41 domains (per-test, audited)",0.0091,23
+0.0654,-0.0756,hybrid-ens3 vs RandomForest,18,mean dRMSE (domain-weighted),0.5675,0.5926,0.5822,0,"41 domains (per-test, audited)",-0.0058,23
+0.0184,-0.0883,hybrid-ens3 vs XGBoost,21,mean dRMSE (test-weighted),0.8886,0.5472,0.5822,0,"41 domains (per-test, audited)",-0.0324,20
+0.0175,-0.1184,hybrid-ens3 vs XGBoost,21,mean dRMSE (domain-weighted),0.9219,0.5472,0.5822,0,"41 domains (per-test, audited)",-0.0481,20

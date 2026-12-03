@@ -1,0 +1,1294 @@
+[
+  {
+    "type": "directory",
+    "oid": "d481ce07498546509fa1737365f0ddd7f137189f",
+    "size": 0,
+    "path": "BagDropIn-v1",
+    "lastCommit": {
+      "id": "7156a5ad527da84ce26568756311e92775c18ead",
+      "title": "Move release notes and manifests from releases/ into their task folders",
+      "date": "2026-11-16T00:06:54.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "66c98d65a5a5fdc505249d3282a682d9acb100f5",
+    "size": 0,
+    "path": "BagHanging-v1",
+    "lastCommit": {
+      "id": "7156a5ad527da84ce26568756311e92775c18ead",
+      "title": "Move release notes and manifests from releases/ into their task folders",
+      "date": "2026-11-16T00:06:54.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "1e9dda69aec879b0b962a837df91a1db4b73fa5f",
+    "size": 0,
+    "path": "BuildTent-v1",
+    "lastCommit": {
+      "id": "02b6f36601ffab58446836f03637674d6952a6f0",
+      "title": "Move raw/<task> to repository root: BagDropIn-v1, BagHanging-v1, BuildTent-v1, ClaySealStamp-v1, ClothWipe-v1",
+      "date": "2026-11-16T00:02:09.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "601adcd86239d34cd89157dbf5805dc66ce3b552",
+    "size": 0,
+    "path": "ClaySealStamp-v1",
+    "lastCommit": {
+      "id": "02b6f36601ffab58446836f03637674d6952a6f0",
+      "title": "Move raw/<task> to repository root: BagDropIn-v1, BagHanging-v1, BuildTent-v1, ClaySealStamp-v1, ClothWipe-v1",
+      "date": "2026-11-16T00:02:09.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "5ef9eb47c6beaad421a32348bd8f388beb3caff5",
+    "size": 0,
+    "path": "ClothWipe-v1",
+    "lastCommit": {
+      "id": "02b6f36601ffab58446836f03637674d6952a6f0",
+      "title": "Move raw/<task> to repository root: BagDropIn-v1, BagHanging-v1, BuildTent-v1, ClaySealStamp-v1, ClothWipe-v1",
+      "date": "2026-11-16T00:02:09.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "87c63ff6f6977232c0d6799b30a9361d26f8dc74",
+    "size": 0,
+    "path": "ClutterGrasp-v1",
+    "lastCommit": {
+      "id": "89871f41c268ea8b9a9f5e7d8de3dda106b4fda2",
+      "title": "Move raw/<task> to repository root: ClutterGrasp-v1, CoverPattern-v1, DexOpenDoor-v1, DrapeCloth-v1, DualArmBallClassify-v1",
+      "date": "2026-11-16T00:02:20.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "56f2aa85e07bb13069fe890a89ec390a1c4b5b7b",
+    "size": 0,
+    "path": "CoverPattern-v1",
+    "lastCommit": {
+      "id": "89871f41c268ea8b9a9f5e7d8de3dda106b4fda2",
+      "title": "Move raw/<task> to repository root: ClutterGrasp-v1, CoverPattern-v1, DexOpenDoor-v1, DrapeCloth-v1, DualArmBallClassify-v1",
+      "date": "2026-11-16T00:02:20.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "1841ef44f8247c16f3e8eecb0ebeef2dd0f595df",
+    "size": 0,
+    "path": "DexOpenDoor-v1",
+    "lastCommit": {
+      "id": "89871f41c268ea8b9a9f5e7d8de3dda106b4fda2",
+      "title": "Move raw/<task> to repository root: ClutterGrasp-v1, CoverPattern-v1, DexOpenDoor-v1, DrapeCloth-v1, DualArmBallClassify-v1",
+      "date": "2026-11-16T00:02:20.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "16441fd8758e10aab03551959aa9d24e1a3fa6fd",
+    "size": 0,
+    "path": "DrapeCloth-v1",
+    "lastCommit": {
+      "id": "89871f41c268ea8b9a9f5e7d8de3dda106b4fda2",
+      "title": "Move raw/<task> to repository root: ClutterGrasp-v1, CoverPattern-v1, DexOpenDoor-v1, DrapeCloth-v1, DualArmBallClassify-v1",
+      "date": "2026-11-16T00:02:20.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "021f09a716d17669de23122f394ea2e6cf20fe13",
+    "size": 0,
+    "path": "DualArmAssembleBracket-v1",
+    "lastCommit": {
+      "id": "d120457e637b01679fbb40fd4de1d2394f0d55c9",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-10-28T02:50:01.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "c388403e612686f94baf2b04e0b184c803efd093",
+    "size": 0,
+    "path": "DualArmBallClassify-v1",
+    "lastCommit": {
+      "id": "89871f41c268ea8b9a9f5e7d8de3dda106b4fda2",
+      "title": "Move raw/<task> to repository root: ClutterGrasp-v1, CoverPattern-v1, DexOpenDoor-v1, DrapeCloth-v1, DualArmBallClassify-v1",
+      "date": "2026-11-16T00:02:20.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "d4ee2af6c3221b00b2f33b68e5210c468648ead5",
+    "size": 0,
+    "path": "DualArmBilliardBridge-v1",
+    "lastCommit": {
+      "id": "dc161f2b18721445bd6849afa5459e60e2837071",
+      "title": "Move raw/<task> to repository root: DualArmBilliardBridge-v1, DualArmBookPickPlace-v1, DualArmButtonPress-v1, DualArmCleanupPotEnv-v1, DualArmClothAlign-v1",
+      "date": "2026-11-16T00:02:27.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "a7c456d1c00fe0201769e1e2351e1ef86e69b2ce",
+    "size": 0,
+    "path": "DualArmBookPickPlace-v1",
+    "lastCommit": {
+      "id": "dc161f2b18721445bd6849afa5459e60e2837071",
+      "title": "Move raw/<task> to repository root: DualArmBilliardBridge-v1, DualArmBookPickPlace-v1, DualArmButtonPress-v1, DualArmCleanupPotEnv-v1, DualArmClothAlign-v1",
+      "date": "2026-11-16T00:02:27.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "bc400e70d571867e72db023db915cdafd58a5e29",
+    "size": 0,
+    "path": "DualArmButtonPress-v1",
+    "lastCommit": {
+      "id": "dc161f2b18721445bd6849afa5459e60e2837071",
+      "title": "Move raw/<task> to repository root: DualArmBilliardBridge-v1, DualArmBookPickPlace-v1, DualArmButtonPress-v1, DualArmCleanupPotEnv-v1, DualArmClothAlign-v1",
+      "date": "2026-11-16T00:02:27.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "f2517f3a6fbf2126fdbcf5e0237a3a3fd8a4f99c",
+    "size": 0,
+    "path": "DualArmCleanupPotEnv-v1",
+    "lastCommit": {
+      "id": "dc161f2b18721445bd6849afa5459e60e2837071",
+      "title": "Move raw/<task> to repository root: DualArmBilliardBridge-v1, DualArmBookPickPlace-v1, DualArmButtonPress-v1, DualArmCleanupPotEnv-v1, DualArmClothAlign-v1",
+      "date": "2026-11-16T00:02:27.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "e867c4b449a5a5317c4606cbb4abdeb4d915e3c3",
+    "size": 0,
+    "path": "DualArmClothAlign-v1",
+    "lastCommit": {
+      "id": "dc161f2b18721445bd6849afa5459e60e2837071",
+      "title": "Move raw/<task> to repository root: DualArmBilliardBridge-v1, DualArmBookPickPlace-v1, DualArmButtonPress-v1, DualArmCleanupPotEnv-v1, DualArmClothAlign-v1",
+      "date": "2026-11-16T00:02:27.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "25b90ad96dc24da8123a47a4c91c8a3584d6ac3a",
+    "size": 0,
+    "path": "DualArmClothCylinderWipe-v1",
+    "lastCommit": {
+      "id": "b8c8d726d384c6203d4d7597d64159cd4455d8ce",
+      "title": "Move raw/<task> to repository root: DualArmClothCylinderWipe-v1, DualArmClothHanger-v1, DualArmCoverCloth-v1, DualArmDoubleDoorBox-v1, DualArmFlipTable-v1",
+      "date": "2026-11-16T00:02:32.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "1f411b50f03a4dca8f685ee0c9b2a2723d4338c8",
+    "size": 0,
+    "path": "DualArmClothHanger-v1",
+    "lastCommit": {
+      "id": "b8c8d726d384c6203d4d7597d64159cd4455d8ce",
+      "title": "Move raw/<task> to repository root: DualArmClothCylinderWipe-v1, DualArmClothHanger-v1, DualArmCoverCloth-v1, DualArmDoubleDoorBox-v1, DualArmFlipTable-v1",
+      "date": "2026-11-16T00:02:32.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "1bb710732268dfd0c503c70cd63f10d1823887ac",
+    "size": 0,
+    "path": "DualArmCoverCloth-v1",
+    "lastCommit": {
+      "id": "b8c8d726d384c6203d4d7597d64159cd4455d8ce",
+      "title": "Move raw/<task> to repository root: DualArmClothCylinderWipe-v1, DualArmClothHanger-v1, DualArmCoverCloth-v1, DualArmDoubleDoorBox-v1, DualArmFlipTable-v1",
+      "date": "2026-11-16T00:02:32.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "61c2c1199dcca0eb50a3960af3dfd713dc7d3795",
+    "size": 0,
+    "path": "DualArmDoubleDoorBox-v1",
+    "lastCommit": {
+      "id": "b8c8d726d384c6203d4d7597d64159cd4455d8ce",
+      "title": "Move raw/<task> to repository root: DualArmClothCylinderWipe-v1, DualArmClothHanger-v1, DualArmCoverCloth-v1, DualArmDoubleDoorBox-v1, DualArmFlipTable-v1",
+      "date": "2026-11-16T00:02:32.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "2a8a2edea3d7ab2889a443285d9ae7fef5ca0438",
+    "size": 0,
+    "path": "DualArmFlipTable-v1",
+    "lastCommit": {
+      "id": "b8c8d726d384c6203d4d7597d64159cd4455d8ce",
+      "title": "Move raw/<task> to repository root: DualArmClothCylinderWipe-v1, DualArmClothHanger-v1, DualArmCoverCloth-v1, DualArmDoubleDoorBox-v1, DualArmFlipTable-v1",
+      "date": "2026-11-16T00:02:32.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "d86718656c0dc77d2a38791eac0b97c346ae6e07",
+    "size": 0,
+    "path": "DualArmFoldCarton-v1",
+    "lastCommit": {
+      "id": "a646fac2c5aea5fce349a6710810efde67ff609a",
+      "title": "Move raw/<task> to repository root: DualArmFoldCarton-v1, DualArmFoldHandKerchief-v1, DualArmHammerHandover-v1, DualArmJugglingBall-v1, DualArmJumpRope-v1",
+      "date": "2026-11-16T00:02:40.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "c7d4c93162e5bbf84e2d012ef673ea8c1d22582d",
+    "size": 0,
+    "path": "DualArmFoldHandKerchief-v1",
+    "lastCommit": {
+      "id": "a646fac2c5aea5fce349a6710810efde67ff609a",
+      "title": "Move raw/<task> to repository root: DualArmFoldCarton-v1, DualArmFoldHandKerchief-v1, DualArmHammerHandover-v1, DualArmJugglingBall-v1, DualArmJumpRope-v1",
+      "date": "2026-11-16T00:02:40.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "42261f72cdd5835898577e33eb1dcac0af2b0d80",
+    "size": 0,
+    "path": "DualArmHammerHandover-v1",
+    "lastCommit": {
+      "id": "a646fac2c5aea5fce349a6710810efde67ff609a",
+      "title": "Move raw/<task> to repository root: DualArmFoldCarton-v1, DualArmFoldHandKerchief-v1, DualArmHammerHandover-v1, DualArmJugglingBall-v1, DualArmJumpRope-v1",
+      "date": "2026-11-16T00:02:40.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "bfdc6c9512ed83f82d3627185ade1421aa9a0d27",
+    "size": 0,
+    "path": "DualArmJugglingBall-v1",
+    "lastCommit": {
+      "id": "a646fac2c5aea5fce349a6710810efde67ff609a",
+      "title": "Move raw/<task> to repository root: DualArmFoldCarton-v1, DualArmFoldHandKerchief-v1, DualArmHammerHandover-v1, DualArmJugglingBall-v1, DualArmJumpRope-v1",
+      "date": "2026-11-16T00:02:40.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "f193431015267622f8d2ce6b7f275f6abb9b59eb",
+    "size": 0,
+    "path": "DualArmJumpRope-v1",
+    "lastCommit": {
+      "id": "a646fac2c5aea5fce349a6710810efde67ff609a",
+      "title": "Move raw/<task> to repository root: DualArmFoldCarton-v1, DualArmFoldHandKerchief-v1, DualArmHammerHandover-v1, DualArmJugglingBall-v1, DualArmJumpRope-v1",
+      "date": "2026-11-16T00:02:40.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "86ce8be158b0c3638d38f066deecec93b829e0b8",
+    "size": 0,
+    "path": "DualArmKeyboardType-v1",
+    "lastCommit": {
+      "id": "e6beb7d35bdeccd8245e410e84cb59f1eab1562b",
+      "title": "Move raw/<task> to repository root: DualArmKeyboardType-v1, DualArmLayerClayInDish-v1, DualArmLiftBall-v1, DualArmLiftSoftDex-v1, DualArmLiquidMixing-v1",
+      "date": "2026-11-16T00:02:45.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "d7416ca6bf0840be6fc0b97ba7fe6b1c9be4201b",
+    "size": 0,
+    "path": "DualArmLayerClayInDish-v1",
+    "lastCommit": {
+      "id": "e6beb7d35bdeccd8245e410e84cb59f1eab1562b",
+      "title": "Move raw/<task> to repository root: DualArmKeyboardType-v1, DualArmLayerClayInDish-v1, DualArmLiftBall-v1, DualArmLiftSoftDex-v1, DualArmLiquidMixing-v1",
+      "date": "2026-11-16T00:02:45.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "cbc1906ae3803163286c90a0b5a296a037d53b94",
+    "size": 0,
+    "path": "DualArmLiftBall-v1",
+    "lastCommit": {
+      "id": "e6beb7d35bdeccd8245e410e84cb59f1eab1562b",
+      "title": "Move raw/<task> to repository root: DualArmKeyboardType-v1, DualArmLayerClayInDish-v1, DualArmLiftBall-v1, DualArmLiftSoftDex-v1, DualArmLiquidMixing-v1",
+      "date": "2026-11-16T00:02:45.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "08266867669c51d23db1f423b6fd936344e108dc",
+    "size": 0,
+    "path": "DualArmLiftSoftDex-v1",
+    "lastCommit": {
+      "id": "e6beb7d35bdeccd8245e410e84cb59f1eab1562b",
+      "title": "Move raw/<task> to repository root: DualArmKeyboardType-v1, DualArmLayerClayInDish-v1, DualArmLiftBall-v1, DualArmLiftSoftDex-v1, DualArmLiquidMixing-v1",
+      "date": "2026-11-16T00:02:45.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "e4a7c7a08dad99e91e1986d25a55b2614dd936d1",
+    "size": 0,
+    "path": "DualArmLiquidMixing-v1",
+    "lastCommit": {
+      "id": "e6beb7d35bdeccd8245e410e84cb59f1eab1562b",
+      "title": "Move raw/<task> to repository root: DualArmKeyboardType-v1, DualArmLayerClayInDish-v1, DualArmLiftBall-v1, DualArmLiftSoftDex-v1, DualArmLiquidMixing-v1",
+      "date": "2026-11-16T00:02:45.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "dc89082a799d1d65b16141c63b082107aaa2d83d",
+    "size": 0,
+    "path": "DualArmMahjongSetup-v1",
+    "lastCommit": {
+      "id": "cdfdef105620cf651cb6ab3fda9f6b962a9d44f0",
+      "title": "Move raw/<task> to repository root: DualArmMahjongSetup-v1, DualArmMakeLine-v1, DualArmOpenBottle-v1, DualArmOpenFridge-v1, DualArmOpenLaptop-v1",
+      "date": "2026-11-16T00:02:54.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "bfcb1744453daf728d22f3fe41daac3172f4986e",
+    "size": 0,
+    "path": "DualArmMakeLine-v1",
+    "lastCommit": {
+      "id": "cdfdef105620cf651cb6ab3fda9f6b962a9d44f0",
+      "title": "Move raw/<task> to repository root: DualArmMahjongSetup-v1, DualArmMakeLine-v1, DualArmOpenBottle-v1, DualArmOpenFridge-v1, DualArmOpenLaptop-v1",
+      "date": "2026-11-16T00:02:54.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "81d2bd5e3881043a862d4a04bb5c54e2b103414e",
+    "size": 0,
+    "path": "DualArmOpenBottle-v1",
+    "lastCommit": {
+      "id": "cdfdef105620cf651cb6ab3fda9f6b962a9d44f0",
+      "title": "Move raw/<task> to repository root: DualArmMahjongSetup-v1, DualArmMakeLine-v1, DualArmOpenBottle-v1, DualArmOpenFridge-v1, DualArmOpenLaptop-v1",
+      "date": "2026-11-16T00:02:54.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "31fd3d8e3a9bfbf58a4a926e20bb342a15f8be00",
+    "size": 0,
+    "path": "DualArmOpenFridge-v1",
+    "lastCommit": {
+      "id": "cdfdef105620cf651cb6ab3fda9f6b962a9d44f0",
+      "title": "Move raw/<task> to repository root: DualArmMahjongSetup-v1, DualArmMakeLine-v1, DualArmOpenBottle-v1, DualArmOpenFridge-v1, DualArmOpenLaptop-v1",
+      "date": "2026-11-16T00:02:54.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "a45684d69e7d2fe69312b363a50048403d9dc7e1",
+    "size": 0,
+    "path": "DualArmOpenLaptop-v1",
+    "lastCommit": {
+      "id": "cdfdef105620cf651cb6ab3fda9f6b962a9d44f0",
+      "title": "Move raw/<task> to repository root: DualArmMahjongSetup-v1, DualArmMakeLine-v1, DualArmOpenBottle-v1, DualArmOpenFridge-v1, DualArmOpenLaptop-v1",
+      "date": "2026-11-16T00:02:54.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "da2392a0139204762bd6bfbb0dc83fde566c7640",
+    "size": 0,
+    "path": "DualArmOpenPen-v1",
+    "lastCommit": {
+      "id": "46b99f7fe61ece30634d7b24be282f52c3d6f89c",
+      "title": "Move raw/<task> to repository root: DualArmOpenPen-v1, DualArmOpenScissor-v1, DualArmOrganizeCabinet-v1, DualArmPegInHole-v1, DualArmPingpongBalance-v1",
+      "date": "2026-11-16T00:03:04.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "683836bbbb6a069c6b5666df001f1d71036680fa",
+    "size": 0,
+    "path": "DualArmOpenScissor-v1",
+    "lastCommit": {
+      "id": "46b99f7fe61ece30634d7b24be282f52c3d6f89c",
+      "title": "Move raw/<task> to repository root: DualArmOpenPen-v1, DualArmOpenScissor-v1, DualArmOrganizeCabinet-v1, DualArmPegInHole-v1, DualArmPingpongBalance-v1",
+      "date": "2026-11-16T00:03:04.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "a8f3b617db33be27586fc7260374f2d1cba40d4a",
+    "size": 0,
+    "path": "DualArmOrganizeCabinet-v1",
+    "lastCommit": {
+      "id": "46b99f7fe61ece30634d7b24be282f52c3d6f89c",
+      "title": "Move raw/<task> to repository root: DualArmOpenPen-v1, DualArmOpenScissor-v1, DualArmOrganizeCabinet-v1, DualArmPegInHole-v1, DualArmPingpongBalance-v1",
+      "date": "2026-11-16T00:03:04.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "044bd15cffca3ab758e8b17abff3569b60725951",
+    "size": 0,
+    "path": "DualArmPegInHole-v1",
+    "lastCommit": {
+      "id": "46b99f7fe61ece30634d7b24be282f52c3d6f89c",
+      "title": "Move raw/<task> to repository root: DualArmOpenPen-v1, DualArmOpenScissor-v1, DualArmOrganizeCabinet-v1, DualArmPegInHole-v1, DualArmPingpongBalance-v1",
+      "date": "2026-11-16T00:03:04.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "7415a88c3c65686b77804d87e45ac39e2797d47d",
+    "size": 0,
+    "path": "DualArmPingpongBalance-v1",
+    "lastCommit": {
+      "id": "46b99f7fe61ece30634d7b24be282f52c3d6f89c",
+      "title": "Move raw/<task> to repository root: DualArmOpenPen-v1, DualArmOpenScissor-v1, DualArmOrganizeCabinet-v1, DualArmPegInHole-v1, DualArmPingpongBalance-v1",
+      "date": "2026-11-16T00:03:04.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "df19bbff46be39f88be5ada4d56cc8ca03b2ec59",
+    "size": 0,
+    "path": "DualArmPlaceRopeOverRod-v1",
+    "lastCommit": {
+      "id": "4af29b455178ad16c58d245d4b7ca50bd6816d9e",
+      "title": "Move raw/<task> to repository root: DualArmPlaceRopeOverRod-v1, DualArmPlugCharger-v1, DualArmPouringTwoCups-v1, DualArmPouringWater-v1, DualArmPressButton-v1",
+      "date": "2026-11-16T00:03:20.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "173201c1006bfdbba4266f10a317f48cf71a1c56",
+    "size": 0,
+    "path": "DualArmPlugCharger-v1",
+    "lastCommit": {
+      "id": "4af29b455178ad16c58d245d4b7ca50bd6816d9e",
+      "title": "Move raw/<task> to repository root: DualArmPlaceRopeOverRod-v1, DualArmPlugCharger-v1, DualArmPouringTwoCups-v1, DualArmPouringWater-v1, DualArmPressButton-v1",
+      "date": "2026-11-16T00:03:20.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "0d77f89411567eb6921fe31610e5947548bc5665",
+    "size": 0,
+    "path": "DualArmPouringTwoCups-v1",
+    "lastCommit": {
+      "id": "4af29b455178ad16c58d245d4b7ca50bd6816d9e",
+      "title": "Move raw/<task> to repository root: DualArmPlaceRopeOverRod-v1, DualArmPlugCharger-v1, DualArmPouringTwoCups-v1, DualArmPouringWater-v1, DualArmPressButton-v1",
+      "date": "2026-11-16T00:03:20.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "2d1f7120a534dadf99b8101045bdf0cced04414f",
+    "size": 0,
+    "path": "DualArmPouringWater-v1",
+    "lastCommit": {
+      "id": "4af29b455178ad16c58d245d4b7ca50bd6816d9e",
+      "title": "Move raw/<task> to repository root: DualArmPlaceRopeOverRod-v1, DualArmPlugCharger-v1, DualArmPouringTwoCups-v1, DualArmPouringWater-v1, DualArmPressButton-v1",
+      "date": "2026-11-16T00:03:20.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "56661b5a8af7399bbbc3502d96a2ce0bfbe98ef4",
+    "size": 0,
+    "path": "DualArmPressButton-v1",
+    "lastCommit": {
+      "id": "4af29b455178ad16c58d245d4b7ca50bd6816d9e",
+      "title": "Move raw/<task> to repository root: DualArmPlaceRopeOverRod-v1, DualArmPlugCharger-v1, DualArmPouringTwoCups-v1, DualArmPouringWater-v1, DualArmPressButton-v1",
+      "date": "2026-11-16T00:03:20.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "abbd72a9cf98f711c934657e0ed206fa13e6a1bf",
+    "size": 0,
+    "path": "DualArmPushBox-v1",
+    "lastCommit": {
+      "id": "7f3ee11485f6550b89c3880f651e988c6cb52c70",
+      "title": "Move raw/<task> to repository root: DualArmPushBox-v1, DualArmPushObject-v1, DualArmRopeCylinderWarpping-v1, DualArmRopeStretch-v1, DualArmRubikCube-v1",
+      "date": "2026-11-16T00:03:30.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "22feeccb2a3e97a8c85cce1b958cc7eb7395c146",
+    "size": 0,
+    "path": "DualArmPushObject-v1",
+    "lastCommit": {
+      "id": "7f3ee11485f6550b89c3880f651e988c6cb52c70",
+      "title": "Move raw/<task> to repository root: DualArmPushBox-v1, DualArmPushObject-v1, DualArmRopeCylinderWarpping-v1, DualArmRopeStretch-v1, DualArmRubikCube-v1",
+      "date": "2026-11-16T00:03:30.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "033daad61c98f7beca056b9382802528d665ed04",
+    "size": 0,
+    "path": "DualArmRopeCylinderWarpping-v1",
+    "lastCommit": {
+      "id": "7f3ee11485f6550b89c3880f651e988c6cb52c70",
+      "title": "Move raw/<task> to repository root: DualArmPushBox-v1, DualArmPushObject-v1, DualArmRopeCylinderWarpping-v1, DualArmRopeStretch-v1, DualArmRubikCube-v1",
+      "date": "2026-11-16T00:03:30.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "ce21418dafccc0350162adca60fdd3f8cd5c1a77",
+    "size": 0,
+    "path": "DualArmRopeStretch-v1",
+    "lastCommit": {
+      "id": "7f3ee11485f6550b89c3880f651e988c6cb52c70",
+      "title": "Move raw/<task> to repository root: DualArmPushBox-v1, DualArmPushObject-v1, DualArmRopeCylinderWarpping-v1, DualArmRopeStretch-v1, DualArmRubikCube-v1",
+      "date": "2026-11-16T00:03:30.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "49d7fdffd075ae93464c0e6b1d77b33a2ae85545",
+    "size": 0,
+    "path": "DualArmRubikCube-v1",
+    "lastCommit": {
+      "id": "7f3ee11485f6550b89c3880f651e988c6cb52c70",
+      "title": "Move raw/<task> to repository root: DualArmPushBox-v1, DualArmPushObject-v1, DualArmRopeCylinderWarpping-v1, DualArmRopeStretch-v1, DualArmRubikCube-v1",
+      "date": "2026-11-16T00:03:30.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "7c7cb34de4f6f5473dea02de88b25825d89f6bfc",
+    "size": 0,
+    "path": "DualArmSandShovel-v1",
+    "lastCommit": {
+      "id": "9f4da3bd896033d3194b6233a07ed2dcba3cbc1d",
+      "title": "Move raw/<task> to repository root: DualArmSandShovel-v1, DualArmSendPingpong-v1, DualArmSetupTable-v1, DualArmShapeDoll-v1, DualArmShootBasketball-v1",
+      "date": "2026-11-16T00:03:39.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "2b9fda44643f33f3d6765f0ca2329670e96ea730",
+    "size": 0,
+    "path": "DualArmSendPingpong-v1",
+    "lastCommit": {
+      "id": "9f4da3bd896033d3194b6233a07ed2dcba3cbc1d",
+      "title": "Move raw/<task> to repository root: DualArmSandShovel-v1, DualArmSendPingpong-v1, DualArmSetupTable-v1, DualArmShapeDoll-v1, DualArmShootBasketball-v1",
+      "date": "2026-11-16T00:03:39.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "221cf95de18bc377107f94c9a84f2d3c728fdfb5",
+    "size": 0,
+    "path": "DualArmSetupTable-v1",
+    "lastCommit": {
+      "id": "9f4da3bd896033d3194b6233a07ed2dcba3cbc1d",
+      "title": "Move raw/<task> to repository root: DualArmSandShovel-v1, DualArmSendPingpong-v1, DualArmSetupTable-v1, DualArmShapeDoll-v1, DualArmShootBasketball-v1",
+      "date": "2026-11-16T00:03:39.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "3de6c4d09100184617c5a05d9a91d3527ab70d79",
+    "size": 0,
+    "path": "DualArmShapeDoll-v1",
+    "lastCommit": {
+      "id": "9f4da3bd896033d3194b6233a07ed2dcba3cbc1d",
+      "title": "Move raw/<task> to repository root: DualArmSandShovel-v1, DualArmSendPingpong-v1, DualArmSetupTable-v1, DualArmShapeDoll-v1, DualArmShootBasketball-v1",
+      "date": "2026-11-16T00:03:39.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "7b4f764604fb6d00acd234bf761e7f2292ad3746",
+    "size": 0,
+    "path": "DualArmShootBasketball-v1",
+    "lastCommit": {
+      "id": "9f4da3bd896033d3194b6233a07ed2dcba3cbc1d",
+      "title": "Move raw/<task> to repository root: DualArmSandShovel-v1, DualArmSendPingpong-v1, DualArmSetupTable-v1, DualArmShapeDoll-v1, DualArmShootBasketball-v1",
+      "date": "2026-11-16T00:03:39.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "baac10a0ed5c74e85bf6046fc876dae517d66c95",
+    "size": 0,
+    "path": "DualArmStraightenRope-v1",
+    "lastCommit": {
+      "id": "e946e3700699d7540642b6c170e2e2197ac02601",
+      "title": "Move raw/<task> to repository root: DualArmStraightenRope-v1, DualArmStuffCloth-v1, DualArmThreadCloth-v1, DualArmThreading-v1, DualArmThreadRopeThroughTube-v1",
+      "date": "2026-11-16T00:03:50.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "efe963a2be3750db6f3eb3075fac701f05eca985",
+    "size": 0,
+    "path": "DualArmStuffCloth-v1",
+    "lastCommit": {
+      "id": "e946e3700699d7540642b6c170e2e2197ac02601",
+      "title": "Move raw/<task> to repository root: DualArmStraightenRope-v1, DualArmStuffCloth-v1, DualArmThreadCloth-v1, DualArmThreading-v1, DualArmThreadRopeThroughTube-v1",
+      "date": "2026-11-16T00:03:50.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "003bc1bf3ea87870bc5d877aeba57e183da7ce82",
+    "size": 0,
+    "path": "DualArmSwingCup-v1",
+    "lastCommit": {
+      "id": "e423cf7cfc32eb7575ae4aa201140b74be270027",
+      "title": "Move raw/<task> to repository root: DualArmSwingCup-v1",
+      "date": "2026-11-16T00:01:46.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "605721d2bc70d07618aa7d47094e3a149b973cc9",
+    "size": 0,
+    "path": "DualArmThreadCloth-v1",
+    "lastCommit": {
+      "id": "e946e3700699d7540642b6c170e2e2197ac02601",
+      "title": "Move raw/<task> to repository root: DualArmStraightenRope-v1, DualArmStuffCloth-v1, DualArmThreadCloth-v1, DualArmThreading-v1, DualArmThreadRopeThroughTube-v1",
+      "date": "2026-11-16T00:03:50.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "4c4464a2b71122e2cef978457b8dc52f697f8340",
+    "size": 0,
+    "path": "DualArmThreadRopeThroughTube-v1",
+    "lastCommit": {
+      "id": "e946e3700699d7540642b6c170e2e2197ac02601",
+      "title": "Move raw/<task> to repository root: DualArmStraightenRope-v1, DualArmStuffCloth-v1, DualArmThreadCloth-v1, DualArmThreading-v1, DualArmThreadRopeThroughTube-v1",
+      "date": "2026-11-16T00:03:50.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "5202aadf212a81b2eb46fa9e7e80266245f8df83",
+    "size": 0,
+    "path": "DualArmThreading-v1",
+    "lastCommit": {
+      "id": "e946e3700699d7540642b6c170e2e2197ac02601",
+      "title": "Move raw/<task> to repository root: DualArmStraightenRope-v1, DualArmStuffCloth-v1, DualArmThreadCloth-v1, DualArmThreading-v1, DualArmThreadRopeThroughTube-v1",
+      "date": "2026-11-16T00:03:50.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "de540c8aeeacd8a2f546efe082117f4d76d819b7",
+    "size": 0,
+    "path": "DualArmThrowBlock-v1",
+    "lastCommit": {
+      "id": "e0c088e56d210b44176660d0776d0f2763940de3",
+      "title": "Move raw/<task> to repository root: DualArmThrowBlock-v1, DualArmWallRings-v1, DualArmWeaveCloth-v1, FitnessBall-v1, FlipPan-v1",
+      "date": "2026-11-16T00:04:00.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "5da76f669cf1e3b85a42a51b8616c0368d6ad49f",
+    "size": 0,
+    "path": "DualArmWallRings-v1",
+    "lastCommit": {
+      "id": "e0c088e56d210b44176660d0776d0f2763940de3",
+      "title": "Move raw/<task> to repository root: DualArmThrowBlock-v1, DualArmWallRings-v1, DualArmWeaveCloth-v1, FitnessBall-v1, FlipPan-v1",
+      "date": "2026-11-16T00:04:00.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "e649bc27fb2eb03ce46e04540da8b7bb56d66bc1",
+    "size": 0,
+    "path": "DualArmWeaveCloth-v1",
+    "lastCommit": {
+      "id": "e0c088e56d210b44176660d0776d0f2763940de3",
+      "title": "Move raw/<task> to repository root: DualArmThrowBlock-v1, DualArmWallRings-v1, DualArmWeaveCloth-v1, FitnessBall-v1, FlipPan-v1",
+      "date": "2026-11-16T00:04:00.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "e469bd2de2357ff2e97d683c8d0d11fcab4ee28b",
+    "size": 0,
+    "path": "FitnessBall-v1",
+    "lastCommit": {
+      "id": "e0c088e56d210b44176660d0776d0f2763940de3",
+      "title": "Move raw/<task> to repository root: DualArmThrowBlock-v1, DualArmWallRings-v1, DualArmWeaveCloth-v1, FitnessBall-v1, FlipPan-v1",
+      "date": "2026-11-16T00:04:00.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "4f7be63e79b9f34ca8882bfb7fb80ac54c40c9a4",
+    "size": 0,
+    "path": "FlipPan-v1",
+    "lastCommit": {
+      "id": "e0c088e56d210b44176660d0776d0f2763940de3",
+      "title": "Move raw/<task> to repository root: DualArmThrowBlock-v1, DualArmWallRings-v1, DualArmWeaveCloth-v1, FitnessBall-v1, FlipPan-v1",
+      "date": "2026-11-16T00:04:00.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "eacf884f4d5944897ce61ea042ab3149f9a71e16",
+    "size": 0,
+    "path": "FoldShirt-v1",
+    "lastCommit": {
+      "id": "ee943b7bff190bd5606b433f0a8f9ff21d5b1de2",
+      "title": "Move raw/<task> to repository root: FoldShirt-v1, GraspCylinder-v1, GraspTwoBlocks-v1, GroceryPrepare-v1, HammerNailOut-v1",
+      "date": "2026-11-16T00:04:14.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "643eb3852f59b31e1a2dd2c359a78b002e3c0d86",
+    "size": 0,
+    "path": "GraspCylinder-v1",
+    "lastCommit": {
+      "id": "ee943b7bff190bd5606b433f0a8f9ff21d5b1de2",
+      "title": "Move raw/<task> to repository root: FoldShirt-v1, GraspCylinder-v1, GraspTwoBlocks-v1, GroceryPrepare-v1, HammerNailOut-v1",
+      "date": "2026-11-16T00:04:14.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "3fa772ad20a6ecaf3768df6e1630b4f0d8e2d04f",
+    "size": 0,
+    "path": "GraspTwoBlocks-v1",
+    "lastCommit": {
+      "id": "ee943b7bff190bd5606b433f0a8f9ff21d5b1de2",
+      "title": "Move raw/<task> to repository root: FoldShirt-v1, GraspCylinder-v1, GraspTwoBlocks-v1, GroceryPrepare-v1, HammerNailOut-v1",
+      "date": "2026-11-16T00:04:14.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "e39c1265af91e3a0debbb6519c456463078b7e85",
+    "size": 0,
+    "path": "GroceryPrepare-v1",
+    "lastCommit": {
+      "id": "ee943b7bff190bd5606b433f0a8f9ff21d5b1de2",
+      "title": "Move raw/<task> to repository root: FoldShirt-v1, GraspCylinder-v1, GraspTwoBlocks-v1, GroceryPrepare-v1, HammerNailOut-v1",
+      "date": "2026-11-16T00:04:14.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "b3bb84e5f7a8b8690aec1d7a5b2dc39bdf29111f",
+    "size": 0,
+    "path": "HammerNail-v1",
+    "lastCommit": {
+      "id": "3e47b74ccd8d104805466757edf6cbf872f07a56",
+      "title": "Move raw/<task> to repository root: HammerNail-v1, HangMug-v1, HitBilliard-v1, HitBox-v1, KitAssembly-v1",
+      "date": "2026-11-16T00:04:25.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "b91c00e6a8efd7505d1c0a43088cc50dea0f0734",
+    "size": 0,
+    "path": "HammerNailOut-v1",
+    "lastCommit": {
+      "id": "ee943b7bff190bd5606b433f0a8f9ff21d5b1de2",
+      "title": "Move raw/<task> to repository root: FoldShirt-v1, GraspCylinder-v1, GraspTwoBlocks-v1, GroceryPrepare-v1, HammerNailOut-v1",
+      "date": "2026-11-16T00:04:14.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "1ae7d8d08215a2ae633dbcb24b42e7ae7dcd669d",
+    "size": 0,
+    "path": "HangMug-v1",
+    "lastCommit": {
+      "id": "3e47b74ccd8d104805466757edf6cbf872f07a56",
+      "title": "Move raw/<task> to repository root: HammerNail-v1, HangMug-v1, HitBilliard-v1, HitBox-v1, KitAssembly-v1",
+      "date": "2026-11-16T00:04:25.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "bef6f10d11e3d4ed8651ff0466e49ac97f8f35f5",
+    "size": 0,
+    "path": "HitBilliard-v1",
+    "lastCommit": {
+      "id": "3e47b74ccd8d104805466757edf6cbf872f07a56",
+      "title": "Move raw/<task> to repository root: HammerNail-v1, HangMug-v1, HitBilliard-v1, HitBox-v1, KitAssembly-v1",
+      "date": "2026-11-16T00:04:25.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "2b5f3fe75ff2db42d7cb5f828dd42d11d05579a7",
+    "size": 0,
+    "path": "HitBox-v1",
+    "lastCommit": {
+      "id": "3e47b74ccd8d104805466757edf6cbf872f07a56",
+      "title": "Move raw/<task> to repository root: HammerNail-v1, HangMug-v1, HitBilliard-v1, HitBox-v1, KitAssembly-v1",
+      "date": "2026-11-16T00:04:25.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "4018cec3a259e3422efe942a62d3105ff52e846c",
+    "size": 0,
+    "path": "KitAssembly-v1",
+    "lastCommit": {
+      "id": "3e47b74ccd8d104805466757edf6cbf872f07a56",
+      "title": "Move raw/<task> to repository root: HammerNail-v1, HangMug-v1, HitBilliard-v1, HitBox-v1, KitAssembly-v1",
+      "date": "2026-11-16T00:04:25.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "1dac1970c3f0adfd753c127e5e8f217d139ac45a",
+    "size": 0,
+    "path": "LiftBucket-v1",
+    "lastCommit": {
+      "id": "a12ba4fa5780d4aa979e7eb423e05af6ac67e0ce",
+      "title": "Move raw/<task> to repository root: LiftBucket-v1, LiquidMeasuring-v1, MazeBlockPush-v1, MobilePickPlace-v1, OpenBoxRetrieval-v1",
+      "date": "2026-11-16T00:04:34.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "3946104b36f24b10e12f7547469b5f56d578942c",
+    "size": 0,
+    "path": "LiquidMeasuring-v1",
+    "lastCommit": {
+      "id": "a12ba4fa5780d4aa979e7eb423e05af6ac67e0ce",
+      "title": "Move raw/<task> to repository root: LiftBucket-v1, LiquidMeasuring-v1, MazeBlockPush-v1, MobilePickPlace-v1, OpenBoxRetrieval-v1",
+      "date": "2026-11-16T00:04:34.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "021612f4863610b168d00e62a6f80c8b834dd7f3",
+    "size": 0,
+    "path": "MazeBlockPush-v1",
+    "lastCommit": {
+      "id": "a12ba4fa5780d4aa979e7eb423e05af6ac67e0ce",
+      "title": "Move raw/<task> to repository root: LiftBucket-v1, LiquidMeasuring-v1, MazeBlockPush-v1, MobilePickPlace-v1, OpenBoxRetrieval-v1",
+      "date": "2026-11-16T00:04:34.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "e18c5c42525aca91c21db6ee011254ef23e35e12",
+    "size": 0,
+    "path": "MobilePickPlace-v1",
+    "lastCommit": {
+      "id": "a12ba4fa5780d4aa979e7eb423e05af6ac67e0ce",
+      "title": "Move raw/<task> to repository root: LiftBucket-v1, LiquidMeasuring-v1, MazeBlockPush-v1, MobilePickPlace-v1, OpenBoxRetrieval-v1",
+      "date": "2026-11-16T00:04:34.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "c2263474a174be6cf22d7adb3817d3ebe70a64c8",
+    "size": 0,
+    "path": "OpenBoxRetrieval-v1",
+    "lastCommit": {
+      "id": "a12ba4fa5780d4aa979e7eb423e05af6ac67e0ce",
+      "title": "Move raw/<task> to repository root: LiftBucket-v1, LiquidMeasuring-v1, MazeBlockPush-v1, MobilePickPlace-v1, OpenBoxRetrieval-v1",
+      "date": "2026-11-16T00:04:34.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "e55e70df50df53726bd2968b9b4e4992bb14717a",
+    "size": 0,
+    "path": "OpenDoor-v1",
+    "lastCommit": {
+      "id": "88315d29ade9ee9155ae8899d03b9f7da6d42cc8",
+      "title": "Move raw/<task> to repository root: OpenDoor-v1, PickPlacePen-v1, PingPongBallTransport-v1, PivotBook-v1, PressFitSoftPeg-v1",
+      "date": "2026-11-16T00:04:44.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "231b0281dcde2fe02b3df7071ff8dbce137c0e0f",
+    "size": 0,
+    "path": "PickPlacePen-v1",
+    "lastCommit": {
+      "id": "88315d29ade9ee9155ae8899d03b9f7da6d42cc8",
+      "title": "Move raw/<task> to repository root: OpenDoor-v1, PickPlacePen-v1, PingPongBallTransport-v1, PivotBook-v1, PressFitSoftPeg-v1",
+      "date": "2026-11-16T00:04:44.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "29cc65863a986dc7040fe01463f845caf1c6f1f6",
+    "size": 0,
+    "path": "PingPongBallTransport-v1",
+    "lastCommit": {
+      "id": "88315d29ade9ee9155ae8899d03b9f7da6d42cc8",
+      "title": "Move raw/<task> to repository root: OpenDoor-v1, PickPlacePen-v1, PingPongBallTransport-v1, PivotBook-v1, PressFitSoftPeg-v1",
+      "date": "2026-11-16T00:04:44.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "bf12a5472f568b1f9286f5ffbae9faec4abf2e74",
+    "size": 0,
+    "path": "PivotBook-v1",
+    "lastCommit": {
+      "id": "88315d29ade9ee9155ae8899d03b9f7da6d42cc8",
+      "title": "Move raw/<task> to repository root: OpenDoor-v1, PickPlacePen-v1, PingPongBallTransport-v1, PivotBook-v1, PressFitSoftPeg-v1",
+      "date": "2026-11-16T00:04:44.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "15e26cfa8968ebcebfe08069cbfe049c3e777312",
+    "size": 0,
+    "path": "PressFitSoftPeg-v1",
+    "lastCommit": {
+      "id": "88315d29ade9ee9155ae8899d03b9f7da6d42cc8",
+      "title": "Move raw/<task> to repository root: OpenDoor-v1, PickPlacePen-v1, PingPongBallTransport-v1, PivotBook-v1, PressFitSoftPeg-v1",
+      "date": "2026-11-16T00:04:44.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "20f87d9c06b5cfa87e40f4d8af8429e1bd72bfe0",
+    "size": 0,
+    "path": "PushSoccer-v1",
+    "lastCommit": {
+      "id": "9325b6c02183aece4710296b4d51a8fb8946abeb",
+      "title": "Move raw/<task> to repository root: PushSoccer-v1, PushTargetPose-v1, ReorientCube-v1, ReorientPen-v1, RingTossing-v1",
+      "date": "2026-11-16T00:04:53.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "160db301fd3ccaf39a0a56905c1931de68feb6fb",
+    "size": 0,
+    "path": "PushTargetPose-v1",
+    "lastCommit": {
+      "id": "9325b6c02183aece4710296b4d51a8fb8946abeb",
+      "title": "Move raw/<task> to repository root: PushSoccer-v1, PushTargetPose-v1, ReorientCube-v1, ReorientPen-v1, RingTossing-v1",
+      "date": "2026-11-16T00:04:53.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "919c5a987bf1d9e3fb1338a8a5c6e694028c49c1",
+    "size": 0,
+    "path": "ReorientCube-v1",
+    "lastCommit": {
+      "id": "9325b6c02183aece4710296b4d51a8fb8946abeb",
+      "title": "Move raw/<task> to repository root: PushSoccer-v1, PushTargetPose-v1, ReorientCube-v1, ReorientPen-v1, RingTossing-v1",
+      "date": "2026-11-16T00:04:53.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "e5af33425679204461cf9896cd495bea0be1656b",
+    "size": 0,
+    "path": "ReorientPen-v1",
+    "lastCommit": {
+      "id": "9325b6c02183aece4710296b4d51a8fb8946abeb",
+      "title": "Move raw/<task> to repository root: PushSoccer-v1, PushTargetPose-v1, ReorientCube-v1, ReorientPen-v1, RingTossing-v1",
+      "date": "2026-11-16T00:04:53.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "fecb7d2215d1c8c5280af38ba6917ef8f8ddcc1a",
+    "size": 0,
+    "path": "RingTossing-v1",
+    "lastCommit": {
+      "id": "9325b6c02183aece4710296b4d51a8fb8946abeb",
+      "title": "Move raw/<task> to repository root: PushSoccer-v1, PushTargetPose-v1, ReorientCube-v1, ReorientPen-v1, RingTossing-v1",
+      "date": "2026-11-16T00:04:53.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "aaf28ed906d785e2a869f34345cf99fa8143ef7c",
+    "size": 0,
+    "path": "RodThroughHoles-v1",
+    "lastCommit": {
+      "id": "95809473175195a8cbeef7e72240241e2c057ee4",
+      "title": "Move raw/<task> to repository root: RodThroughHoles-v1, RollingPin-v1, RopeBridgeDex-v1, RopePalmCageHoldDex-v1, ScoopWater-v1",
+      "date": "2026-11-16T00:05:00.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "cc0cfe85763dd949112f83fb2b447cfabcf7ed84",
+    "size": 0,
+    "path": "RollingPin-v1",
+    "lastCommit": {
+      "id": "95809473175195a8cbeef7e72240241e2c057ee4",
+      "title": "Move raw/<task> to repository root: RodThroughHoles-v1, RollingPin-v1, RopeBridgeDex-v1, RopePalmCageHoldDex-v1, ScoopWater-v1",
+      "date": "2026-11-16T00:05:00.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "59b9f225ef99de6fdee6fc441529f362e3d6b1a7",
+    "size": 0,
+    "path": "RopeBridgeDex-v1",
+    "lastCommit": {
+      "id": "95809473175195a8cbeef7e72240241e2c057ee4",
+      "title": "Move raw/<task> to repository root: RodThroughHoles-v1, RollingPin-v1, RopeBridgeDex-v1, RopePalmCageHoldDex-v1, ScoopWater-v1",
+      "date": "2026-11-16T00:05:00.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "5811e86ae53df89c2959da92228ee2683f3211fa",
+    "size": 0,
+    "path": "RopePalmCageHoldDex-v1",
+    "lastCommit": {
+      "id": "95809473175195a8cbeef7e72240241e2c057ee4",
+      "title": "Move raw/<task> to repository root: RodThroughHoles-v1, RollingPin-v1, RopeBridgeDex-v1, RopePalmCageHoldDex-v1, ScoopWater-v1",
+      "date": "2026-11-16T00:05:00.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "2c150562a721b0a662b8f9939b807a36c51dc3f0",
+    "size": 0,
+    "path": "ScoopWater-v1",
+    "lastCommit": {
+      "id": "95809473175195a8cbeef7e72240241e2c057ee4",
+      "title": "Move raw/<task> to repository root: RodThroughHoles-v1, RollingPin-v1, RopeBridgeDex-v1, RopePalmCageHoldDex-v1, ScoopWater-v1",
+      "date": "2026-11-16T00:05:00.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "67d31baacefc99a5ae7436d7604c007fd9fa35dc",
+    "size": 0,
+    "path": "SeparateTwoRopesEnv-v1",
+    "lastCommit": {
+      "id": "5094e2e1972405b2805d85cdc12d02c67ef63508",
+      "title": "Move raw/<task> to repository root: SeparateTwoRopesEnv-v1, ShapeTToI-v1, SpinPenHora-v1, SqueezeClay-v1, Stack6Blocks-v1",
+      "date": "2026-11-16T00:05:08.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "5e7a9a4204b55985789077b557b2cc89dcb46fca",
+    "size": 0,
+    "path": "ShapeTToI-v1",
+    "lastCommit": {
+      "id": "5094e2e1972405b2805d85cdc12d02c67ef63508",
+      "title": "Move raw/<task> to repository root: SeparateTwoRopesEnv-v1, ShapeTToI-v1, SpinPenHora-v1, SqueezeClay-v1, Stack6Blocks-v1",
+      "date": "2026-11-16T00:05:08.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "dd473fb8463e4d9562838d7d2e6637b8765eb394",
+    "size": 0,
+    "path": "SpinPenHora-v1",
+    "lastCommit": {
+      "id": "5094e2e1972405b2805d85cdc12d02c67ef63508",
+      "title": "Move raw/<task> to repository root: SeparateTwoRopesEnv-v1, ShapeTToI-v1, SpinPenHora-v1, SqueezeClay-v1, Stack6Blocks-v1",
+      "date": "2026-11-16T00:05:08.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "7878be5112a4496e7e0509b4e31e6a2dcacfe989",
+    "size": 0,
+    "path": "SqueezeClay-v1",
+    "lastCommit": {
+      "id": "5094e2e1972405b2805d85cdc12d02c67ef63508",
+      "title": "Move raw/<task> to repository root: SeparateTwoRopesEnv-v1, ShapeTToI-v1, SpinPenHora-v1, SqueezeClay-v1, Stack6Blocks-v1",
+      "date": "2026-11-16T00:05:08.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "54c8e048fd151702889af17ee7916e25907cecd3",
+    "size": 0,
+    "path": "Stack6Blocks-v1",
+    "lastCommit": {
+      "id": "5094e2e1972405b2805d85cdc12d02c67ef63508",
+      "title": "Move raw/<task> to repository root: SeparateTwoRopesEnv-v1, ShapeTToI-v1, SpinPenHora-v1, SqueezeClay-v1, Stack6Blocks-v1",
+      "date": "2026-11-16T00:05:08.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "976394af1baefe6b80bc7198c9818e10e235f0e0",
+    "size": 0,
+    "path": "StackBlock-v1",
+    "lastCommit": {
+      "id": "f261ea60eb093b5c1acf3c473b43a6efd01e1756",
+      "title": "Move raw/<task> to repository root: StackBlock-v1, StampRoll-v1, StraightenRope-v1, StraightenTwoRopesSequential-v1, SwingRing-v1",
+      "date": "2026-11-16T00:05:20.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "ac9c2f2985655c912661f3ccd67193ab4b810407",
+    "size": 0,
+    "path": "StampRoll-v1",
+    "lastCommit": {
+      "id": "f261ea60eb093b5c1acf3c473b43a6efd01e1756",
+      "title": "Move raw/<task> to repository root: StackBlock-v1, StampRoll-v1, StraightenRope-v1, StraightenTwoRopesSequential-v1, SwingRing-v1",
+      "date": "2026-11-16T00:05:20.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "dee75a065420b55e2d2eb2fb3ac0aebea6e5c1b7",
+    "size": 0,
+    "path": "StraightenRope-v1",
+    "lastCommit": {
+      "id": "f261ea60eb093b5c1acf3c473b43a6efd01e1756",
+      "title": "Move raw/<task> to repository root: StackBlock-v1, StampRoll-v1, StraightenRope-v1, StraightenTwoRopesSequential-v1, SwingRing-v1",
+      "date": "2026-11-16T00:05:20.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "e618485d177ac3184be26a99e79f27d051d3a8ca",
+    "size": 0,
+    "path": "StraightenTwoRopesSequential-v1",
+    "lastCommit": {
+      "id": "f261ea60eb093b5c1acf3c473b43a6efd01e1756",
+      "title": "Move raw/<task> to repository root: StackBlock-v1, StampRoll-v1, StraightenRope-v1, StraightenTwoRopesSequential-v1, SwingRing-v1",
+      "date": "2026-11-16T00:05:20.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "3ec029b9a64e6e97ea537df97c36dda6dc7ef5f5",
+    "size": 0,
+    "path": "SwingRing-v1",
+    "lastCommit": {
+      "id": "f261ea60eb093b5c1acf3c473b43a6efd01e1756",
+      "title": "Move raw/<task> to repository root: StackBlock-v1, StampRoll-v1, StraightenRope-v1, StraightenTwoRopesSequential-v1, SwingRing-v1",
+      "date": "2026-11-16T00:05:20.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "1305246dc22f6ae7335293403157e04552b1c536",
+    "size": 0,
+    "path": "TennisRally-v1",
+    "lastCommit": {
+      "id": "4f889f8f7a09c79e0a20edc82367a4f19bd84b65",
+      "title": "Move raw/<task> to repository root: TennisRally-v1, TurnOnFaucet-v1, TweezersPickPlace-v1, UnfoldShirt-v1, WrapRope-v1",
+      "date": "2026-11-16T00:05:33.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "201297e987e255e1088341ab51e8fb129dfdbf1a",
+    "size": 0,
+    "path": "TurnOnFaucet-v1",
+    "lastCommit": {
+      "id": "4f889f8f7a09c79e0a20edc82367a4f19bd84b65",
+      "title": "Move raw/<task> to repository root: TennisRally-v1, TurnOnFaucet-v1, TweezersPickPlace-v1, UnfoldShirt-v1, WrapRope-v1",
+      "date": "2026-11-16T00:05:33.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "cddeac7aa7a709dada7dbcf2cc73012c13537221",
+    "size": 0,
+    "path": "TweezersPickPlace-v1",
+    "lastCommit": {
+      "id": "4f889f8f7a09c79e0a20edc82367a4f19bd84b65",
+      "title": "Move raw/<task> to repository root: TennisRally-v1, TurnOnFaucet-v1, TweezersPickPlace-v1, UnfoldShirt-v1, WrapRope-v1",
+      "date": "2026-11-16T00:05:33.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "ccec18c1f75970b0a274fba547378748ebb06efb",
+    "size": 0,
+    "path": "UnfoldShirt-v1",
+    "lastCommit": {
+      "id": "4f889f8f7a09c79e0a20edc82367a4f19bd84b65",
+      "title": "Move raw/<task> to repository root: TennisRally-v1, TurnOnFaucet-v1, TweezersPickPlace-v1, UnfoldShirt-v1, WrapRope-v1",
+      "date": "2026-11-16T00:05:33.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "b3f14bb5479ed1c58f4cd9802699d594d0778ab1",
+    "size": 0,
+    "path": "WrapRope-v1",
+    "lastCommit": {
+      "id": "4f889f8f7a09c79e0a20edc82367a4f19bd84b65",
+      "title": "Move raw/<task> to repository root: TennisRally-v1, TurnOnFaucet-v1, TweezersPickPlace-v1, UnfoldShirt-v1, WrapRope-v1",
+      "date": "2026-11-16T00:05:33.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a",
+    "size": 2504,
+    "path": ".gitattributes",
+    "lastCommit": {
+      "id": "5b1597d169db8cb9f75d7779a69984e7b7bb3de7",
+      "title": "initial commit",
+      "date": "2026-04-21T02:13:26.000Z"
+    },
+    "securityFileStatus": {
+      "status": "safe",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "safe",
+        "message": "No security issues detected",
+        "reportLink": "https://fdtn.ai/ai-supply-chain/hugging-face?utm_source=huggingface"
+      },
+      "pickleImportScan": {
+        "status": "unscanned",
+        "pickleImports": [],
+        "version": "0.0.0"
+      },
+      "virusTotalScan": {
+        "status": "unscanned"
+      }
+    }
+  },
+  {
+    "type": "file",
+    "oid": "1cf9a393cc15f04bdd8d003b6873543b01937192",
+    "size": 2713,
+    "path": "README.md",
+    "lastCommit": {
+      "id": "15001badcd76321cffe2a84d198a50e1eab0da0d",
+      "title": "Point to the merged model repository layout",
+      "date": "2026-11-16T10:58:48.000Z"
+    },
+    "securityFileStatus": {
+      "status": "safe",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "safe",
+        "message": "",
+        "version": "1.5.4/28185"
+      },
+      "pickleImportScan": {
+        "status": "unscanned",
+        "pickleImports": [],
+        "version": "0.0.0"
+      },
+      "virusTotalScan": {
+        "status": "unscanned"
+      }
+    }
+  }
+]

@@ -1,0 +1,200 @@
+block,model,quantity,audited,propcorr,change
+lomo (all),RandomForest,R2,0.58399999999999996,0.58420000000000005,0.000200000000000089
+lomo (all),RandomForest,RMSE,0.59260000000000002,0.59240000000000004,-0.00019999999999997797
+lomo (all),RandomForest,w3,61.197899999999997,61.545099999999998,0.34720000000000084
+lomo (all),Ridge(physics),R2,0.41610000000000003,0.4113,-0.0048000000000000265
+lomo (all),Ridge(physics),RMSE,0.70199999999999996,0.70489999999999997,0.0029000000000000137
+lomo (all),Ridge(physics),w3,54.5139,54.600700000000003,0.086800000000003763
+lomo (all),XGBoost,R2,0.6452,0.64439999999999997,-0.00080000000000002292
+lomo (all),XGBoost,RMSE,0.54720000000000002,0.54779999999999995,0.00059999999999993392
+lomo (all),XGBoost,w3,67.447900000000004,66.753500000000003,-0.69440000000000168
+lomo (all),cnnbigru-ens3,R2,0.46700000000000003,0.57540000000000002,0.1084
+lomo (all),cnnbigru-ens3,RMSE,0.67069999999999996,0.59860000000000002,-0.072099999999999942
+lomo (all),cnnbigru-ens3,w3,59.895800000000001,66.058999999999997,6.1631999999999962
+lomo (all),cnnbigru,R2,0.38590000000000002,0.56699999999999995,0.18109999999999993
+lomo (all),cnnbigru,RMSE,0.71989999999999998,0.60450000000000004,-0.11539999999999995
+lomo (all),cnnbigru,w3,59.114600000000003,65.972200000000001,6.8575999999999979
+lomo (all),hybrid-ens3,R2,0.59840000000000004,0.60899999999999999,0.010599999999999943
+lomo (all),hybrid-ens3,RMSE,0.58220000000000005,0.57440000000000002,-0.0078000000000000291
+lomo (all),hybrid-ens3,w3,66.753500000000003,67.534700000000001,0.78119999999999834
+random (all),RandomForest,R2,0.84179999999999999,0.84079999999999999,-0.0010000000000000009
+random (all),RandomForest,RMSE,0.38129999999999997,0.38250000000000001,0.0012000000000000344
+random (all),RandomForest,w3,83.982699999999994,84.155799999999999,0.17310000000000514
+random (all),Ridge(physics),R2,0.50319999999999998,0.50180000000000002,-0.0013999999999999568
+random (all),Ridge(physics),RMSE,0.67620000000000002,0.67720000000000002,0.0010000000000000009
+random (all),Ridge(physics),w3,55.3247,55.3247,0
+random (all),XGBoost,R2,0.86960000000000004,0.86770000000000003,-0.0019000000000000128
+random (all),XGBoost,RMSE,0.3458,0.3483,0.0025000000000000022
+random (all),XGBoost,w3,90.302999999999997,89.697000000000003,-0.60599999999999454
+random (all),cnn,R2,0.7984,0.80430000000000001,0.0059000000000000163
+random (all),cnn,RMSE,0.43099999999999999,0.42580000000000001,-0.0051999999999999824
+random (all),cnn,w3,82.828299999999999,82.9726,0.14430000000000121
+random (all),cnnbigru,R2,0.74919999999999998,0.75600000000000001,0.0068000000000000282
+random (all),cnnbigru,RMSE,0.48230000000000001,0.47649999999999998,-0.0058000000000000274
+random (all),cnnbigru,w3,78.932199999999995,79.942300000000003,1.0101000000000084
+random (all),gru,R2,0.73939999999999995,0.74309999999999998,0.0037000000000000366
+random (all),gru,RMSE,0.49259999999999998,0.48720000000000002,-0.0053999999999999604
+random (all),gru,w3,80.230900000000005,78.787899999999993,-1.4430000000000121
+random (all),hybrid,R2,0.81140000000000001,0.81499999999999995,0.0035999999999999366
+random (all),hybrid,RMSE,0.41830000000000001,0.41499999999999998,-0.0033000000000000251
+random (all),hybrid,w3,87.013000000000005,86.4358,-0.57720000000000482
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs CNN-BiGRU-ens3,value,0.077600000000000002,0.023400000000000001,-0.054199999999999998
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs CNN-BiGRU-ens3,ci_lo,0.039199999999999999,-0.0184,-0.057599999999999998
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs CNN-BiGRU-ens3,ci_hi,0.1186,0.0608,-0.057799999999999997
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs CNN-BiGRU-ens3,p_one_sided,0.0001,0.12889999999999999,0.1288
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs CNN-BiGRU-ens3,win,28,20,-8
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs CNN-BiGRU-ens3,loss,12,20,8
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs CNN-BiGRU-ens3,value,0.086699999999999999,-0.0141,-0.1008
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs CNN-BiGRU-ens3,ci_lo,0.015299999999999999,-0.090300000000000005,-0.1056
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs CNN-BiGRU-ens3,ci_hi,0.16439999999999999,0.050200000000000002,-0.1142
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs CNN-BiGRU-ens3,p_one_sided,0.0074999999999999997,0.63319999999999999,0.62570000000000003
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs CNN-BiGRU-ens3,win,28,20,-8
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs CNN-BiGRU-ens3,loss,12,20,8
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs RandomForest,value,0.0089999999999999993,0.013599999999999999,0.0045999999999999999
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs RandomForest,ci_lo,-0.049799999999999997,-0.049299999999999997,0.00050000000000000044
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs RandomForest,ci_hi,0.065699999999999995,0.076200000000000004,0.010500000000000009
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs RandomForest,p_one_sided,0.38179999999999997,0.3372,-0.044599999999999973
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs RandomForest,win,22,20,-2
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs RandomForest,loss,18,20,2
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs RandomForest,value,-0.0095999999999999992,0.010800000000000001,0.020400000000000001
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs RandomForest,ci_lo,-0.078100000000000003,-0.053600000000000002,0.024500000000000001
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs RandomForest,ci_hi,0.0591,0.077200000000000005,0.018100000000000005
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs RandomForest,p_one_sided,0.60660000000000003,0.37609999999999999,-0.23050000000000004
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs RandomForest,win,22,20,-2
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs RandomForest,loss,18,20,2
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs XGBoost,value,-0.0327,-0.026800000000000001,0.005899999999999999
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs XGBoost,ci_lo,-0.085400000000000004,-0.079500000000000001,0.0059000000000000025
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs XGBoost,ci_hi,0.015900000000000001,0.023800000000000002,0.0079000000000000008
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs XGBoost,p_one_sided,0.89980000000000004,0.84870000000000001,-0.051100000000000034
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs XGBoost,win,19,19,0
+06b hybrid dRMSE (mean dRMSE (test-weighted)),hybrid-ens3 vs XGBoost,loss,21,21,0
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs XGBoost,value,-0.051700000000000003,-0.018700000000000001,0.033000000000000002
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs XGBoost,ci_lo,-0.1226,-0.077899999999999997,0.044700000000000004
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs XGBoost,ci_hi,0.014200000000000001,0.043799999999999999,0.029599999999999998
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs XGBoost,p_one_sided,0.9365,0.73260000000000003,-0.20389999999999997
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs XGBoost,win,19,19,0
+06b hybrid dRMSE (mean dRMSE (material-weighted)),hybrid-ens3 vs XGBoost,loss,21,21,0
+E4 conformal 90% (standard),cnnbigru-ens3,pooled_coverage,0.89400000000000002,0.89200000000000002,-0.0020000000000000018
+E4 conformal 90% (standard),cnnbigru-ens3,macro_coverage,0.88,0.91100000000000003,0.031000000000000028
+E4 conformal 90% (standard),cnnbigru-ens3,worst_domain_coverage,0,0.435,0.435
+E4 conformal 90% (standard),cnnbigru-ens3,n_domains_below_0p8_target,6,4,-2
+E4 conformal 90% (standard),cnnbigru-ens3,macro_half_decades,1.1279999999999999,0.96499999999999997,-0.16299999999999992
+E4 conformal 90% (distance),cnnbigru-ens3,pooled_coverage,0.89800000000000002,0.89200000000000002,-0.0060000000000000053
+E4 conformal 90% (distance),cnnbigru-ens3,macro_coverage,0.91500000000000004,0.91100000000000003,-0.0040000000000000036
+E4 conformal 90% (distance),cnnbigru-ens3,worst_domain_coverage,0.5,0.435,-0.065000000000000002
+E4 conformal 90% (distance),cnnbigru-ens3,n_domains_below_0p8_target,2,4,2
+E4 conformal 90% (distance),cnnbigru-ens3,macro_half_decades,1.1539999999999999,0.97499999999999998,-0.17899999999999994
+E4 conformal 90% (mondrian),cnnbigru-ens3,pooled_coverage,0.88900000000000001,0.89100000000000001,0.0020000000000000018
+E4 conformal 90% (mondrian),cnnbigru-ens3,macro_coverage,0.86799999999999999,0.90900000000000003,0.041000000000000036
+E4 conformal 90% (mondrian),cnnbigru-ens3,worst_domain_coverage,0,0.31900000000000001,0.31900000000000001
+E4 conformal 90% (mondrian),cnnbigru-ens3,n_domains_below_0p8_target,6,4,-2
+E4 conformal 90% (mondrian),cnnbigru-ens3,macro_half_decades,1.091,0.94099999999999995,-0.15000000000000002
+E4 conformal 90% (standard),hybrid-ens3,pooled_coverage,0.89700000000000002,0.89600000000000002,-0.0010000000000000009
+E4 conformal 90% (standard),hybrid-ens3,macro_coverage,0.879,0.88600000000000001,0.0070000000000000062
+E4 conformal 90% (standard),hybrid-ens3,worst_domain_coverage,0,0,0
+E4 conformal 90% (standard),hybrid-ens3,n_domains_below_0p8_target,5,6,1
+E4 conformal 90% (standard),hybrid-ens3,macro_half_decades,0.96899999999999997,0.95899999999999996,-0.010000000000000009
+E4 conformal 90% (distance),hybrid-ens3,pooled_coverage,0.89200000000000002,0.89500000000000002,0.0030000000000000027
+E4 conformal 90% (distance),hybrid-ens3,macro_coverage,0.88400000000000001,0.88300000000000001,-0.0010000000000000009
+E4 conformal 90% (distance),hybrid-ens3,worst_domain_coverage,0.16700000000000001,0.16700000000000001,0
+E4 conformal 90% (distance),hybrid-ens3,n_domains_below_0p8_target,6,7,1
+E4 conformal 90% (distance),hybrid-ens3,macro_half_decades,0.98499999999999999,0.94099999999999995,-0.044000000000000039
+E4 conformal 90% (mondrian),hybrid-ens3,pooled_coverage,0.88700000000000001,0.89600000000000002,0.009000000000000008
+E4 conformal 90% (mondrian),hybrid-ens3,macro_coverage,0.874,0.88900000000000001,0.015000000000000013
+E4 conformal 90% (mondrian),hybrid-ens3,worst_domain_coverage,0,0,0
+E4 conformal 90% (mondrian),hybrid-ens3,n_domains_below_0p8_target,5,5,0
+E4 conformal 90% (mondrian),hybrid-ens3,macro_half_decades,0.92700000000000005,0.91400000000000003,-0.013000000000000012
+E4 conformal 90% (standard),XGBoost,pooled_coverage,0.89500000000000002,0.89500000000000002,0
+E4 conformal 90% (standard),XGBoost,macro_coverage,0.90800000000000003,0.89500000000000002,-0.013000000000000012
+E4 conformal 90% (standard),XGBoost,worst_domain_coverage,0.39100000000000001,0.36199999999999999,-0.029000000000000026
+E4 conformal 90% (standard),XGBoost,n_domains_below_0p8_target,3,6,3
+E4 conformal 90% (standard),XGBoost,macro_half_decades,0.87,0.86399999999999999,-0.0060000000000000053
+E4 conformal 90% (distance),XGBoost,pooled_coverage,0.89300000000000002,0.89500000000000002,0.0020000000000000018
+E4 conformal 90% (distance),XGBoost,macro_coverage,0.90300000000000002,0.89500000000000002,-0.0080000000000000071
+E4 conformal 90% (distance),XGBoost,worst_domain_coverage,0.435,0.36199999999999999,-0.073000000000000009
+E4 conformal 90% (distance),XGBoost,n_domains_below_0p8_target,4,6,2
+E4 conformal 90% (distance),XGBoost,macro_half_decades,0.877,0.872,-0.0050000000000000044
+E4 conformal 90% (mondrian),XGBoost,pooled_coverage,0.88400000000000001,0.88600000000000001,0.0020000000000000018
+E4 conformal 90% (mondrian),XGBoost,macro_coverage,0.88800000000000001,0.88600000000000001,-0.0020000000000000018
+E4 conformal 90% (mondrian),XGBoost,worst_domain_coverage,0.31900000000000001,0.27500000000000002,-0.043999999999999984
+E4 conformal 90% (mondrian),XGBoost,n_domains_below_0p8_target,7,6,-1
+E4 conformal 90% (mondrian),XGBoost,macro_half_decades,0.86199999999999999,0.85299999999999998,-0.009000000000000008
+E4 conformal 90% (standard),RandomForest,pooled_coverage,0.89600000000000002,0.89500000000000002,-0.0010000000000000009
+E4 conformal 90% (standard),RandomForest,macro_coverage,0.89200000000000002,0.88800000000000001,-0.0040000000000000036
+E4 conformal 90% (standard),RandomForest,worst_domain_coverage,0.33300000000000002,0.34799999999999998,0.014999999999999958
+E4 conformal 90% (standard),RandomForest,n_domains_below_0p8_target,5,5,0
+E4 conformal 90% (standard),RandomForest,macro_half_decades,0.94399999999999995,0.93999999999999995,-0.0040000000000000036
+E4 conformal 90% (distance),RandomForest,pooled_coverage,0.89700000000000002,0.89300000000000002,-0.0040000000000000036
+E4 conformal 90% (distance),RandomForest,macro_coverage,0.90600000000000003,0.88900000000000001,-0.017000000000000015
+E4 conformal 90% (distance),RandomForest,worst_domain_coverage,0.36199999999999999,0.36199999999999999,0
+E4 conformal 90% (distance),RandomForest,n_domains_below_0p8_target,3,4,1
+E4 conformal 90% (distance),RandomForest,macro_half_decades,0.94199999999999995,0.94399999999999995,0.0020000000000000018
+E4 conformal 90% (mondrian),RandomForest,pooled_coverage,0.89100000000000001,0.89000000000000001,-0.0010000000000000009
+E4 conformal 90% (mondrian),RandomForest,macro_coverage,0.88700000000000001,0.88200000000000001,-0.0050000000000000044
+E4 conformal 90% (mondrian),RandomForest,worst_domain_coverage,0.31900000000000001,0.33300000000000002,0.014000000000000012
+E4 conformal 90% (mondrian),RandomForest,n_domains_below_0p8_target,6,6,0
+E4 conformal 90% (mondrian),RandomForest,macro_half_decades,0.93999999999999995,0.93799999999999994,-0.0020000000000000018
+E4 conformal 90% (standard),Ridge(physics),pooled_coverage,0.89600000000000002,0.89500000000000002,-0.0010000000000000009
+E4 conformal 90% (standard),Ridge(physics),macro_coverage,0.871,0.86599999999999999,-0.0050000000000000044
+E4 conformal 90% (standard),Ridge(physics),worst_domain_coverage,0.16700000000000001,0,-0.16700000000000001
+E4 conformal 90% (standard),Ridge(physics),n_domains_below_0p8_target,6,6,0
+E4 conformal 90% (standard),Ridge(physics),macro_half_decades,1.1970000000000001,1.2010000000000001,0.0040000000000000036
+E4 conformal 90% (distance),Ridge(physics),pooled_coverage,0.89700000000000002,0.89900000000000002,0.0020000000000000018
+E4 conformal 90% (distance),Ridge(physics),macro_coverage,0.88400000000000001,0.88100000000000001,-0.0030000000000000027
+E4 conformal 90% (distance),Ridge(physics),worst_domain_coverage,0.33300000000000002,0.42899999999999999,0.095999999999999974
+E4 conformal 90% (distance),Ridge(physics),n_domains_below_0p8_target,6,6,0
+E4 conformal 90% (distance),Ridge(physics),macro_half_decades,1.2310000000000001,1.1899999999999999,-0.041000000000000147
+E4 conformal 90% (mondrian),Ridge(physics),pooled_coverage,0.89300000000000002,0.89200000000000002,-0.0010000000000000009
+E4 conformal 90% (mondrian),Ridge(physics),macro_coverage,0.87,0.86799999999999999,-0.0020000000000000018
+E4 conformal 90% (mondrian),Ridge(physics),worst_domain_coverage,0.16700000000000001,0,-0.16700000000000001
+E4 conformal 90% (mondrian),Ridge(physics),n_domains_below_0p8_target,5,5,0
+E4 conformal 90% (mondrian),Ridge(physics),macro_half_decades,1.1879999999999999,1.1919999999999999,0.0040000000000000036
+E4a coverage vs NN distance,cnnbigru-ens3,spearman,-0.44400000000000001,-0.40799999999999997,0.036000000000000032
+E4a coverage vs NN distance,cnnbigru-ens3,perm_p,0.0038,0.0083000000000000001,0.0045000000000000005
+E4a coverage vs NN distance,hybrid-ens3,spearman,-0.246,-0.29899999999999999,-0.052999999999999992
+E4a coverage vs NN distance,hybrid-ens3,perm_p,0.1229,0.0574,-0.065500000000000003
+E4a coverage vs NN distance,XGBoost,spearman,-0.192,-0.20000000000000001,-0.0080000000000000071
+E4a coverage vs NN distance,XGBoost,perm_p,0.22939999999999999,0.2109,-0.018499999999999989
+E4a coverage vs NN distance,RandomForest,spearman,-0.374,-0.27000000000000002,0.10399999999999998
+E4a coverage vs NN distance,RandomForest,perm_p,0.016400000000000001,0.087900000000000006,0.071500000000000008
+E4a coverage vs NN distance,Ridge(physics),spearman,-0.379,-0.255,0.124
+E4a coverage vs NN distance,Ridge(physics),perm_p,0.0155,0.10589999999999999,0.090399999999999994
+E6 RMSE vs NN distance,cnnbigru-ens3,spearman,0.56699999999999995,0.23899999999999999,-0.32799999999999996
+E6 RMSE vs NN distance,cnnbigru-ens3,partial_all,0.55200000000000005,0.32200000000000001,-0.23000000000000004
+E6 RMSE vs NN distance,cnnbigru-ens3,p_all,0.00050000000000000001,0.053100000000000001,0.052600000000000001
+E6 RMSE vs NN distance,hybrid-ens3,spearman,0.32900000000000001,0.307,-0.02200000000000002
+E6 RMSE vs NN distance,hybrid-ens3,partial_all,0.28499999999999998,0.26900000000000002,-0.015999999999999959
+E6 RMSE vs NN distance,hybrid-ens3,p_all,0.088700000000000001,0.1154,0.026700000000000002
+E6 RMSE vs NN distance,XGBoost,spearman,0.221,0.154,-0.067000000000000004
+E6 RMSE vs NN distance,XGBoost,partial_all,0.19,0.114,-0.075999999999999998
+E6 RMSE vs NN distance,XGBoost,p_all,0.26429999999999998,0.51349999999999996,0.24919999999999998
+E6 RMSE vs NN distance,RandomForest,spearman,0.40200000000000002,0.312,-0.090000000000000024
+E6 RMSE vs NN distance,RandomForest,partial_all,0.35999999999999999,0.32400000000000001,-0.035999999999999976
+E6 RMSE vs NN distance,RandomForest,p_all,0.033099999999999997,0.051299999999999998,0.018200000000000001
+E6 RMSE vs NN distance,Ridge(physics),spearman,0.40699999999999997,0.29499999999999998,-0.11199999999999999
+E6 RMSE vs NN distance,Ridge(physics),partial_all,0.372,0.32000000000000001,-0.051999999999999991
+E6 RMSE vs NN distance,Ridge(physics),p_all,0.0276,0.058500000000000003,0.030900000000000004
+"E3c vs ML (FS-Medians, n=1040)",classical fs_medians,RMSE,0.67400000000000004,0.67330000000000001,-0.00070000000000003393
+"E3c vs ML (FS-Medians, n=1040)",classical fs_medians,bias,-0.433,-0.43280000000000002,0.00019999999999997797
+"E3c vs ML (FS-Medians, n=1040)",classical fs_medians,within3,53.100000000000001,53.100000000000001,0
+"E3c vs ML (FS-Medians, n=1040)",classical fs_medians,R2,0.45660000000000001,0.4577,0.0010999999999999899
+"E3c vs ML (FS-Medians, n=1040)",XGBoost,RMSE,0.55289999999999995,0.55379999999999996,0.0009000000000000119
+"E3c vs ML (FS-Medians, n=1040)",XGBoost,bias,-0.1129,-0.097199999999999995,0.015700000000000006
+"E3c vs ML (FS-Medians, n=1040)",XGBoost,within3,67.299999999999997,66.5,-0.79999999999999716
+"E3c vs ML (FS-Medians, n=1040)",XGBoost,R2,0.63419999999999999,0.6331,-0.0010999999999999899
+"E3c vs ML (FS-Medians, n=1040)",RandomForest,RMSE,0.60570000000000002,0.60640000000000005,0.00070000000000003393
+"E3c vs ML (FS-Medians, n=1040)",RandomForest,bias,-0.13159999999999999,-0.12559999999999999,0.0060000000000000053
+"E3c vs ML (FS-Medians, n=1040)",RandomForest,within3,60.299999999999997,60.5,0.20000000000000284
+"E3c vs ML (FS-Medians, n=1040)",RandomForest,R2,0.56120000000000003,0.56020000000000003,-0.0010000000000000009
+"E3c vs ML (FS-Medians, n=1040)",Ridge(physics),RMSE,0.6744,0.67520000000000002,0.00080000000000002292
+"E3c vs ML (FS-Medians, n=1040)",Ridge(physics),bias,-0.044999999999999998,-0.044200000000000003,0.00079999999999999516
+"E3c vs ML (FS-Medians, n=1040)",Ridge(physics),within3,55.899999999999999,55.899999999999999,0
+"E3c vs ML (FS-Medians, n=1040)",Ridge(physics),R2,0.45590000000000003,0.4546,-0.0013000000000000234
+"E3c vs ML (FS-Medians, n=1040)",hybrid-ens3,RMSE,0.59299999999999997,0.57879999999999998,-0.01419999999999999
+"E3c vs ML (FS-Medians, n=1040)",hybrid-ens3,bias,-0.052900000000000003,-0.0361,0.016800000000000002
+"E3c vs ML (FS-Medians, n=1040)",hybrid-ens3,within3,65.400000000000006,66.700000000000003,1.2999999999999972
+"E3c vs ML (FS-Medians, n=1040)",hybrid-ens3,R2,0.57940000000000003,0.59930000000000005,0.019900000000000029
+"E3c vs ML (FS-Medians, n=1040)",cnnbigru-ens3,RMSE,0.67490000000000006,0.59930000000000005,-0.075600000000000001
+"E3c vs ML (FS-Medians, n=1040)",cnnbigru-ens3,bias,-0.062700000000000006,-0.091600000000000001,-0.028899999999999995
+"E3c vs ML (FS-Medians, n=1040)",cnnbigru-ens3,within3,58.700000000000003,65.700000000000003,7
+"E3c vs ML (FS-Medians, n=1040)",cnnbigru-ens3,R2,0.4551,0.57040000000000002,0.11530000000000001

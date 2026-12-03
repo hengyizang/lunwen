@@ -1,0 +1,29 @@
+{
+  "dataset_revision": "1c5b2fbfaa35f70451bb462426c1b8adec1b7ec6",
+  "dataset_initial_commit": "c0964348c6727b7b33839fc22d4b4195ec876b43",
+  "dataset_latest_commit_date": "2026-11-09T08:05:50Z",
+  "tasks": 9,
+  "episodes": 900,
+  "frames": 399896,
+  "fps": 50,
+  "duration_seconds": 7997.92,
+  "lfs_files": 1800,
+  "lfs_logical_bytes": 1301623364,
+  "lfs_video_bytes": 1027082270,
+  "lfs_parquet_bytes": 274541094,
+  "public_splits": [
+    "train"
+  ],
+  "representative_episode": {
+    "upstream_path": "datasets/LMBoxLift/lerobot/data/chunk-000/episode_000000.parquet",
+    "bytes": 228769,
+    "sha256": "889b258dc423ad96be4072182ddfff4816df04fd94ce5cba61a1922da83a51ab",
+    "rows": 331,
+    "columns": 16,
+    "episode_index": 0,
+    "timestamp_seconds": [
+      0.0,
+      6.6000000000000005
+    ]
+  }
+}

@@ -1,0 +1,245 @@
+{
+ "status": "ok",
+ "model": "XGBoost",
+ "protocol": "lomo",
+ "fold": 0,
+ "material": "1Cr18Ni9T",
+ "selected": {
+  "max_depth": 3,
+  "learning_rate": 0.05,
+  "n_estimators": 300
+ },
+ "selected_index": 10,
+ "v4_selected": false,
+ "inner_rmse": [
+  0.5307088847706879,
+  0.5322851161808442,
+  0.5323499875057109,
+  0.5423690298703052,
+  0.5442374024547717,
+  0.5445399098872097,
+  0.5386418095066647,
+  0.5381578595135529,
+  0.5389746478648578,
+  0.5166457671046626,
+  0.5156011279148687,
+  0.5191464387849554,
+  0.5168891730683223,
+  0.5258078467634613,
+  0.5177897492690622,
+  0.5307820897638752,
+  0.5251788321044957,
+  0.5339889851347509,
+  0.5659552230365663,
+  0.5677185152827011,
+  0.5673757588535048,
+  0.5651365701064323,
+  0.5699213140736101,
+  0.5649491293004544,
+  0.5632938883183316,
+  0.5630320193029451,
+  0.5642473105979865
+ ],
+ "grid": [
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  }
+ ],
+ "file": [
+  "1Cr18Ni9T-1-0.002.csv",
+  "1Cr18Ni9T-1-0.003.csv",
+  "1Cr18Ni9T-1-0.004.csv",
+  "1Cr18Ni9T-1-0.005.csv",
+  "1Cr18Ni9T-1-0.01.csv",
+  "1Cr18Ni9T-2-0.0025.csv",
+  "1Cr18Ni9T-2-0.004.csv",
+  "1Cr18Ni9T-2-0.006.csv",
+  "1Cr18Ni9T-2-0.01.csv",
+  "1Cr18Ni9T-2-0.015.csv",
+  "1Cr18Ni9T-3-0.002.csv",
+  "1Cr18Ni9T-3-0.0028.csv",
+  "1Cr18Ni9T-3-0.004.csv",
+  "1Cr18Ni9T-3-0.01.csv"
+ ],
+ "mat": [
+  "1Cr18Ni9T",
+  "1Cr18Ni9T",
+  "1Cr18Ni9T",
+  "1Cr18Ni9T",
+  "1Cr18Ni9T",
+  "1Cr18Ni9T",
+  "1Cr18Ni9T",
+  "1Cr18Ni9T",
+  "1Cr18Ni9T",
+  "1Cr18Ni9T",
+  "1Cr18Ni9T",
+  "1Cr18Ni9T",
+  "1Cr18Ni9T",
+  "1Cr18Ni9T"
+ ],
+ "y": [
+  5.3010299960000005,
+  4.093771781,
+  3.740362689,
+  3.4913616939999996,
+  2.977723605,
+  4.910496338,
+  4.085932446,
+  3.7228806110000003,
+  3.1760912589999997,
+  2.575187845,
+  4.477526407,
+  3.56205483,
+  2.8102325180000003,
+  2.264817823
+ ],
+ "yp": [
+  4.522634983062744,
+  4.215534210205078,
+  3.9631009101867676,
+  3.7657110691070557,
+  3.100320816040039,
+  4.742250919342041,
+  4.3244099617004395,
+  4.1413397789001465,
+  3.7492756843566895,
+  3.1783130168914795,
+  4.7470197677612305,
+  4.266163349151611,
+  3.7909598350524902,
+  2.6641552448272705
+ ],
+ "seconds": 79.7
+}

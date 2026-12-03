@@ -1,0 +1,127 @@
+{
+ "status": "ok",
+ "model": "RandomForest",
+ "protocol": "lomo",
+ "fold": 30,
+ "material": "SNCM630",
+ "selected": {
+  "max_features": 0.5,
+  "min_samples_leaf": 3
+ },
+ "selected_index": 7,
+ "v4_selected": false,
+ "inner_rmse": [
+  0.5915917613321215,
+  0.5822383660982616,
+  0.5800585088934489,
+  0.5759391911797652,
+  0.573030387012279,
+  0.573171641050443,
+  0.5768402837063193,
+  0.5700665222169757,
+  0.5713269923429571
+ ],
+ "grid": [
+  {
+   "max_features": 1.0,
+   "min_samples_leaf": 1
+  },
+  {
+   "max_features": 1.0,
+   "min_samples_leaf": 3
+  },
+  {
+   "max_features": 1.0,
+   "min_samples_leaf": 5
+  },
+  {
+   "max_features": 0.33,
+   "min_samples_leaf": 1
+  },
+  {
+   "max_features": 0.33,
+   "min_samples_leaf": 3
+  },
+  {
+   "max_features": 0.33,
+   "min_samples_leaf": 5
+  },
+  {
+   "max_features": 0.5,
+   "min_samples_leaf": 1
+  },
+  {
+   "max_features": 0.5,
+   "min_samples_leaf": 3
+  },
+  {
+   "max_features": 0.5,
+   "min_samples_leaf": 5
+  }
+ ],
+ "file": [
+  "SNCM630-CP.csv",
+  "SNCM630-PV.csv",
+  "SNCM630-AP.csv",
+  "SNCM630-B.csv",
+  "SNCM630-COP45.csv",
+  "SNCM630-COP90.csv",
+  "SNCM630-CPCOP.csv",
+  "SNCM630-SI03.csv",
+  "SNCM630-SI06.csv",
+  "SNCM630-SO03.csv",
+  "SNCM630-SO06.csv",
+  "SNCM630-AT01.csv",
+  "SNCM630-AT05.csv",
+  "SNCM630-TA05.csv"
+ ],
+ "mat": [
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630"
+ ],
+ "y": [
+  4.091455913,
+  3.68069803,
+  3.324282455,
+  3.056142262,
+  3.4605971889999996,
+  3.27485032,
+  3.118595365,
+  3.652149605,
+  3.017867719,
+  3.435685138,
+  2.7474118080000003,
+  2.998259338,
+  3.668106238,
+  3.287129621
+ ],
+ "yp": [
+  4.733272317663815,
+  4.279490107550425,
+  3.907002600542019,
+  3.6662778415583532,
+  3.8072992537535515,
+  3.8017960579081365,
+  3.8054464517585065,
+  4.2240731861221805,
+  3.2668522960438797,
+  4.543360073635046,
+  3.173880642337857,
+  3.3359104509509176,
+  4.379708821742897,
+  4.379708821742897
+ ],
+ "seconds": 51.1
+}

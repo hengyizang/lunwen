@@ -1,0 +1,95 @@
+{
+ "status": "ok",
+ "model": "RandomForest",
+ "protocol": "lomo",
+ "fold": 13,
+ "material": "BT9",
+ "selected": {
+  "max_features": 0.33,
+  "min_samples_leaf": 3
+ },
+ "selected_index": 4,
+ "v4_selected": false,
+ "inner_rmse": [
+  0.5927781772539059,
+  0.5883945074242687,
+  0.5862706767627085,
+  0.581242586585377,
+  0.5773990411628334,
+  0.5809495162117714,
+  0.5816855260277896,
+  0.5777158599550499,
+  0.5780527033930298
+ ],
+ "grid": [
+  {
+   "max_features": 1.0,
+   "min_samples_leaf": 1
+  },
+  {
+   "max_features": 1.0,
+   "min_samples_leaf": 3
+  },
+  {
+   "max_features": 1.0,
+   "min_samples_leaf": 5
+  },
+  {
+   "max_features": 0.33,
+   "min_samples_leaf": 1
+  },
+  {
+   "max_features": 0.33,
+   "min_samples_leaf": 3
+  },
+  {
+   "max_features": 0.33,
+   "min_samples_leaf": 5
+  },
+  {
+   "max_features": 0.5,
+   "min_samples_leaf": 1
+  },
+  {
+   "max_features": 0.5,
+   "min_samples_leaf": 3
+  },
+  {
+   "max_features": 0.5,
+   "min_samples_leaf": 5
+  }
+ ],
+ "file": [
+  "BT9-0-0.0092-0.0159.csv",
+  "BT9-0-0.0071-0.0122.csv",
+  "BT9-0-0.0049-0.0085.csv",
+  "BT9-90-0.0130-0.0225.csv",
+  "BT9-90-0.0100-0.0173.csv",
+  "BT9-90-0.0070-0.0121.csv"
+ ],
+ "mat": [
+  "BT9",
+  "BT9",
+  "BT9",
+  "BT9",
+  "BT9",
+  "BT9"
+ ],
+ "y": [
+  2.283301229,
+  2.836956737,
+  3.3968964489999998,
+  2.1335389080000002,
+  2.451786436,
+  2.753583059
+ ],
+ "yp": [
+  2.9777609945658265,
+  3.0596072691035867,
+  3.7208406314746667,
+  2.664513385767068,
+  2.812126674648788,
+  3.280907334969062
+ ],
+ "seconds": 42.2
+}

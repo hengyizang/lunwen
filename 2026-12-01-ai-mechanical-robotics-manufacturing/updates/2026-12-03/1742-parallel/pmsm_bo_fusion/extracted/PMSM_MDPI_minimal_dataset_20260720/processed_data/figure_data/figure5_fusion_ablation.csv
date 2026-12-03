@@ -1,0 +1,40 @@
+panel,series,bucket,MAE_or_alpha
+A_total_MAE,Attn only,ID,0.0243
+A_total_MAE,Attn only,mid,0.0375
+A_total_MAE,Attn only,far,0.0569
+A_total_MAE,Physics v15,ID,0.0245
+A_total_MAE,Physics v15,mid,0.0387
+A_total_MAE,Physics v15,far,0.0562
+A_total_MAE,Global alpha,ID,0.0224
+A_total_MAE,Global alpha,mid,0.0348
+A_total_MAE,Global alpha,far,0.0513
+A_total_MAE,Channel-wise,ID,0.0215
+A_total_MAE,Channel-wise,mid,0.0332
+A_total_MAE,Channel-wise,far,0.0492
+B_alpha,BO alpha_R,ID,0.393
+B_alpha,BO alpha_R,mid,0.393
+B_alpha,BO alpha_R,far,0.393
+B_alpha,BO alpha_psi,ID,0.836
+B_alpha,BO alpha_psi,mid,0.836
+B_alpha,BO alpha_psi,far,0.836
+B_alpha,Global alpha,ID,0.57
+B_alpha,Global alpha,mid,0.57
+B_alpha,Global alpha,far,0.57
+C_R_channel,R: v15,ID,0.0421
+C_R_channel,R: v15,mid,0.0662
+C_R_channel,R: v15,far,0.0971
+C_R_channel,R: Attn,ID,0.0366
+C_R_channel,R: Attn,mid,0.0573
+C_R_channel,R: Attn,far,0.0877
+C_R_channel,R: Channel-wise,ID,0.0349
+C_R_channel,R: Channel-wise,mid,0.0555
+C_R_channel,R: Channel-wise,far,0.0842
+D_psi_channel,psi: v15,ID,0.007
+D_psi_channel,psi: v15,mid,0.0113
+D_psi_channel,psi: v15,far,0.0153
+D_psi_channel,psi: Attn,ID,0.012
+D_psi_channel,psi: Attn,mid,0.0178
+D_psi_channel,psi: Attn,far,0.0261
+D_psi_channel,psi: Channel-wise,ID,0.007
+D_psi_channel,psi: Channel-wise,mid,0.0113
+D_psi_channel,psi: Channel-wise,far,0.0158

@@ -1,0 +1,12 @@
+task_id,raw_revision_present,preprocessed_revision_present,note
+DualArmAssembleBracket-v1,true,false,raw demonstration directory only at current fixed revisions
+DualArmLayerClayInDish-v1,true,false,raw demonstration directory only at current fixed revisions
+DualArmLiftSoftDex-v1,true,false,raw demonstration directory only at current fixed revisions
+DualArmLiquidMixing-v1,true,false,raw demonstration directory only at current fixed revisions
+DualArmPlugCharger-v1,true,false,raw demonstration directory only at current fixed revisions
+DualArmPouringTwoCups-v1,true,false,raw demonstration directory only at current fixed revisions
+DualArmRubikCube-v1,true,false,raw demonstration directory only at current fixed revisions
+PressFitSoftPeg-v1,true,false,raw demonstration directory only at current fixed revisions
+RopeBridgeDex-v1,true,false,raw demonstration directory only at current fixed revisions
+SwingRing-v1,true,false,raw demonstration directory only at current fixed revisions
+

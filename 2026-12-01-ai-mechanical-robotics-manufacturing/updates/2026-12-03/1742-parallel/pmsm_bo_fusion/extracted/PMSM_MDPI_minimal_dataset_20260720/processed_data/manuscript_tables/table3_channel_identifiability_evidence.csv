@@ -1,0 +1,7 @@
+diagnostic_quantity,measured_result,interpretation
+Physics lever arm,"psi/R=5.44 (ID), 5.32 (mid), 5.12 (far)",Flux is much more strongly excited
+Fault signal versus noise,current change/noise std about 75x,R information exists in raw signals
+Independent R component,sin(theta)=0.021/0.026/0.039 (ID/far/ext),Only 2-4% is independent of L columns
+Condition number,median 1.41e4/1.22e4/1.01e4; p90 >1e5,The physical inverse is near singular
+Unbiased CRLB std,0.099/0.083/0.069 (ID/far/ext),Information floor is of the same order as R error
+"Gradient alignment, representative far run",R: data 0.93 vs physics 0.38; psi: data 0.50 vs physics 0.66,"Optimization behavior, not identifiability proof"

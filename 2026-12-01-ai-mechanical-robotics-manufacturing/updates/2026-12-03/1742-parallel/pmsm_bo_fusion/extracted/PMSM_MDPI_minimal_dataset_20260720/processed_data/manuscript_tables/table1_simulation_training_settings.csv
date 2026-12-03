@@ -1,0 +1,9 @@
+item,setting
+Nominal PMSM,R_s=1 ohm; L_d=L_q=5 mH; psi_f=0.1 Wb; pole pairs=4
+Window and channels,"T=300; dt=1e-4 s; [u_d,u_q,i_d,i_q,omega_e]"
+Data volume,Train 3000 (600 motors); validation 500 (100); each test bucket 500 (100)
+Parameter domains,Train/val/ID +/-10%; mid +/-20%; far +/-30%; xtm +/-40%; ext +/-50%
+Operating profiles,Speed step 25%; speed ramp 20%; load step 20%; load ramp 15%; voltage step 20%
+Fault severity,"80% in [0,0.5], 20% in [0.5,1.0]; 10% zero probability per channel"
+Training,Seeds 42/43/44; 120 epochs; batch 32; Adam; v15 lr 1e-3 cosine to 1e-4; lambda_phys=20 with 20-epoch warm-up; Attention-LSTM lr 5e-4
+Metric,MAE_total=0.5*(MAE_R+MAE_psi); reported as three-seed mean +/- standard deviation when available

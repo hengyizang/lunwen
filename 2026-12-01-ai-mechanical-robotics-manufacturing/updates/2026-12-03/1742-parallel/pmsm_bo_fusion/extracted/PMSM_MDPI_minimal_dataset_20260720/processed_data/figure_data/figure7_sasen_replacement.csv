@@ -1,0 +1,29 @@
+panel,series,bucket_or_method,value
+A_total_MAE,PINN(v15),ID,0.0245
+A_total_MAE,PINN(v15),mid,0.0387
+A_total_MAE,PINN(v15),far,0.0562
+A_total_MAE,PINN(v15),xtm,0.069
+A_total_MAE,PINN(v15),ext,0.0889
+A_total_MAE,SASEN,ID,0.0211
+A_total_MAE,SASEN,mid,0.0305
+A_total_MAE,SASEN,far,0.047
+A_total_MAE,SASEN,xtm,0.0614
+A_total_MAE,SASEN,ext,0.0804
+A_total_MAE,PINN(v15)+Attn,ID,0.021
+A_total_MAE,PINN(v15)+Attn,mid,0.0334
+A_total_MAE,PINN(v15)+Attn,far,0.05
+A_total_MAE,PINN(v15)+Attn,xtm,0.0612
+A_total_MAE,PINN(v15)+Attn,ext,0.0799
+A_total_MAE,PINN(v15)+SASEN,ID,0.01824
+A_total_MAE,PINN(v15)+SASEN,mid,0.02791
+A_total_MAE,PINN(v15)+SASEN,far,0.04368
+A_total_MAE,PINN(v15)+SASEN,xtm,0.05474
+A_total_MAE,PINN(v15)+SASEN,ext,0.07339
+B_far_R_channel,eps_R far,PINN(v15),0.09709
+B_far_R_channel,eps_R far,Attn,0.0877
+B_far_R_channel,eps_R far,SASEN,0.07073
+B_far_R_channel,eps_R far,PINN(v15)+SASEN,0.0719
+C_far_psi_channel,eps_psi far,PINN(v15),0.01528
+C_far_psi_channel,eps_psi far,Attn,0.0261
+C_far_psi_channel,eps_psi far,SASEN,0.02333
+C_far_psi_channel,eps_psi far,PINN(v15)+SASEN,0.01546

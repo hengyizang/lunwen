@@ -1,0 +1,5 @@
+condition,deployable_fusion,SASEN,Demag_PINN
+Ideal,0.05,0.047,0.0709
+Non-sat. bundle,0.0524,0.0473,0.0714
+Saturation only,0.0613,0.0537,0.0798
+Full structural,0.0569,0.054,0.0773

@@ -1,0 +1,12 @@
+local_path,role,source,license_or_status,coverage
+raw/representative_episode_0000.parquet,complete original numerical episode,HF fixed dataset revision 1c5b2fb,Apache-2.0,331 rows x 16 columns; episode 0 without video
+official_metadata/dataset_README.md,official dataset card,HF fixed dataset revision 1c5b2fb,Apache-2.0,version scale format license and limitations
+official_metadata/dataset_tasks/,complete small LeRobot metadata for nine tasks,HF fixed dataset revision 1c5b2fb,Apache-2.0,info modality tasks and all 900 episode records
+official_metadata/model/README.md,official GR00T N1.7 model card,HF model revision e0f5a056,NVIDIA Open Model License,training setup and nine-task results
+official_metadata/model/SHA256SUMS_UPSTREAM,upstream weight/config checksum list,HF model revision e0f5a056,NVIDIA Open Model License,all checkpoint objects including omitted large weights
+official_metadata/model/config.yaml,official training configuration,HF model revision e0f5a056,NVIDIA Open Model License,fine-tuning parameters
+official_metadata/dsrl/README.md,official DSRL model card,HF model revision db50bb79,NVIDIA Open Model License,paired 300-episode holdout and reproduction commands
+official_metadata/dsrl/SHA256SUMS_UPSTREAM,upstream DSRL checksum list,HF model revision db50bb79,NVIDIA Open Model License,all checkpoint objects including omitted weights
+official_metadata/dsrl/evaluation_summary.json,official training-time evaluation history,HF model revision db50bb79,NVIDIA Open Model License,20-episode checkpoints; not the published 300-episode paired test
+ai_results.csv,factual result extraction,official NVIDIA cards and GR00T 2 Table 34,local derived table,model task unit result and comparability boundary
+revisions.csv,version chronology,official HF histories and NVIDIA report,local derived table,dataset model post-training and report dates separated

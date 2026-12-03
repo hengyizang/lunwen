@@ -1,0 +1,5 @@
+R2_audited,R2_excl_zero_amp_only,R2_released,RMSE_audited,RMSE_excl_zero_amp_only,RMSE_released,arch,n_audited,n_released,subset
+0.581,0.581,0.581,0.595,0.595,0.595,hybrid-ens3,1152,1152,all tests
+0.103,0.103,0.103,0.699,0.699,0.699,hybrid-ens3,241,241,stress-controlled
+0.496,0.496,0.496,0.652,0.652,0.652,cnnbigru-ens3,1152,1152,all tests
+0.016,0.016,0.016,0.732,0.732,0.732,cnnbigru-ens3,241,241,stress-controlled

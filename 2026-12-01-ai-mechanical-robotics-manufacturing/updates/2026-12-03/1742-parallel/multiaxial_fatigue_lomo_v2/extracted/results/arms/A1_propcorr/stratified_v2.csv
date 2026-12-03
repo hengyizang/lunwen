@@ -1,0 +1,41 @@
+MAE,RMSE,arch,bias,ci_hi,ci_lo,level,n,n_dom,nonconserv3,r,sd_y,stratum,within3
+0.424,0.574,hybrid-ens3,-0.04,0.655,0.493,all tests,1152,41,14.497,0.804,0.919,All,67.535
+0.397,0.548,hybrid-ens3,-0.069,0.651,0.443,strain,911,34,11.087,0.741,0.77,Control mode,71.57
+0.528,0.666,hybrid-ens3,0.07,0.769,0.583,stress,241,8,27.386,0.528,0.739,Control mode,52.282
+0.868,1.006,hybrid-ens3,-0.145,,,elevated,20,2,30.0,0.236,0.937,Temperature,25.0
+0.417,0.564,hybrid-ens3,-0.039,0.642,0.48,room,1132,39,14.223,0.81,0.915,Temperature,68.286
+0.373,0.493,hybrid-ens3,0.025,0.561,0.415,non-proportional,372,37,14.516,0.869,0.965,Loading path,72.581
+0.449,0.61,hybrid-ens3,-0.071,0.71,0.507,proportional,780,41,14.487,0.769,0.895,Loading path,65.128
+0.562,0.728,hybrid-ens3,-0.291,0.863,0.63,HCF (measured),295,31,11.864,0.429,0.491,"Regime, measured life",50.847
+0.377,0.511,hybrid-ens3,0.046,0.6,0.419,LCF (measured),857,40,15.403,0.699,0.585,"Regime, measured life",73.279
+0.546,0.687,hybrid-ens3,0.148,0.768,0.609,HCF (predicted),303,30,32.013,0.394,0.695,"Regime, predicted life",50.165
+0.381,0.528,hybrid-ens3,-0.108,0.638,0.418,LCF (predicted),849,37,8.245,0.676,0.685,"Regime, predicted life",73.734
+0.515,0.655,hybrid-ens3,-0.151,0.75,0.552,low-severity third (FS),370,41,15.405,0.685,0.811,"Severity, input",54.865
+0.382,0.532,hybrid-ens3,0.012,0.619,0.432,upper two thirds (FS),782,41,14.066,0.789,0.791,"Severity, input",73.529
+0.474,0.618,hybrid-ens3,0.067,0.703,0.53,Aluminium Alloy,297,9,23.232,0.8,1.013,Family,60.606
+0.374,0.501,hybrid-ens3,0.064,0.596,0.4,Carbon and Alloy Steel,441,15,15.873,0.806,0.826,Family,73.923
+0.814,0.944,hybrid-ens3,-0.788,,,Copper Alloy,69,1,0.0,0.513,0.604,Family,27.536
+0.276,0.458,hybrid-ens3,0.012,,,Magnesium Alloy,98,3,11.224,0.89,0.944,Family,80.612
+0.739,0.864,hybrid-ens3,-0.207,,,Nickel-Based Alloy,32,3,25.0,0.339,0.804,Family,25.0
+0.252,0.346,hybrid-ens3,0.002,0.56,0.214,Stainless Steel,143,6,5.594,0.847,0.633,Family,89.51
+0.556,0.675,hybrid-ens3,-0.486,0.823,0.293,Titanium Alloy,72,4,1.389,0.763,0.724,Family,52.778
+0.438,0.599,cnnbigru-ens3,-0.072,0.695,0.507,all tests,1152,41,13.194,0.786,0.919,All,66.059
+0.413,0.572,cnnbigru-ens3,-0.091,0.686,0.46,strain,911,34,10.977,0.726,0.77,Control mode,68.716
+0.531,0.69,cnnbigru-ens3,0.001,0.787,0.58,stress,241,8,21.577,0.444,0.739,Control mode,56.017
+0.541,0.701,cnnbigru-ens3,0.389,,,elevated,20,2,45.0,0.783,0.937,Temperature,45.0
+0.436,0.597,cnnbigru-ens3,-0.08,0.688,0.502,room,1132,39,12.633,0.788,0.915,Temperature,66.431
+0.365,0.498,cnnbigru-ens3,-0.001,0.603,0.396,non-proportional,372,37,12.097,0.87,0.965,Loading path,74.194
+0.473,0.641,cnnbigru-ens3,-0.105,0.742,0.541,proportional,780,41,13.718,0.739,0.895,Loading path,62.179
+0.557,0.738,cnnbigru-ens3,-0.347,0.881,0.62,HCF (measured),295,31,8.136,0.38,0.491,"Regime, measured life",51.186
+0.397,0.542,cnnbigru-ens3,0.023,0.652,0.432,LCF (measured),857,40,14.936,0.668,0.585,"Regime, measured life",71.179
+0.551,0.708,cnnbigru-ens3,0.088,0.794,0.619,HCF (predicted),295,26,26.78,0.305,0.702,"Regime, predicted life",52.881
+0.399,0.556,cnnbigru-ens3,-0.126,0.688,0.432,LCF (predicted),857,38,8.518,0.661,0.692,"Regime, predicted life",70.595
+0.507,0.652,cnnbigru-ens3,-0.21,0.762,0.536,low-severity third (FS),370,41,10.541,0.69,0.811,"Severity, input",55.946
+0.405,0.571,cnnbigru-ens3,-0.006,0.68,0.454,upper two thirds (FS),782,41,14.45,0.762,0.791,"Severity, input",70.844
+0.463,0.633,cnnbigru-ens3,-0.055,0.688,0.556,Aluminium Alloy,297,9,15.825,0.784,1.013,Family,63.636
+0.4,0.535,cnnbigru-ens3,0.054,0.648,0.429,Carbon and Alloy Steel,441,15,16.78,0.786,0.826,Family,71.429
+0.965,1.053,cnnbigru-ens3,-0.963,,,Copper Alloy,69,1,0.0,0.715,0.604,Family,10.145
+0.326,0.55,cnnbigru-ens3,0.055,,,Magnesium Alloy,98,3,15.306,0.854,0.944,Family,76.531
+0.634,0.748,cnnbigru-ens3,-0.052,,,Nickel-Based Alloy,32,3,28.125,0.512,0.804,Family,28.125
+0.24,0.312,cnnbigru-ens3,0.055,0.453,0.24,Stainless Steel,143,6,4.895,0.877,0.633,Family,87.413
+0.517,0.64,cnnbigru-ens3,-0.486,0.851,0.156,Titanium Alloy,72,4,0.0,0.818,0.724,Family,56.944

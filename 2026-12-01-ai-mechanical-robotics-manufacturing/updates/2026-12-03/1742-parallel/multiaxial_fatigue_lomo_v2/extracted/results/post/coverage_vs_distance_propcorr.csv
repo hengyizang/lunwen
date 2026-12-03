@@ -1,0 +1,6 @@
+arch,spearman_coverage_vs_nn,perm_p,spearman_coverage_vs_nn_v4,perm_p_v4
+cnnbigru-ens3,-0.408,0.0083,-0.303,0.0532
+hybrid-ens3,-0.299,0.0574,-0.323,0.0393
+XGBoost,-0.2,0.2109,-0.152,0.3429
+RandomForest,-0.27,0.0879,-0.196,0.2184
+Ridge(physics),-0.255,0.1059,-0.177,0.2661

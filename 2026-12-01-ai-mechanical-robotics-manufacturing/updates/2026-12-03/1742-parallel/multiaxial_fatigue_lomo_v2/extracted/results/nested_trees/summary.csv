@@ -1,0 +1,7 @@
+R2,RMSE,folds,model,protocol,v4_config_selected
+0.6697,0.528,40,XGBoost,lomo,0
+0.8665,0.3491,5,XGBoost,rand,0
+0.6002,0.5809,40,RandomForest,lomo,0
+0.8417,0.3814,5,RandomForest,rand,5
+0.4291,0.6941,40,Ridge(physics),lomo,0
+0.5033,0.6762,5,Ridge(physics),rand,2

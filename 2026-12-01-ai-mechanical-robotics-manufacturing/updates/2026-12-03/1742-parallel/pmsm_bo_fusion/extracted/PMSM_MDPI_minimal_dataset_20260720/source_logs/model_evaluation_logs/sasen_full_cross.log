@@ -1,0 +1,13 @@
+device = mps
+  + stress xtm←test_ood_xtm.pt
+  + stress ext←test_ood_ext.pt
+========================================================================================
+SASEN 训练 (照原文架构, 输入对齐本项目 paired 口径); params≈86,498
+========================================================================================
+    seed42 ep  1/120 val_mae=0.1085
+    seed42 ep 30/120 val_mae=0.0470
+    seed42 ep 60/120 val_mae=0.0378
+    seed42 ep 90/120 val_mae=0.0326
+    seed42 ep120/120 val_mae=0.0245
+    seed43 ep  1/120 val_mae=0.1098
+    seed43 ep 30/120 val_mae=0.0491

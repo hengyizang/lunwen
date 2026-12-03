@@ -1,0 +1,21 @@
+{
+ "fix": {
+  "304SS": {
+   "NU": 0.3
+  },
+  "mild": {
+   "NU": 0.3
+  },
+  "Haynes188": {
+   "E": 170.0,
+   "NU": 0.34
+  }
+ },
+ "n_rows_changed": 32,
+ "n_feature_rows_changed": 31,
+ "sha": {
+  "dataset.npz": "baf0c7874427fd5304200d5aaf5837b81913fafd1368721f752b6099e6c6adf8",
+  "dataset_tab.csv": "fc8dad33970a95fefbc1d7277e99f5be1c38cee07628321d6ea4ea6e7112b8f1"
+ },
+ "gates": "PASS"
+}

@@ -1,0 +1,7 @@
+ci_hi,ci_lo,comparison,loss,metric,p_one_sided,tie,unit,value,win
+0.0608,-0.0184,hybrid-ens3 vs CNN-BiGRU-ens3,20,mean dRMSE (test-weighted),0.1289,0,40 nominal materials (audited),0.0234,20
+0.0502,-0.0903,hybrid-ens3 vs CNN-BiGRU-ens3,20,mean dRMSE (material-weighted),0.6332,0,40 nominal materials (audited),-0.0141,20
+0.0762,-0.0493,hybrid-ens3 vs RandomForest,20,mean dRMSE (test-weighted),0.3372,0,40 nominal materials (audited),0.0136,20
+0.0772,-0.0536,hybrid-ens3 vs RandomForest,20,mean dRMSE (material-weighted),0.3761,0,40 nominal materials (audited),0.0108,20
+0.0238,-0.0795,hybrid-ens3 vs XGBoost,21,mean dRMSE (test-weighted),0.8487,0,40 nominal materials (audited),-0.0268,19
+0.0438,-0.0779,hybrid-ens3 vs XGBoost,21,mean dRMSE (material-weighted),0.7326,0,40 nominal materials (audited),-0.0187,19

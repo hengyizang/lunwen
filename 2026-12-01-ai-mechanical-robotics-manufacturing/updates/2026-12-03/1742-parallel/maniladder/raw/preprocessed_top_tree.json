@@ -1,0 +1,1184 @@
+[
+  {
+    "type": "directory",
+    "oid": "b0a588f834c5b03bedfb8f89c8f1ef538e752761",
+    "size": 0,
+    "path": "BagDropIn-v1",
+    "lastCommit": {
+      "id": "ba1258a9940ecf6edea98e91cbc8344508285b42",
+      "title": "Add BagDropIn-v1 and BagHanging-v1 wall-release preprocessed datasets",
+      "date": "2026-11-16T01:29:40.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "103a18f93081599451476e59860a973d1153cd81",
+    "size": 0,
+    "path": "BagHanging-v1",
+    "lastCommit": {
+      "id": "ba1258a9940ecf6edea98e91cbc8344508285b42",
+      "title": "Add BagDropIn-v1 and BagHanging-v1 wall-release preprocessed datasets",
+      "date": "2026-11-16T01:29:40.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "97eaf5f2e9ae9e77e68a435eb9bc5811a98b7be9",
+    "size": 0,
+    "path": "BuildTent-v1",
+    "lastCommit": {
+      "id": "4beb2a8a9c295978af3da1401ca865a9ac698b05",
+      "title": "Migrate preprocessing snapshot: batch 1/84",
+      "date": "2026-10-09T18:59:59.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "b89baae4c9c964dd01bd455b8125b9b6324d37b6",
+    "size": 0,
+    "path": "ClaySealStamp-v1",
+    "lastCommit": {
+      "id": "95f767d66cab543b4a5cd17a285c62db429f45b4",
+      "title": "Migrate preprocessing snapshot: batch 2/84",
+      "date": "2026-10-09T19:00:04.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "83e1c1379049c2760bad3a277a8bfd27910cb7a6",
+    "size": 0,
+    "path": "ClothWipe-v1",
+    "lastCommit": {
+      "id": "42bcdd1188a38519549380eecdfcdba9ebe6693a",
+      "title": "Migrate preprocessing snapshot: batch 3/84",
+      "date": "2026-10-09T19:00:08.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "84e2c35df34c399e8f61ffbecae745efe074147c",
+    "size": 0,
+    "path": "ClutterGrasp-v1",
+    "lastCommit": {
+      "id": "14ec42c2bbc08f631799789d0bef3096d5701553",
+      "title": "Remove duplicate nested <task>/preprocessed/<task>/ copies from 13 task directories",
+      "date": "2026-11-16T01:33:12.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "687eff6125d19c5ed5eda9ab80bcb255a7525cf8",
+    "size": 0,
+    "path": "CoverPattern-v1",
+    "lastCommit": {
+      "id": "8218f576211149c7917524766cb018e6dfff7704",
+      "title": "Migrate preprocessing snapshot: batch 5/84",
+      "date": "2026-10-09T19:00:17.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "160aa07be407173ad29b39fe5d2ce8db964e2cd9",
+    "size": 0,
+    "path": "DexOpenDoor-v1",
+    "lastCommit": {
+      "id": "8218f576211149c7917524766cb018e6dfff7704",
+      "title": "Migrate preprocessing snapshot: batch 5/84",
+      "date": "2026-10-09T19:00:17.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "14cf26f05399ccae0dc2ea16edfdd4f4f03058b1",
+    "size": 0,
+    "path": "DrapeCloth-v1",
+    "lastCommit": {
+      "id": "1bf89214da226150bd6de98ec6e1b114e06d7632",
+      "title": "Migrate preprocessing snapshot: batch 6/84",
+      "date": "2026-10-09T19:00:20.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "1b0d283d8f8b5aafec698ddd44013ed49e157f91",
+    "size": 0,
+    "path": "DualArmBallClassify-v1",
+    "lastCommit": {
+      "id": "14f63857654684cb2d79034b8b47e5c7748b6e32",
+      "title": "Migrate preprocessing snapshot: batch 7/84",
+      "date": "2026-10-09T19:00:25.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "0faf30d5d82958d53e6c9d19fde98fb65dcb0cc5",
+    "size": 0,
+    "path": "DualArmBilliardBridge-v1",
+    "lastCommit": {
+      "id": "14ec42c2bbc08f631799789d0bef3096d5701553",
+      "title": "Remove duplicate nested <task>/preprocessed/<task>/ copies from 13 task directories",
+      "date": "2026-11-16T01:33:12.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "4807d505017b16a67271e13d8a955d24752d73e6",
+    "size": 0,
+    "path": "DualArmBookPickPlace-v1",
+    "lastCommit": {
+      "id": "ac25194e723d7071f8dee7b30eb04a764ec7674e",
+      "title": "Migrate preprocessing snapshot: batch 9/84",
+      "date": "2026-10-09T19:00:34.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "23486fad8ac4407a535b6eee8b9ebbdd1d433bf1",
+    "size": 0,
+    "path": "DualArmButtonPress-v1",
+    "lastCommit": {
+      "id": "0f5c7bff5c31beb2b0b97a28511b2e152ded4f85",
+      "title": "Migrate preprocessing snapshot: batch 10/84",
+      "date": "2026-10-09T19:00:38.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "ec0e2191a2b65f9ef04955381c900014c4ebbc79",
+    "size": 0,
+    "path": "DualArmCleanupPotEnv-v1",
+    "lastCommit": {
+      "id": "09d28cc762682230a90e456b3370e8a38198d2cf",
+      "title": "Migrate preprocessing snapshot: batch 11/84",
+      "date": "2026-10-09T19:00:42.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "a42377cfc5b56f58612a4df05533feda5666e646",
+    "size": 0,
+    "path": "DualArmClothAlign-v1",
+    "lastCommit": {
+      "id": "fc303725732dced4b2700e7cbc3d563a18db0e13",
+      "title": "Migrate preprocessing snapshot: batch 12/84",
+      "date": "2026-10-09T19:00:47.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "101cb4923959b84ecacc9171117c5c70ff60bdb6",
+    "size": 0,
+    "path": "DualArmClothCylinderWipe-v1",
+    "lastCommit": {
+      "id": "fc303725732dced4b2700e7cbc3d563a18db0e13",
+      "title": "Migrate preprocessing snapshot: batch 12/84",
+      "date": "2026-10-09T19:00:47.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "128bb71f4907df37a5b0671fd92b0a9e838adc9a",
+    "size": 0,
+    "path": "DualArmClothHanger-v1",
+    "lastCommit": {
+      "id": "751fe5e41a1e055c63874f9eecdf6ac3e01b178d",
+      "title": "Migrate preprocessing snapshot: batch 13/84",
+      "date": "2026-10-09T19:00:51.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "a2c706448c54326b1f1e4369b7c9e9476632e258",
+    "size": 0,
+    "path": "DualArmCoverCloth-v1",
+    "lastCommit": {
+      "id": "edfe7fbcf0f8d3332931c120b5f0c9035d60f07b",
+      "title": "Migrate preprocessing snapshot: batch 14/84",
+      "date": "2026-10-09T19:00:55.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "087530563eeff9c32cd64ff9a726c6aa83bede25",
+    "size": 0,
+    "path": "DualArmDoubleDoorBox-v1",
+    "lastCommit": {
+      "id": "afc25bf81b84f1f851734d5c84e62353e57cd197",
+      "title": "Migrate preprocessing snapshot: batch 15/84",
+      "date": "2026-10-09T19:00:59.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "295f7c1ba337b8268dcbc3609a99049dc263369d",
+    "size": 0,
+    "path": "DualArmFlipTable-v1",
+    "lastCommit": {
+      "id": "e85a2a09460c11ae7d809b25261ba375eafb62db",
+      "title": "Migrate preprocessing snapshot: batch 16/84",
+      "date": "2026-10-09T19:01:04.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "b716bee1ca7127eb7aba70943b350387bb3fa175",
+    "size": 0,
+    "path": "DualArmFoldCarton-v1",
+    "lastCommit": {
+      "id": "14ec42c2bbc08f631799789d0bef3096d5701553",
+      "title": "Remove duplicate nested <task>/preprocessed/<task>/ copies from 13 task directories",
+      "date": "2026-11-16T01:33:12.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "6c96c4b3213c19e22c251273c9889f5167664170",
+    "size": 0,
+    "path": "DualArmFoldHandKerchief-v1",
+    "lastCommit": {
+      "id": "14ec42c2bbc08f631799789d0bef3096d5701553",
+      "title": "Remove duplicate nested <task>/preprocessed/<task>/ copies from 13 task directories",
+      "date": "2026-11-16T01:33:12.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "ce6e20c5a4dc04e409be54e62057c41da2546767",
+    "size": 0,
+    "path": "DualArmHammerHandover-v1",
+    "lastCommit": {
+      "id": "30ed00108a05a748f50f680bf4bb31374999fb0d",
+      "title": "Migrate preprocessing snapshot: batch 20/84",
+      "date": "2026-10-09T19:01:25.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "9723608f4c5354c2fb5bed7fdc5eeddfc06789b3",
+    "size": 0,
+    "path": "DualArmJugglingBall-v1",
+    "lastCommit": {
+      "id": "30ed00108a05a748f50f680bf4bb31374999fb0d",
+      "title": "Migrate preprocessing snapshot: batch 20/84",
+      "date": "2026-10-09T19:01:25.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "fdc516ccba47e1c2aa799a15e54316fd66017f42",
+    "size": 0,
+    "path": "DualArmJumpRope-v1",
+    "lastCommit": {
+      "id": "dad99e4046ab4d60166ba44bffb0efabcc8e627a",
+      "title": "Migrate preprocessing snapshot: batch 21/84",
+      "date": "2026-10-09T19:01:29.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "317d7a0e6c91faa79770cdcf4a4beee281f66bb6",
+    "size": 0,
+    "path": "DualArmKeyboardType-v1",
+    "lastCommit": {
+      "id": "e1d50e7bfeefd99ebbbab1797da416156622b358",
+      "title": "Migrate preprocessing snapshot: batch 22/84",
+      "date": "2026-10-09T19:01:33.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "4c930b0311fc35e7158a38187e87dc53bafb7b72",
+    "size": 0,
+    "path": "DualArmLiftBall-v1",
+    "lastCommit": {
+      "id": "714fac6f39585f9ad606dea63da43b506ac564dd",
+      "title": "Migrate preprocessing snapshot: batch 1/62",
+      "date": "2026-10-09T19:10:44.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "05718726ba3d5c816efe67d39f6956a1180f7933",
+    "size": 0,
+    "path": "DualArmMahjongSetup-v1",
+    "lastCommit": {
+      "id": "d8cc79bfd14f64f35528182ffb3e5760ed313495",
+      "title": "Migrate preprocessing snapshot: batch 2/62",
+      "date": "2026-10-09T19:11:03.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "9a8c6c87a3e4e918df8e7deb4c1b44441c38b262",
+    "size": 0,
+    "path": "DualArmMakeLine-v1",
+    "lastCommit": {
+      "id": "79791becb13319a9d82850277f6c63949875c275",
+      "title": "Migrate preprocessing snapshot: batch 3/62",
+      "date": "2026-10-09T19:11:12.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "f228ce7c35a51706195ff8b226daafd471b6ece9",
+    "size": 0,
+    "path": "DualArmOpenBottle-v1",
+    "lastCommit": {
+      "id": "79791becb13319a9d82850277f6c63949875c275",
+      "title": "Migrate preprocessing snapshot: batch 3/62",
+      "date": "2026-10-09T19:11:12.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "e92499cac557a0e8d58fc566adac84dc1eedeaa1",
+    "size": 0,
+    "path": "DualArmOpenFridge-v1",
+    "lastCommit": {
+      "id": "f3a4c1638a8370e4bdf661ab4cfe0b666fa70381",
+      "title": "Migrate preprocessing snapshot: batch 4/62",
+      "date": "2026-10-09T19:11:21.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "46b9d4e8de1295701a5e705388f785f0a7bef34a",
+    "size": 0,
+    "path": "DualArmOpenLaptop-v1",
+    "lastCommit": {
+      "id": "aab719ac923fb4ee2cec85e3fc0094b2ae514f0b",
+      "title": "Migrate preprocessing snapshot: batch 5/62",
+      "date": "2026-10-09T19:11:29.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "d5707e5e027071314991eda3916cee06a64eca5a",
+    "size": 0,
+    "path": "DualArmOpenPen-v1",
+    "lastCommit": {
+      "id": "0d3e343f6a1236ad523fd13c0a6c28ff91007428",
+      "title": "Migrate preprocessing snapshot: batch 6/62",
+      "date": "2026-10-09T19:11:37.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "eb05e17930da8e8991fc33cedf7abd2e3f49439e",
+    "size": 0,
+    "path": "DualArmOpenScissor-v1",
+    "lastCommit": {
+      "id": "a332360531bac73d15f797b9704ca2585dd4d9a5",
+      "title": "Migrate preprocessing snapshot: batch 7/62",
+      "date": "2026-10-09T19:11:45.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "96fa8da4ce649779b2b1fd3a7f5cd24149b19ad7",
+    "size": 0,
+    "path": "DualArmOrganizeCabinet-v1",
+    "lastCommit": {
+      "id": "91e06f02a6987f2694d00a3fd031507335984542",
+      "title": "Migrate preprocessing snapshot: batch 8/62",
+      "date": "2026-10-09T19:11:53.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "ec92779c627873289b6fe706945ca27e87e9259f",
+    "size": 0,
+    "path": "DualArmPegInHole-v1",
+    "lastCommit": {
+      "id": "b28efac9b9abe8bfccd74050d7c7540d7bb23a47",
+      "title": "Migrate preprocessing snapshot: batch 9/62",
+      "date": "2026-10-09T19:12:02.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "6134b13fbc9cc68fc4b55355d3b73f877144ed02",
+    "size": 0,
+    "path": "DualArmPingpongBalance-v1",
+    "lastCommit": {
+      "id": "b28efac9b9abe8bfccd74050d7c7540d7bb23a47",
+      "title": "Migrate preprocessing snapshot: batch 9/62",
+      "date": "2026-10-09T19:12:02.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "e3d779e840077613a537eb621b42d48f1dc48413",
+    "size": 0,
+    "path": "DualArmPlaceRopeOverRod-v1",
+    "lastCommit": {
+      "id": "013d458f63aa7cfe0c1f908ae24701cf3ba2e602",
+      "title": "Migrate preprocessing snapshot: batch 10/62",
+      "date": "2026-10-09T19:12:10.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "ccbbed7ec3ca5edba9226c7b3adf6621c520501d",
+    "size": 0,
+    "path": "DualArmPouringWater-v1",
+    "lastCommit": {
+      "id": "c419ddbc85a27bb7366de481c909b4ceb799067b",
+      "title": "Migrate preprocessing snapshot: batch 11/62",
+      "date": "2026-10-09T19:12:18.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "6de60ef310daebfa8fea5da633770e6210c27024",
+    "size": 0,
+    "path": "DualArmPressButton-v1",
+    "lastCommit": {
+      "id": "cf1647588ac4ebff5f8985b10b745346800f7ee5",
+      "title": "Migrate preprocessing snapshot: batch 12/62",
+      "date": "2026-10-09T19:12:26.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "a874ce25507743682b852a3df9cea26f65dc12de",
+    "size": 0,
+    "path": "DualArmPushBox-v1",
+    "lastCommit": {
+      "id": "5e705ea4fc89deb424b89594ccf9eb1b2c1aa08b",
+      "title": "Migrate preprocessing snapshot: batch 13/62",
+      "date": "2026-10-09T19:12:36.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "7e9410a14307a31c7915df967c39917886d042e7",
+    "size": 0,
+    "path": "DualArmPushObject-v1",
+    "lastCommit": {
+      "id": "5e705ea4fc89deb424b89594ccf9eb1b2c1aa08b",
+      "title": "Migrate preprocessing snapshot: batch 13/62",
+      "date": "2026-10-09T19:12:36.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "8be2ab1f7531cdb30f7f81b1e2b7a242fd657144",
+    "size": 0,
+    "path": "DualArmRopeCylinderWarpping-v1",
+    "lastCommit": {
+      "id": "14ec42c2bbc08f631799789d0bef3096d5701553",
+      "title": "Remove duplicate nested <task>/preprocessed/<task>/ copies from 13 task directories",
+      "date": "2026-11-16T01:33:12.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "3c136e43c2491109dc7076ff2d1db72670aa89d8",
+    "size": 0,
+    "path": "DualArmRopeStretch-v1",
+    "lastCommit": {
+      "id": "14ec42c2bbc08f631799789d0bef3096d5701553",
+      "title": "Remove duplicate nested <task>/preprocessed/<task>/ copies from 13 task directories",
+      "date": "2026-11-16T01:33:12.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "90a462c0a764be938b33dfa3a641d3749497e17f",
+    "size": 0,
+    "path": "DualArmSandShovel-v1",
+    "lastCommit": {
+      "id": "ebe24239c4e8374a7d520097d8216ef63331787d",
+      "title": "Add revised SandShovel 20-demo preprocessed dataset",
+      "date": "2026-10-09T19:48:02.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "c73cf5f5549e2a08d2e081c37f37e1c2eff88bb2",
+    "size": 0,
+    "path": "DualArmSendPingpong-v1",
+    "lastCommit": {
+      "id": "40b36430c1160717d53a7f08d54cf211eb179d63",
+      "title": "Migrate preprocessing snapshot: batch 17/62",
+      "date": "2026-10-09T19:13:09.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "d26c15a842062827042ab6799b807fc7fe4c82c4",
+    "size": 0,
+    "path": "DualArmSetupTable-v1",
+    "lastCommit": {
+      "id": "5426ec24f17a8c9618132ff5ae5d9cfe9e045dae",
+      "title": "Migrate preprocessing snapshot: batch 18/62",
+      "date": "2026-10-09T19:13:17.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "86e5ab998158ce2fad991dee041fddd317b4293d",
+    "size": 0,
+    "path": "DualArmShapeDoll-v1",
+    "lastCommit": {
+      "id": "a6d7d1f13b4bec5ad027ae288aea3f1aeecf0d7e",
+      "title": "Migrate preprocessing snapshot: batch 19/62",
+      "date": "2026-10-09T19:13:25.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "fb7932da72511bb69c54cfce9eb37e03c6f821b4",
+    "size": 0,
+    "path": "DualArmShootBasketball-v1",
+    "lastCommit": {
+      "id": "a5ab5f5a1072c105b9100159e8a53cf9182fc4fc",
+      "title": "Migrate preprocessing snapshot: batch 20/62",
+      "date": "2026-10-09T19:13:33.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "28c96eb6d9e5c2d925f540801c86ab32b6d0857d",
+    "size": 0,
+    "path": "DualArmStraightenRope-v1",
+    "lastCommit": {
+      "id": "6fd90663f035a0da5b8c8a77d530e23e430cca72",
+      "title": "Migrate preprocessing snapshot: batch 21/62",
+      "date": "2026-10-09T19:13:41.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "d9b7151bf802457928c7de025bc786c4951a268a",
+    "size": 0,
+    "path": "DualArmStuffCloth-v1",
+    "lastCommit": {
+      "id": "fdb9f6cc7af0b6c6078fe0d582ed4ffef2df39af",
+      "title": "Migrate preprocessing snapshot: batch 22/62",
+      "date": "2026-10-09T19:13:50.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "7ff32e0bc31b227916080e6aa174264f1e36a770",
+    "size": 0,
+    "path": "DualArmSwingCup-v1",
+    "lastCommit": {
+      "id": "fdb9f6cc7af0b6c6078fe0d582ed4ffef2df39af",
+      "title": "Migrate preprocessing snapshot: batch 22/62",
+      "date": "2026-10-09T19:13:50.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "add9e7917823775d4cd4a29867e6c003b09dbb45",
+    "size": 0,
+    "path": "DualArmThreadCloth-v1",
+    "lastCommit": {
+      "id": "a2937f2f163e7ab8b932f3ca0ec8214adacaf308",
+      "title": "Migrate preprocessing snapshot: batch 23/62",
+      "date": "2026-10-09T19:13:57.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "b946c82feed37a8bc167fbfb8fcf5dfd6c5dafc5",
+    "size": 0,
+    "path": "DualArmThreadRopeThroughTube-v1",
+    "lastCommit": {
+      "id": "49b3cf5e0d07c01cae096a48fb369cf419461f61",
+      "title": "Migrate preprocessing snapshot: batch 24/62",
+      "date": "2026-10-09T19:14:16.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "349f9911367c51be1de3c04aa081be9bc95edf2b",
+    "size": 0,
+    "path": "DualArmThreading-v1",
+    "lastCommit": {
+      "id": "fad73faca57d003edf7958f09a2b607c5f55568c",
+      "title": "Migrate preprocessing snapshot: batch 25/62",
+      "date": "2026-10-09T19:14:24.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "72129ca5bbba8114a1d3839b443e0e8950ef2428",
+    "size": 0,
+    "path": "DualArmThrowBlock-v1",
+    "lastCommit": {
+      "id": "aa0065e527ec49a323d5923d0d6de7f3a0dc628b",
+      "title": "Migrate preprocessing snapshot: batch 26/62",
+      "date": "2026-10-09T19:14:32.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "df61119302a8c3ba85eca7afbbcace265a8790d0",
+    "size": 0,
+    "path": "DualArmWallRings-v1",
+    "lastCommit": {
+      "id": "aa0065e527ec49a323d5923d0d6de7f3a0dc628b",
+      "title": "Migrate preprocessing snapshot: batch 26/62",
+      "date": "2026-10-09T19:14:32.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "ae5618dd8035996cc61b75eb2f478120edf14fcb",
+    "size": 0,
+    "path": "DualArmWeaveCloth-v1",
+    "lastCommit": {
+      "id": "0c90a407abdd0c01e2b51fb486d1bd803fcda4de",
+      "title": "Migrate preprocessing snapshot: batch 27/62",
+      "date": "2026-10-09T19:14:42.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "3af0071d3fc4100e33a3fd5d70ecd759aa4871c9",
+    "size": 0,
+    "path": "FitnessBall-v1",
+    "lastCommit": {
+      "id": "14ec42c2bbc08f631799789d0bef3096d5701553",
+      "title": "Remove duplicate nested <task>/preprocessed/<task>/ copies from 13 task directories",
+      "date": "2026-11-16T01:33:12.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "7784b70baee406e99a8a1b9b7127228cc93e19f2",
+    "size": 0,
+    "path": "FlipPan-v1",
+    "lastCommit": {
+      "id": "14ec42c2bbc08f631799789d0bef3096d5701553",
+      "title": "Remove duplicate nested <task>/preprocessed/<task>/ copies from 13 task directories",
+      "date": "2026-11-16T01:33:12.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "00498fdd723e7b0029383ccf15873021012f3e80",
+    "size": 0,
+    "path": "FoldShirt-v1",
+    "lastCommit": {
+      "id": "92cdea6c5d71e74ce1cbe053d10a68f32e12137e",
+      "title": "Migrate preprocessing snapshot: batch 31/62",
+      "date": "2026-10-09T19:15:15.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "20f2811ddd940f33150dbec8f471a04b4bba984c",
+    "size": 0,
+    "path": "GraspCylinder-v1",
+    "lastCommit": {
+      "id": "92cdea6c5d71e74ce1cbe053d10a68f32e12137e",
+      "title": "Migrate preprocessing snapshot: batch 31/62",
+      "date": "2026-10-09T19:15:15.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "201a662ba940f0b0e85e78fefa1eab7a10db6d6c",
+    "size": 0,
+    "path": "GraspTwoBlocks-v1",
+    "lastCommit": {
+      "id": "8c31f9790529507994ba998c4289e0e456025e4b",
+      "title": "Migrate preprocessing snapshot: batch 32/62",
+      "date": "2026-10-09T19:15:24.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "d6a40ca584586aa2143b10ff955005f61a2d3652",
+    "size": 0,
+    "path": "GroceryPrepare-v1",
+    "lastCommit": {
+      "id": "66db8ba6a9521449e45245f09cf51061d12afa0c",
+      "title": "Migrate preprocessing snapshot: batch 33/62",
+      "date": "2026-10-09T19:15:34.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "31f75ac7e9409f9d16c63c8ead3387fe186e9bf0",
+    "size": 0,
+    "path": "HammerNail-v1",
+    "lastCommit": {
+      "id": "66db8ba6a9521449e45245f09cf51061d12afa0c",
+      "title": "Migrate preprocessing snapshot: batch 33/62",
+      "date": "2026-10-09T19:15:34.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "9e63b0a340fd47710fdd431bb9a3e586e2757026",
+    "size": 0,
+    "path": "HammerNailOut-v1",
+    "lastCommit": {
+      "id": "a029a9738f8b0bf2dfb77d2732365eb13a3ae34c",
+      "title": "Migrate preprocessing snapshot: batch 34/62",
+      "date": "2026-10-09T19:15:41.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "c004203e9a8824bb9ab8ad35afc4c4375918d0fe",
+    "size": 0,
+    "path": "HangMug-v1",
+    "lastCommit": {
+      "id": "a240b27cd6d32c941a78b30cc52cca70259624c9",
+      "title": "Migrate preprocessing snapshot: batch 35/62",
+      "date": "2026-10-09T19:15:52.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "a12c1cadd708ee109f0638cddcdaa5547941c4fa",
+    "size": 0,
+    "path": "HitBilliard-v1",
+    "lastCommit": {
+      "id": "14ec42c2bbc08f631799789d0bef3096d5701553",
+      "title": "Remove duplicate nested <task>/preprocessed/<task>/ copies from 13 task directories",
+      "date": "2026-11-16T01:33:12.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "87b0359ce640fcd2fca51518a14fb576dbc10f93",
+    "size": 0,
+    "path": "HitBox-v1",
+    "lastCommit": {
+      "id": "b433c63490ed07a3a53cf07adb78a14529ae1ca7",
+      "title": "Migrate preprocessing snapshot: batch 37/62",
+      "date": "2026-10-09T19:16:09.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "7c6e9eab18ec7086dc5baabd2cbac5cd58e19850",
+    "size": 0,
+    "path": "KitAssembly-v1",
+    "lastCommit": {
+      "id": "b433c63490ed07a3a53cf07adb78a14529ae1ca7",
+      "title": "Migrate preprocessing snapshot: batch 37/62",
+      "date": "2026-10-09T19:16:09.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "7bea23b4fc6eff2cb4dbd79e90493eaf32afd66d",
+    "size": 0,
+    "path": "LiftBucket-v1",
+    "lastCommit": {
+      "id": "df040782621372d2c0453675d182b25dfaa23dd3",
+      "title": "Migrate preprocessing snapshot: batch 38/62",
+      "date": "2026-10-09T19:16:17.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "0af68398a94bb75b0de7b41a484e5a568409f8ed",
+    "size": 0,
+    "path": "LiquidMeasuring-v1",
+    "lastCommit": {
+      "id": "5f0327a82a99e0562eca3bfdba4a55b443e19a24",
+      "title": "Migrate preprocessing snapshot: batch 39/62",
+      "date": "2026-10-09T19:16:27.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "2fe6c11111295579e58741e9e2a5900809e4bdf3",
+    "size": 0,
+    "path": "MazeBlockPush-v1",
+    "lastCommit": {
+      "id": "5f0327a82a99e0562eca3bfdba4a55b443e19a24",
+      "title": "Migrate preprocessing snapshot: batch 39/62",
+      "date": "2026-10-09T19:16:27.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "21756b6d8c59cdecb0d85bb5c6fb331db08733ba",
+    "size": 0,
+    "path": "MobilePickPlace-v1",
+    "lastCommit": {
+      "id": "044483d91911ee717503745afdeb99a7bd0c5ca8",
+      "title": "Migrate preprocessing snapshot: batch 40/62",
+      "date": "2026-10-09T19:16:34.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "2b48fa1af5fc4931de631d94b1c6a247068a3621",
+    "size": 0,
+    "path": "OpenBoxRetrieval-v1",
+    "lastCommit": {
+      "id": "8ad4602cb00cacc511518904b5cab641d168ebe3",
+      "title": "Migrate preprocessing snapshot: batch 41/62",
+      "date": "2026-10-09T19:16:43.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "d03ce060de41b6fcaee586a744c2afbb9f00ec4a",
+    "size": 0,
+    "path": "OpenDoor-v1",
+    "lastCommit": {
+      "id": "8ad4602cb00cacc511518904b5cab641d168ebe3",
+      "title": "Migrate preprocessing snapshot: batch 41/62",
+      "date": "2026-10-09T19:16:43.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "f4d3b5858708a5b96bebc2b04296be520cf89ba1",
+    "size": 0,
+    "path": "PickPlacePen-v1",
+    "lastCommit": {
+      "id": "7857daf26f0b6951fcace3b452e20f012fcb0686",
+      "title": "Migrate preprocessing snapshot: batch 42/62",
+      "date": "2026-10-09T19:17:54.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "2bcf78401a335052d71aa7c0e6efda3eb643c81d",
+    "size": 0,
+    "path": "PingPongBallTransport-v1",
+    "lastCommit": {
+      "id": "3447c9f50a4e2a973beac3c814d06baa25b75f35",
+      "title": "Migrate preprocessing snapshot: batch 43/62",
+      "date": "2026-10-09T19:18:26.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "8d14d70c500d2b5f26d8890c4e28d09d89d3568b",
+    "size": 0,
+    "path": "PivotBook-v1",
+    "lastCommit": {
+      "id": "3447c9f50a4e2a973beac3c814d06baa25b75f35",
+      "title": "Migrate preprocessing snapshot: batch 43/62",
+      "date": "2026-10-09T19:18:26.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "8bb8964020ae3c4b57292f3c861866a80983412b",
+    "size": 0,
+    "path": "PushSoccer-v1",
+    "lastCommit": {
+      "id": "f6cb46cc2f3bfe2af2c220a609ce3442fcc9c4a1",
+      "title": "Migrate preprocessing snapshot: batch 44/62",
+      "date": "2026-10-09T19:18:34.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "8f04d718dd28a23bc1cfc38bd9cb170c9f40489f",
+    "size": 0,
+    "path": "PushTargetPose-v1",
+    "lastCommit": {
+      "id": "e2a76a532caa3f08c34eeac1009d43bbbfa20669",
+      "title": "Migrate preprocessing snapshot: batch 45/62",
+      "date": "2026-10-09T19:18:44.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "f17e5e2463b8105f1a962bab2748b0ab33f3a642",
+    "size": 0,
+    "path": "ReorientCube-v1",
+    "lastCommit": {
+      "id": "e2a76a532caa3f08c34eeac1009d43bbbfa20669",
+      "title": "Migrate preprocessing snapshot: batch 45/62",
+      "date": "2026-10-09T19:18:44.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "ccbdf5ddb391f81dacfd96d2cee9cb461064df41",
+    "size": 0,
+    "path": "ReorientPen-v1",
+    "lastCommit": {
+      "id": "cbb65277c01db904642a3ed6b75e9f97dbc1f91b",
+      "title": "Migrate preprocessing snapshot: batch 46/62",
+      "date": "2026-10-09T19:18:52.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "c0f8f101007a64c6975e282480cad3f492326e4d",
+    "size": 0,
+    "path": "RingTossing-v1",
+    "lastCommit": {
+      "id": "3700f8df2c926b8aa5d34fdf7a22900e3eeb5871",
+      "title": "Migrate preprocessing snapshot: batch 47/62",
+      "date": "2026-10-09T19:19:02.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "74b6c082e6280f84cd60201ac01db2378e0716a5",
+    "size": 0,
+    "path": "RodThroughHoles-v1",
+    "lastCommit": {
+      "id": "14ec42c2bbc08f631799789d0bef3096d5701553",
+      "title": "Remove duplicate nested <task>/preprocessed/<task>/ copies from 13 task directories",
+      "date": "2026-11-16T01:33:12.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "54597e08f4daf36cfab85a54c16bebea9f2c8c0d",
+    "size": 0,
+    "path": "RollingPin-v1",
+    "lastCommit": {
+      "id": "725a8563a0243f68df6a6a378136023d22c54295",
+      "title": "Migrate preprocessing snapshot: batch 49/62",
+      "date": "2026-10-09T19:19:21.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "f6319f9793399d19198ab0950267fef4d2404d7a",
+    "size": 0,
+    "path": "RopePalmCageHoldDex-v1",
+    "lastCommit": {
+      "id": "14ec42c2bbc08f631799789d0bef3096d5701553",
+      "title": "Remove duplicate nested <task>/preprocessed/<task>/ copies from 13 task directories",
+      "date": "2026-11-16T01:33:12.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "c5b82213d2723178aa96ad0dea7df293028f383c",
+    "size": 0,
+    "path": "ScoopWater-v1",
+    "lastCommit": {
+      "id": "904f21bded85e50b4a220d283fd95fa269c4cc1f",
+      "title": "Migrate preprocessing snapshot: batch 51/62",
+      "date": "2026-10-09T19:19:39.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "459449ae3ba8c1098cc6b5aba8a07a2e31352765",
+    "size": 0,
+    "path": "SeparateTwoRopesEnv-v1",
+    "lastCommit": {
+      "id": "904f21bded85e50b4a220d283fd95fa269c4cc1f",
+      "title": "Migrate preprocessing snapshot: batch 51/62",
+      "date": "2026-10-09T19:19:39.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "219b3b3c662fc7cab484cad59a314d8148479a39",
+    "size": 0,
+    "path": "ShapeTToI-v1",
+    "lastCommit": {
+      "id": "4a4c9b9cf728835be9b16c4d286d1ea95e399346",
+      "title": "Migrate preprocessing snapshot: batch 52/62",
+      "date": "2026-10-09T19:19:48.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "361fa8b4df6bcdd6a2d578ef17184c0797f5227f",
+    "size": 0,
+    "path": "SpinPenHora-v1",
+    "lastCommit": {
+      "id": "22c4893091f4bf68c0a3ab1202ec9b6927f745f7",
+      "title": "Migrate preprocessing snapshot: batch 53/62",
+      "date": "2026-10-09T19:19:58.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "1b0969513340f42a302618fa8f55b546dec68b0e",
+    "size": 0,
+    "path": "SqueezeClay-v1",
+    "lastCommit": {
+      "id": "22c4893091f4bf68c0a3ab1202ec9b6927f745f7",
+      "title": "Migrate preprocessing snapshot: batch 53/62",
+      "date": "2026-10-09T19:19:58.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "1cb340648f987140c620c60814393f326ce9ee25",
+    "size": 0,
+    "path": "Stack6Blocks-v1",
+    "lastCommit": {
+      "id": "921469f13cba2d8176ba2725bf17f1db097166c4",
+      "title": "Migrate preprocessing snapshot: batch 54/62",
+      "date": "2026-10-09T19:20:40.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "a1297f36eeb712584d85ae131f523af50358779f",
+    "size": 0,
+    "path": "StackBlock-v1",
+    "lastCommit": {
+      "id": "886f4fab01daddebf81ba1dd26044549ffd51051",
+      "title": "Migrate preprocessing snapshot: batch 55/62",
+      "date": "2026-10-09T19:21:30.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "d0f07db1da0acb3429b262d4b7c2d549aa05c9dc",
+    "size": 0,
+    "path": "StampRoll-v1",
+    "lastCommit": {
+      "id": "9668b0a3abb9adcb07d099ddc29a462d0dcf95c6",
+      "title": "Migrate preprocessing snapshot: batch 56/62",
+      "date": "2026-10-09T19:21:41.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "1f2377af23e2e84b5fc4af4013aa91b4e2838741",
+    "size": 0,
+    "path": "StraightenRope-v1",
+    "lastCommit": {
+      "id": "9668b0a3abb9adcb07d099ddc29a462d0dcf95c6",
+      "title": "Migrate preprocessing snapshot: batch 56/62",
+      "date": "2026-10-09T19:21:41.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "5b82900f7f6172600f995b5de248e6e7767f0099",
+    "size": 0,
+    "path": "StraightenTwoRopesSequential-v1",
+    "lastCommit": {
+      "id": "14ec42c2bbc08f631799789d0bef3096d5701553",
+      "title": "Remove duplicate nested <task>/preprocessed/<task>/ copies from 13 task directories",
+      "date": "2026-11-16T01:33:12.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "86cada036d4dc0df5f642509941f1a015ee9bf4c",
+    "size": 0,
+    "path": "TennisRally-v1",
+    "lastCommit": {
+      "id": "14ec42c2bbc08f631799789d0bef3096d5701553",
+      "title": "Remove duplicate nested <task>/preprocessed/<task>/ copies from 13 task directories",
+      "date": "2026-11-16T01:33:12.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "fd5103c7bc552c51d4a3d6785197e2258801c5c6",
+    "size": 0,
+    "path": "TurnOnFaucet-v1",
+    "lastCommit": {
+      "id": "80618d2c358d0e62f75ea065b4a090d3443f610a",
+      "title": "Migrate preprocessing snapshot: batch 60/62",
+      "date": "2026-10-09T19:22:14.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "79cf8921ac247e8eeabe292c39215008f57aa729",
+    "size": 0,
+    "path": "TweezersPickPlace-v1",
+    "lastCommit": {
+      "id": "80618d2c358d0e62f75ea065b4a090d3443f610a",
+      "title": "Migrate preprocessing snapshot: batch 60/62",
+      "date": "2026-10-09T19:22:14.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "35f3380c532d2af4e5e3b2fb1f5d7d58c7d27856",
+    "size": 0,
+    "path": "UnfoldShirt-v1",
+    "lastCommit": {
+      "id": "e63516e4096a8c444cae0c75478c1c62a6d608ed",
+      "title": "Migrate preprocessing snapshot: batch 61/62",
+      "date": "2026-10-09T19:22:21.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "596056d553ae682299f51dbf00b9207f8da71d0e",
+    "size": 0,
+    "path": "WrapRope-v1",
+    "lastCommit": {
+      "id": "d93cd8330fe81ee0833c21b88261d46197534740",
+      "title": "Migrate preprocessing snapshot: batch 62/62",
+      "date": "2026-10-09T19:22:27.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a",
+    "size": 2504,
+    "path": ".gitattributes",
+    "lastCommit": {
+      "id": "c844ea7e14359d73fe4cca6a5095d61233b7f42a",
+      "title": "initial commit",
+      "date": "2026-10-09T18:53:05.000Z"
+    },
+    "securityFileStatus": {
+      "status": "safe",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "safe",
+        "message": "No security issues detected",
+        "reportLink": "https://fdtn.ai/ai-supply-chain/hugging-face?utm_source=huggingface"
+      },
+      "pickleImportScan": {
+        "status": "unscanned",
+        "pickleImports": [],
+        "version": "0.0.0"
+      },
+      "virusTotalScan": {
+        "status": "unscanned"
+      }
+    }
+  },
+  {
+    "type": "file",
+    "oid": "4b13b3a12d8df3098df52d8de3e8d1f1caab0172",
+    "size": 5136,
+    "path": "README.md",
+    "lastCommit": {
+      "id": "a91a7a9ccf886d8392e8d82de7c6a4bed4b93eb8",
+      "title": "Update the SandShovel checkpoint link to the merged model repository layout",
+      "date": "2026-11-16T10:58:49.000Z"
+    },
+    "securityFileStatus": {
+      "status": "safe",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "safe",
+        "message": "",
+        "version": "1.5.4/28185"
+      },
+      "pickleImportScan": {
+        "status": "unscanned",
+        "pickleImports": [],
+        "version": "0.0.0"
+      },
+      "virusTotalScan": {
+        "status": "unscanned"
+      }
+    }
+  }
+]

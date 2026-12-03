@@ -1,0 +1,8 @@
+The derived data files in data/, results/ and figures/ are released under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+The underlying fatigue measurements are those of Chen et al.,
+doi:10.24435/materialscloud:ad-xk, and remain under their own licence.
+The data of the five external alloys are not included; they remain under the
+licences of the sources listed in README.md.

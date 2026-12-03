@@ -1,0 +1,119 @@
+{
+ "status": "ok",
+ "model": "RandomForest",
+ "protocol": "lomo",
+ "fold": 22,
+ "material": "inconel718",
+ "selected": {
+  "max_features": 0.33,
+  "min_samples_leaf": 3
+ },
+ "selected_index": 4,
+ "v4_selected": false,
+ "inner_rmse": [
+  0.5938931535129538,
+  0.583874973465028,
+  0.5882286645892296,
+  0.5752908408428695,
+  0.5720497965848831,
+  0.5739599157093478,
+  0.5764981301468366,
+  0.5723333020896695,
+  0.5734540002856579
+ ],
+ "grid": [
+  {
+   "max_features": 1.0,
+   "min_samples_leaf": 1
+  },
+  {
+   "max_features": 1.0,
+   "min_samples_leaf": 3
+  },
+  {
+   "max_features": 1.0,
+   "min_samples_leaf": 5
+  },
+  {
+   "max_features": 0.33,
+   "min_samples_leaf": 1
+  },
+  {
+   "max_features": 0.33,
+   "min_samples_leaf": 3
+  },
+  {
+   "max_features": 0.33,
+   "min_samples_leaf": 5
+  },
+  {
+   "max_features": 0.5,
+   "min_samples_leaf": 1
+  },
+  {
+   "max_features": 0.5,
+   "min_samples_leaf": 3
+  },
+  {
+   "max_features": 0.5,
+   "min_samples_leaf": 5
+  }
+ ],
+ "file": [
+  "inconel718-A-0.00354-0.00598.csv",
+  "inconel718-A-0.00346-0.00603.csv",
+  "inconel718-B-0.00353-0.00614.csv",
+  "inconel718-B-0.00360-0.00619.csv",
+  "inconel718-C-0.00358-0.00618.csv",
+  "inconel718-C-0.00357-0.00618.csv",
+  "inconel718-D-0.00359-0.00617.csv",
+  "inconel718-D-0.00356-0.00616.csv",
+  "inconel718-E-0.00358-0.00616.csv",
+  "inconel718-E-0.00356-0.00616.csv",
+  "inconel718-F-0.00356-0.00619.csv",
+  "inconel718-F-0.00355-0.00615.csv"
+ ],
+ "mat": [
+  "inconel718",
+  "inconel718",
+  "inconel718",
+  "inconel718",
+  "inconel718",
+  "inconel718",
+  "inconel718",
+  "inconel718",
+  "inconel718",
+  "inconel718",
+  "inconel718",
+  "inconel718"
+ ],
+ "y": [
+  4.110556043,
+  4.083538451,
+  3.977723605,
+  3.775464809,
+  4.149742415,
+  4.204119983,
+  3.8851349660000003,
+  3.903089987,
+  3.8703453710000004,
+  3.960898677,
+  3.711722892,
+  3.5425764760000003
+ ],
+ "yp": [
+  3.9735154028290425,
+  3.9961887131139604,
+  3.660933402688634,
+  3.65879851880473,
+  4.811751351089715,
+  4.811751351089715,
+  3.6432551151314954,
+  3.9939337074192673,
+  4.176804026681641,
+  4.179548314306332,
+  3.9335551007236944,
+  3.940325108361476
+ ],
+ "seconds": 45.6
+}

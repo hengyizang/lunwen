@@ -1,0 +1,510 @@
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m00.k0", "kind": "lomo", "mat": "1Cr18Ni9T", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m00.k1", "kind": "lomo", "mat": "1Cr18Ni9T", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m00.k2", "kind": "lomo", "mat": "1Cr18Ni9T", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m00.k0", "kind": "lomo", "mat": "1Cr18Ni9T", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m00.k1", "kind": "lomo", "mat": "1Cr18Ni9T", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m00.k2", "kind": "lomo", "mat": "1Cr18Ni9T", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m01.k0", "kind": "lomo", "mat": "16MnR", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m01.k1", "kind": "lomo", "mat": "16MnR", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m01.k2", "kind": "lomo", "mat": "16MnR", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m01.k0", "kind": "lomo", "mat": "16MnR", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m01.k1", "kind": "lomo", "mat": "16MnR", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m01.k2", "kind": "lomo", "mat": "16MnR", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m02.k0", "kind": "lomo", "mat": "45mild", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m02.k1", "kind": "lomo", "mat": "45mild", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m02.k2", "kind": "lomo", "mat": "45mild", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m02.k0", "kind": "lomo", "mat": "45mild", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m02.k1", "kind": "lomo", "mat": "45mild", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m02.k2", "kind": "lomo", "mat": "45mild", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m03.k0", "kind": "lomo", "mat": "304SS", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m03.k1", "kind": "lomo", "mat": "304SS", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m03.k2", "kind": "lomo", "mat": "304SS", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m03.k0", "kind": "lomo", "mat": "304SS", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m03.k1", "kind": "lomo", "mat": "304SS", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m03.k2", "kind": "lomo", "mat": "304SS", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m04.k0", "kind": "lomo", "mat": "410", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m04.k1", "kind": "lomo", "mat": "410", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m04.k2", "kind": "lomo", "mat": "410", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m04.k0", "kind": "lomo", "mat": "410", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m04.k1", "kind": "lomo", "mat": "410", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m04.k2", "kind": "lomo", "mat": "410", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m05.k0", "kind": "lomo", "mat": "1045HR", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m05.k1", "kind": "lomo", "mat": "1045HR", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m05.k2", "kind": "lomo", "mat": "1045HR", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m05.k0", "kind": "lomo", "mat": "1045HR", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m05.k1", "kind": "lomo", "mat": "1045HR", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m05.k2", "kind": "lomo", "mat": "1045HR", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m06.k0", "kind": "lomo", "mat": "2024", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m06.k1", "kind": "lomo", "mat": "2024", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m06.k2", "kind": "lomo", "mat": "2024", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m06.k0", "kind": "lomo", "mat": "2024", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m06.k1", "kind": "lomo", "mat": "2024", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m06.k2", "kind": "lomo", "mat": "2024", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m07.k0", "kind": "lomo", "mat": "6061", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m07.k1", "kind": "lomo", "mat": "6061", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m07.k2", "kind": "lomo", "mat": "6061", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m07.k0", "kind": "lomo", "mat": "6061", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m07.k1", "kind": "lomo", "mat": "6061", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m07.k2", "kind": "lomo", "mat": "6061", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m08.k0", "kind": "lomo", "mat": "7075", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m08.k1", "kind": "lomo", "mat": "7075", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m08.k2", "kind": "lomo", "mat": "7075", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m08.k0", "kind": "lomo", "mat": "7075", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m08.k1", "kind": "lomo", "mat": "7075", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m08.k2", "kind": "lomo", "mat": "7075", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m09.k0", "kind": "lomo", "mat": "AISI 316L", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m09.k1", "kind": "lomo", "mat": "AISI 316L", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m09.k2", "kind": "lomo", "mat": "AISI 316L", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m09.k0", "kind": "lomo", "mat": "AISI 316L", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m09.k1", "kind": "lomo", "mat": "AISI 316L", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m09.k2", "kind": "lomo", "mat": "AISI 316L", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m10.k0", "kind": "lomo", "mat": "Al5083", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m10.k1", "kind": "lomo", "mat": "Al5083", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m10.k2", "kind": "lomo", "mat": "Al5083", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m10.k0", "kind": "lomo", "mat": "Al5083", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m10.k1", "kind": "lomo", "mat": "Al5083", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m10.k2", "kind": "lomo", "mat": "Al5083", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m11.k0", "kind": "lomo", "mat": "AZ31B", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m11.k1", "kind": "lomo", "mat": "AZ31B", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m11.k2", "kind": "lomo", "mat": "AZ31B", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m11.k0", "kind": "lomo", "mat": "AZ31B", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m11.k1", "kind": "lomo", "mat": "AZ31B", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m11.k2", "kind": "lomo", "mat": "AZ31B", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m12.k0", "kind": "lomo", "mat": "AZ61A", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m12.k1", "kind": "lomo", "mat": "AZ61A", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m12.k2", "kind": "lomo", "mat": "AZ61A", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m12.k0", "kind": "lomo", "mat": "AZ61A", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m12.k1", "kind": "lomo", "mat": "AZ61A", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m12.k2", "kind": "lomo", "mat": "AZ61A", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m13.k0", "kind": "lomo", "mat": "BT9", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m13.k1", "kind": "lomo", "mat": "BT9", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m13.k2", "kind": "lomo", "mat": "BT9", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m13.k0", "kind": "lomo", "mat": "BT9", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m13.k1", "kind": "lomo", "mat": "BT9", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m13.k2", "kind": "lomo", "mat": "BT9", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m14.k0", "kind": "lomo", "mat": "SA333", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m14.k1", "kind": "lomo", "mat": "SA333", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m14.k2", "kind": "lomo", "mat": "SA333", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m14.k0", "kind": "lomo", "mat": "SA333", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m14.k1", "kind": "lomo", "mat": "SA333", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m14.k2", "kind": "lomo", "mat": "SA333", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m15.k0", "kind": "lomo", "mat": "CP", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m15.k1", "kind": "lomo", "mat": "CP", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m15.k2", "kind": "lomo", "mat": "CP", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m15.k0", "kind": "lomo", "mat": "CP", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m15.k1", "kind": "lomo", "mat": "CP", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m15.k2", "kind": "lomo", "mat": "CP", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m16.k0", "kind": "lomo", "mat": "CuZn37", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m16.k1", "kind": "lomo", "mat": "CuZn37", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m16.k2", "kind": "lomo", "mat": "CuZn37", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m16.k0", "kind": "lomo", "mat": "CuZn37", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m16.k1", "kind": "lomo", "mat": "CuZn37", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m16.k2", "kind": "lomo", "mat": "CuZn37", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m17.k0", "kind": "lomo", "mat": "E235", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m17.k1", "kind": "lomo", "mat": "E235", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m17.k2", "kind": "lomo", "mat": "E235", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m17.k0", "kind": "lomo", "mat": "E235", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m17.k1", "kind": "lomo", "mat": "E235", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m17.k2", "kind": "lomo", "mat": "E235", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m18.k0", "kind": "lomo", "mat": "E355", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m18.k1", "kind": "lomo", "mat": "E355", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m18.k2", "kind": "lomo", "mat": "E355", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m18.k0", "kind": "lomo", "mat": "E355", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m18.k1", "kind": "lomo", "mat": "E355", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m18.k2", "kind": "lomo", "mat": "E355", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m19.k0", "kind": "lomo", "mat": "GH4169", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m19.k1", "kind": "lomo", "mat": "GH4169", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m19.k2", "kind": "lomo", "mat": "GH4169", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m19.k0", "kind": "lomo", "mat": "GH4169", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m19.k1", "kind": "lomo", "mat": "GH4169", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m19.k2", "kind": "lomo", "mat": "GH4169", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m20.k0", "kind": "lomo", "mat": "Haynes188", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m20.k1", "kind": "lomo", "mat": "Haynes188", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m20.k2", "kind": "lomo", "mat": "Haynes188", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m20.k0", "kind": "lomo", "mat": "Haynes188", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m20.k1", "kind": "lomo", "mat": "Haynes188", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m20.k2", "kind": "lomo", "mat": "Haynes188", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m21.k0", "kind": "lomo", "mat": "HRB335", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m21.k1", "kind": "lomo", "mat": "HRB335", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m21.k2", "kind": "lomo", "mat": "HRB335", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m21.k0", "kind": "lomo", "mat": "HRB335", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m21.k1", "kind": "lomo", "mat": "HRB335", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m21.k2", "kind": "lomo", "mat": "HRB335", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m22.k0", "kind": "lomo", "mat": "inconel718", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m22.k1", "kind": "lomo", "mat": "inconel718", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m22.k2", "kind": "lomo", "mat": "inconel718", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m22.k0", "kind": "lomo", "mat": "inconel718", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m22.k1", "kind": "lomo", "mat": "inconel718", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m22.k2", "kind": "lomo", "mat": "inconel718", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m23.k0", "kind": "lomo", "mat": "mild", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m23.k1", "kind": "lomo", "mat": "mild", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m23.k2", "kind": "lomo", "mat": "mild", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m23.k0", "kind": "lomo", "mat": "mild", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m23.k1", "kind": "lomo", "mat": "mild", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m23.k2", "kind": "lomo", "mat": "mild", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m24.k0", "kind": "lomo", "mat": "PA38", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m24.k1", "kind": "lomo", "mat": "PA38", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m24.k2", "kind": "lomo", "mat": "PA38", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m24.k0", "kind": "lomo", "mat": "PA38", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m24.k1", "kind": "lomo", "mat": "PA38", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m24.k2", "kind": "lomo", "mat": "PA38", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m25.k0", "kind": "lomo", "mat": "pureTi", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m25.k1", "kind": "lomo", "mat": "pureTi", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m25.k2", "kind": "lomo", "mat": "pureTi", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m25.k0", "kind": "lomo", "mat": "pureTi", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m25.k1", "kind": "lomo", "mat": "pureTi", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m25.k2", "kind": "lomo", "mat": "pureTi", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m26.k0", "kind": "lomo", "mat": "q235b", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m26.k1", "kind": "lomo", "mat": "q235b", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m26.k2", "kind": "lomo", "mat": "q235b", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m26.k0", "kind": "lomo", "mat": "q235b", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m26.k1", "kind": "lomo", "mat": "q235b", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m26.k2", "kind": "lomo", "mat": "q235b", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m27.k0", "kind": "lomo", "mat": "S45C", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m27.k1", "kind": "lomo", "mat": "S45C", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m27.k2", "kind": "lomo", "mat": "S45C", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m27.k0", "kind": "lomo", "mat": "S45C", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m27.k1", "kind": "lomo", "mat": "S45C", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m27.k2", "kind": "lomo", "mat": "S45C", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m28.k0", "kind": "lomo", "mat": "S347", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m28.k1", "kind": "lomo", "mat": "S347", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m28.k2", "kind": "lomo", "mat": "S347", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m28.k0", "kind": "lomo", "mat": "S347", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m28.k1", "kind": "lomo", "mat": "S347", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m28.k2", "kind": "lomo", "mat": "S347", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m29.k0", "kind": "lomo", "mat": "S460N", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m29.k1", "kind": "lomo", "mat": "S460N", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m29.k2", "kind": "lomo", "mat": "S460N", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m29.k0", "kind": "lomo", "mat": "S460N", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m29.k1", "kind": "lomo", "mat": "S460N", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m29.k2", "kind": "lomo", "mat": "S460N", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m30.k0", "kind": "lomo", "mat": "SNCM630", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m30.k1", "kind": "lomo", "mat": "SNCM630", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m30.k2", "kind": "lomo", "mat": "SNCM630", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m30.k0", "kind": "lomo", "mat": "SNCM630", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m30.k1", "kind": "lomo", "mat": "SNCM630", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m30.k2", "kind": "lomo", "mat": "SNCM630", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m31.k0", "kind": "lomo", "mat": "TC4", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m31.k1", "kind": "lomo", "mat": "TC4", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m31.k2", "kind": "lomo", "mat": "TC4", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m31.k0", "kind": "lomo", "mat": "TC4", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m31.k1", "kind": "lomo", "mat": "TC4", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m31.k2", "kind": "lomo", "mat": "TC4", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m32.k0", "kind": "lomo", "mat": "X5CrNi", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m32.k1", "kind": "lomo", "mat": "X5CrNi", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m32.k2", "kind": "lomo", "mat": "X5CrNi", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m32.k0", "kind": "lomo", "mat": "X5CrNi", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m32.k1", "kind": "lomo", "mat": "X5CrNi", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m32.k2", "kind": "lomo", "mat": "X5CrNi", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m33.k0", "kind": "lomo", "mat": "ZK60", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m33.k1", "kind": "lomo", "mat": "ZK60", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m33.k2", "kind": "lomo", "mat": "ZK60", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m33.k0", "kind": "lomo", "mat": "ZK60", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m33.k1", "kind": "lomo", "mat": "ZK60", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m33.k2", "kind": "lomo", "mat": "ZK60", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m34.k0", "kind": "lomo", "mat": "5% chrome work roll steel", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m34.k1", "kind": "lomo", "mat": "5% chrome work roll steel", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m34.k2", "kind": "lomo", "mat": "5% chrome work roll steel", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m34.k0", "kind": "lomo", "mat": "5% chrome work roll steel", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m34.k1", "kind": "lomo", "mat": "5% chrome work roll steel", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m34.k2", "kind": "lomo", "mat": "5% chrome work roll steel", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m35.k0", "kind": "lomo", "mat": "30CrMnSiA", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m35.k1", "kind": "lomo", "mat": "30CrMnSiA", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m35.k2", "kind": "lomo", "mat": "30CrMnSiA", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m35.k0", "kind": "lomo", "mat": "30CrMnSiA", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m35.k1", "kind": "lomo", "mat": "30CrMnSiA", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m35.k2", "kind": "lomo", "mat": "30CrMnSiA", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m36.k0", "kind": "lomo", "mat": "2198", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m36.k1", "kind": "lomo", "mat": "2198", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m36.k2", "kind": "lomo", "mat": "2198", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m36.k0", "kind": "lomo", "mat": "2198", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m36.k1", "kind": "lomo", "mat": "2198", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m36.k2", "kind": "lomo", "mat": "2198", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m37.k0", "kind": "lomo", "mat": "6082", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m37.k1", "kind": "lomo", "mat": "6082", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m37.k2", "kind": "lomo", "mat": "6082", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m37.k0", "kind": "lomo", "mat": "6082", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m37.k1", "kind": "lomo", "mat": "6082", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m37.k2", "kind": "lomo", "mat": "6082", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m38.k0", "kind": "lomo", "mat": "LY12CZ", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m38.k1", "kind": "lomo", "mat": "LY12CZ", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m38.k2", "kind": "lomo", "mat": "LY12CZ", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m38.k0", "kind": "lomo", "mat": "LY12CZ", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m38.k1", "kind": "lomo", "mat": "LY12CZ", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m38.k2", "kind": "lomo", "mat": "LY12CZ", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m39.k0", "kind": "lomo", "mat": "SM45C", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m39.k1", "kind": "lomo", "mat": "SM45C", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m39.k2", "kind": "lomo", "mat": "SM45C", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m39.k0", "kind": "lomo", "mat": "SM45C", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m39.k1", "kind": "lomo", "mat": "SM45C", "member": 1, "seed": 101, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m39.k2", "kind": "lomo", "mat": "SM45C", "member": 2, "seed": 202, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m00.k3", "kind": "lomo", "mat": "1Cr18Ni9T", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m00.k4", "kind": "lomo", "mat": "1Cr18Ni9T", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m00.k5", "kind": "lomo", "mat": "1Cr18Ni9T", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m00.k3", "kind": "lomo", "mat": "1Cr18Ni9T", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m00.k4", "kind": "lomo", "mat": "1Cr18Ni9T", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m00.k5", "kind": "lomo", "mat": "1Cr18Ni9T", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m01.k3", "kind": "lomo", "mat": "16MnR", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m01.k4", "kind": "lomo", "mat": "16MnR", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m01.k5", "kind": "lomo", "mat": "16MnR", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m01.k3", "kind": "lomo", "mat": "16MnR", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m01.k4", "kind": "lomo", "mat": "16MnR", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m01.k5", "kind": "lomo", "mat": "16MnR", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m02.k3", "kind": "lomo", "mat": "45mild", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m02.k4", "kind": "lomo", "mat": "45mild", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m02.k5", "kind": "lomo", "mat": "45mild", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m02.k3", "kind": "lomo", "mat": "45mild", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m02.k4", "kind": "lomo", "mat": "45mild", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m02.k5", "kind": "lomo", "mat": "45mild", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m03.k3", "kind": "lomo", "mat": "304SS", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m03.k4", "kind": "lomo", "mat": "304SS", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m03.k5", "kind": "lomo", "mat": "304SS", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m03.k3", "kind": "lomo", "mat": "304SS", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m03.k4", "kind": "lomo", "mat": "304SS", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m03.k5", "kind": "lomo", "mat": "304SS", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m04.k3", "kind": "lomo", "mat": "410", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m04.k4", "kind": "lomo", "mat": "410", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m04.k5", "kind": "lomo", "mat": "410", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m04.k3", "kind": "lomo", "mat": "410", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m04.k4", "kind": "lomo", "mat": "410", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m04.k5", "kind": "lomo", "mat": "410", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m05.k3", "kind": "lomo", "mat": "1045HR", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m05.k4", "kind": "lomo", "mat": "1045HR", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m05.k5", "kind": "lomo", "mat": "1045HR", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m05.k3", "kind": "lomo", "mat": "1045HR", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m05.k4", "kind": "lomo", "mat": "1045HR", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m05.k5", "kind": "lomo", "mat": "1045HR", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m06.k3", "kind": "lomo", "mat": "2024", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m06.k4", "kind": "lomo", "mat": "2024", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m06.k5", "kind": "lomo", "mat": "2024", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m06.k3", "kind": "lomo", "mat": "2024", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m06.k4", "kind": "lomo", "mat": "2024", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m06.k5", "kind": "lomo", "mat": "2024", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m07.k3", "kind": "lomo", "mat": "6061", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m07.k4", "kind": "lomo", "mat": "6061", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m07.k5", "kind": "lomo", "mat": "6061", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m07.k3", "kind": "lomo", "mat": "6061", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m07.k4", "kind": "lomo", "mat": "6061", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m07.k5", "kind": "lomo", "mat": "6061", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m08.k3", "kind": "lomo", "mat": "7075", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m08.k4", "kind": "lomo", "mat": "7075", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m08.k5", "kind": "lomo", "mat": "7075", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m08.k3", "kind": "lomo", "mat": "7075", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m08.k4", "kind": "lomo", "mat": "7075", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m08.k5", "kind": "lomo", "mat": "7075", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m09.k3", "kind": "lomo", "mat": "AISI 316L", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m09.k4", "kind": "lomo", "mat": "AISI 316L", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m09.k5", "kind": "lomo", "mat": "AISI 316L", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m09.k3", "kind": "lomo", "mat": "AISI 316L", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m09.k4", "kind": "lomo", "mat": "AISI 316L", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m09.k5", "kind": "lomo", "mat": "AISI 316L", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m10.k3", "kind": "lomo", "mat": "Al5083", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m10.k4", "kind": "lomo", "mat": "Al5083", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m10.k5", "kind": "lomo", "mat": "Al5083", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m10.k3", "kind": "lomo", "mat": "Al5083", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m10.k4", "kind": "lomo", "mat": "Al5083", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m10.k5", "kind": "lomo", "mat": "Al5083", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m11.k3", "kind": "lomo", "mat": "AZ31B", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m11.k4", "kind": "lomo", "mat": "AZ31B", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m11.k5", "kind": "lomo", "mat": "AZ31B", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m11.k3", "kind": "lomo", "mat": "AZ31B", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m11.k4", "kind": "lomo", "mat": "AZ31B", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m11.k5", "kind": "lomo", "mat": "AZ31B", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m12.k3", "kind": "lomo", "mat": "AZ61A", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m12.k4", "kind": "lomo", "mat": "AZ61A", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m12.k5", "kind": "lomo", "mat": "AZ61A", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m12.k3", "kind": "lomo", "mat": "AZ61A", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m12.k4", "kind": "lomo", "mat": "AZ61A", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m12.k5", "kind": "lomo", "mat": "AZ61A", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m13.k3", "kind": "lomo", "mat": "BT9", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m13.k4", "kind": "lomo", "mat": "BT9", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m13.k5", "kind": "lomo", "mat": "BT9", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m13.k3", "kind": "lomo", "mat": "BT9", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m13.k4", "kind": "lomo", "mat": "BT9", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m13.k5", "kind": "lomo", "mat": "BT9", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m14.k3", "kind": "lomo", "mat": "SA333", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m14.k4", "kind": "lomo", "mat": "SA333", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m14.k5", "kind": "lomo", "mat": "SA333", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m14.k3", "kind": "lomo", "mat": "SA333", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m14.k4", "kind": "lomo", "mat": "SA333", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m14.k5", "kind": "lomo", "mat": "SA333", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m15.k3", "kind": "lomo", "mat": "CP", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m15.k4", "kind": "lomo", "mat": "CP", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m15.k5", "kind": "lomo", "mat": "CP", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m15.k3", "kind": "lomo", "mat": "CP", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m15.k4", "kind": "lomo", "mat": "CP", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m15.k5", "kind": "lomo", "mat": "CP", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m16.k3", "kind": "lomo", "mat": "CuZn37", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m16.k4", "kind": "lomo", "mat": "CuZn37", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m16.k5", "kind": "lomo", "mat": "CuZn37", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m16.k3", "kind": "lomo", "mat": "CuZn37", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m16.k4", "kind": "lomo", "mat": "CuZn37", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m16.k5", "kind": "lomo", "mat": "CuZn37", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m17.k3", "kind": "lomo", "mat": "E235", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m17.k4", "kind": "lomo", "mat": "E235", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m17.k5", "kind": "lomo", "mat": "E235", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m17.k3", "kind": "lomo", "mat": "E235", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m17.k4", "kind": "lomo", "mat": "E235", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m17.k5", "kind": "lomo", "mat": "E235", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m18.k3", "kind": "lomo", "mat": "E355", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m18.k4", "kind": "lomo", "mat": "E355", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m18.k5", "kind": "lomo", "mat": "E355", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m18.k3", "kind": "lomo", "mat": "E355", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m18.k4", "kind": "lomo", "mat": "E355", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m18.k5", "kind": "lomo", "mat": "E355", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m19.k3", "kind": "lomo", "mat": "GH4169", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m19.k4", "kind": "lomo", "mat": "GH4169", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m19.k5", "kind": "lomo", "mat": "GH4169", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m19.k3", "kind": "lomo", "mat": "GH4169", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m19.k4", "kind": "lomo", "mat": "GH4169", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m19.k5", "kind": "lomo", "mat": "GH4169", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m20.k3", "kind": "lomo", "mat": "Haynes188", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m20.k4", "kind": "lomo", "mat": "Haynes188", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m20.k5", "kind": "lomo", "mat": "Haynes188", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m20.k3", "kind": "lomo", "mat": "Haynes188", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m20.k4", "kind": "lomo", "mat": "Haynes188", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m20.k5", "kind": "lomo", "mat": "Haynes188", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m21.k3", "kind": "lomo", "mat": "HRB335", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m21.k4", "kind": "lomo", "mat": "HRB335", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m21.k5", "kind": "lomo", "mat": "HRB335", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m21.k3", "kind": "lomo", "mat": "HRB335", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m21.k4", "kind": "lomo", "mat": "HRB335", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m21.k5", "kind": "lomo", "mat": "HRB335", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m22.k3", "kind": "lomo", "mat": "inconel718", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m22.k4", "kind": "lomo", "mat": "inconel718", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m22.k5", "kind": "lomo", "mat": "inconel718", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m22.k3", "kind": "lomo", "mat": "inconel718", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m22.k4", "kind": "lomo", "mat": "inconel718", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m22.k5", "kind": "lomo", "mat": "inconel718", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m23.k3", "kind": "lomo", "mat": "mild", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m23.k4", "kind": "lomo", "mat": "mild", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m23.k5", "kind": "lomo", "mat": "mild", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m23.k3", "kind": "lomo", "mat": "mild", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m23.k4", "kind": "lomo", "mat": "mild", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m23.k5", "kind": "lomo", "mat": "mild", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m24.k3", "kind": "lomo", "mat": "PA38", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m24.k4", "kind": "lomo", "mat": "PA38", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m24.k5", "kind": "lomo", "mat": "PA38", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m24.k3", "kind": "lomo", "mat": "PA38", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m24.k4", "kind": "lomo", "mat": "PA38", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m24.k5", "kind": "lomo", "mat": "PA38", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m25.k3", "kind": "lomo", "mat": "pureTi", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m25.k4", "kind": "lomo", "mat": "pureTi", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m25.k5", "kind": "lomo", "mat": "pureTi", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m25.k3", "kind": "lomo", "mat": "pureTi", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m25.k4", "kind": "lomo", "mat": "pureTi", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m25.k5", "kind": "lomo", "mat": "pureTi", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m26.k3", "kind": "lomo", "mat": "q235b", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m26.k4", "kind": "lomo", "mat": "q235b", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m26.k5", "kind": "lomo", "mat": "q235b", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m26.k3", "kind": "lomo", "mat": "q235b", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m26.k4", "kind": "lomo", "mat": "q235b", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m26.k5", "kind": "lomo", "mat": "q235b", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m27.k3", "kind": "lomo", "mat": "S45C", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m27.k4", "kind": "lomo", "mat": "S45C", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m27.k5", "kind": "lomo", "mat": "S45C", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m27.k3", "kind": "lomo", "mat": "S45C", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m27.k4", "kind": "lomo", "mat": "S45C", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m27.k5", "kind": "lomo", "mat": "S45C", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m28.k3", "kind": "lomo", "mat": "S347", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m28.k4", "kind": "lomo", "mat": "S347", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m28.k5", "kind": "lomo", "mat": "S347", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m28.k3", "kind": "lomo", "mat": "S347", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m28.k4", "kind": "lomo", "mat": "S347", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m28.k5", "kind": "lomo", "mat": "S347", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m29.k3", "kind": "lomo", "mat": "S460N", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m29.k4", "kind": "lomo", "mat": "S460N", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m29.k5", "kind": "lomo", "mat": "S460N", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m29.k3", "kind": "lomo", "mat": "S460N", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m29.k4", "kind": "lomo", "mat": "S460N", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m29.k5", "kind": "lomo", "mat": "S460N", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m30.k3", "kind": "lomo", "mat": "SNCM630", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m30.k4", "kind": "lomo", "mat": "SNCM630", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m30.k5", "kind": "lomo", "mat": "SNCM630", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m30.k3", "kind": "lomo", "mat": "SNCM630", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m30.k4", "kind": "lomo", "mat": "SNCM630", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m30.k5", "kind": "lomo", "mat": "SNCM630", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m31.k3", "kind": "lomo", "mat": "TC4", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m31.k4", "kind": "lomo", "mat": "TC4", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m31.k5", "kind": "lomo", "mat": "TC4", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m31.k3", "kind": "lomo", "mat": "TC4", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m31.k4", "kind": "lomo", "mat": "TC4", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m31.k5", "kind": "lomo", "mat": "TC4", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m32.k3", "kind": "lomo", "mat": "X5CrNi", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m32.k4", "kind": "lomo", "mat": "X5CrNi", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m32.k5", "kind": "lomo", "mat": "X5CrNi", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m32.k3", "kind": "lomo", "mat": "X5CrNi", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m32.k4", "kind": "lomo", "mat": "X5CrNi", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m32.k5", "kind": "lomo", "mat": "X5CrNi", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m33.k3", "kind": "lomo", "mat": "ZK60", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m33.k4", "kind": "lomo", "mat": "ZK60", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m33.k5", "kind": "lomo", "mat": "ZK60", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m33.k3", "kind": "lomo", "mat": "ZK60", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m33.k4", "kind": "lomo", "mat": "ZK60", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m33.k5", "kind": "lomo", "mat": "ZK60", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m34.k3", "kind": "lomo", "mat": "5% chrome work roll steel", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m34.k4", "kind": "lomo", "mat": "5% chrome work roll steel", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m34.k5", "kind": "lomo", "mat": "5% chrome work roll steel", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m34.k3", "kind": "lomo", "mat": "5% chrome work roll steel", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m34.k4", "kind": "lomo", "mat": "5% chrome work roll steel", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m34.k5", "kind": "lomo", "mat": "5% chrome work roll steel", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m35.k3", "kind": "lomo", "mat": "30CrMnSiA", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m35.k4", "kind": "lomo", "mat": "30CrMnSiA", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m35.k5", "kind": "lomo", "mat": "30CrMnSiA", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m35.k3", "kind": "lomo", "mat": "30CrMnSiA", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m35.k4", "kind": "lomo", "mat": "30CrMnSiA", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m35.k5", "kind": "lomo", "mat": "30CrMnSiA", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m36.k3", "kind": "lomo", "mat": "2198", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m36.k4", "kind": "lomo", "mat": "2198", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m36.k5", "kind": "lomo", "mat": "2198", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m36.k3", "kind": "lomo", "mat": "2198", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m36.k4", "kind": "lomo", "mat": "2198", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m36.k5", "kind": "lomo", "mat": "2198", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m37.k3", "kind": "lomo", "mat": "6082", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m37.k4", "kind": "lomo", "mat": "6082", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m37.k5", "kind": "lomo", "mat": "6082", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m37.k3", "kind": "lomo", "mat": "6082", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m37.k4", "kind": "lomo", "mat": "6082", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m37.k5", "kind": "lomo", "mat": "6082", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m38.k3", "kind": "lomo", "mat": "LY12CZ", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m38.k4", "kind": "lomo", "mat": "LY12CZ", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m38.k5", "kind": "lomo", "mat": "LY12CZ", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m38.k3", "kind": "lomo", "mat": "LY12CZ", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m38.k4", "kind": "lomo", "mat": "LY12CZ", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m38.k5", "kind": "lomo", "mat": "LY12CZ", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m39.k3", "kind": "lomo", "mat": "SM45C", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m39.k4", "kind": "lomo", "mat": "SM45C", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "lomo.propcorr.hybrid.m39.k5", "kind": "lomo", "mat": "SM45C", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m39.k3", "kind": "lomo", "mat": "SM45C", "member": 3, "seed": 303, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m39.k4", "kind": "lomo", "mat": "SM45C", "member": 4, "seed": 404, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "lomo.propcorr.cnnbigru.m39.k5", "kind": "lomo", "mat": "SM45C", "member": 5, "seed": 505, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "rand.propcorr.hybrid.all.s0", "kind": "random", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "rand.propcorr.cnnbigru.all.s0", "kind": "random", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "gru", "deps": [], "hp": "v4", "id": "rand.propcorr.gru.all.s0", "kind": "random", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "cnn", "deps": [], "hp": "v4", "id": "rand.propcorr.cnn.all.s0", "kind": "random", "member": 0, "seed": 0, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "rand.propcorr.hybrid.all.s1", "kind": "random", "member": 0, "seed": 1, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "rand.propcorr.cnnbigru.all.s1", "kind": "random", "member": 0, "seed": 1, "subset": "all", "variant": "propcorr"}
+{"arch": "gru", "deps": [], "hp": "v4", "id": "rand.propcorr.gru.all.s1", "kind": "random", "member": 0, "seed": 1, "subset": "all", "variant": "propcorr"}
+{"arch": "cnn", "deps": [], "hp": "v4", "id": "rand.propcorr.cnn.all.s1", "kind": "random", "member": 0, "seed": 1, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "rand.propcorr.hybrid.all.s2", "kind": "random", "member": 0, "seed": 2, "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "rand.propcorr.cnnbigru.all.s2", "kind": "random", "member": 0, "seed": 2, "subset": "all", "variant": "propcorr"}
+{"arch": "gru", "deps": [], "hp": "v4", "id": "rand.propcorr.gru.all.s2", "kind": "random", "member": 0, "seed": 2, "subset": "all", "variant": "propcorr"}
+{"arch": "cnn", "deps": [], "hp": "v4", "id": "rand.propcorr.cnn.all.s2", "kind": "random", "member": 0, "seed": 2, "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "loso.propcorr.hybrid.src0.k0", "kind": "loso", "mats": ["Al5083", "S347"], "member": 0, "seed": 0, "source": "Hoffmeyer et al. (2006)", "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "loso.propcorr.hybrid.src0.k1", "kind": "loso", "mats": ["Al5083", "S347"], "member": 1, "seed": 101, "source": "Hoffmeyer et al. (2006)", "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "loso.propcorr.hybrid.src0.k2", "kind": "loso", "mats": ["Al5083", "S347"], "member": 2, "seed": 202, "source": "Hoffmeyer et al. (2006)", "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "loso.propcorr.cnnbigru.src0.k0", "kind": "loso", "mats": ["Al5083", "S347"], "member": 0, "seed": 0, "source": "Hoffmeyer et al. (2006)", "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "loso.propcorr.cnnbigru.src0.k1", "kind": "loso", "mats": ["Al5083", "S347"], "member": 1, "seed": 101, "source": "Hoffmeyer et al. (2006)", "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "loso.propcorr.cnnbigru.src0.k2", "kind": "loso", "mats": ["Al5083", "S347"], "member": 2, "seed": 202, "source": "Hoffmeyer et al. (2006)", "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "loso.propcorr.hybrid.src1.k0", "kind": "loso", "mats": ["E235", "E355", "PA38", "X5CrNi"], "member": 0, "seed": 0, "source": "Pejkowski et al. (2019)", "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "loso.propcorr.hybrid.src1.k1", "kind": "loso", "mats": ["E235", "E355", "PA38", "X5CrNi"], "member": 1, "seed": 101, "source": "Pejkowski et al. (2019)", "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "loso.propcorr.hybrid.src1.k2", "kind": "loso", "mats": ["E235", "E355", "PA38", "X5CrNi"], "member": 2, "seed": 202, "source": "Pejkowski et al. (2019)", "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "loso.propcorr.cnnbigru.src1.k0", "kind": "loso", "mats": ["E235", "E355", "PA38", "X5CrNi"], "member": 0, "seed": 0, "source": "Pejkowski et al. (2019)", "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "loso.propcorr.cnnbigru.src1.k1", "kind": "loso", "mats": ["E235", "E355", "PA38", "X5CrNi"], "member": 1, "seed": 101, "source": "Pejkowski et al. (2019)", "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "loso.propcorr.cnnbigru.src1.k2", "kind": "loso", "mats": ["E235", "E355", "PA38", "X5CrNi"], "member": 2, "seed": 202, "source": "Pejkowski et al. (2019)", "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "loso.propcorr.hybrid.src2.k0", "kind": "loso", "mats": ["BT9", "TC4", "pureTi"], "member": 0, "seed": 0, "source": "Wu et al. (2014)", "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "loso.propcorr.hybrid.src2.k1", "kind": "loso", "mats": ["BT9", "TC4", "pureTi"], "member": 1, "seed": 101, "source": "Wu et al. (2014)", "subset": "all", "variant": "propcorr"}
+{"arch": "hybrid", "deps": [], "hp": "v4", "id": "loso.propcorr.hybrid.src2.k2", "kind": "loso", "mats": ["BT9", "TC4", "pureTi"], "member": 2, "seed": 202, "source": "Wu et al. (2014)", "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "loso.propcorr.cnnbigru.src2.k0", "kind": "loso", "mats": ["BT9", "TC4", "pureTi"], "member": 0, "seed": 0, "source": "Wu et al. (2014)", "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "loso.propcorr.cnnbigru.src2.k1", "kind": "loso", "mats": ["BT9", "TC4", "pureTi"], "member": 1, "seed": 101, "source": "Wu et al. (2014)", "subset": "all", "variant": "propcorr"}
+{"arch": "cnnbigru", "deps": [], "hp": "v4", "id": "loso.propcorr.cnnbigru.src2.k2", "kind": "loso", "mats": ["BT9", "TC4", "pureTi"], "member": 2, "seed": 202, "source": "Wu et al. (2014)", "subset": "all", "variant": "propcorr"}

@@ -1,0 +1,9 @@
+candidate,domain_zh,decision,reason_zh,official_evidence
+Audited LOMO multiaxial fatigue v2,机械,include,1152测试与五种未见合金328测试均有逐测试预测和明确LOMO/LOSO边界；v2原件可完整核验,https://zenodo.org/records/24485312
+ManiLadder,机器人,include,112任务2240示范与每任务50 rollout可核对；raw完整而preprocessed只覆盖102任务的版本差异已显式记录,https://arxiv.org/abs/2611.16374v1
+PMSM BO-Fusion,机电一体化,include,虚拟电机级互斥划分和十种子结果可核对；代表性CC BY小包实际提取且所提法未胜SASEN的负面结果保留,https://doi.org/10.3390/machines14080945
+Dynamic rescheduling for wafer manufacturing,智能制造,include_with_warning,500条原始LLM响应和验证行可核对；P01约束矛盾使480/500 valid不能当作干净真值,https://data.mendeley.com/datasets/z26spf23z4/1
+G1 Factory Benchmark,机器人,include,900示范与900次闭环评估可核对；固定300 episode的DSRL配对评估独立记录且不与主表混写,https://huggingface.co/datasets/nvidia/G1-Factory-Benchmark
+When Does Physics Help?,机电一体化,defer,核心感应电机数据与代码仅可向通讯作者索取；外部CWRU使用非机构Kaggle预处理且无分组元数据,https://www.mdpi.com/2624-6120/7/6/119
+Dynamic agentic preference learning for robust flow shop rescheduling,智能制造,defer,未找到固定版本且许可明确的可访问原始数据,https://doi.org/10.1016/j.engappai.2026.116422
+FJSP-E2E,智能制造,defer,论文虽有72个专家审计任务但可见工件为匿名评审仓且未建立稳定数据身份与许可,https://doi.org/10.1016/j.jmsy.2026.08.009

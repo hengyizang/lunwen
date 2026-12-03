@@ -1,0 +1,4 @@
+delta_affected,delta_all,macro_rmse_lomo_affected,macro_rmse_lomo_all,macro_rmse_loso_affected,macro_rmse_loso_all,model,n_domains_affected,n_tests_affected
+-0.0164,-0.0036,0.501,0.5355,0.4846,0.5319,RandomForest,9,323
+0.0328,0.0069,0.4115,0.544,0.4442,0.551,Ridge(physics),9,323
+-0.026,-0.0053,0.423,0.5025,0.397,0.4973,XGBoost,9,323

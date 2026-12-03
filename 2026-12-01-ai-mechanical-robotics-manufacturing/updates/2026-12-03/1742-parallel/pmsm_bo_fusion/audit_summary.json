@@ -1,0 +1,69 @@
+{
+  "disposition": "include_new_pair",
+  "dedup_checked_against_current_core": true,
+  "paper": {
+    "title": "Channel-Selective BO-Fusion-PINN for Parameter-Generalized Fault Diagnosis of Permanent Magnet Synchronous Motors",
+    "doi": "10.3390/machines14080945",
+    "publisher_publication_date": "2026-08-18",
+    "venue": "Machines 14(8), 945",
+    "data_type": "entirely simulated MATLAB PMSM population"
+  },
+  "minimal_dataset": {
+    "doi": "10.5281/zenodo.21449983",
+    "version": "1.0.0",
+    "publication_date": "2026-07-20",
+    "license": "CC BY 4.0",
+    "file": "PMSM_MDPI_minimal_dataset_20260720.zip",
+    "bytes": 13655696,
+    "md5": "26746490159e7dd7130c07d1fa940f1f",
+    "sha256": "33907a3aefdb155deff79543c3bb4241bcd50cdc8626c7fbd39f4e98b69c60dd",
+    "zip_integrity": "pass",
+    "embedded_manifest_entries": 134,
+    "embedded_manifest_missing": 0,
+    "embedded_manifest_sha256_mismatch": 0,
+    "raw_subset": {
+      "ideal_samples": 900,
+      "ideal_virtual_motors": 180,
+      "train": {"samples": 300, "motors": 60},
+      "validation": {"samples": 100, "motors": 20},
+      "each_of_five_test_buckets": {"samples": 100, "motors": 20},
+      "cross_file_parameter_tuple_overlap": 0,
+      "coupled_fault_test": {"samples": 500, "motors": 100}
+    }
+  },
+  "large_archive": {
+    "doi": "10.5281/zenodo.21450701",
+    "version": "1.0.0",
+    "publication_date": "2026-07-20",
+    "displayed_size": "874.0 MB",
+    "md5": "376e5b5c32ecc87ab2dbedf50a3ac49d",
+    "license_status": "record displays Copyright; no explicit open licence verified",
+    "redistributed": false
+  },
+  "primary_experiment": {
+    "train": {"samples": 3000, "motors": 600},
+    "validation": {"samples": 500, "motors": 100},
+    "test_total": {"samples": 2500, "motors": 500},
+    "test_shells": {
+      "ID_le_10_percent": {"samples": 555, "motors": 111},
+      "Mid_10_to_20_percent": {"samples": 570, "motors": 114},
+      "Far_20_to_30_percent": {"samples": 600, "motors": 120},
+      "Xtm_30_to_40_percent": {"samples": 500, "motors": 100},
+      "Ext_40_to_50_percent": {"samples": 275, "motors": 55}
+    },
+    "samples_per_motor": 5,
+    "window": {"points": 300, "dt_seconds": 0.0001, "duration_seconds": 0.03, "channels": 5},
+    "split_unit": "virtual motor",
+    "seeds": "42-51 (10 seeds)",
+    "model_parameters": 45445,
+    "proposed_total_mae": [0.0231, 0.0369, 0.0552, 0.0667, 0.1011],
+    "sasen_total_mae": [0.0206, 0.0308, 0.0485, 0.0651, 0.0975]
+  },
+  "limitations": [
+    "same analytic simulator family for training and evaluation",
+    "no hardware validation",
+    "minimal CC-BY package is a representative subset, not the full primary experiment",
+    "full archive is linked but not redistributed because an explicit open licence was not verified",
+    "proposed fusion does not outperform SASEN overall"
+  ]
+}

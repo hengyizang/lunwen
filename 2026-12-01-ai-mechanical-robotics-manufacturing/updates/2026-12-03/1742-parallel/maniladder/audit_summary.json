@@ -1,0 +1,73 @@
+{
+  "decision": "include",
+  "paper": {
+    "title": "ManiLadder: Benchmarking Robot Manipulation Through a Categorized and Multi-Difficulty Level Task Ladder",
+    "arxiv": "2611.16374v1",
+    "generic_doi": "10.48550/arXiv.2611.16374",
+    "first_submitted_utc": "2026-11-12T06:42:31Z"
+  },
+  "raw_release": {
+    "repository": "Linslab/ManiLadder_Dataset",
+    "revision": "15001badcd76321cffe2a84d198a50e1eab0da0d",
+    "created_at": "2026-04-21T02:13:26Z",
+    "last_modified": "2026-11-16T10:58:48Z",
+    "top_level_task_directories": 112,
+    "repository_objects": 9403,
+    "api_used_storage_bytes": 4672133147854,
+    "ui_current_logical_size_approx_tb": 2.96,
+    "declared_license": "MIT"
+  },
+  "preprocessed_release": {
+    "repository": "ChongkaiGao/ManiLadder_preprocessed_dataset",
+    "revision": "a91a7a9ccf886d8392e8d82de7c6a4bed4b93eb8",
+    "created_at": "2026-10-09T18:53:05Z",
+    "last_modified": "2026-11-16T10:58:49Z",
+    "top_level_task_directories": 102,
+    "repository_objects": 11387,
+    "api_used_storage_bytes": 3431174452816,
+    "ui_current_logical_size_approx_tb": 3.72,
+    "declared_license": "MIT",
+    "missing_relative_to_raw": 10
+  },
+  "paper_scale": {
+    "tasks": 112,
+    "suites": 32,
+    "difficulty_levels": 4,
+    "demonstrations_per_task": 20,
+    "demonstrations_total": 2240,
+    "sampling_hz": 20,
+    "single_arm_rgb_views": 4,
+    "dual_arm_rgb_views": 5,
+    "image_resolution": "640x480"
+  },
+  "evaluation": {
+    "test_episodes_per_task": 50,
+    "test_initialization_seeds_fixed": true,
+    "test_seeds_disjoint_from_demonstration_seeds": true,
+    "reference_policy_training_steps": 40000,
+    "reference_policy_batch_size": 256,
+    "reference_policy_eval_interval_steps": 5000,
+    "recollection_random_seeds": 3,
+    "physical_tasks": 8,
+    "physical_trials_per_task": 50,
+    "physical_trials_total": 400
+  },
+  "representative_metadata": {
+    "task": "PickPlacePen-v1",
+    "episodes": 20,
+    "control_steps": 5888,
+    "state_dim": 27,
+    "action_dim": 7,
+    "cameras": 4
+  },
+  "risk_flags": [
+    "Difficulty bands were created by iteratively changing tasks in response to reference-policy evaluation success; final tasks are evaluation-shaped.",
+    "The 50 evaluation seeds are fixed and public rather than a private holdout.",
+    "Difficulty is policy-dependent: level agreement is 73.3% for pi0.5 and 60.9% for GPT6-Astra.",
+    "GPT6-Astra receives up to 20 online exploration episodes in addition to demonstrations, so its comparison is not budget matched.",
+    "The preprocessed repository currently covers 102 of the 112 raw task directories.",
+    "The HF cards declare MIT, but no standalone root LICENSE object was found; embedded asset terms still require checking.",
+    "Only eight tasks have physical validation; the released dataset is predominantly simulation."
+  ]
+}
+

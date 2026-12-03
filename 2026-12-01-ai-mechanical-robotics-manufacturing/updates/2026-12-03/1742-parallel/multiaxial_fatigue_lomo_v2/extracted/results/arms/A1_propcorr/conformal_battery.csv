@@ -1,0 +1,11 @@
+alpha,arch,half_or_less_domains,iqr_half_decades,macro_coverage,macro_half_decades,median_factor,median_half_decades,pooled_coverage,target,worst_domain,worst_domain_coverage,zero_coverage_domains
+0.1,cnnbigru-ens3,CuZn37,0.021,0.911,0.965,9.4,0.971,0.892,0.9,CuZn37,0.435,
+0.32,cnnbigru-ens3,304SS; 2024; CP; CuZn37; Haynes188; S45C; SNCM630; 5% chrome work roll steel,0.008,0.692,0.5,3.2,0.501,0.684,0.68,inconel718,0.0,inconel718
+0.1,hybrid-ens3,,0.005,0.886,0.959,9.1,0.961,0.896,0.9,GH4169,0.0,GH4169
+0.32,hybrid-ens3,1Cr18Ni9T; 16MnR; CP; CuZn37; Haynes188; inconel718; 5% chrome work roll steel; 2198; SM45C,0.009,0.661,0.485,3.0,0.484,0.679,0.68,GH4169,0.0,GH4169
+0.1,XGBoost,304SS; CuZn37,0.004,0.895,0.864,7.4,0.866,0.895,0.9,CuZn37,0.362,
+0.32,XGBoost,1Cr18Ni9T; 2024; Al5083; AZ31B; CP; CuZn37; SNCM630; 5% chrome work roll steel; 2198; SM45C,0.004,0.643,0.488,3.1,0.488,0.681,0.68,304SS,0.0,304SS; GH4169
+0.1,RandomForest,304SS; CuZn37,0.006,0.888,0.94,8.7,0.94,0.895,0.9,CuZn37,0.348,
+0.32,RandomForest,1Cr18Ni9T; 304SS; 2024; Al5083; CP; CuZn37; GH4169; PA38; SNCM630; 5% chrome work roll steel; 2198; SM45C,0.008,0.664,0.548,3.5,0.547,0.681,0.68,Al5083,0.143,
+0.1,Ridge(physics),BT9; Haynes188,0.008,0.866,1.201,15.9,1.202,0.895,0.9,GH4169,0.0,GH4169
+0.32,Ridge(physics),304SS; 6061; AZ31B; CuZn37; Haynes188; mild; SNCM630; TC4,0.01,0.655,0.667,4.6,0.667,0.682,0.68,BT9,0.0,BT9; GH4169

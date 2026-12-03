@@ -1,0 +1,10 @@
+path,role,bytes,sha256,source,license_or_status,coverage
+raw/raw_hf_api.json,official raw repository API snapshot,561553,50ae70f0bcc862ec09f609dde80deeb5e02497d5d6f63e3ed0cad0cfb955170c,https://huggingface.co/api/datasets/Linslab/ManiLadder_Dataset,platform metadata,revision dates usedStorage and complete sibling names
+raw/raw_top_tree.json,official raw top-level tree snapshot,47821,f03eac5228d3c930ecde036459fe1f19288b7d37cf8983b4b2bd3d15890d55d5,HF tree API fixed main revision,platform metadata,all 112 top-level task directories plus two files
+raw/raw_README.md,official raw dataset card,2713,4940c88355bf743d84dd6d8d2cab8e1035775fc9a3495769b6a663550f730a2b,HF fixed revision,MIT declared by card,layout migration and wall-release notes
+raw/preprocessed_hf_api.json,official preprocessed repository API snapshot,651793,371c95cf14a86c1b12a58bf8b5bb518b22ba60a37e0b7b873d444769389fe6b1,https://huggingface.co/api/datasets/ChongkaiGao/ManiLadder_preprocessed_dataset,platform metadata,revision dates usedStorage and complete sibling names
+raw/preprocessed_top_tree.json,official preprocessed top-level tree snapshot,35079,d1118fcb09800c1deb6d44be960a20a257b0fb3f45496fbb3e193bf8edaa80ec,HF tree API fixed main revision,platform metadata,all 102 top-level task directories plus two files
+raw/preprocessed_README.md,official preprocessed dataset card,5136,836574e11c0889461f4d1532f3088dd87f82539cc3ee2a9510c0ae0ae409d726,HF fixed revision,MIT declared by card,migration task count duplicate removal and wall releases
+raw/PickPlacePen_metadata.json,complete representative raw metadata,2537,0d6ece375666a9307b70efa11c65f367c7cd1c180cb69f1dc7abe8131f178d52,HF raw fixed revision,MIT declared by card,20 episodes and 5888 control steps
+raw/PickPlacePen_norm_stats.json,complete representative normalization metadata,3566,826c5950b48d159ee430cc98affd681d281e8178c5e8c8abb3e8aa418d9ca020,HF preprocessed fixed revision,MIT declared by card,5888 count four cameras state27 action7
+

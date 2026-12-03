@@ -1,0 +1,3 @@
+model,n_domains_affected,n_tests_affected,macro_rmse_lomo_affected,macro_rmse_loso_affected,delta_affected
+cnnbigru-ens3,9,323,0.4215,0.478,0.0565
+hybrid-ens3,9,323,0.3255,0.3895,0.064

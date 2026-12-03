@@ -1,0 +1,18 @@
+sheet,max_rows,max_columns,state
+"FCFS, LWR, SPT, SA",266,11,visible
+Prompts,100,6,visible
+Results_CO5,500,27,visible
+Config_CO5,35,3,visible
+Summary_CO5,16,8,visible
+Foglio1,254,3,hidden
+Foglio2,251,3,hidden
+Schedule_Output_CO5,7501,12,visible
+Prose_Output_CO5,251,9,visible
+Makespans_CO5,8,4,visible
+Results_GPT,500,27,visible
+Config_GPT,36,3,visible
+Summary_GPT,16,8,visible
+Schedule_Output_GPT,6815,12,visible
+Prose_Output_GPT,251,9,visible
+Makespans_GPT,8,4,visible
+LLM result validation,501,9,visible

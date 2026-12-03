@@ -1,0 +1,245 @@
+{
+ "status": "ok",
+ "model": "XGBoost",
+ "protocol": "lomo",
+ "fold": 38,
+ "material": "LY12CZ",
+ "selected": {
+  "max_depth": 3,
+  "learning_rate": 0.03,
+  "n_estimators": 500
+ },
+ "selected_index": 12,
+ "v4_selected": false,
+ "inner_rmse": [
+  0.5519704991992493,
+  0.5469607464869165,
+  0.5545229017545711,
+  0.5344902782346685,
+  0.5372519175915046,
+  0.536731401155309,
+  0.5610761690555833,
+  0.5585759539253028,
+  0.5625025767067354,
+  0.5209461082822544,
+  0.5186345082921779,
+  0.5269242530820876,
+  0.5114538203302804,
+  0.5190298495497548,
+  0.514238032266867,
+  0.5448540999978827,
+  0.5340927574838195,
+  0.5532154958764023,
+  0.5819851305517357,
+  0.5808794331022415,
+  0.5822277409052901,
+  0.5815938538280983,
+  0.582771907420675,
+  0.5813071907154774,
+  0.5800437411336055,
+  0.5795816729238806,
+  0.5806540735201903
+ ],
+ "grid": [
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  }
+ ],
+ "file": [
+  "LY12CZ-A-250.csv",
+  "LY12CZ-A-300.csv",
+  "LY12CZ-A-350.csv",
+  "LY12CZ-NP45-176.81-102.08.csv",
+  "LY12CZ-NP45-212.16-122.50.csv",
+  "LY12CZ-NP45-247.52-142.91.csv",
+  "LY12CZ-NP90-176.81-102.08.csv",
+  "LY12CZ-NP90-212.16-122.50.csv",
+  "LY12CZ-NP90-247.52-142.91.csv",
+  "LY12CZ-P-176.81-102.08.csv",
+  "LY12CZ-P-212.16-122.50.csv",
+  "LY12CZ-P-247.52-142.91.csv",
+  "LY12CZ-T-173.21.csv",
+  "LY12CZ-T-202.08.csv"
+ ],
+ "mat": [
+  "LY12CZ",
+  "LY12CZ",
+  "LY12CZ",
+  "LY12CZ",
+  "LY12CZ",
+  "LY12CZ",
+  "LY12CZ",
+  "LY12CZ",
+  "LY12CZ",
+  "LY12CZ",
+  "LY12CZ",
+  "LY12CZ",
+  "LY12CZ",
+  "LY12CZ"
+ ],
+ "y": [
+  5.43476525,
+  5.148201487,
+  4.501401631,
+  5.542699725,
+  4.496098992,
+  4.009833179,
+  4.932899733,
+  4.479618493,
+  4.04402991,
+  5.577140086,
+  4.704021753999999,
+  4.22610992,
+  4.344804756,
+  3.949926444
+ ],
+ "yp": [
+  5.194268226623535,
+  4.538844585418701,
+  3.964384078979492,
+  5.556253433227539,
+  4.827338218688965,
+  4.400735855102539,
+  5.487260341644287,
+  4.79755163192749,
+  4.336492538452148,
+  5.498260021209717,
+  4.83574104309082,
+  4.337725639343262,
+  5.36345100402832,
+  4.88855504989624
+ ],
+ "seconds": 78.6
+}

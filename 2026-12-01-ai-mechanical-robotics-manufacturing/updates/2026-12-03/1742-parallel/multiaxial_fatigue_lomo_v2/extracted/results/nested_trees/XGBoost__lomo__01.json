@@ -1,0 +1,249 @@
+{
+ "status": "ok",
+ "model": "XGBoost",
+ "protocol": "lomo",
+ "fold": 1,
+ "material": "16MnR",
+ "selected": {
+  "max_depth": 3,
+  "learning_rate": 0.05,
+  "n_estimators": 300
+ },
+ "selected_index": 10,
+ "v4_selected": false,
+ "inner_rmse": [
+  0.5478115873433175,
+  0.5455974882814043,
+  0.5503991902891465,
+  0.5422285611713562,
+  0.5445539688372906,
+  0.5423504167031178,
+  0.5361784984160785,
+  0.5369030090265394,
+  0.5374733392266459,
+  0.5261210779641718,
+  0.5251096234089224,
+  0.5298665327592577,
+  0.5301510624534137,
+  0.5338815076354801,
+  0.5312157135516629,
+  0.5298775765537872,
+  0.5253282970554881,
+  0.5343881265127907,
+  0.5737672885437556,
+  0.5736806368182495,
+  0.5737780848067446,
+  0.5706621260882397,
+  0.5726570564044031,
+  0.5724455866828972,
+  0.5855289016993566,
+  0.5865934139990626,
+  0.5859669196713789
+ ],
+ "grid": [
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  }
+ ],
+ "file": [
+  "16MnR-b-0.00106-0.00185.csv",
+  "16MnR-b-0.00136-0.00243.csv",
+  "16MnR-b-0.00707-0.001225.csv",
+  "16MnR-c-0.00133-0.00346.csv",
+  "16MnR-d-0.001-0.00260.csv",
+  "16MnR-d-0.00160-0.00416.csv",
+  "16MnR-d-0.00300-0.00780.csv",
+  "16MnR-a-0.00100-0.00173.csv",
+  "16MnR-a-0.00110-0.00191.csv",
+  "16MnR-a-0.00138-0.00242.csv",
+  "16MnR-a-0.00200-0.00346.csv",
+  "16MnR-a-0.00277-0.00484.csv",
+  "16MnR-a-0.00400-0.00692.csv",
+  "16MnR-a-0.00397-0.00693.csv",
+  "16MnR-a-0.006-0.01039.csv"
+ ],
+ "mat": [
+  "16MnR",
+  "16MnR",
+  "16MnR",
+  "16MnR",
+  "16MnR",
+  "16MnR",
+  "16MnR",
+  "16MnR",
+  "16MnR",
+  "16MnR",
+  "16MnR",
+  "16MnR",
+  "16MnR",
+  "16MnR",
+  "16MnR"
+ ],
+ "y": [
+  5.695481676,
+  4.863917377,
+  2.84509804,
+  4.808210973,
+  5.385266569,
+  4.346939463,
+  3.562292864,
+  5.924031047000001,
+  5.268577972,
+  4.547774705,
+  3.838849091,
+  3.471291711,
+  3.1760912589999997,
+  2.9684829489999998,
+  2.591064607
+ ],
+ "yp": [
+  4.710177898406982,
+  4.338740825653076,
+  2.854353666305542,
+  4.135836124420166,
+  4.676323890686035,
+  4.139458179473877,
+  3.600738048553467,
+  4.069760799407959,
+  4.548239231109619,
+  4.200145244598389,
+  3.656398296356201,
+  3.2581703662872314,
+  3.025611162185669,
+  3.0385632514953613,
+  2.633046865463257
+ ],
+ "seconds": 78.7
+}

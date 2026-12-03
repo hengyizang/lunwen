@@ -1,0 +1,84 @@
+{
+  "title": "Audited leave-one-material-out benchmark of machine-learning models for multiaxial fatigue life prediction: code, predictions and uncertainty intervals",
+  "upload_type": "dataset",
+  "version": "v2",
+  "description": "<p>Code, per-test predictions and uncertainty intervals supporting the article <em>Multiaxial fatigue life prediction for untested alloys: a leave-one-material-out machine-learning benchmark</em> (International Journal of Fatigue, revised manuscript).</p><p><strong>Version 2</strong> holds the analysis of the revised manuscript. Fifteen defective records are removed from training and scoring in every fold, which leaves 1152 tests. The Poisson's ratios of three alloys and the Young's modulus of Haynes 188 were traced to their sources and corrected. New analyses cover nested per-fold tuning, an elastic subset, plasticity-corrected features, loading frequency, leave-one-source-out for the deep models and a decomposition of the published GRU result. An external validation predicts 328 published tests of five alloys outside the dataset. Version 1 (doi:10.5281/zenodo.22973713) holds the analysis of the submitted manuscript.</p><p>The underlying fatigue measurements are those of Chen et al. (doi:10.24435/materialscloud:ad-xk) and are not redistributed. <code>code/pipeline/00_build_dataset.py</code> regenerates the modelling tables from that download, and <code>SOURCE_CHECKSUMS.sha256</code> identifies the exact version used. The data of the five external alloys are not redistributed either. Their sources are listed in README.md, and the external prediction files hold the predictions only.</p><p>Scripts are MIT licensed (LICENSE-CODE.txt). The derived data files are CC BY 4.0 (LICENSE-DATA.txt). The archive <code>zenodo_fatigue_LOMO_v2.0.0_network_jobs.zip</code> holds the output of each of the 4159 trained networks.</p>",
+  "creators": [
+    {
+      "name": "Kuleyin, Hamdi",
+      "orcid": "0000-0001-7507-5531",
+      "affiliation": "Recep Tayyip Erdogan University"
+    },
+    {
+      "name": "Babu, Manoj",
+      "orcid": "0000-0003-2598-7625",
+      "affiliation": "WMG, University of Warwick"
+    },
+    {
+      "name": "Shekhar, Prashant",
+      "orcid": "0000-0003-2353-6740",
+      "affiliation": "Embry-Riddle Aeronautical University"
+    },
+    {
+      "name": "Ozkat, Erkan Caner",
+      "orcid": "0000-0003-0530-5439",
+      "affiliation": "Recep Tayyip Erdogan University"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "multiaxial fatigue",
+    "fatigue life prediction",
+    "machine learning",
+    "leave-one-material-out cross-validation",
+    "uncertainty quantification",
+    "conformal prediction",
+    "critical plane",
+    "benchmark"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.24435/materialscloud:ad-xk",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23603840",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.ijfatigue.2024.108319",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.17632/jrz7jcfbr8.1",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10012/12136",
+      "relation": "references",
+      "scheme": "handle"
+    },
+    {
+      "identifier": "10012/15160",
+      "relation": "references",
+      "scheme": "handle"
+    },
+    {
+      "identifier": "10.1016/j.ijfatigue.2011.10.009",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10012/7216",
+      "relation": "references",
+      "scheme": "handle"
+    }
+  ],
+  "notes": "Add the article DOI as an 'isSupplementTo' related identifier once the manuscript is accepted."
+}

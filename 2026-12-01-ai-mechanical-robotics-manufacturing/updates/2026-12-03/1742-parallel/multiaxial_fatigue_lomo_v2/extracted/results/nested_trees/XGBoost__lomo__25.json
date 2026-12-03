@@ -1,0 +1,237 @@
+{
+ "status": "ok",
+ "model": "XGBoost",
+ "protocol": "lomo",
+ "fold": 25,
+ "material": "pureTi",
+ "selected": {
+  "max_depth": 3,
+  "learning_rate": 0.03,
+  "n_estimators": 500
+ },
+ "selected_index": 12,
+ "v4_selected": false,
+ "inner_rmse": [
+  0.5338994714287958,
+  0.5325298809764692,
+  0.5381259041174109,
+  0.5426721138661199,
+  0.5429566545819425,
+  0.5450562976016151,
+  0.5468723791852262,
+  0.5446870205699736,
+  0.5472459023601832,
+  0.5083093102671155,
+  0.5072891956468408,
+  0.5132438197432875,
+  0.5020112877116599,
+  0.5156857276194601,
+  0.5036558052965696,
+  0.522353581544882,
+  0.5174337868888773,
+  0.5255795029115461,
+  0.5706145009205564,
+  0.5703800367981462,
+  0.5704168116713643,
+  0.5653926286237256,
+  0.5666321020973789,
+  0.5664789624662647,
+  0.5886993951299526,
+  0.588558214536221,
+  0.5882983689251398
+ ],
+ "grid": [
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  }
+ ],
+ "file": [
+  "pureTi-0.0078-0.0134.csv",
+  "pureTi-0.0059-0.0103.csv",
+  "pureTi-0.0055-0.0075.csv",
+  "pureTi-0.0082-0.0107.csv",
+  "pureTi-0.0078-0.0100.csv",
+  "pureTi-0.0072-0.0094.csv",
+  "pureTi-45-0.0087-0.0150.csv",
+  "pureTi-45-0.0071-0.0123.csv",
+  "pureTi-45-0.0053-0.0095.csv",
+  "pureTi-90-0.0110-0.0191.csv",
+  "pureTi-90-0.0090-0.0156.csv",
+  "pureTi-90-0.0070-0.0121.csv"
+ ],
+ "mat": [
+  "pureTi",
+  "pureTi",
+  "pureTi",
+  "pureTi",
+  "pureTi",
+  "pureTi",
+  "pureTi",
+  "pureTi",
+  "pureTi",
+  "pureTi",
+  "pureTi",
+  "pureTi"
+ ],
+ "y": [
+  2.797498364,
+  3.3142886610000004,
+  3.4891143689999997,
+  2.95616843,
+  3.0,
+  3.229596528,
+  2.613841822,
+  2.86923172,
+  3.2603099460000005,
+  2.592176757,
+  2.773786445,
+  3.1592663310000004
+ ],
+ "yp": [
+  2.8334667682647705,
+  3.028502941131592,
+  3.16750431060791,
+  2.852259635925293,
+  2.8768320083618164,
+  2.9207983016967773,
+  2.5020692348480225,
+  2.6673924922943115,
+  2.8130033016204834,
+  2.2839529514312744,
+  2.3441600799560547,
+  2.4569485187530518
+ ],
+ "seconds": 112.4
+}

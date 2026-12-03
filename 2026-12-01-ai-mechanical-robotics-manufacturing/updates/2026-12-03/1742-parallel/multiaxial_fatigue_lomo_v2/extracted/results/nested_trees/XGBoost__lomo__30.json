@@ -1,0 +1,245 @@
+{
+ "status": "ok",
+ "model": "XGBoost",
+ "protocol": "lomo",
+ "fold": 30,
+ "material": "SNCM630",
+ "selected": {
+  "max_depth": 3,
+  "learning_rate": 0.1,
+  "n_estimators": 300
+ },
+ "selected_index": 16,
+ "v4_selected": false,
+ "inner_rmse": [
+  0.5358587348927119,
+  0.5374979832299385,
+  0.5384742746325949,
+  0.5262797790146051,
+  0.5280351376587233,
+  0.5269440404720303,
+  0.514535558929421,
+  0.513107704219406,
+  0.5156881399322427,
+  0.5112685347775567,
+  0.508751457507291,
+  0.5146091904688876,
+  0.5153580275517746,
+  0.523440141765722,
+  0.5188054288665046,
+  0.5085271246442068,
+  0.5027614199474407,
+  0.5112503073337612,
+  0.5590561001409796,
+  0.5595778693360124,
+  0.5590614903911255,
+  0.5657098372665745,
+  0.5675079611365178,
+  0.5652478412475932,
+  0.5558430810291631,
+  0.5558776587147102,
+  0.5557218078024284
+ ],
+ "grid": [
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 3,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.03,
+   "n_estimators": 800
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 500
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "n_estimators": 800
+  }
+ ],
+ "file": [
+  "SNCM630-CP.csv",
+  "SNCM630-PV.csv",
+  "SNCM630-AP.csv",
+  "SNCM630-B.csv",
+  "SNCM630-COP45.csv",
+  "SNCM630-COP90.csv",
+  "SNCM630-CPCOP.csv",
+  "SNCM630-SI03.csv",
+  "SNCM630-SI06.csv",
+  "SNCM630-SO03.csv",
+  "SNCM630-SO06.csv",
+  "SNCM630-AT01.csv",
+  "SNCM630-AT05.csv",
+  "SNCM630-TA05.csv"
+ ],
+ "mat": [
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630",
+  "SNCM630"
+ ],
+ "y": [
+  4.091455913,
+  3.68069803,
+  3.324282455,
+  3.056142262,
+  3.4605971889999996,
+  3.27485032,
+  3.118595365,
+  3.652149605,
+  3.017867719,
+  3.435685138,
+  2.7474118080000003,
+  2.998259338,
+  3.668106238,
+  3.287129621
+ ],
+ "yp": [
+  4.809347629547119,
+  4.2748823165893555,
+  4.186437606811523,
+  3.3800976276397705,
+  3.710855484008789,
+  3.6999430656433105,
+  3.7580690383911133,
+  4.303136825561523,
+  3.3654720783233643,
+  4.33052396774292,
+  2.874546766281128,
+  3.1104447841644287,
+  4.19638729095459,
+  4.19638729095459
+ ],
+ "seconds": 109.7
+}

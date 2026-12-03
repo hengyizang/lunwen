@@ -1,0 +1,80 @@
+
+=== train_v2 ===
+  [warn] X_ref: max|.|=5.173 (worst ch=i_d), >|5|: 0.0024% points / 0.13% windows  -> tolerated (--relax); physical saturation overshoot expected
+  loaded N=3000  n_motor=600  X_ref(3000, 300, 5)  dtype=float32
+  X_diag mean=0.065 std=0.529 | heavy-fault ratio=0.194
+  X_ref: max|.|=5.173 (worst ch=i_d), >|5|: 0.0024% points / 0.13% windows
+  disturbance: {'speed_step': 750, 'speed_ramp': 600, 'load_step': 600, 'load_ramp': 450, 'voltage_step': 600}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=9.334  p50=7.555  p90=15.920  worst=24.609
+  worst mean residual = 24.609 (limit 1000000000) -> ELEVATED (expected for nonideal; reported, not failed)
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_sat/train.pt (34.48 MB)
+
+=== val_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.063 std=0.540 | heavy-fault ratio=0.196
+  X_ref: max|.|=4.920 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=13.068  p50=12.312  p90=24.271  worst=27.682
+  worst mean residual = 27.682 (limit 1000000000) -> ELEVATED (expected for nonideal; reported, not failed)
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_sat/val.pt (5.75 MB)
+
+=== test_id_v2 ===
+  [warn] X_ref: max|.|=5.170 (worst ch=i_d), >|5|: 0.0033% points / 0.20% windows  -> tolerated (--relax); physical saturation overshoot expected
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.066 std=0.536 | heavy-fault ratio=0.186
+  X_ref: max|.|=5.170 (worst ch=i_d), >|5|: 0.0033% points / 0.20% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=8.373  p50=5.456  p90=18.710  worst=19.033
+  worst mean residual = 19.033 (limit 1000000000) -> ELEVATED (expected for nonideal; reported, not failed)
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_sat/test_id.pt (5.75 MB)
+
+=== test_ood_mid_v2 ===
+  [warn] X_ref: max|.|=5.943 (worst ch=i_d), >|5|: 0.0217% points / 0.20% windows  -> tolerated (--relax); physical saturation overshoot expected
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.063 std=0.539 | heavy-fault ratio=0.182
+  X_ref: max|.|=5.943 (worst ch=i_d), >|5|: 0.0217% points / 0.20% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=5.986  p50=5.005  p90=9.307  worst=12.224
+  worst mean residual = 12.224 (limit 1000000000) -> ELEVATED (expected for nonideal; reported, not failed)
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_sat/test_ood_mid.pt (5.75 MB)
+
+=== test_ood_far_v2 ===
+  [warn] X_ref: max|.|=6.279 (worst ch=i_d), >|5|: 0.0781% points / 1.40% windows  -> tolerated (--relax); physical saturation overshoot expected
+  [warn] X_diag: max|.|=5.265 (worst ch=i_d), >|5|: 0.0100% points / 0.20% windows  -> tolerated (--relax); physical saturation overshoot expected
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.042 std=0.603 | heavy-fault ratio=0.196
+  X_ref: max|.|=6.279 (worst ch=i_d), >|5|: 0.0781% points / 1.40% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=15.107  p50=5.969  p90=40.019  worst=57.272
+  worst mean residual = 57.272 (limit 1000000000) -> ELEVATED (expected for nonideal; reported, not failed)
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_sat/test_ood_far.pt (5.75 MB)
+
+=== test_ood_xtm_v2 ===
+  [warn] X_ref: max|.|=7.947 (worst ch=i_d), >|5|: 0.1816% points / 2.60% windows  -> tolerated (--relax); physical saturation overshoot expected
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.059 std=0.597 | heavy-fault ratio=0.226
+  X_ref: max|.|=7.947 (worst ch=i_d), >|5|: 0.1816% points / 2.60% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=6.617  p50=4.461  p90=11.905  worst=25.950
+  worst mean residual = 25.950 (limit 1000000000) -> ELEVATED (expected for nonideal; reported, not failed)
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_sat/test_ood_xtm.pt (5.75 MB)
+
+=== test_ood_ext_v2 ===
+  [warn] X_ref: max|.|=10.455 (worst ch=i_d), >|5|: 0.8596% points / 7.00% windows  -> tolerated (--relax); physical saturation overshoot expected
+  [warn] X_diag: max|.|=9.947 (worst ch=i_d), >|5|: 0.2052% points / 2.00% windows  -> tolerated (--relax); physical saturation overshoot expected
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.043 std=0.705 | heavy-fault ratio=0.222
+  X_ref: max|.|=10.455 (worst ch=i_d), >|5|: 0.8596% points / 7.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=7.666  p50=2.304  p90=21.013  worst=25.854
+  worst mean residual = 25.854 (limit 1000000000) -> ELEVATED (expected for nonideal; reported, not failed)
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_sat/test_ood_ext.pt (5.75 MB)
+
+Done.

@@ -1,0 +1,5 @@
+condition,physical_meaning,fusion_far,v15_far,mismatch_indicator,interpretation
+Ideal,Clean d-q model,0.05,0.0562,0.85-0.99 V/index baseline,Reference
+Non-sat. bundle,"Noise, quantization, harmonics, cross-coupling, iron loss",0.0524,0.0594,1.8-1.9 V; LS mean <=0.87%,Robust
+Saturation only,State-dependent inductance,0.0613,0.0809,13.4 V / 24.6 index,Boundary
+Full structural,Saturation plus cross-coupling and iron loss,0.0569,0.0763,12.9 V / about 25 index,Saturation dominated

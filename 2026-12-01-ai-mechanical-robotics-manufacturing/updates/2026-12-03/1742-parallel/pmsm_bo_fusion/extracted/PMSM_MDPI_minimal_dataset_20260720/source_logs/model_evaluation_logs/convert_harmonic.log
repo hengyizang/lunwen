@@ -1,0 +1,72 @@
+
+=== train_v2 ===
+  loaded N=3000  n_motor=600  X_ref(3000, 300, 5)  dtype=float32
+  X_diag mean=0.085 std=0.487 | heavy-fault ratio=0.194
+  X_ref: max|.|=1.804 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 750, 'speed_ramp': 600, 'load_step': 600, 'load_ramp': 450, 'voltage_step': 600}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=1.977  p50=1.948  p90=2.128  worst=2.155
+  worst mean residual = 2.155 (limit 5) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/harmonic/train.pt (34.48 MB)
+
+=== val_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.085 std=0.491 | heavy-fault ratio=0.196
+  X_ref: max|.|=1.736 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=2.014  p50=2.008  p90=2.133  worst=2.190
+  worst mean residual = 2.190 (limit 5) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/harmonic/val.pt (5.75 MB)
+
+=== test_id_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.086 std=0.494 | heavy-fault ratio=0.186
+  X_ref: max|.|=1.826 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=1.969  p50=1.992  p90=2.094  worst=2.108
+  worst mean residual = 2.108 (limit 5) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/harmonic/test_id.pt (5.75 MB)
+
+=== test_ood_mid_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.084 std=0.494 | heavy-fault ratio=0.182
+  X_ref: max|.|=2.112 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=2.008  p50=2.013  p90=2.223  worst=2.364
+  worst mean residual = 2.364 (limit 5) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/harmonic/test_ood_mid.pt (5.75 MB)
+
+=== test_ood_far_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.075 std=0.517 | heavy-fault ratio=0.196
+  X_ref: max|.|=2.441 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=2.034  p50=2.069  p90=2.395  worst=2.468
+  worst mean residual = 2.468 (limit 5) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/harmonic/test_ood_far.pt (5.75 MB)
+
+=== test_ood_xtm_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.090 std=0.507 | heavy-fault ratio=0.226
+  X_ref: max|.|=3.252 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=2.038  p50=2.102  p90=2.348  worst=2.442
+  worst mean residual = 2.442 (limit 5) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/harmonic/test_ood_xtm.pt (5.75 MB)
+
+=== test_ood_ext_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.087 std=0.540 | heavy-fault ratio=0.222
+  X_ref: max|.|=4.358 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=2.163  p50=2.328  p90=2.432  worst=2.448
+  worst mean residual = 2.448 (limit 5) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/harmonic/test_ood_ext.pt (5.75 MB)
+
+Done.

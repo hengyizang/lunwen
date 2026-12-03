@@ -1,0 +1,611 @@
+%  LaTeX support: latex@mdpi.com
+%  For support, please attach all files needed for compiling as well as the log file, and specify your operating system, LaTeX version, and LaTeX editor.
+
+%=================================================================
+\documentclass[machines,article,submit,moreauthors]{Definitions/mdpi}
+
+%=================================================================
+% MDPI internal commands - do not modify
+\firstpage{1}
+\makeatletter
+\setcounter{page}{\@firstpage}
+\makeatother
+\pubvolume{1}
+\issuenum{1}
+\articlenumber{0}
+\pubyear{2026}
+\copyrightyear{2026}
+\datereceived{ }
+\daterevised{ }
+\dateaccepted{ }
+\datepublished{ }
+
+%=================================================================
+% Full title of the paper (Capitalized)
+\Title{Channel-Selective BO-Fusion-PINN for Parameter-Generalized Fault Diagnosis of Permanent Magnet Synchronous Motors}
+
+% Author Orcid ID: enter ID or remove command
+\newcommand{\orcidauthorA}{0009-0003-8979-2701} % Xuan Chang
+\newcommand{\orcidauthorB}{0009-0009-2637-2180} % Jingkai Bao
+\newcommand{\orcidauthorC}{0009-0004-6150-0823} % Shaochi Zhang
+\newcommand{\orcidauthorD}{0000-0002-0336-4761} % Ruisheng Diao
+
+% Authors, for the paper (add full first names)
+\Author{Xuan Chang $^{1,}$*\orcidA{}, Jingkai Bao $^{1}$\orcidB{}, Shaochi Zhang $^{1}$\orcidC{} and Ruisheng Diao $^{1}$\orcidD{}}
+
+% MDPI internal command: Authors, for metadata in PDF
+\AuthorNames{Xuan Chang, Jingkai Bao, Shaochi Zhang and Ruisheng Diao}
+
+% Affiliations / Addresses (Add [1] after \address if there is only one affiliation.)
+\address{%
+$^{1}$ \quad Zhejiang University, 718 East Haizhou Road, Haining, Zhejiang 314400, China; xuan1.23@intl.zju.edu.cn (X.C.); jingkai.23@intl.zju.edu.cn (J.B.); shaochi.23@intl.zju.edu.cn (S.Z.)}
+
+% Contact information of the corresponding author
+\corres{Correspondence: xuan1.23@intl.zju.edu.cn}
+
+% Abstract (Do not insert blank lines, i.e. \\)
+\abstract{Parameter variation caused by manufacturing tolerances and thermal drift makes PMSM fault-severity estimation difficult, because motor-level offsets and fault effects are coupled in the d--q model. This paper proposes a channel-selective BO-Fusion-PINN for parameter-generalized fault diagnosis. A healthy reference window is first used to estimate motor-parameter deviations through an integral least-squares observer, avoiding neural extrapolation of these offsets. A diagnostic window is then processed by a physics-informed LSTM branch and a data-driven LSTM branch, and Bayesian optimization assigns separate fusion weights to stator-resistance degradation and permanent-magnet flux weakening. Experiments over parameter out-of-distribution buckets and non-ideal simulation settings show that the fused estimator consistently improves on either branch alone. The method is especially effective in the flux channel and remains competitive with high-capacity data baselines while preserving physical interpretability.}
+
+% Keywords
+\keyword{permanent magnet synchronous motor; fault diagnosis; parameter generalization; physics-informed neural network; Bayesian optimization; channel-wise fusion}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Introduction}
+
+\subsection{Background}
+
+Permanent-magnet synchronous motors (PMSMs) are used in many applications, such as electric vehicles, industrial servo mechanisms, and high-performance electromechanical drives, due to their high power density, fast dynamic performance, and high efficiency. The reliability of the motor is important for the safety of the system and the availability of the system for operation, so fault diagnosis is an important problem in contemporary motor-drive technology. Common failure modes of the PMSM include inter-turn winding short circuits, rotor eccentricity, bearing-related disturbances, anomalies on the inverter side, and permanent magnet demagnetization. Several review articles and fault investigations have shown that signals such as voltage, current, rotational speed, and vibration carry abundant characteristic information suitable for detecting these faults~\citep{ref1,ref2}. More recent approaches based on data-driven techniques process such signals to obtain learned features or health indicators; for example, methods that leverage current-signal imaging and deep feature extraction improve diagnostic robustness for motors with different power ratings~\citep{ref3}.
+
+Although this represents an advance, the practical use of PMSM fault diagnosis still encounters major problems when the motor to be evaluated is not among those used during training. In the broader field of intelligent fault diagnosis, this kind of problem is typically viewed as a domain-shift problem: a diagnostic model trained under a given set of operating conditions performs poorly when applied to other conditions. To reduce this performance drop, techniques such as transfer learning and domain generalization have been studied and applied~\citep{ref4,ref5}. However, most of the work done so far addresses only variations in factors such as load, rotational speed, sensor type, or the availability of target-domain data. For PMSMs, the problem of generalization due to parameter variation is distinct and arguably more structured. Variations caused by manufacturing tolerances, thermal effects, magnetic-material degradation over time, and inherent differences between machines change the parameters, such as the effective stator resistance, winding inductances, and permanent-magnet flux linkage. These are intrinsic machine parameters, not merely covariates of an external environment. They appear in the same d--q equations that describe the fault conditions. Therefore, a model could work well on the training set of motors yet be unable to tell whether an actual fault is present in a previously unseen motor or whether only a parameter variation has occurred.
+
+In this study, we address the issue of estimating the fault severity in the presence of out-of-distribution (OOD) parameter shifts. We consider two specific fault mechanisms in a PMSM: stator resistance deterioration and permanent magnet flux reduction, which appear differently in the d--q axis equations. The main issue is the multiplicative coupling between the inherent motor parameter offset and the magnitude of the faults. For example, the observed resistance is the product of the baseline motor resistance and the severity of the resistance fault, just as the effective flux results from the interaction between the nominal flux and the degree of demagnetization. Thus, data from a single operational interval are by themselves not sufficient to separate the natural variation of the parameters from the progression of a fault in an independent way. Moreover, the observability characteristics of these two fault channels are not symmetric. The flux-related fault is strongly excited by the speed-dependent back-EMF component and is therefore easily identifiable, whereas changes in resistance are much less observable and can be easily confused with effects related to inductance variation. This basic asymmetry implies that a unified, single-estimator approach is poorly aligned with the underlying physical principles.
+
+\subsection{Motivation}
+
+This observation motivates the central design principle of this work: the estimator should not decide globally whether physics or data is better, but should assign trust according to the identifiability of each fault channel. We therefore treat parameter observation, sequence-based severity estimation, and branch fusion as separate tasks. The healthy reference window is used to anchor the motor-specific offsets; the physics-informed branch is expected to be most useful where the d--q equations provide a well-conditioned signal, especially for flux weakening; and the data-driven branch is allowed to dominate where the physical inverse problem is statistically weak, especially for resistance degradation. In this sense, the proposed method is not a simple combination of PINN, LSTM, and BO, but an identifiability-guided fusion framework for parameter-generalized PMSM fault diagnosis.
+
+Physics-informed neural networks (PINNs) provide an intuitive way to incorporate well-established governing equations into the learning process~\citep{ref8}. Recurrent architectures such as long short-term memory networks (LSTMs) are also well suited to processing sequential electrical-signal data~\citep{ref6}, and attention mechanisms can further help focus on the important points in a temporal sequence~\citep{ref7}. Nevertheless, simply adding a physics-based residual term to a neural network does not resolve the ambiguity between parameters and faults, and a sequence model trained solely on data may exploit statistical patterns in the training set but lacks a dedicated mechanism to guarantee stability under out-of-distribution (OOD) shifts in the parameters. In our methodology, we therefore combine deterministic parameter observation, physics-informed sequence modeling, data-driven sequence modeling, and an interpretable fusion strategy. We use Bayesian optimization (BO), a method for efficient black-box optimization with few samples~\citep{ref9}, to learn the optimal fusion weights, thereby avoiding the need for an additional neural fusion module that could overfit the validation set.
+
+Specifically, we propose a channel-selective BO-Fusion-PINN architecture. First, a reference window of healthy operation from the same motor is used to estimate motor-level parameter deviations using an integral least-squares estimator. The diagnostic window is then handled by two complementary, parallel branches: a physics-informed LSTM branch that takes these estimated parameter deviations as input, and a lighter attentive LSTM data-driven branch that extracts fault-relevant temporal patterns from the paired reference and diagnostic signals. The outputs of these branches are fused with different Bayesian-optimized weights for the resistance and the magnetic-flux channels. This configuration is consistent with the structure of the underlying physical problem: the resistance channel is allowed to depend more on the data-driven branch, while the flux channel can retain the more discernible physics-informed estimate.
+
+The contributions of this work are as follows. First, we formulate the problem of PMSM fault-severity regression in the presence of out-of-distribution motor-parameter variation and show that paired healthy and diagnostic data windows are necessary in order to distinguish parameter deviations from actual fault levels. Second, we present a new architecture that combines an integral least-squares parameter observer with a physics-informed LSTM module and an attention-based LSTM data-processing branch. Third, we propose a channel-specific fusion methodology and examine the asymmetric identifiability of the resistance and magnetic-flux faults using Fisher information analysis and the Cram\'er--Rao lower bound. Finally, we test the proposed system across multiple parameter-OOD levels, a non-saturation realism bundle, saturation-boundary stress tests, strong data-driven and physics-informed baselines, a statistical-significance assessment, coupled-fault tests, and a fusion study with SASEN as a performance upper bound. The results show that the proposed framework is a new synthesis rather than a simple combination of existing components: it leverages the physical identifiability structure of PMSM faults to determine which branch to trust in each diagnostic channel.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Materials and Methods}
+
+\subsection{Physics-Informed Recurrent Modeling}
+
+The electrical behavior of a surface-mounted permanent-magnet synchronous motor can be written in the rotating d--q reference frame as
+\begin{equation}
+u_d = R_s i_d + L_d \frac{d i_d}{dt} - \omega_e L_q i_q ,
+\end{equation}
+\begin{equation}
+u_q = R_s i_q + L_q \frac{d i_q}{dt} + \omega_e L_d i_d + \omega_e \psi_f .
+\end{equation}
+Here, $u_d$ and $u_q$ are the voltages along the d- and q-axes; $i_d$ and $i_q$ are the respective currents; $\omega_e$ is the electrical angular velocity; and $R_s$, $L_d$, $L_q$, and $\psi_f$ are the stator resistance, the d- and q-axis inductances, and the permanent-magnet flux linkage, respectively. These expressions provide a concise physical description of the relationship between the observable electrical measurements and the parameters that indicate the motor's condition.
+
+Long short-term memory (LSTM) networks use gated recurrent units to retain sequential information, making them well suited to sequences of voltage, current, and speed~\citep{ref6}. A physics-aware recurrent model combines this temporal representation with a residual term derived from the underlying d--q governing equations. In general, the learning objective is given by
+\begin{equation}
+\mathcal{L}_{\mathrm{PINN}} = \mathcal{L}_{\mathrm{data}} + \lambda_{\mathrm{phys}} \mathcal{L}_{\mathrm{phys}} .
+\end{equation}
+Here, $\mathcal{L}_{\mathrm{data}}$ is the error between the estimated and the true fault severities, and $\mathcal{L}_{\mathrm{phys}}$ is a penalty for the inconsistency between the predicted health condition and the mathematical model of the motor. This captures the central idea of physics-informed neural networks: placing the governing equations in the loss function~\citep{ref8}, while still using supervised learning for quantities that cannot be recovered from the physical residual alone. In this work, the physics term is applied selectively rather than as a constant regularizer, with the per-axis gradient propagation detailed in Section~\ref{sec:framework}.
+
+\subsection{Integral Least-Squares Parameter Observation}
+
+To evaluate the d--q residual directly, the current derivatives are required. Numerical differentiation acts as a high-pass filter and can strongly amplify any noise in the measurements. To avoid this problem, the voltage equations are integrated over the observation window, which removes the derivatives and gives
+\begin{equation}
+\int u_d\,dt = R_s \int i_d\,dt + L_d \Delta i_d - L_q \int \omega_e i_q\,dt ,
+\end{equation}
+\begin{equation}
+\int u_q\,dt = R_s \int i_q\,dt + L_q \Delta i_q + L_d \int \omega_e i_d\,dt + \psi_f \int \omega_e\,dt .
+\end{equation}
+Evaluating these expressions at different time instants and stacking the data from both axes, the parameter-observation task becomes an overdetermined linear regression problem,
+\begin{equation}
+b = A\theta + n , \qquad \theta = \left[ R_s, L_q, L_d, \psi_f \right]^{T} .
+\end{equation}
+Consequently, a weighted least-squares estimate can be formulated as
+\begin{equation}
+\hat{\theta} = \underset{\theta}{\arg\min}\; \left\| W^{1/2} \left( A\theta - b \right) \right\|_2^2 = \left( A^{T} W A + \eta I \right)^{-1} A^{T} W b .
+\end{equation}
+Here, $W$ balances the contributions of the d-axis and q-axis equations, and $\eta$ is a small numerical-stabilization factor. Least-squares and prediction-error methods are well-known techniques for identifying PMSM parameters~\citep{ref11,ref12}. The integral formulation has several advantages in this case. First, integration tends to attenuate high-frequency noise, whereas differentiation tends to amplify it. Second, the parameter estimates are obtained by solving the physical equations for each observed motor, so no neural network must infer the parameters by extrapolating a mapping learned from a training population.
+
+The observer is applied to a healthy reference condition, so that the motor-level parameter changes can be estimated before the fault severity is computed. The point is that a parameter deviation and the effect of a fault may enter the same effective resistance or the same magnetic-flux term. The observer assumes the parameters change little within a given window. State-dependent phenomena, such as strong magnetic saturation, violate this assumption and are treated as constraints in Section~\ref{sec:limitations}.
+
+\subsection{Attentive LSTM Data Modeling}
+
+The data-driven part uses an LSTM encoder followed by one-dimensional temporal attention pooling. Let $h_t$ be the hidden state of the LSTM at time step $t$. The relevance of each state is computed by a scoring network based on additive attention,
+\begin{equation}
+s_t = v^{T} \tanh \left( W_h h_t + b_h \right) , \qquad a_t = \frac{\exp \left( s_t \right)}{\sum_k \exp \left( s_k \right)} ,
+\end{equation}
+and the final representation of the sequence is obtained as
+\begin{equation}
+z = \sum_t a_t h_t .
+\end{equation}
+This mechanism uses a Bahdanau-style additive attention score for temporal pooling~\citep{ref10}. It assigns a normalized scalar weight to each time step, allowing the model to identify the most transient or information-rich part of the electrical sequence rather than relying solely on the recurrent network's final state.
+
+The attention mechanism implemented here should not be confused with the self-attention mechanism of Transformer architectures~\citep{ref7}. Instead of building a complete attention matrix over all pairs of time steps, as in Transformer self-attention, here each LSTM state is scored on its own, and the sequence is then aggregated with an attention-pooling operation whose computational cost is $O(T)$ for a sequence of length $T$. We chose this architecture for the deployable data branch because the observation windows are fixed and short, and because the goal is not to push model capacity but to study the complementarity of physics-based and data-driven estimation. This design choice does not imply that the Transformer model is inappropriate; indeed, a high-capacity Transformer-based model is included in the experiments as a strong baseline for comparison and as a possible alternative data-processing branch.
+
+\subsection{Channel-Wise Bayesian Fusion}
+
+The physics-informed and data-driven branches have different inductive biases; that is, they may show different accuracies across different fault channels. For a fixed channel $c \in \{R, \psi\}$, the estimates from the two branches are combined by a Bayesian fusion formulated as
+\begin{equation}
+\hat{\varepsilon}_c = \alpha_c \hat{\varepsilon}_c^{\,\mathrm{phys}} + \left( 1 - \alpha_c \right) \hat{\varepsilon}_c^{\,\mathrm{data}} , \qquad 0 \leq \alpha_c \leq 1 .
+\end{equation}
+Rather than enforcing a single global scaling parameter on both the resistance and the flux paths, distinct weighting factors are applied separately. This preserves a very simple interpretation: a larger value of $\alpha_c$ means that, for channel $c$, greater reliance is placed on the physics-informed part.
+
+After both branches have been trained, their parameters are kept fixed, and the fusion coefficients are determined using a separate validation set. In Bayesian optimization, the validation error is treated as a costly black-box objective, a Gaussian process surrogate model is used, and candidate points are selected using an acquisition strategy~\citep{ref9}. In this work, a Mat\'ern-5/2 kernel and the Expected-Improvement acquisition function are used to explore the continuous fusion-parameter space. The chosen weights are fixed before out-of-distribution evaluation, so that no test-set information can enter the model selection process.
+
+A neural gating mechanism could also learn input-adaptive fusion strategies in a similar way, but such an approach would require additional trainable parameters, a much larger validation dataset, and would reduce the interpretability of the channel selection. For the present two-channel situation, the BO outer loop is low-dimensional and can be inspected. The advantage of this method becomes apparent when the optimization is extended to operating-regime-specific or input-conditioned weighting schemes, for which a grid-based search would grow exponentially.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Proposed Channel-Selective BO-Fusion-PINN Framework}
+\label{sec:framework}
+
+\subsection{Problem Formulation}
+
+The proposed methodology estimates two continuous fault-severity levels from a pair of aligned windows of the electrical signal. We acquire a reference window, representative of healthy operation, $X_{\mathrm{ref}}$, and a diagnostic window, $X_{\mathrm{diag}}$, from the same motor under the same operating excitation. Both windows therefore share the same motor-specific parameter variation, while the fault-related effects are present only in $X_{\mathrm{diag}}$. At every time step, the data consist of the d--q axis voltages, the d--q axis currents, and the electrical rotational speed:
+\begin{equation}
+X = \left( X_{\mathrm{ref}}, X_{\mathrm{diag}} \right) , \quad X_{\mathrm{ref}}, X_{\mathrm{diag}} \in \mathbb{R}^{T \times 5} , \quad x_t = \left[ u_d, u_q, i_d, i_q, \omega_e \right]^{T} .
+\end{equation}
+The nuisance-parameter vector $\Delta$ and the diagnostic target $\varepsilon$ are defined as
+\begin{equation}
+\Delta = \left[ \Delta_R, \Delta_{Ld}, \Delta_{Lq}, \Delta_\psi \right]^{T} , \qquad \varepsilon = \left[ \varepsilon_R, \varepsilon_\psi \right]^{T} .
+\end{equation}
+Here, $\Delta_R$, $\Delta_{Ld}$, $\Delta_{Lq}$, and $\Delta_\psi$ are the motor-level deviations from the nominal parameter values, while $\varepsilon_R$ and $\varepsilon_\psi$ are the stator-resistance degradation and the permanent-magnet flux weakening, respectively. The effective parameters used in the d--q equations follow a multiplicative fault representation,
+\begin{equation}
+\label{eq:multiplicative_fault_model}
+\begin{aligned}
+& R = R_0 \left( 1 + \Delta_R \right) \left( 1 + \varepsilon_R \right) , \quad L_d = L_{d0} \left( 1 + \Delta_{Ld} \right) , \quad L_q = L_{q0} \left( 1 + \Delta_{Lq} \right) , \\
+& \psi_f = \psi_0 \left( 1 + \Delta_\psi \right) \left( 1 - \varepsilon_\psi \right) .
+\end{aligned}
+\end{equation}
+In this way, the machine-specific variation is separated from the degree of deterioration. The design contains two parallel estimation branches. The upper branch, which uses physical knowledge, first obtains $\hat{\Delta}$ from the reference signal $X_{\mathrm{ref}}$ through an integral least-squares observer. It is then combined with the same synchronized temporal features to predict the degradation indicator $\varepsilon$. In the lower branch, based on an Attention-LSTM network, the same synchronized input windows are processed, and the mapping to severity is obtained without an explicit motor model. The final step uses Bayesian optimization to obtain different fusion weights for each fault channel. Figure~\ref{fig1} shows the processing of the synchronized windows, the two estimation branches, and the integration of channel-specific Bayesian optimization.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figures/figure1.pdf}
+\caption{Paired-window data flow and channel-wise BO fusion framework.\label{fig1}}
+\end{figure}
+
+Figure~\ref{fig2} reports the implementation-level architecture used for the two-branch estimator. Both branches use the paired $300 \times 10$ sequence, while the physics branch additionally receives the deterministic LS parameter feature and the data branch uses temporal attention without physical constraints.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figures/figure2.pdf}
+\caption{Implementation-level architecture of the proposed two-branch estimator.\label{fig2}}
+\end{figure}
+
+\subsection{Deterministic Integral-LS Parameter Observer}
+
+The reference window is healthy by construction, so $\varepsilon_R$ and $\varepsilon_\psi$ are set to zero, and its effective parameters contain only the motor-level offsets. At each sampling point, cumulative trapezoidal quantities are formed from the reference signal $X_{\mathrm{ref}}$. Using the unknown parameter vector $\theta = [R_s, L_q, L_d, \psi_f]^{T}$, the regression blocks for the q- and d-axes are
+\begin{equation}
+\begin{aligned}
+A_q &= \left[ \textstyle\int i_q\,dt, \; \Delta i_q, \; \int \omega_e i_d\,dt, \; \int \omega_e\,dt \right] , \\
+A_d &= \left[ \textstyle\int i_d\,dt, \; -\int \omega_e i_q\,dt, \; \Delta i_d, \; 0 \right] ,
+\end{aligned}
+\end{equation}
+with $b_q = \int u_q\,dt$ and $b_d = \int u_d\,dt$. Since the q-axis voltage is generally dominated by the back electromotive force, the d-axis block is rescaled to avoid numerical overshadowing. After the two axes are balanced and the columns are normalized, the two blocks are stacked and solved as
+\begin{equation}
+A = \left[ A_q ; \, w_d A_d \right] , \quad b = \left[ b_q ; \, w_d b_d \right] , \quad \hat{\theta} = \left( A^{T} A + \eta I \right)^{-1} A^{T} b ,
+\end{equation}
+where $w_d$ is given by the relative magnitudes of the observations from the two axes, and $\eta$ is only a minor numerical stabilizer. Column normalization affects only the numerical conditioning and is undone after the solution is obtained. The estimated physical parameters are then converted into normalized offset values,
+\begin{equation}
+\hat{\Delta} = \left[ \frac{\hat{R}_s - R_0}{R_0}, \; \frac{\hat{L}_d - L_{d0}}{L_{d0}}, \; \frac{\hat{L}_q - L_{q0}}{L_{q0}}, \; \frac{\hat{\psi}_f - \psi_0}{\psi_0} \right]^{T} .
+\end{equation}
+$\hat{\Delta}$ is obtained deterministically and lies outside the gradient flow. In this way, a neural network does not need to guess motor parameters that are outside the range of the data distribution it has learned. If we assume a linear model with constant parameters and full-rank excitation, the least-squares covariance is determined by the observed design matrix and the noise level, not by how far the real motor is from the training population. This holds for the parameter observer and not for the final neural severity estimator. If there is strong state-dependent saturation, the constant-parameter premise is violated, and this case lies outside the scope of this guarantee.
+
+\subsection{LSTM Branch with Physics Integration}
+
+The physics-informed branch uses the channel-wise concatenated pair $X_{\mathrm{pair}}=[X_{\mathrm{ref}};X_{\mathrm{diag}}]$. A single-layer LSTM encodes this paired sequence, and the final hidden state is concatenated with the detached least-squares estimate $\hat{\Delta}$. The output of this branch is
+\begin{equation}
+\begin{aligned}
+h_T &= \mathrm{LSTM} \left( \left[ X_{\mathrm{ref}} ; X_{\mathrm{diag}} \right] \right) , \\
+\hat{\varepsilon}^{\,\mathrm{phys}} &= \mathrm{sigmoid} \left( \mathrm{MLP} \left( \left[ h_T ; \hat{\Delta} \right] \right) \right) .
+\end{aligned}
+\end{equation}
+The severity head receives the explicit $\hat{\Delta}$ features in order to identify the motor under study. During training, the estimated severities are inserted into the integral d--q equations. The resistance and flux used to compute these residuals are reconstructed from the nominal parameters, $\hat{\Delta}$, and $\hat{\varepsilon}_{\mathrm{phys}}$ through the multiplicative model in Equation~\eqref{eq:multiplicative_fault_model}, which yields the residuals for the diagnostic window,
+\begin{equation}
+\begin{aligned}
+r_d &= \int u_d\,dt - \left[ \hat{R}_s \int i_d\,dt + \hat{L}_d \Delta i_d - \hat{L}_q \int \omega_e i_q\,dt \right] , \\
+r_q &= \int u_q\,dt - \left[ \hat{R}_s \int i_q\,dt + \hat{L}_q \Delta i_q + \hat{L}_d \int \omega_e i_d\,dt + \hat{\psi}_f \int \omega_e\,dt \right] .
+\end{aligned}
+\end{equation}
+A uniform residual would let the strong flux term in the q-axis equation dominate the resistance gradient. To prevent this, the proposed loss function uses axis-channel gradient routing. The q-axis residual constrains only $\varepsilon_\psi$, and $\varepsilon_R$ is handled by a stop-gradient operation when $r_q$ is evaluated. Because the d-axis equation contains no permanent-magnet flux term, it is used to constrain $\varepsilon_R$. Let $m_q$ and $m_d$ be the mean squared residuals of the q- and d-axes, respectively. We set $w_q$ proportional to the square root of $m_d$ divided by $m_q$, and $w_d$ proportional to the square root of $m_q$ divided by $m_d$, so that their respective contributions are automatically scale-balanced. The branch objective is
+\begin{equation}
+\mathcal{L}_{\mathrm{phys}} = w_d\, \mathbb{E} \left[ r_d^2 \right] + w_q\, \mathbb{E} \left[ r_q^2 \right] , \qquad \mathcal{L} = \mathcal{L}_{\mathrm{data}} + \lambda_{\mathrm{phys}} \mathcal{L}_{\mathrm{phys}} ,
+\end{equation}
+where $\mathcal{L}_{\mathrm{data}}$ is the supervised loss measuring the channel-specific severity errors and $\lambda_{\mathrm{phys}}$ controls the contribution of the physics term. We keep $\hat{\Delta}$ detached, so that the ODE loss only shapes the training of the severity network without altering the deterministic parameter estimates. An important point is that the principal flux-channel benefit of this branch stems from the reference-aided LS parameter feature; the ODE loss adds a small, channel-specific physical direction, making this branch a genuine physics-informed neural network (PINN). One should keep in mind that this contribution does not improve both channels equally.
+
+\subsection{Attentive Data Branch}
+
+For a fair comparison, the data branch receives the same paired-window inputs as the physics branch. After channel-wise concatenation, an LSTM produces a sequence of hidden states $h_1$ to $h_T$. A two-layer additive scoring network computes the temporal attention weights to form the pooled representation,
+\begin{equation}
+s_t = v^{T} \tanh \left( W_h h_t + b_h \right) , \quad a_t = \frac{\exp \left( s_t \right)}{\sum_k \exp \left( s_k \right)} , \quad z = \sum_t a_t h_t .
+\end{equation}
+The severity estimate and its corresponding supervised loss function are defined as
+\begin{equation}
+\hat{\varepsilon}^{\,\mathrm{data}} = \mathrm{sigmoid} \left( \mathrm{MLP} \left( z \right) \right) , \qquad \mathcal{L}_{\mathrm{data}} = \frac{1}{N} \sum_i \left\| \hat{\varepsilon}_i^{\,\mathrm{data}} - \varepsilon_i \right\|_2^2 .
+\end{equation}
+This branch is given no d--q residual, no $\hat{\Delta}$ feature, and no motor parameter. It is therefore a purely statistical estimator that operates with the same raw-input budget. Through temporal attention, it can focus on transient events and operational shifts that convey information about resistance degradation, while the lightweight $O(T)$ pooling mechanism avoids the large capacity requirements and the quadratic computational cost of pairwise attention in a typical Transformer architecture. A Transformer-class model is evaluated later as a strong data-driven benchmark and as a possible alternative branch.
+
+\subsection{Channel-Wise Bayesian Optimization Fusion and Optimization Protocol}
+
+Let the predictions of the two frozen branches be $\hat{\varepsilon}^{\,\mathrm{phys}}$ and $\hat{\varepsilon}^{\,\mathrm{data}}$. For each channel $c \in \{R, \psi\}$, the final estimate is obtained from a convex combination,
+\begin{equation}
+\hat{\varepsilon}_c^{\,\mathrm{fuse}} = \alpha_c \hat{\varepsilon}_c^{\,\mathrm{phys}} + \left( 1 - \alpha_c \right) \hat{\varepsilon}_c^{\,\mathrm{data}} , \qquad c \in \{ R, \psi \} .
+\end{equation}
+The two coefficients are chosen independently because the two channels differ in physical observability and in the branch-specific error of the resistance and the flux. Each branch network is trained separately on the training set before fusion; after training, the parameters of these networks are fixed. We then use BO to minimize the mean absolute error evaluated on a separate in-distribution validation set,
+\begin{equation}
+\left( \alpha_R^{*}, \alpha_\psi^{*} \right) = \underset{\alpha_R, \alpha_\psi \in [0,1]^2}{\arg\min}\; \mathrm{MAE}_{\mathrm{val}} \left( \alpha_R, \alpha_\psi \right) .
+\end{equation}
+The BO procedure uses a Gaussian-process surrogate model with a Mat\'ern-5/2 kernel and an Expected-Improvement acquisition function~\citep{ref9}. After the optimization, the values of $\alpha_R$ and $\alpha_\psi$ are fixed and used unchanged for all out-of-distribution (OOD) test buckets. It should be noted that the test sets are never queried by the BO algorithm. This strict separation between the validation and testing phases ensures that there is no data leakage, so the learned coefficients can be regarded as a level of trust in each selected channel on the validation set rather than tuned post hoc on the test data.
+
+\subsection{Identifiability Analysis and Theoretical Fusion Rationale}
+
+The reference window serves a purpose beyond simply extending the input; it resolves an a priori structural ambiguity. If only the diagnostic window is used, the resistance equation pins down only the combined effective term $R_0 (1 + \Delta_R)(1 + \varepsilon_R)$. For any given constant $c$, there is an infinite set of offset-severity pairs that lie on
+\begin{equation}
+M_c = \left\{ \left( \Delta_R, \varepsilon_R \right) : \left( 1 + \Delta_R \right) \left( 1 + \varepsilon_R \right) = c \right\}
+\end{equation}
+and produce an identical effective resistance. The same kind of ambiguity occurs for the flux channel, where $(1 + \Delta_\psi)(1 - \varepsilon_\psi) = c_\psi$. Within the $X_{\mathrm{ref}}$ window, the fault severity is zero, so the least-squares observer can first fix the offset parameter $\Delta$, after which the diagnostic network estimates the severity parameter $\varepsilon$. Under full-rank excitation, this two-step approach changes the problem from a structurally non-identifiable one into an identifiable one.
+
+Structural identifiability does not by itself imply precise estimation. To see the statistical difficulty of estimating the resistance parameter, consider the linear observation model on the d-axis, $b = A\theta + n$, where the noise $n$ has a Gaussian distribution, $n \sim \mathcal{N}(0, \sigma^2 I)$. Let $a_R$ denote the column of $A$ corresponding to the resistance parameter, and let $a_R^{\perp}$ be the part of $a_R$ that is orthogonal to the subspace spanned by the columns corresponding to the inductance parameters. Standard Fisher-information and Cram\'er--Rao arguments~\citep{ref13} give
+\begin{equation}
+I(\theta) = \frac{1}{\sigma^2} A^{T} A , \qquad a_R^{\perp} = a_R - \mathrm{proj}_{\mathrm{span}\{ a_{Ld}, a_{Lq} \}} \left( a_R \right) ,
+\end{equation}
+\begin{equation}
+\mathrm{Var} \left( \hat{\varepsilon}_R \right) \geq \frac{\sigma^2}{R_0^2 \left\| a_R \right\|_2^2 \sin^2\theta} , \qquad \sin\theta = \frac{\left\| a_R^{\perp} \right\|_2}{\left\| a_R \right\|_2} .
+\end{equation}
+The lower bound increases as the resistance column becomes increasingly close to the subspace spanned by the inductance columns. Therefore, the resistance parameter can be structurally identifiable yet still statistically ill-conditioned: much of its signal energy may be explained by inductance-related regressors, leaving very little independent Fisher information. This is the precise meaning of weak identifiability for the resistance parameter in this study; it does not mean that there is no information about resistance at all, or that every estimator is bound to fail.
+
+For the flux channel, the regression variable is the integrated electrical speed, and the corresponding bound is defined analogously as
+\begin{equation}
+\mathrm{Var} \left( \hat{\varepsilon}_\psi \right) \geq \frac{\sigma^2}{\psi_0^2 \left\| a_\psi \right\|_2^2 \sin^2\theta_\psi} , \qquad a_\psi = \left[ \int_0^{t_k} \omega_e\,d\tau \right]_k .
+\end{equation}
+The column obtained by integrating the speed has a large back-EMF lever arm and is therefore more easily separated from columns affected by the currents. The theory thus predicts a lower unbiased-estimation bound for $\varepsilon_\psi$ than for $\varepsilon_R$. The Cram\'er--Rao bound applies only to unbiased estimators; a data-driven model can trade bias for lower variance and can therefore achieve performance below this unbiased limit. This explains why the statistically more difficult resistance channel can benefit from a data-driven part even when the physical equations remain correct.
+
+Finally, channel-wise fusion ultimately follows from minimum-mean-square-error estimation. Let $e_p$ and $e_d$ be the error terms of the physics-based and data-driven branches for one channel, with second moments $m_p$ and $m_d$ and cross-moment $c_{pd}$. The linear weighting coefficient that minimizes the mean squared error is then given by
+\begin{equation}
+\alpha_c^{*} = \frac{m_d - c_{pd}}{m_p + m_d - 2 c_{pd}} , \quad m_p = \mathbb{E} \left[ e_p^2 \right] , \quad m_d = \mathbb{E} \left[ e_d^2 \right] , \quad c_{pd} = \mathbb{E} \left[ e_p e_d \right] .
+\end{equation}
+Because these moments are channel-specific, the optimal weights for the resistance and the flux are in general not equal. Using a single global $\alpha$ value is a restricted special case and cannot outperform the weights optimized separately for each channel. Combining this result with the Cram\'er--Rao lower bound (CRLB) analysis gives the main theoretical result of this framework: the weakly identifiable resistance channel should place more trust in the data-driven estimator, whereas the strongly identifiable flux channel should place more trust in the physics-informed estimator. In Section~\ref{sec:experiments}, we test this proposition by examining the measured branch errors, the weights found by Bayesian optimization, the signal-to-noise ratio, the gradient-alignment study, and the comparison with other methods.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Results and Discussion}
+\label{sec:experiments}
+
+\subsection{Simulation Dataset and Evaluation Protocol}
+
+A virtual-motor population was generated under controlled conditions in MATLAB in order to separate parameter generalization from ordinary operating-condition shift. Each data sample contains one reference window from the healthy state and one diagnostic window with a fault, and both windows come from the same motor unit. Each window contains 300 time-aligned data points for the variables $[u_d, u_q, i_d, i_q, \omega_e]$ at an interval of 0.1 milliseconds. The motor-level offset values are shared by the paired windows, whereas the severity levels of the resistance and flux faults are drawn independently for the diagnostic window. For 80\% of the samples the fault severity is chosen in $[0, 0.5]$, and for the remaining 20\% it is drawn from $[0.5, 1.0]$; in addition, each channel has a 10\% probability of being assigned a zero value. In this way, the dataset contains examples of minor faults, severe faults, single-channel faults, and simultaneous multi-channel faults, while the parameter-out-of-distribution protocol is preserved. The data partitions come from completely separate motor groups: each motor provides exactly five operating windows, and no motor appears in more than one subset for training, validation, or testing.
+
+\begin{table}[H]
+\caption{Principal simulation and training settings.\label{tab1}}
+\begin{tabularx}{\textwidth}{lL}
+\toprule
+\textbf{Item} & \textbf{Setting}\\
+\midrule
+Nominal PMSM & $R_s = 1~\Omega$; $L_d = L_q = 5$~mH; $\psi_f = 0.1$~Wb; pole pairs $= 4$\\
+Window and channels & $T = 300$; $dt = 1 \times 10^{-4}$~s; $[u_d, u_q, i_d, i_q, \omega_e]$\\
+Data volume & Train 3000 (600 motors); validation 500 (100); each test bucket 500 (100)\\
+Parameter domains & Train/val/ID $\pm 10\%$; mid $\pm 20\%$; far $\pm 30\%$; xtm $\pm 40\%$; ext $\pm 50\%$\\
+Operating profiles & Speed step 25\%; speed ramp 20\%; load step 20\%; load ramp 15\%; voltage step 20\%\\
+Fault severity & 80\% in $[0, 0.5]$, 20\% in $[0.5, 1.0]$; 10\% zero probability per channel\\
+Training & Seeds 42/43/44; 120 epochs; batch 32; Adam; v15 lr $1 \times 10^{-3}$ cosine to $1 \times 10^{-4}$, $\lambda_{\mathrm{phys}} = 20$ with 20-epoch warm-up; Attention-LSTM lr $5 \times 10^{-4}$\\
+Metric & $\mathrm{MAE}_{\mathrm{total}} = 0.5(\mathrm{MAE}_R + \mathrm{MAE}_\psi)$; report three-seed mean $\pm$ standard deviation\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The clean ideal dataset is accompanied by a short, non-saturated realism package instead of a long list of separate disturbances. The package combines measurement errors, 12-bit digital quantization, the 5th, 7th, 11th, and 13th inverter harmonics in abc-phase coordinates, an 8\% cross-coupling inductance, and a 625-ohm core-loss resistive path, while the effect of magnetic saturation is deliberately excluded. It serves as the main robustness test for the non-ideal case, because these elements add signal and structural fidelity without introducing state-dependent variation in the d- and q-axis inductances. The saturation-only datasets and those with full structural stress are retained as boundary cases in Section~\ref{sec:robustness}. Each analytical approach is retrained independently for every reported operating condition, using the same motor-disjoint data partitions and initialization seeds; the comparison therefore measures resilience to parametric model mismatch rather than an unfair zero-shot domain transfer. Figure~\ref{fig3} gives an overview of the simulation framework and of the procedure used to generate the synchronized data windows.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figures/figure3.pdf}
+\caption{Virtual-motor simulation topology and paired data-generation protocol.\label{fig3}}
+\end{figure}
+
+\subsection{Parameter-OOD Generalization and Branch Complementarity}
+
+Table~\ref{tab2} reports the ideal-data experiment, in which all models are trained only within the $\pm 10\%$ parameter range and evaluated without adaptation up to $\pm 50\%$. The deployable fusion is consistently better than either single internal branch, which confirms that their errors are complementary rather than redundant. For the far bucket, the fusion achieves an MAE of 0.0500, while the physics branch achieves 0.0562 and the attentive data branch achieves 0.0569. At the extreme $\pm 50\%$ bucket, the fusion retains an MAE of 0.0799. The high-capacity SASEN adaptation~\citep{ref14} is slightly better on the aggregated mid and far metrics, while the proposed model is slightly better at the two largest extrapolation levels. These small overall-error differences matter for the channel and significance analyses below. Figure~\ref{fig4} shows the same total-MAE progression with the far-bucket $R$ and flux decomposition.
+
+\begin{table}[H]
+\caption{MAE under increasing motor-parameter shift on the ideal dataset.\label{tab2}}
+\begin{tabularx}{\textwidth}{lCCCCC}
+\toprule
+\textbf{Method} & \textbf{ID $\pm 10\%$} & \textbf{Mid $\pm 20\%$} & \textbf{Far $\pm 30\%$} & \textbf{Xtm $\pm 40\%$} & \textbf{Ext $\pm 50\%$}\\
+\midrule
+Physics LSTM (v15) & 0.0245 & 0.0387 & 0.0562 & 0.0690 & 0.0889\\
+Attention-LSTM & 0.0243 & 0.0375 & 0.0569 & 0.0710 & 0.0914\\
+Proposed deployable fusion & 0.0210 & 0.0334 & 0.0500 & 0.0612 & 0.0799\\
+SASEN adaptation~\citep{ref14} & 0.0211 & 0.0305 & 0.0470 & 0.0614 & 0.0804\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The far-bucket decomposition sheds light on why the aggregate branch errors are comparable. For the physics branch, the mean absolute error (MAE) is 0.0153 on $\varepsilon_\psi$ but 0.0971 on $\varepsilon_R$, whereas for the data-driven branch the errors are 0.0261 and 0.0877, respectively. Thus, the physics branch improves flux estimation by 41.4\% relative to the data branch, but it is weaker at estimating resistance. Bayesian optimization chooses $\alpha_R = 0.393$ and $\alpha_\psi = 0.836$, thereby using the physics branch for better flux estimation while letting the data branch govern the resistance prediction. The fused far errors become 0.0842 on $\varepsilon_R$ and 0.0158 on $\varepsilon_\psi$. This channel specialization is the main empirical observation: the fusion benefit does not come from simply averaging two broadly similar models, but from assigning each prediction channel to the branch whose inductive bias matches the information structure of that particular task.
+
+Two controlled ablation studies show that both deterministic parameter observation and channel-specific fusion are necessary components. In an auxiliary fixed-v13 severity-head ablation, removing the LS parameter feature increases the ID/mid/far MAE from 0.0265/0.0410/0.0581 to 0.0276/0.0430/0.0622, whereas replacing the LS estimate with the ground-truth $\Delta$ yields only 0.0262/0.0400/0.0573. This shows that the LS estimate supplies useful physical information, while an ideal parameter observer offers only a 1.2--2.4\% additional improvement in this controlled test. Earlier neural $\Delta$ estimators were much less precise and underfit the in-distribution data, which is why we adopted the deterministic observer. In a separate fusion ablation using the original BO checkpoint set, a single shared weight ($\alpha = 0.57$) gives ID/mid/far MAE of 0.0224/0.0348/0.0513, whereas independent weights ($\alpha_R = 0.393$ and $\alpha_\psi = 0.836$) reduce them to 0.0215/0.0332/0.0492. The reduction of the far MAE from 0.0513 to 0.0492 clearly shows that a single global weight cannot represent the opposing channel preferences. Figure~\ref{fig5} depicts this branch selection across the ID, mid, and far buckets.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figures/figure4.pdf}
+\caption{Parameter-OOD total MAE and far-bucket per-channel decomposition.\label{fig4}}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/figure5.pdf}
+\caption{Channel-wise fusion mechanism across offset buckets.\label{fig5}}
+\end{figure}
+
+\subsection{Empirical Analysis of Resistance-Channel Identifiability}
+
+The difficulty of the resistance parameter is not one of a low signal-to-noise ratio. The fault-induced fluctuation of the observed current is about 75 times the standard deviation of the measurement noise, indicating that the signals contain statistically significant information about resistance. The problem arises when this information is extracted through the d--q transformation equations. We find that the measured sensitivity to flux variation is 5.12--5.44 times greater than that to resistance changes over the tested current range. More difficult still is projecting the resistance regression vector onto the subspace defined by the inductance parameters: after this projection, only 2.1\% to 3.9\% of the original vector's magnitude remains orthogonal and independent. Consequently, the d-axis design matrix is highly ill-conditioned, with a median condition number ranging from $1.01 \times 10^4$ to $1.41 \times 10^4$ and 90th-percentile values above $1 \times 10^5$.
+
+\begin{table}[H]
+\caption{Quantitative evidence for asymmetric channel identifiability.\label{tab3}}
+\newcolumntype{Y}{>{\hsize=0.72\hsize\raggedright\arraybackslash}X}
+\newcolumntype{Z}{>{\hsize=1.56\hsize\raggedright\arraybackslash}X}
+\small
+\begin{tabularx}{\textwidth}{YZY}
+\toprule
+\textbf{Diagnostic Quantity} & \textbf{Measured Result} & \textbf{Interpretation}\\
+\midrule
+Physics lever arm & $\psi/R = 5.44$ (ID), 5.32 (mid), 5.12 (far) & Flux is much more strongly excited\\
+Fault signal versus noise & Current change/noise std about 75$\times$ & $R$ information exists in raw signals\\
+Independent $R$ component & $\sin(\theta) = 0.021/0.026/0.039$ (ID/far/ext) & Only 2--4\% is independent of $L$ columns\\
+Condition number & Median $1.41 \times 10^4 / 1.22 \times 10^4 / 1.01 \times 10^4$; p90 $> 1 \times 10^5$ & The physical inverse is near singular\\
+Unbiased CRLB std & $0.099/0.083/0.069$ (ID/far/ext) & Information floor is of the same order as $R$ error\\
+Gradient alignment, representative far run & $R$: data 0.93 vs physics 0.38; $\psi$: data 0.50 vs physics 0.66 & Optimization behavior, not identifiability proof\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The CRLB analysis presented in Section~\ref{sec:framework} provides theoretical lower bounds on the standard deviation of $\varepsilon_R$ of 0.099, 0.083, and 0.069 for the ID, far, and ext subsets, respectively. As expected, the physical-inversion estimates remain above this unbiased CRLB floor but in a similar range. We note that the Cram\'er--Rao bound applies to an unbiased estimator; a learned regressor may achieve a lower mean absolute error by accepting bias and shrinkage in its predictions. This mechanism explains how a more sophisticated data-driven model may outperform direct physics-based inversion in estimating $R$ without violating the CRLB. Broadening the scope of the training data reduces the extrapolation error associated with $R$, as shown by the 15.4\% improvement in the far bucket, but it cannot overcome the limitation imposed by the Fisher information floor.
+
+The gradient diagnostics examine how this information structure interacts with a model trained only within a parameter range of plus or minus ten percent; they are not, in a typical analysis, used to demonstrate intrinsic non-identifiability. In one run, the cosine similarity of the data gradient for $\varepsilon_R$ is 0.93, 0.89, and 0.93 for the ID, mid, and far conditions, respectively, while the physics gradient gives 0.58, 0.72, and 0.38. The pattern is reversed for $\varepsilon_\psi$: the physics gradient gives cosines of 0.84, 0.80, and 0.66, while the data gradient gives 0.47, 0.62, and 0.50. When samples are binned by motor-offset magnitude, the cosine of the $R$ physical gradient drops to 0.367, and the MAE of $R$ rises to 0.1171 for $|\Delta| \in [0.25, 0.30)$. The $R$-channel physical-gradient curve is therefore sampled in 5\%-wide offset bins, because this channel is unstable and the aim is to locate the onset of the collapse. The flux-channel diagnostics are kept at the ID/mid/far points because flux learning is comparatively stable, and bins beyond 30\% for the $R$ channel add little interpretive value after the collapse. However, broadening the training data reduces the far-bucket $R$ error by 15.4\%, and the far-gradient cosine fluctuates considerably across random seeds. The binned outcome is therefore understood as a combination of extrapolation effects and optimization instability, superimposed on the previously established Cram\'er--Rao lower bound. The supportable conclusion is that $R$ is structurally identifiable after reference anchoring but merely statistically ill-conditioned, not impossible to learn for fundamental reasons. Figure~\ref{fig6} gathers these identifiability assessments.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/figure6.pdf}
+\caption{Identifiability diagnostics explaining the resistance-channel limitation.\label{fig6}}
+\end{figure}
+
+\subsection{Robustness Assessment Against Non-Saturation Realistic Disturbance Set and Saturation Boundary}
+\label{sec:robustness}
+
+To prevent the robustness analysis from becoming a list of fragmented variations, the non-ideal evaluations are combined into a well-structured comparison of the baseline dataset with a realistic disturbance bundle that excludes magnetic saturation. The disturbances included in this bundle are measurement noise, the effect of analog-to-digital converter quantization, inverter harmonic distortion, cross-coupling phenomena, and iron losses, but not saturation. We verified through simulation that these perturbations are present: the residual voltage computed from the ideal model lies between 1.792 and 1.905 V across operating points. At the same time, the multi-window integral least-squares observer remains accurate, with maximum median and mean parameter-estimation errors of 0.69\% and 0.87\% and a maximum 90th-percentile error of 1.83\%. Therefore, this disturbance set evaluates practical non-idealities that do not invalidate the constant-parameter assumption of the d--q reference frame.
+
+\begin{table}[H]
+\caption{Ideal versus non-saturation realism bundle across parameter-OOD buckets.\label{tab4}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\small
+\begin{tabularx}{\fulllength}{LLCCCCCC}
+\toprule
+\textbf{Setting} & \textbf{Estimator} & \textbf{ID} & \textbf{Mid} & \textbf{Far} & \textbf{Xtm} & \textbf{Ext} & \boldmath$\alpha_R/\alpha_\psi$\\
+\midrule
+Ideal & Fusion & 0.0210 & 0.0334 & 0.0500 & 0.0612 & 0.0799 & 0.393/0.836\\
+Non-sat. bundle & Fusion & 0.0227 & 0.0349 & 0.0524 & 0.0628 & 0.0795 & 0.393/0.836\\
+Ideal & v15 physics & 0.0245 & 0.0387 & 0.0562 & 0.0690 & 0.0889 & 0.393/0.836\\
+Non-sat. bundle & v15 physics & 0.0261 & 0.0392 & 0.0594 & 0.0695 & 0.0862 & 0.393/0.836\\
+Ideal & Attn-LSTM & 0.0243 & 0.0375 & 0.0569 & 0.0710 & 0.0914 & 0.393/0.836\\
+Non-sat. bundle & Attn-LSTM & 0.0269 & 0.0394 & 0.0571 & 0.0724 & 0.0917 & 0.393/0.836\\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}
+\end{table}
+
+The findings on the model side agree with the observer verification. Relative to the clean baseline dataset, the deployable-fusion metric hardly changes at all across the five buckets, moving from 0.0210, 0.0334, 0.0500, 0.0612, and 0.0799 to 0.0227, 0.0349, 0.0524, 0.0628, and 0.0795. The absolute increase in the farthest bucket is only 0.0024, and the BO trust-allocation parameters $\alpha_R = 0.393$ and $\alpha_\psi = 0.836$ remain fixed. The same holds for the physics-branch metric, which changes only slightly from 0.0562 to 0.0594 under far OOD. These results show that, at the tested intensities, non-saturation realism does not significantly alter the established division of labor: the data branch is still preferred for $R$ and the physics branch for the flux estimation.
+
+\begin{table}[H]
+\caption{Saturation as the compact physics-boundary stress test.\label{tab5}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\small
+\begin{tabularx}{\fulllength}{LLccLL}
+\toprule
+\textbf{Condition} & \textbf{Physical Meaning} & \textbf{Fusion Far} & \textbf{v15 Far} & \textbf{Mismatch Indicator} & \textbf{Interpretation}\\
+\midrule
+Ideal & Clean d--q model & 0.0500 & 0.0562 & 0.85--0.99 V/index baseline & Reference\\
+Non-sat. bundle & Noise, quantization, harmonics, cross-coupling, iron loss & 0.0524 & 0.0594 & 1.8--1.9 V; LS mean $\leq 0.87\%$ & Robust\\
+Saturation only & State-dependent inductance & 0.0613 & 0.0809 & 13.4 V / 24.6 index & Boundary\\
+Full structural & Saturation plus cross-coupling and iron loss & 0.0569 & 0.0763 & 12.9 V / about 25 index & Saturation dominated\\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}
+\end{table}
+
+Saturation is therefore discussed as a separate element that does not belong to the non-saturation set. A moderate level of saturation makes the inductance state-dependent, increases the physical-mismatch indicator by more than an order of magnitude, and raises the physics-branch far MAE from 0.0562 to 0.0809. Fusion mitigates this negative effect, lowering the MAE of the saturated case to 0.0613, but it does not make the approach fully immune to a wrong physical model. The full structural combination follows the same trend, yielding a v15 far MAE of 0.0763 and a fusion far MAE of 0.0569, indicating that saturation governs the observed boundary. This distinction matters: disturbances, quantization, harmonics, cross-coupling, and iron losses are all tolerable at the considered intensities, whereas saturation sets the operational boundary for the constant-parameter observer. Because the data branch is purely data-driven and does not enforce the constant-parameter d--q equations, it is less directly exposed to this structural mismatch. The vulnerable component under saturation is therefore the strongly physics-constrained PINN branch, while fusion mitigates the effect by reducing reliance on the damaged physical component.
+
+\subsection{Comparison with Published Baselines and Statistical Tests}
+
+The evaluation of the competing methods is carried out under the same representative conditions as above, so that the main discussion focuses on the core scientific questions rather than on a detailed evaluation of every individual variation. In all cases, the performance of Demag-PINN is worse than that of the proposed fusion methodology, including on the flux-related degradation metric, while SASEN remains a strong, high-capacity benchmark from the family of data-driven approaches.
+
+\begin{table}[H]
+\caption{Far-bucket total MAE on compact representative conditions.\label{tab6}}
+\begin{tabularx}{\textwidth}{LCCC}
+\toprule
+\textbf{Condition} & \textbf{Deployable Fusion} & \textbf{SASEN~\citep{ref14}} & \textbf{Demag-PINN~\citep{ref15}}\\
+\midrule
+Ideal & 0.0500 & 0.0470 & 0.0709\\
+Non-sat. bundle & 0.0524 & 0.0473 & 0.0714\\
+Saturation only & 0.0613 & 0.0537 & 0.0798\\
+Full structural & 0.0569 & 0.0540 & 0.0773\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+SASEN shows a marginally lower overall MAE in the representative far bucket because its larger self-attention architecture captures the most subtle resistance-channel cues more effectively. However, the aggregate metric hides a physically important channel difference: on the ideal far dataset, SASEN has an $\varepsilon_R$ MAE of 0.0707 compared with 0.0842 for the proposed fusion, whereas the proposed fusion has an $\varepsilon_\psi$ MAE of 0.0158 compared with 0.0233 for SASEN, a 32.4\% reduction in the flux-channel error. The physics branch is not meant to beat every data-driven model on $R$, but to give identifiable flux information and a verifiable failure boundary.
+
+\begin{table}[H]
+\caption{Three-seed significance test and SASEN replacement-branch study.\label{tab7}}
+\begin{tabularx}{\textwidth}{lCCCC}
+\toprule
+\textbf{Bucket} & \textbf{Deployable Fusion} & \textbf{SASEN} & \textbf{Paired t-test $p$} & \textbf{v15+SASEN Upper Bound}\\
+\midrule
+ID & $0.02097 \pm 0.00068$ & $0.02112 \pm 0.00020$ & 0.7859 & $0.01824 \pm 0.00034$\\
+Mid & $0.03339 \pm 0.00103$ & $0.03045 \pm 0.00270$ & 0.2150 & $0.02791 \pm 0.00158$\\
+Far & $0.05001 \pm 0.00050$ & $0.04703 \pm 0.00530$ & 0.4664 & $0.04368 \pm 0.00250$\\
+Xtm & $0.06115 \pm 0.00104$ & $0.06135 \pm 0.00433$ & 0.9491 & $0.05474 \pm 0.00215$\\
+Ext & $0.07989 \pm 0.00152$ & $0.08037 \pm 0.00773$ & 0.9311 & $0.07339 \pm 0.00461$\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+A paired t-test over the three matched seeds finds no statistically significant difference in total MAE between the deployable-fusion model and SASEN in any bucket (all $p$-values above 0.2). This should not be taken as evidence that there is no difference, but only as insufficient evidence to claim that one exists, owing to the limited statistical power of a sample size of $n = 3$. The seed variance is nevertheless informative: at far OOD, the standard deviation is 0.00050 for the deployable fusion compared with 0.00530 for SASEN. To provide a complementary-limit test, the lightweight data branch is replaced with SASEN. The resulting v15+SASEN fusion reaches a total MAE of 0.04368 at far OOD, with the Bayesian optimization choosing $\alpha_R = 0.300$ and $\alpha_\psi = 0.750$. Even with an 86k-parameter Transformer as the data branch, 75\% of the flux estimate is still assigned to the physics branch, showing that the complementarity is branch-agnostic. Figure~\ref{fig7} shows the total error and per-channel complementarity.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figures/figure7.pdf}
+\caption{SASEN replacement study and channel-wise complementarity.\label{fig7}}
+\end{figure}
+
+\subsection{Coupled Faults, Optimization Scalability, and Practical Cost}
+
+A dedicated coupled-fault bucket enforces that both $\varepsilon_R$ and $\varepsilon_\psi$ lie in $[0.2, 0.5]$ for every sample. The fusion model gives $0.03000 \pm 0.00048$ on $R$, $0.00659 \pm 0.00026$ on flux, and a combined MAE of 0.01829. The corresponding overall MAEs are 0.02699 for the physics branch and 0.01927 for the Attention-LSTM. The flux error stays close to the result obtained from independently sampled ID data, which means that a simultaneous $R$ fault does not materially compromise the axis-routed flux constraint. The lower total error compared with the standard ID bucket should not be overstated: the coupled bucket excludes samples with near-zero and very severe severities, thereby covering a more manageable intermediate range.
+
+\begin{table}[H]
+\caption{Coupled-fault channel results.\label{tab8}}
+\begin{tabularx}{\textwidth}{lCCC}
+\toprule
+\textbf{Method} & \boldmath$\varepsilon_R$ \textbf{MAE} & \boldmath$\varepsilon_\psi$ \textbf{MAE} & \textbf{Total MAE}\\
+\midrule
+Physics branch & $0.04703 \pm 0.00282$ & $0.00695 \pm 0.00026$ & 0.02699\\
+Attention-LSTM & $0.02932 \pm 0.00069$ & $0.00922 \pm 0.00021$ & 0.01927\\
+Channel-wise fusion & $0.03000 \pm 0.00048$ & $0.00659 \pm 0.00026$ & 0.01829\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+In the present two-weight fusion approach, both a full $21 \times 21$ grid and BO can locate the solution; the use of BO is, however, intended for future extension and is not required in this two-dimensional case. In a per-bucket study with ten dimensions, a coarse three-point grid would require 59,049 evaluations and a five-point grid would require 9,765,625 evaluations, whereas the Gaussian-process Expected-Improvement (GP-EI) BO converges after only 75 evaluations and first reaches the optimum at the 17th evaluation. The efficiency improvement is therefore between 787 and 130,208 times. Finally, the deployable two-branch model has 45,445 parameters and processes each sample in 4.06 milliseconds under the present mixed CPU/MPS implementation, whereas SASEN on MPS uses 86,498 parameters and 0.81 milliseconds per sample. The reported latency figures are not normalized for hardware differences, because the deterministic linear solve was forced to run on the CPU by the experimental software stack; these figures support feasibility but do not constitute a claim of superior speed.
+
+Taken together, the experimental results confirm the expected division of labor. Parameter observation removes the motor-offset ambiguity; the physics-based part provides a stable, accurate flux direction; the data-driven branch handles the resistance channel that is hard to identify; and BO exposes rather than hides their differing reliability. The residual error is also understandable physically: when strong saturation makes the constant-parameter model inapplicable, the physics component degrades, and fusion can only reduce, not remove, the mismatch.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Limitations and Future Work}
+\label{sec:limitations}
+
+This research should be interpreted as a controlled parameter-generalization experiment rather than a full hardware validation. The virtual-motor methodology was designed to isolate the out-of-distribution shift in motor parameters, remove leakage at the motor level, and determine which parts of the introduced physical model remain valid in the presence of noise, harmonic distortion, iron losses, cross-coupling phenomena, and magnetic saturation. While this yields clear causal information, it does not include dynamometer data, and the effects of inverter dead time, sensor inaccuracy, thermal variation, controller saturation limits, and installation-specific calibration errors are not accounted for. The next phase should therefore be a sim-to-real or machine-to-machine study, ideally using a small set of annotated windows from the target machine together with a formal domain-adaptation procedure, as recommended in the fault-diagnosis transfer-learning literature~\citep{ref16}.
+
+The second constraint is not only empirical; it is also an information boundary. The paired reference window removes the structural uncertainty between the motor offsets and the fault magnitude, yet the resistance channel still suffers from statistical ill-conditioning. The computed $\sin(\theta)$ values, the condition numbers, and the Cram\'er--Rao lower bounds explain the reason: the resistance parameter $R$ is controlled by sparse and weakly informative Fisher information, whereas the flux-linkage channel has a larger back-electromotive-force lever arm. Future work should therefore not claim that arbitrarily precise $R$ estimates can be obtained merely by increasing the physics-informed neural-network penalty terms. More realistic approaches would be to use more diverse excitation signals, a temperature-dependent resistance model, wider but still motor-disjoint training domains, and data-driven branches with greater capacity to estimate resistance. The v15+SASEN upper-bound analysis already supports this direction: replacing the simple data branch with a higher-capacity SASEN architecture lowers the far-bucket error. At the same time, the Bayesian optimization still assigns most of the flux-linkage estimate to the physics-based branch.
+
+The third limitation concerns the assumptions of the constant-parameter d--q model. The analysis of the non-saturation realism package shows that additive disturbances and minor structural variations are acceptable, but moderate saturation produces a state-dependent inductance characteristic. This invalidates the ordinary differential equation (ODE) residual used in the physics-informed part. It is consistent with broader observations that soft physical constraints can make optimization harder, or even misleading, when the governing equation imposed does not accurately represent the system's local behavior~\citep{ref17}. A better improvement would be not merely to change the parameter $\lambda_{\mathrm{phys}}$, but to replace the single constant-parameter residual. Possible alternatives are a residual formulation that incorporates saturation, an energy-based or precomputed look-up-table inductance model, or a loss function that modulates the physical constraint and reduces its influence when a normalized residual metric exceeds a given, empirically validated threshold.
+
+The current BO layer is kept as simple as possible: it uses only two global weighting parameters, one for the resistance and one for the flux. This simple design is helpful for interpretability, but it cannot exploit reliability that differs across samples. A study with a ten-dimensional BO configuration shows that the outer optimization loop is scalable enough to support per-bucket weighting schemes, and a natural next step would be to develop an input-conditioned fusion parameter, for example an input-conditioned $\alpha(x)$ that varies with the operating state, a residual-based indicator, the estimated parameter deviation, and the predicted uncertainty. In parallel, adaptively balancing the contributions of the data-driven and physics-based losses is a promising way to reduce manual sensitivity to the regularization parameter $\lambda$. This is the right direction, as recent work on physics-informed neural networks (PINNs) has shown that multi-objective loss weighting plays a vital role in achieving stable training~\citep{ref18}. Any evaluation of these improvements should follow the same motor-disjoint data-partitioning strategy to avoid accidentally harming generalization performance through data leakage.
+
+Finally, the fault model is limited to simulating stator resistance increase and magnet flux reduction in a surface permanent-magnet synchronous motor (SPMSM) in which the d-axis inductance equals the q-axis inductance. The coupled-fault analysis shows that simultaneous resistance and flux anomalies do not break the proposed axis-based fusion approach. The study does not yet address transient faults, abrupt failures, non-monotonic degradation, inter-turn short-circuit geometry, rotor eccentricity, bearing defects, or interior-permanent-magnet (IPMSM) saliency effects. All of these cases should be viewed as extensions of the identifiability analysis rather than as mere additions to the dataset, because each additional fault type changes the regression variables, the excitation requirements, and the specific channel in which the physics remains valid.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Conclusions}
+
+In this study, we propose a channel-selective physics-data fusion scheme for estimating the fault severity of permanent-magnet synchronous motors (PMSMs) that generalizes across motor parameters. The idea is to separate two problems that are usually treated together: first, deviations in motor-level parameters from a healthy baseline are estimated using a least-squares observer formulated in integral form; then, the fault severity is estimated over a diagnostic monitoring interval using two parallel branches: one physics-based and one data-driven. The theoretical analysis shows that using the healthy reference interval transforms an intrinsically ambiguous structural problem into an identifiable one. A Fisher-information analysis explains why the resistance channel still suffers from statistical conditioning problems, while the flux channel is better suited to physical constraints.
+
+The experimental findings support this division of labor. The LS parameter features provide most of the usable physical information, while the ordinary differential equation (ODE) loss adds only a small but systematic correction to the flux channel when the constant-parameter model holds and becomes harmful under moderate saturation. The subsequent channel-wise BO then reveals the differing reliability profiles of the two branches: the resistance ($R$) branch consistently prefers the data information, the flux branch aligns more with the physics, and a single, globally applied fusion weight is clearly worse. From clean data through non-saturation to the saturation boundary, the deployable-fusion strategy maintains performance comparable to that of the high-capacity self-attention baseline. It is much better than the adapted Demag-PINN baseline and provides a physically interpretable failure mode when saturation breaks the assumed d--q model. The main point is not that a physics-informed neural network (PINN) alone solves parameter-OOD fault diagnosis, but that identifiability analysis can delimit where to use physics, where to use data, and how to combine them without hiding the transition between regimes.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\vspace{6pt}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\authorcontributions{Conceptualization, X.C. and R.D.; methodology, X.C.; software, X.C., J.B. and S.Z.; validation, X.C., J.B. and S.Z.; formal analysis, X.C.; investigation, X.C., J.B. and S.Z.; resources, R.D.; data curation, J.B. and S.Z.; writing---original draft preparation, X.C.; writing---review and editing, X.C. and R.D.; visualization, X.C. and S.Z.; supervision, R.D.; project administration, R.D. All authors have read and agreed to the published version of the manuscript.}
+
+\funding{This research received no external funding.}
+
+\institutionalreview{Not applicable.}
+
+\informedconsent{Not applicable.}
+
+\dataavailability{The data presented in this study were generated by numerical simulation and are available from the corresponding author upon reasonable request.}
+
+
+\acknowledgments{The authors acknowledge the International Campus, Zhejiang University, for providing the academic environment that supported this study.}
+
+\conflictsofinterest{The authors declare no conflicts of interest.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\abbreviations{Abbreviations}{%
+The following abbreviations are used in this manuscript:\\
+
+\noindent
+\begin{tabular}{@{}ll}
+PMSM & Permanent-magnet synchronous motor\\
+SPMSM & Surface permanent-magnet synchronous motor\\
+IPMSM & Interior permanent-magnet synchronous motor\\
+PINN & Physics-informed neural network\\
+LSTM & Long short-term memory\\
+BO & Bayesian optimization\\
+LS & Least squares\\
+OOD & Out-of-distribution\\
+MAE & Mean absolute error\\
+CRLB & Cram\'er--Rao lower bound\\
+ODE & Ordinary differential equation\\
+GP-EI & Gaussian-process Expected-Improvement\\
+back-EMF & Back electromotive force
+\end{tabular}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\reftitle{References}
+
+% ACS-style internal bibliography
+\begin{thebibliography}{999}
+
+\bibitem{ref1}
+Choi, S.; Haque, M.S.; Tarek, M.T.B.; Mulpuri, V.; Duan, Y.; Das, S.; Garg, V.; Ionel, D.M.; Masrur, M.A.; Mirafzal, B.; Toliyat, H.A. Fault Diagnosis Techniques for Permanent Magnet AC Machine and Drives---A Review of Current State of the Art. {\em IEEE Trans. Transp. Electrif.} {\bf 2018}, {\em 4}, 444--463.
+
+\bibitem{ref2}
+Ben Hadj, N.; Krichen, M.; Neji, R. Finite elements and signal processing analysis of eccentricity and demagnetization faults in PMSM drivetrains: Approach for diagnosis. {\em arXiv} {\bf 2020}, arXiv:2011.04353.
+
+\bibitem{ref3}
+Jung, W.; Yun, S.-H.; Lim, Y.-S.; Cheong, S.; Bae, J.; Park, Y.-H. Fault Diagnosis of Inter-turn Short Circuit in Permanent Magnet Synchronous Motors with Current Signal Imaging and Unsupervised Learning. {\em arXiv} {\bf 2022}, arXiv:2206.07651.
+
+\bibitem{ref4}
+Zhao, Z.; Zhang, Q.; Yu, X.; Sun, C.; Wang, S.; Yan, R.; Chen, X. Applications of Unsupervised Deep Transfer Learning to Intelligent Fault Diagnosis: A Survey and Comparative Study. {\em arXiv} {\bf 2019}, arXiv:1912.12528.
+
+\bibitem{ref5}
+Xia, P.; Huang, Y.; Qin, C.; Liu, C. Multi-modal cross-domain mixed fusion model with dual disentanglement for fault diagnosis under unseen working conditions. {\em arXiv} {\bf 2025}, arXiv:2512.24679.
+
+\bibitem{ref6}
+Hochreiter, S.; Schmidhuber, J. Long Short-Term Memory. {\em Neural Comput.} {\bf 1997}, {\em 9}, 1735--1780.
+
+\bibitem{ref7}
+Vaswani, A.; Shazeer, N.; Parmar, N.; Uszkoreit, J.; Jones, L.; Gomez, A.N.; Kaiser, L.; Polosukhin, I. Attention Is All You Need. In {\em Advances in Neural Information Processing Systems}; Curran Associates: Red Hook, NY, USA, 2017.
+
+\bibitem{ref8}
+Raissi, M.; Perdikaris, P.; Karniadakis, G.E. Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations. {\em J. Comput. Phys.} {\bf 2019}, {\em 378}, 686--707.
+
+\bibitem{ref9}
+Snoek, J.; Larochelle, H.; Adams, R.P. Practical Bayesian Optimization of Machine Learning Algorithms. In {\em Advances in Neural Information Processing Systems}; Curran Associates: Red Hook, NY, USA, 2012.
+
+\bibitem{ref10}
+Bahdanau, D.; Cho, K.; Bengio, Y. Neural Machine Translation by Jointly Learning to Align and Translate. In {\em Proceedings of the International Conference on Learning Representations (ICLR)}, San Diego, CA, USA, 7--9 May 2015.
+
+\bibitem{ref11}
+Jebai, A.K.; Malrait, F.; Martin, P.; Rouchon, P. Estimation of Saturation of Permanent-Magnet Synchronous Motors Through an Energy-Based Model. {\em arXiv} {\bf 2011}, arXiv:1103.2923.
+
+\bibitem{ref12}
+Perera, A.; Nilsen, R. Recursive Prediction Error Gradient-Based Algorithms and Framework to Identify PMSM Parameters Online. {\em arXiv} {\bf 2022}, arXiv:2209.05094.
+
+\bibitem{ref13}
+Kay, S.M. {\em Fundamentals of Statistical Signal Processing, Volume I: Estimation Theory}; Prentice Hall: Upper Saddle River, NJ, USA, 1993.
+
+\bibitem{ref14}
+Lee, H.; Jeong, H.; Kim, S.; Kim, S.W. Severity Estimation for Interturn Short-Circuit and Demagnetization Faults through Self-Attention Network. {\em Sensors} {\bf 2022}, {\em 22}, 4639. \url{https://doi.org/10.3390/s22124639}.
+
+\bibitem{ref15}
+Mazaheri-Tehrani, E.; Faiz, J.; Garaei, S.; Kalhor, A.; Lai, C. Physics-Informed Neural Network Approach to Diagnosing Uniform Demagnetization Faults in Permanent Magnet Synchronous Machines. {\em IEEE Access} {\bf 2025}, {\em 13}, 190933--190946. \url{https://doi.org/10.1109/ACCESS.2025.3627638}.
+
+\bibitem{ref16}
+Wang, Q.; Michau, G.; Fink, O. Domain Adaptive Transfer Learning for Fault Diagnosis. {\em arXiv} {\bf 2019}, arXiv:1905.06004. \url{https://doi.org/10.48550/arXiv.1905.06004}.
+
+\bibitem{ref17}
+Krishnapriyan, A.S.; Gholami, A.; Zhe, S.; Kirby, R.M.; Mahoney, M.W. Characterizing Possible Failure Modes in Physics-Informed Neural Networks. {\em arXiv} {\bf 2021}, arXiv:2109.01050. \url{https://doi.org/10.48550/arXiv.2109.01050}.
+
+\bibitem{ref18}
+Bischof, R.; Kraus, M. Multi-Objective Loss Balancing for Physics-Informed Deep Learning. {\em arXiv} {\bf 2021}, arXiv:2110.09813. \url{https://doi.org/10.48550/arXiv.2110.09813}.
+
+\end{thebibliography}
+
+\PublishersNote{}
+\end{document}
+

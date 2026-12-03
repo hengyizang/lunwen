@@ -1,0 +1,23 @@
+model,scope,n,RMSE,bias,within3,within10,R2
+swt_medians,all covered,1038,0.7626,0.1958,57.9,85.7,0.3056
+swt_medians,Aluminium Alloy,297,1.0739,0.4407,35.4,70.0,-0.1241
+swt_medians,Carbon and Alloy Steel,441,0.6029,0.1986,70.3,92.5,0.4675
+swt_medians,Copper Alloy,69,0.4164,-0.1815,62.3,100.0,0.525
+swt_medians,Nickel-Based Alloy,16,0.7762,-0.2593,50.0,75.0,-0.3989
+swt_medians,Stainless Steel,143,0.4706,-0.0245,70.6,96.5,0.4468
+swt_medians,Titanium Alloy,72,0.8121,0.0687,47.2,76.4,-0.2572
+fs_medians,all covered,1040,0.674,-0.433,53.1,88.3,0.4566
+fs_medians,Aluminium Alloy,297,0.7309,-0.491,41.8,86.9,0.4792
+fs_medians,Carbon and Alloy Steel,441,0.5571,-0.2816,71.7,94.1,0.5453
+fs_medians,Copper Alloy,69,1.0429,-0.95,10.1,62.3,-1.9799
+fs_medians,Nickel-Based Alloy,18,0.7587,-0.6664,33.3,77.8,-0.3053
+fs_medians,Stainless Steel,143,0.6881,-0.5351,38.5,87.4,-0.1826
+fs_medians,Titanium Alloy,72,0.574,-0.3646,61.1,87.5,0.3719
+swt_uml,all covered,810,0.9747,0.4886,47.3,78.1,-0.0131
+swt_uml,Aluminium Alloy,297,1.3003,0.7308,36.0,63.0,-0.6481
+swt_uml,Carbon and Alloy Steel,441,0.7174,0.4145,55.1,88.9,0.2462
+swt_uml,Titanium Alloy,72,0.7493,-0.0572,45.8,75.0,-0.0703
+fs_uml,all covered,810,0.6288,-0.2474,66.3,89.9,0.5784
+fs_uml,Aluminium Alloy,297,0.719,-0.4155,44.8,85.5,0.4961
+fs_uml,Carbon and Alloy Steel,441,0.5425,-0.079,83.9,94.3,0.569
+fs_uml,Titanium Alloy,72,0.7163,-0.585,47.2,80.6,0.0219

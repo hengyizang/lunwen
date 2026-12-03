@@ -1,0 +1,17 @@
+MAE,config,family,macro_RMSE,median_domain_RMSE,n_eval,n_feats,pooled_R2,pooled_RMSE,within3
+0.562,FS only,ablation,0.697,0.652,1152,1.0,0.41,0.706,51.0
+0.569,SWT only,ablation,0.711,0.678,1152,1.0,0.387,0.719,50.5
+0.556,FS + SWT,ablation,0.686,0.679,1152,2.0,0.42,0.7,49.6
+0.57,Path only (no CP),ablation,0.716,0.671,1152,8.0,0.378,0.725,50.9
+0.651,Properties only,ablation,0.771,0.816,1152,6.0,0.196,0.824,44.2
+0.407,Physics backbone,ablation,0.5,0.473,1152,16.0,0.652,0.542,67.6
+0.545,FS-Basquin,classic,0.657,0.663,1152,1.0,0.419,0.7,53.5
+0.553,SWT-Basquin,classic,0.676,0.647,1152,1.0,0.415,0.703,53.6
+0.545,FS+SWT (OLS),classic,0.658,0.623,1152,2.0,0.425,0.696,54.1
+0.54,FS-Basquin + mode,classic,0.657,0.658,1152,2.0,0.436,0.69,52.7
+0.534,SWT-Basquin + mode,classic,0.661,0.656,1152,2.0,0.452,0.68,53.7
+0.536,FS+SWT (OLS) + mode,classic,0.657,0.649,1152,3.0,0.447,0.683,53.2
+0.4073,XGBoost,reference,,,1152,,0.6521,0.5419,67.6215
+0.4615,RandomForest,reference,,,1152,,0.5720000000000001,0.601,60.1562
+0.4366,hybrid-ens3,reference,,,1152,,0.574,0.5997,66.4062
+0.5113,cnnbigru-ens3,reference,,,1152,,0.4515,0.6804,58.941

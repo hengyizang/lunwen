@@ -1,0 +1,72 @@
+
+=== train_v2 ===
+  loaded N=3000  n_motor=600  X_ref(3000, 300, 5)  dtype=float32
+  X_diag mean=0.086 std=0.487 | heavy-fault ratio=0.194
+  X_ref: max|.|=1.802 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 750, 'speed_ramp': 600, 'load_step': 600, 'load_ramp': 450, 'voltage_step': 600}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=1.998  p50=1.961  p90=2.144  worst=2.185
+  worst mean residual = 2.185 (limit 1000000000) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_mild_harmonic/train.pt (34.48 MB)
+
+=== val_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.086 std=0.490 | heavy-fault ratio=0.196
+  X_ref: max|.|=1.733 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=2.024  p50=2.017  p90=2.130  worst=2.222
+  worst mean residual = 2.222 (limit 1000000000) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_mild_harmonic/val.pt (5.75 MB)
+
+=== test_id_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.087 std=0.493 | heavy-fault ratio=0.186
+  X_ref: max|.|=1.824 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=1.981  p50=1.997  p90=2.094  worst=2.107
+  worst mean residual = 2.107 (limit 1000000000) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_mild_harmonic/test_id.pt (5.75 MB)
+
+=== test_ood_mid_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.084 std=0.494 | heavy-fault ratio=0.182
+  X_ref: max|.|=2.112 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=2.003  p50=2.022  p90=2.214  worst=2.323
+  worst mean residual = 2.323 (limit 1000000000) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_mild_harmonic/test_ood_mid.pt (5.75 MB)
+
+=== test_ood_far_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.075 std=0.516 | heavy-fault ratio=0.196
+  X_ref: max|.|=2.439 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=2.050  p50=2.071  p90=2.419  worst=2.442
+  worst mean residual = 2.442 (limit 1000000000) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_mild_harmonic/test_ood_far.pt (5.75 MB)
+
+=== test_ood_xtm_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.090 std=0.507 | heavy-fault ratio=0.226
+  X_ref: max|.|=3.250 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=2.039  p50=2.076  p90=2.350  worst=2.449
+  worst mean residual = 2.449 (limit 1000000000) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_mild_harmonic/test_ood_xtm.pt (5.75 MB)
+
+=== test_ood_ext_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.088 std=0.539 | heavy-fault ratio=0.222
+  X_ref: max|.|=4.358 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=2.187  p50=2.350  p90=2.455  worst=2.459
+  worst mean residual = 2.459 (limit 1000000000) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_mild_harmonic/test_ood_ext.pt (5.75 MB)
+
+Done.

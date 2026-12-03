@@ -1,0 +1,26 @@
+method,bucket,max_offset_percent,MAE
+Deployable fusion,ID,10,0.021
+Deployable fusion,mid,20,0.0334
+Deployable fusion,far,30,0.05
+Deployable fusion,xtm,40,0.0612
+Deployable fusion,ext,50,0.0799
+PINN(v15),ID,10,0.0245
+PINN(v15),mid,20,0.0387
+PINN(v15),far,30,0.0562
+PINN(v15),xtm,40,0.069
+PINN(v15),ext,50,0.0889
+AttnLSTM,ID,10,0.0243
+AttnLSTM,mid,20,0.0375
+AttnLSTM,far,30,0.0569
+AttnLSTM,xtm,40,0.071
+AttnLSTM,ext,50,0.0914
+SASEN,ID,10,0.0211
+SASEN,mid,20,0.0305
+SASEN,far,30,0.047
+SASEN,xtm,40,0.0614
+SASEN,ext,50,0.0804
+Demag-PINN,ID,10,0.0332
+Demag-PINN,mid,20,0.0505
+Demag-PINN,far,30,0.071
+Demag-PINN,xtm,40,0.0905
+Demag-PINN,ext,50,0.1063

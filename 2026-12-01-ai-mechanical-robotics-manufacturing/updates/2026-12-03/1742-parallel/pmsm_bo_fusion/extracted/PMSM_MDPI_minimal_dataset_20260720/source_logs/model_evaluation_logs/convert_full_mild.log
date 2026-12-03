@@ -1,0 +1,72 @@
+
+=== train_v2 ===
+  loaded N=3000  n_motor=600  X_ref(3000, 300, 5)  dtype=float32
+  X_diag mean=0.086 std=0.486 | heavy-fault ratio=0.194
+  X_ref: max|.|=1.798 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 750, 'speed_ramp': 600, 'load_step': 600, 'load_ramp': 450, 'voltage_step': 600}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=0.912  p50=0.901  p90=0.970  worst=0.991
+  worst mean residual = 0.991 (limit 1000000000) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_mild/train.pt (34.48 MB)
+
+=== val_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.086 std=0.490 | heavy-fault ratio=0.196
+  X_ref: max|.|=1.730 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=0.935  p50=0.951  p90=0.990  worst=0.992
+  worst mean residual = 0.992 (limit 1000000000) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_mild/val.pt (5.75 MB)
+
+=== test_id_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.087 std=0.493 | heavy-fault ratio=0.186
+  X_ref: max|.|=1.822 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=0.924  p50=0.934  p90=0.957  worst=0.985
+  worst mean residual = 0.985 (limit 1000000000) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_mild/test_id.pt (5.75 MB)
+
+=== test_ood_mid_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.084 std=0.493 | heavy-fault ratio=0.182
+  X_ref: max|.|=2.109 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=0.915  p50=0.984  p90=1.013  worst=1.019
+  worst mean residual = 1.019 (limit 1000000000) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_mild/test_ood_mid.pt (5.75 MB)
+
+=== test_ood_far_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.075 std=0.516 | heavy-fault ratio=0.196
+  X_ref: max|.|=2.428 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=0.942  p50=0.984  p90=1.075  worst=1.108
+  worst mean residual = 1.108 (limit 1000000000) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_mild/test_ood_far.pt (5.75 MB)
+
+=== test_ood_xtm_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.090 std=0.506 | heavy-fault ratio=0.226
+  X_ref: max|.|=3.246 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=1.020  p50=1.033  p90=1.143  worst=1.180
+  worst mean residual = 1.180 (limit 1000000000) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_mild/test_ood_xtm.pt (5.75 MB)
+
+=== test_ood_ext_v2 ===
+  loaded N=500  n_motor=100  X_ref(500, 300, 5)  dtype=float32
+  X_diag mean=0.088 std=0.539 | heavy-fault ratio=0.222
+  X_ref: max|.|=4.350 (worst ch=i_d), >|5|: 0.0000% points / 0.00% windows
+  disturbance: {'speed_step': 125, 'speed_ramp': 100, 'load_step': 100, 'load_ramp': 75, 'voltage_step': 100}
+  Physics residual (X_ref, nominal-L) on 8 samples:
+    mean=1.048  p50=1.118  p90=1.179  worst=1.216
+  worst mean residual = 1.216 (limit 1000000000) -> OK
+  wrote /Users/jingkai/Downloads/v2prime_pilot 4/pt_kit/full_mild/test_ood_ext.pt (5.75 MB)
+
+Done.

@@ -1,0 +1,16 @@
+{
+ "material": "1Cr18Ni9T",
+ "n_te": 14,
+ "torch": "1.13.1+cpu",
+ "started": "07:17:01",
+ "hybrid_ens3_maxabs": 8.881784197001252e-16,
+ "cnnbigru_single_maxabs": 8.881784197001252e-16,
+ "G1": "PASS",
+ "finished": "07:29:10",
+ "chunk": 0,
+ "hybrid_ens3_vs_chunk_maxabs": 0.0,
+ "hybrid_ens3_vs_chunk_ndiff": 0,
+ "cnnbigru_m0_vs_chunk_maxabs": 0.0,
+ "cnnbigru_m0_vs_chunk_ndiff": 0,
+ "note": "compared with the original v4 chunk files; the merged files differ by <=1 ulp because 04_merge_ensemble.py re-parsed the chunks with pandas' default parser"
+}

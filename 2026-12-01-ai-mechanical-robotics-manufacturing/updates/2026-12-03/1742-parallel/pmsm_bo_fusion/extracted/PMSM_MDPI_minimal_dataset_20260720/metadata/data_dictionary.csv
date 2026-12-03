@@ -1,0 +1,15 @@
+name,definition,unit_or_scale
+eps_R,Normalized stator-resistance fault severity,per-unit
+eps_psi,Normalized permanent-magnet flux weakening severity,per-unit
+MAE,Mean absolute error of the reported severity variable,per-unit severity
+MAE_total,0.5*(MAE_R+MAE_psi),per-unit severity
+ID,in-domain test bucket with motor parameter offsets up to +/-10%,bucket
+mid,OOD bucket with offsets up to +/-20%,bucket
+far,OOD bucket with offsets up to +/-30%,bucket
+xtm,OOD bucket with offsets up to +/-40%,bucket
+ext,OOD bucket with offsets up to +/-50%,bucket
+alpha_R,BO-selected trust weight for the physics branch in the resistance channel,"unitless in [0,1]"
+alpha_psi,BO-selected trust weight for the physics branch in the flux channel,"unitless in [0,1]"
+sin(theta_R),Orthogonal component of the resistance regressor after projection away from inductance regressors,unitless
+CRLB std floor,Unbiased Cramer-Rao lower-bound standard deviation for eps_R,per-unit severity
+gradient cosine,Cosine similarity between the measured gradient and the ideal channel direction,unitless

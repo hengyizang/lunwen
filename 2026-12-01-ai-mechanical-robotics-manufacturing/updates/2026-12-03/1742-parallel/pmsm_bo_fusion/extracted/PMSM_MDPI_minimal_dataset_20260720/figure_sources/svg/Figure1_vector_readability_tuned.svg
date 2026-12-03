@@ -1,0 +1,349 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1548 566" font-family="'Times New Roman','Liberation Serif',serif">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,3 L0,6 Z" fill="#000000"/></marker></defs>
+<rect x="0" y="0" width="1548" height="566" fill="#ffffff"/>
+<text x="14.00" y="65.60" font-family="'Times New Roman','Liberation Serif',serif" font-size="23.50" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">X</text>
+<text x="29.89" y="69.12" font-family="'Times New Roman','Liberation Serif',serif" font-size="16.00" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">ref</text>
+<text x="48.41" y="65.60" font-family="'Times New Roman','Liberation Serif',serif" font-size="23.50" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">: healthy reference</text>
+<text x="14.00" y="89.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="16.00" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">ℝ</text>
+<text x="25.67" y="83.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="11.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">300×5</text>
+<text x="52.59" y="89.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="16.00" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">, ε = [0, 0]</text>
+<rect x="14.00" y="100.00" width="177.77" height="92.00" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.1"/>
+<line x1="41.25" y1="100.00" x2="41.25" y2="192.00" stroke="#000000" stroke-width="0.7"/>
+<line x1="71.36" y1="100.00" x2="71.36" y2="192.00" stroke="#000000" stroke-width="0.7"/>
+<line x1="101.46" y1="100.00" x2="101.46" y2="192.00" stroke="#000000" stroke-width="0.7"/>
+<line x1="131.57" y1="100.00" x2="131.57" y2="192.00" stroke="#000000" stroke-width="0.7"/>
+<line x1="161.67" y1="100.00" x2="161.67" y2="192.00" stroke="#000000" stroke-width="0.7"/>
+<line x1="14.00" y1="124.50" x2="191.77" y2="124.50" stroke="#000000" stroke-width="0.9"/>
+<line x1="41.25" y1="147.00" x2="191.77" y2="147.00" stroke="#000000" stroke-width="0.55"/>
+<line x1="41.25" y1="169.50" x2="191.77" y2="169.50" stroke="#000000" stroke-width="0.55"/>
+<text x="24.20" y="116.66" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">t</text>
+<text x="28.23" y="118.98" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.80" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">i</text>
+<text x="49.45" y="116.66" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.20" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">u</text>
+<text x="57.51" y="118.98" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.80" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">d</text>
+<text x="79.56" y="116.66" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.20" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">u</text>
+<text x="87.62" y="118.98" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.80" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">q</text>
+<text x="111.68" y="116.66" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.20" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">i</text>
+<text x="115.71" y="118.98" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.80" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">d</text>
+<text x="141.78" y="116.66" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.20" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">i</text>
+<text x="145.81" y="118.98" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.80" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">q</text>
+<text x="169.17" y="116.66" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.20" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">ω</text>
+<text x="179.77" y="118.98" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.80" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">e</text>
+<text x="49.50" y="162.60" font-family="'Times New Roman','Liberation Serif',serif" font-size="18.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">⋮</text>
+<text x="79.60" y="162.60" font-family="'Times New Roman','Liberation Serif',serif" font-size="18.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">⋮</text>
+<text x="109.71" y="162.60" font-family="'Times New Roman','Liberation Serif',serif" font-size="18.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">⋮</text>
+<text x="139.81" y="162.60" font-family="'Times New Roman','Liberation Serif',serif" font-size="18.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">⋮</text>
+<text x="169.92" y="162.60" font-family="'Times New Roman','Liberation Serif',serif" font-size="18.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">⋮</text>
+<text x="18.00" y="181.88" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">t</text>
+<text x="22.03" y="184.19" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.80" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">300</text>
+<text x="14.00" y="212.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="17.00" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">same motor and excitation</text>
+<rect x="6.00" y="40.00" width="247.16" height="184.00" rx="4" fill="none" stroke="#000000" stroke-width="1.1"/>
+<text x="14.00" y="265.60" font-family="'Times New Roman','Liberation Serif',serif" font-size="22.00" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">X</text>
+<text x="29.89" y="269.12" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.00" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">diag</text>
+<text x="56.00" y="265.60" font-family="'Times New Roman','Liberation Serif',serif" font-size="21.00" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">: diagnostic window</text>
+<text x="14.00" y="289.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="16.00" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">ℝ</text>
+<text x="25.67" y="283.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="11.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">300×5</text>
+<text x="52.59" y="289.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="16.00" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">, contains fault</text>
+<rect x="14.00" y="300.00" width="177.77" height="92.00" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.1"/>
+<line x1="41.25" y1="300.00" x2="41.25" y2="392.00" stroke="#000000" stroke-width="0.7"/>
+<line x1="71.36" y1="300.00" x2="71.36" y2="392.00" stroke="#000000" stroke-width="0.7"/>
+<line x1="101.46" y1="300.00" x2="101.46" y2="392.00" stroke="#000000" stroke-width="0.7"/>
+<line x1="131.57" y1="300.00" x2="131.57" y2="392.00" stroke="#000000" stroke-width="0.7"/>
+<line x1="161.67" y1="300.00" x2="161.67" y2="392.00" stroke="#000000" stroke-width="0.7"/>
+<line x1="14.00" y1="324.50" x2="191.77" y2="324.50" stroke="#000000" stroke-width="0.9"/>
+<line x1="41.25" y1="347.00" x2="191.77" y2="347.00" stroke="#000000" stroke-width="0.55"/>
+<line x1="41.25" y1="369.50" x2="191.77" y2="369.50" stroke="#000000" stroke-width="0.55"/>
+<text x="24.20" y="316.66" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">t</text>
+<text x="28.23" y="318.98" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.80" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">i</text>
+<text x="49.45" y="316.66" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.20" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">u</text>
+<text x="57.51" y="318.98" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.80" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">d</text>
+<text x="79.56" y="316.66" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.20" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">u</text>
+<text x="87.62" y="318.98" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.80" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">q</text>
+<text x="111.68" y="316.66" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.20" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">i</text>
+<text x="115.71" y="318.98" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.80" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">d</text>
+<text x="141.78" y="316.66" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.20" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">i</text>
+<text x="145.81" y="318.98" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.80" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">q</text>
+<text x="169.17" y="316.66" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.20" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">ω</text>
+<text x="179.77" y="318.98" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.80" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">e</text>
+<text x="49.50" y="362.60" font-family="'Times New Roman','Liberation Serif',serif" font-size="18.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">⋮</text>
+<text x="79.60" y="362.60" font-family="'Times New Roman','Liberation Serif',serif" font-size="18.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">⋮</text>
+<text x="109.71" y="362.60" font-family="'Times New Roman','Liberation Serif',serif" font-size="18.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">⋮</text>
+<text x="139.81" y="362.60" font-family="'Times New Roman','Liberation Serif',serif" font-size="18.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">⋮</text>
+<text x="169.92" y="362.60" font-family="'Times New Roman','Liberation Serif',serif" font-size="18.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">⋮</text>
+<text x="18.00" y="381.88" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">t</text>
+<text x="22.03" y="384.19" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.80" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">300</text>
+<text x="14.00" y="412.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="17.00" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">diagnostic sequence</text>
+<rect x="6.00" y="240.00" width="247.16" height="184.00" rx="4" fill="none" stroke="#000000" stroke-width="1.1"/>
+<rect x="6.00" y="440.00" width="247.16" height="103.00" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.1"/>
+<text x="14.00" y="465.60" font-family="'Times New Roman','Liberation Serif',serif" font-size="23.50" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">Ground-truth answer</text>
+<text x="14.00" y="489.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.50" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ε = [</text>
+<text x="43.37" y="489.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.50" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ε</text>
+<text x="49.28" y="491.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="11.10" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">R</text>
+<text x="55.70" y="489.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.50" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">, ε</text>
+<text x="69.11" y="491.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="11.10" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ψ</text>
+<text x="75.63" y="489.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.50" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">]</text>
+<text x="81.47" y="483.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="11.10" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">T</text>
+<text x="14.00" y="510.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.50" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">used only for supervised loss / MAE</text>
+<text x="14.00" y="531.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.50" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">not an inference input</text>
+<text x="6.00" y="563.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="14.50" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">per-unit channels: [u</text>
+<text x="125.70" y="565.32" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.15" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">d</text>
+<text x="130.77" y="563.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="14.50" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">, u</text>
+<text x="145.27" y="565.32" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.15" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">q</text>
+<text x="150.35" y="563.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="14.50" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">, i</text>
+<text x="161.63" y="565.32" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.15" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">d</text>
+<text x="166.70" y="563.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="14.50" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">, i</text>
+<text x="177.98" y="565.32" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.15" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">q</text>
+<text x="183.05" y="563.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="14.50" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">, ω</text>
+<text x="199.85" y="565.32" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.15" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">e</text>
+<text x="204.35" y="563.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="14.50" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">]</text>
+<path d="M 263.2 44.0 q 9 0 9 12 L 272.2 279.5 q 0 12 9 12 q -9 0 -9 12 L 272.2 527.0 q 0 12 -9 12" fill="none" stroke="#000000" stroke-width="1.5"/>
+<text x="278.16" y="298.54" font-family="'Times New Roman','Liberation Serif',serif" font-size="22.00" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">Data</text>
+<text x="339.37" y="86.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="20.20" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">Physics-informed branch</text>
+<text x="339.37" y="356.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="22.00" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">Data-driven branch</text>
+<rect x="339.40" y="96.50" width="213.40" height="113.00" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.1"/>
+<text x="347.37" y="122.10" font-family="'Times New Roman','Liberation Serif',serif" font-size="20.80" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">Integral-LS observer</text>
+<text x="347.37" y="145.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">input: X</text>
+<text x="396.96" y="147.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">ref</text>
+<text x="347.37" y="166.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">weighted integral least squares</text>
+<text x="347.37" y="187.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">θ = (A</text>
+<path d="M 347.76 178.20 L 351.06 176.40 L 354.36 178.20" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="386.52" y="182.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">T</text>
+<text x="392.36" y="187.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">WA)</text>
+<text x="417.96" y="182.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">−1</text>
+<text x="430.30" y="187.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">A</text>
+<text x="439.46" y="182.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">T</text>
+<text x="445.30" y="187.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">Wb</text>
+<rect x="576.70" y="77.50" width="140.50" height="68.00" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.1"/>
+<text x="584.73" y="103.10" font-family="'Times New Roman','Liberation Serif',serif" font-size="23.50" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">Δ features</text>
+<path d="M 586.79 89.46 L 591.63 86.82 L 596.47 89.46" fill="none" stroke="#000000" stroke-width="1.10" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="584.73" y="126.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">[Δ</text>
+<path d="M 591.67 117.20 L 594.97 115.40 L 598.27 117.20" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="599.37" y="128.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">R</text>
+<text x="605.79" y="126.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">, Δ</text>
+<path d="M 614.39 117.20 L 617.69 115.40 L 620.99 117.20" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="621.82" y="128.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">Ld</text>
+<text x="632.91" y="126.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">, Δ</text>
+<path d="M 641.51 117.20 L 644.81 115.40 L 648.11 117.20" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="648.94" y="128.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">Lq</text>
+<text x="660.03" y="126.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">, Δ</text>
+<path d="M 668.63 117.20 L 671.93 115.40 L 675.23 117.20" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="676.06" y="128.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ψ</text>
+<text x="682.58" y="126.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">]</text>
+<text x="688.42" y="121.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">T</text>
+<rect x="576.70" y="157.50" width="140.50" height="68.00" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.1"/>
+<text x="584.73" y="183.10" font-family="'Times New Roman','Liberation Serif',serif" font-size="20.70" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">θ parameters</text>
+<path d="M 585.63 169.46 L 590.47 166.82 L 595.31 169.46" fill="none" stroke="#000000" stroke-width="1.10" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="584.73" y="206.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">[R</text>
+<path d="M 591.85 197.20 L 595.15 195.40 L 598.45 197.20" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="599.73" y="208.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">s</text>
+<text x="603.82" y="206.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">, L</text>
+<path d="M 612.19 197.20 L 615.49 195.40 L 618.79 197.20" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="619.66" y="208.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">d</text>
+<text x="624.91" y="206.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">, L</text>
+<path d="M 633.28 197.20 L 636.58 195.40 L 639.88 197.20" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="640.75" y="208.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">q</text>
+<text x="646.00" y="206.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">, ψ</text>
+<path d="M 654.86 197.20 L 658.16 195.40 L 661.46 197.20" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="662.82" y="208.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">f</text>
+<text x="665.73" y="206.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">]</text>
+<text x="671.57" y="201.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">T</text>
+<rect x="747.20" y="96.50" width="175.10" height="113.00" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.1"/>
+<text x="755.23" y="122.10" font-family="'Times New Roman','Liberation Serif',serif" font-size="23.50" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">PINN-LSTM</text>
+<text x="755.23" y="145.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">X</text>
+<text x="766.06" y="147.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">pair</text>
+<text x="782.38" y="145.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve"> + Δ features</text>
+<path d="M 799.87 136.20 L 803.17 134.40 L 806.47 136.20" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="755.23" y="166.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">LSTM severity head</text>
+<text x="755.23" y="187.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">L</text>
+<text x="763.57" y="189.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">data</text>
+<text x="782.24" y="187.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve"> + λ</text>
+<text x="806.36" y="189.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">phys</text>
+<text x="825.60" y="187.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve"> L</text>
+<text x="837.69" y="189.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">dq</text>
+<rect x="946.40" y="117.50" width="159.80" height="70.00" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.1"/>
+<text x="954.36" y="143.10" font-family="'Times New Roman','Liberation Serif',serif" font-size="22.00" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">Physics pred.</text>
+<text x="954.36" y="166.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ε</text>
+<path d="M 954.02 157.20 L 957.32 155.40 L 960.62 157.20" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="960.27" y="161.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">P</text>
+<text x="966.69" y="166.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve"> = [</text>
+<text x="990.15" y="166.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ε</text>
+<path d="M 989.80 157.20 L 993.10 155.40 L 996.40 157.20" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="996.06" y="161.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">P</text>
+<text x="1002.47" y="168.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">R</text>
+<text x="1008.88" y="166.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">, ε</text>
+<path d="M 1016.04 157.20 L 1019.34 155.40 L 1022.64 157.20" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1022.29" y="161.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">P</text>
+<text x="1028.71" y="168.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ψ</text>
+<text x="1035.23" y="166.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">]</text>
+<text x="1041.07" y="161.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">T</text>
+<rect x="339.40" y="377.00" width="213.40" height="94.00" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.1"/>
+<text x="347.37" y="402.60" font-family="'Times New Roman','Liberation Serif',serif" font-size="23.50" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">Paired sequence</text>
+<text x="347.37" y="426.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">X</text>
+<text x="356.53" y="428.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">pair</text>
+<text x="374.04" y="426.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve"> = concat(X</text>
+<text x="445.80" y="428.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ref</text>
+<text x="457.08" y="426.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">, X</text>
+<text x="473.74" y="428.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">diag</text>
+<text x="492.40" y="426.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">)</text>
+<text x="347.37" y="447.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">ℝ</text>
+<text x="359.04" y="441.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">300×10</text>
+<rect x="747.20" y="366.50" width="175.10" height="114.00" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.1"/>
+<text x="755.23" y="392.10" font-family="'Times New Roman','Liberation Serif',serif" font-size="21.20" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">Attention-LSTM</text>
+<text x="755.23" y="415.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">LSTM encoder</text>
+<text x="755.23" y="436.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="14.40" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">temporal attention pooling</text>
+<text x="755.23" y="457.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">severity head</text>
+<rect x="946.40" y="387.50" width="159.80" height="70.00" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.1"/>
+<text x="954.36" y="413.10" font-family="'Times New Roman','Liberation Serif',serif" font-size="22.00" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">Attention pred.</text>
+<text x="954.36" y="436.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ε</text>
+<path d="M 954.02 427.20 L 957.32 425.40 L 960.62 427.20" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="960.27" y="431.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">A</text>
+<text x="966.69" y="436.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve"> = [</text>
+<text x="990.15" y="436.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ε</text>
+<path d="M 989.80 427.20 L 993.10 425.40 L 996.40 427.20" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="996.06" y="431.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">A</text>
+<text x="1002.47" y="438.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">R</text>
+<text x="1008.88" y="436.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">, ε</text>
+<path d="M 1016.04 427.20 L 1019.34 425.40 L 1022.64 427.20" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1022.29" y="431.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">A</text>
+<text x="1028.71" y="438.90" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ψ</text>
+<text x="1035.23" y="436.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">]</text>
+<text x="1041.07" y="431.40" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">T</text>
+<path d="M 275.16 148.00 L 335.37 148.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 275.16 418.00 L 335.37 418.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 552.73 148.00 L 564.73 148.00 L 564.73 108.00 L 572.73 108.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 564.73 148.00 L 564.73 188.00 L 572.73 188.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 717.23 108.00 L 732.23 108.00 L 732.23 138.00 L 743.23 138.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 717.23 188.00 L 732.23 188.00 L 732.23 158.00 L 743.23 158.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 922.36 148.00 L 942.36 148.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 1106.17 148.00 L 1126.17 148.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 552.73 418.00 L 743.23 418.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 922.36 418.00 L 942.36 418.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 1106.17 418.00 L 1126.17 418.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<rect x="1130.17" y="60.00" width="370.01" height="440.00" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="1213.00" y="80.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="21.60" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">Channel-wise BO fusion</text>
+<text x="1207.19" y="97.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="14.00" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">BO selects α</text>
+<text x="1280.84" y="99.32" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">R</text>
+<text x="1287.61" y="97.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="14.00" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve"> and α</text>
+<text x="1323.39" y="99.32" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">ψ</text>
+<text x="1329.74" y="97.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="14.00" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve"> from validation</text>
+<rect x="1142.17" y="110.00" width="150.56" height="348.00" rx="5" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="1150.17" y="125.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.20" font-weight="700" font-style="normal" fill="#000000" xml:space="preserve">Branch predictions</text>
+<rect x="1150.20" y="131.00" width="134.60" height="34.00" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="1171.18" y="152.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ε</text>
+<path d="M 1170.84 143.50 L 1174.14 141.70 L 1177.44 143.50" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1177.09" y="147.70" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">P</text>
+<text x="1183.51" y="152.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve"> = [</text>
+<text x="1206.97" y="152.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ε</text>
+<path d="M 1206.62 143.50 L 1209.92 141.70 L 1213.22 143.50" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1212.88" y="147.70" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">P</text>
+<text x="1219.29" y="155.20" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">R</text>
+<text x="1225.70" y="152.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">, ε</text>
+<path d="M 1232.86 143.50 L 1236.16 141.70 L 1239.46 143.50" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1239.11" y="147.70" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">P</text>
+<text x="1245.53" y="155.20" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ψ</text>
+<text x="1252.05" y="152.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">]</text>
+<text x="1257.89" y="147.70" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">T</text>
+<rect x="1150.20" y="401.00" width="134.60" height="34.00" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="1171.18" y="422.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ε</text>
+<path d="M 1170.84 413.50 L 1174.14 411.70 L 1177.44 413.50" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1177.09" y="417.70" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">A</text>
+<text x="1183.51" y="422.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve"> = [</text>
+<text x="1206.97" y="422.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ε</text>
+<path d="M 1206.62 413.50 L 1209.92 411.70 L 1213.22 413.50" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1212.88" y="417.70" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">A</text>
+<text x="1219.29" y="425.20" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">R</text>
+<text x="1225.70" y="422.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">, ε</text>
+<path d="M 1232.86 413.50 L 1236.16 411.70 L 1239.46 413.50" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1239.11" y="417.70" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">A</text>
+<text x="1245.53" y="425.20" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ψ</text>
+<text x="1252.05" y="422.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">]</text>
+<text x="1257.89" y="417.70" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">T</text>
+<path d="M 1130.17 148.00 L 1146.17 148.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 1130.17 418.00 L 1146.17 418.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 1284.74 148.00 L 1305.74 148.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 1284.74 418.00 L 1305.74 418.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 1313.7 114.0 L 1308.7 114.0 L 1308.7 182.0 L 1313.7 182.0" fill="none" stroke="#000000" stroke-width="1.1"/>
+<path d="M 1336.6 114.0 L 1341.6 114.0 L 1341.6 182.0 L 1336.6 182.0" fill="none" stroke="#000000" stroke-width="1.1"/>
+<text x="1315.79" y="130.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ε</text>
+<path d="M 1315.44 121.50 L 1318.74 119.70 L 1322.04 121.50" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1321.70" y="125.70" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">P</text>
+<text x="1328.11" y="133.20" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">R</text>
+<text x="1315.74" y="174.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ε</text>
+<path d="M 1315.39 165.50 L 1318.69 163.70 L 1321.99 165.50" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1321.65" y="169.70" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">P</text>
+<text x="1328.06" y="177.20" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ψ</text>
+<path d="M 1313.7 384.0 L 1308.7 384.0 L 1308.7 452.0 L 1313.7 452.0" fill="none" stroke="#000000" stroke-width="1.1"/>
+<path d="M 1336.6 384.0 L 1341.6 384.0 L 1341.6 452.0 L 1336.6 452.0" fill="none" stroke="#000000" stroke-width="1.1"/>
+<text x="1315.79" y="400.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ε</text>
+<path d="M 1315.44 391.50 L 1318.74 389.70 L 1322.04 391.50" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1321.70" y="395.70" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">A</text>
+<text x="1328.11" y="403.20" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">R</text>
+<text x="1315.74" y="444.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ε</text>
+<path d="M 1315.39 435.50 L 1318.69 433.70 L 1321.99 435.50" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1321.65" y="439.70" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">A</text>
+<text x="1328.06" y="447.20" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ψ</text>
+<rect x="1365.60" y="109.00" width="82.60" height="34.00" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="1388.49" y="130.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">α</text>
+<text x="1396.37" y="133.20" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">R</text>
+<text x="1402.78" y="130.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve"> ε</text>
+<path d="M 1406.19 121.50 L 1409.49 119.70 L 1412.79 121.50" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1412.44" y="125.70" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">P</text>
+<text x="1418.85" y="133.20" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">R</text>
+<path d="M 1341.58 126.00 L 1362.58 126.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<rect x="1365.60" y="153.00" width="82.60" height="34.00" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="1388.39" y="174.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">α</text>
+<text x="1396.26" y="177.20" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ψ</text>
+<text x="1402.78" y="174.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve"> ε</text>
+<path d="M 1406.19 165.50 L 1409.49 163.70 L 1412.79 165.50" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1412.44" y="169.70" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">P</text>
+<text x="1418.85" y="177.20" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ψ</text>
+<path d="M 1341.58 170.00 L 1362.58 170.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<rect x="1365.60" y="379.00" width="82.60" height="34.00" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="1374.69" y="400.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">(1−α</text>
+<text x="1405.18" y="403.20" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">R</text>
+<text x="1411.59" y="400.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">) ε</text>
+<path d="M 1419.99 391.50 L 1423.29 389.70 L 1426.59 391.50" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1426.25" y="395.70" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">A</text>
+<text x="1432.66" y="403.20" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">R</text>
+<path d="M 1341.58 396.00 L 1362.58 396.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<rect x="1365.60" y="423.00" width="82.60" height="34.00" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="1374.58" y="444.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">(1−α</text>
+<text x="1405.07" y="447.20" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ψ</text>
+<text x="1411.59" y="444.80" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">) ε</text>
+<path d="M 1419.99 435.50 L 1423.29 433.70 L 1426.59 435.50" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1426.25" y="439.70" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">A</text>
+<text x="1432.66" y="447.20" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve">ψ</text>
+<path d="M 1341.58 440.00 L 1362.58 440.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<text x="1283.79" y="283.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="14.00" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">weights: [α</text>
+<text x="1348.98" y="285.32" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">R</text>
+<text x="1355.75" y="283.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="14.00" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">, α</text>
+<text x="1370.59" y="285.32" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">ψ</text>
+<text x="1376.95" y="283.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="14.00" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">]</text>
+<text x="1381.77" y="278.07" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.20" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">T</text>
+<rect x="1471.20" y="114.00" width="24.00" height="24.00" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="1475.98" y="133.48" font-family="'Times New Roman','Liberation Serif',serif" font-size="24.00" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">+</text>
+<rect x="1471.20" y="428.00" width="24.00" height="24.00" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="1475.98" y="447.48" font-family="'Times New Roman','Liberation Serif',serif" font-size="24.00" font-weight="400" font-style="normal" fill="#000000" xml:space="preserve">+</text>
+<path d="M 1448.18 126.00 L 1471.18 126.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 1448.18 396.00 L 1471.18 126.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 1448.18 170.00 L 1471.18 440.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 1448.18 440.00 L 1471.18 440.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 1493.18 126.00 L 1504.18 126.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M 1493.18 440.00 L 1504.18 440.00" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+<text x="1509.18" y="134.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="25.00" font-weight="700" font-style="italic" fill="#000000" xml:space="preserve">ε</text>
+<path d="M 1508.81 119.00 L 1514.31 116.00 L 1519.81 119.00" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1519.44" y="138.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="17.50" font-weight="700" font-style="italic" fill="#000000" xml:space="preserve">R</text>
+<text x="1509.18" y="448.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="25.00" font-weight="700" font-style="italic" fill="#000000" xml:space="preserve">ε</text>
+<path d="M 1508.81 433.00 L 1514.31 430.00 L 1519.81 433.00" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1519.44" y="452.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="17.50" font-weight="700" font-style="italic" fill="#000000" xml:space="preserve">ψ</text>
+<rect x="1446.20" y="459.00" width="96.40" height="34.00" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="1458.18" y="481.10" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="700" font-style="italic" fill="#000000" xml:space="preserve">ε = [</text>
+<path d="M 1457.96 471.80 L 1461.26 470.00 L 1464.56 471.80" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1485.38" y="481.10" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="700" font-style="italic" fill="#000000" xml:space="preserve">ε</text>
+<path d="M 1485.15 471.80 L 1488.45 470.00 L 1491.75 471.80" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1491.53" y="483.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="700" font-style="italic" fill="#000000" xml:space="preserve">R</text>
+<text x="1498.53" y="481.10" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="700" font-style="italic" fill="#000000" xml:space="preserve">, ε</text>
+<path d="M 1505.81 471.80 L 1509.11 470.00 L 1512.41 471.80" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1512.19" y="483.50" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="700" font-style="italic" fill="#000000" xml:space="preserve">ψ</text>
+<text x="1519.20" y="481.10" font-family="'Times New Roman','Liberation Serif',serif" font-size="15.60" font-weight="700" font-style="italic" fill="#000000" xml:space="preserve">]</text>
+<text x="1524.19" y="476.00" font-family="'Times New Roman','Liberation Serif',serif" font-size="10.90" font-weight="700" font-style="italic" fill="#000000" xml:space="preserve">T</text>
+</svg>

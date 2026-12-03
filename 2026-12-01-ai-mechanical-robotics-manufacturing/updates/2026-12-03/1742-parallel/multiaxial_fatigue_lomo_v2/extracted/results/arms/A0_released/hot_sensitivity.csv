@@ -1,0 +1,5 @@
+R2,RMSE,evaluated_on,n,training,within3
+0.652,0.542,"audited, all (incl. 2 hot domains)",1152,all 40 materials,67.6
+0.65,0.541,"audited, room temperature only",1132,all 40 materials,67.8
+0.639,0.55,"audited, room temperature only",1132,38 room-temperature materials,67.5
+0.617,0.579,"audited, hot domains only (20 tests)",20,all 40 materials,60.0

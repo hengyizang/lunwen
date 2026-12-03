@@ -1,0 +1,16 @@
+MAE,R2,R2_sd,RMSE,model,n_eval,protocol,seeds,subset,w3
+0.2622,0.8438,0.0121,0.3709,RandomForest,234,random,5,all,85.1282
+0.2417,0.7987,0.0585,0.3344,RandomForest,183,random,5,strain,87.7596
+0.5191,0.4852,0.0454,0.6732,Ridge(physics),234,random,5,all,57.6068
+0.4998,0.2589,0.0551,0.6484,Ridge(physics),183,random,5,strain,59.7814
+0.2236,0.8679,0.0194,0.3406,XGBoost,234,random,5,all,89.7436
+0.1933,0.8264,0.081,0.3056,XGBoost,183,random,5,strain,94.2077
+0.4686,0.5576,,0.612,RandomForest,1167,lomo,1,all,59.7258
+0.4715,0.3711,,0.6104,RandomForest,914,lomo,1,strain,59.9562
+0.5475,0.4088,,0.7075,Ridge(physics),1167,lomo,1,all,53.8132
+0.5497,0.1457,,0.7114,Ridge(physics),914,lomo,1,strain,54.814
+0.4197,0.6217,,0.566,XGBoost,1167,lomo,1,all,66.9237
+0.4035,0.4911,,0.549,XGBoost,914,lomo,1,strain,69.8031
+0.5181,0.4286,,0.6956,cnnbigru-ens3,1167,lomo,1,all,58.6118
+0.5541,0.3133,,0.7625,cnnbigru,1167,lomo,1,all,56.2982
+0.4435,0.5609,,0.6097,hybrid-ens3,1167,lomo,1,all,65.8098

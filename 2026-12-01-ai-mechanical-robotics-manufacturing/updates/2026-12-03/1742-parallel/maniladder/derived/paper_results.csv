@@ -1,0 +1,9 @@
+experiment,method,data_per_task,training_budget,evaluation_unit,result,interpretation
+difficulty_calibration,50M flow-matching policy,20 demonstrations,40000 steps batch256,50 fixed-seed episodes per task,112 tasks assigned to four operational levels,best evaluation success during training determines level
+recollection_reproducibility,flow-matching policy,20 recollected demonstrations,three random seeds across all tasks,50 episodes per task,"rho 0.958±0.006; delta 5.67±0.361 pp; agreement 96.4±3.1%",only experiment with reported across-seed uncertainty
+alternative_policy,pi0.5,20 demonstrations,per-task fine-tuning,50 episodes per task,"rho 0.828; delta 12.95 pp; agreement 73.3%",difficulty is policy-dependent
+agentic_policy,GPT6-Astra,20 demonstrations plus up to20 exploration episodes,frozen foundation model and controller synthesis,50 episodes per task,"rho 0.605; delta 18.26 pp; agreement 60.9%",not input/budget matched to imitation policies
+all_task_multitask,pi0.5,20 demonstrations per task,total steps 112x single-task budget,50 episodes per task,8.6% overall versus 33.5% single-task,one joint model is much worse
+data_scaling,pi0.5 Level2 rigid tasks,20/50/100/200 demonstrations per task,100000 steps,16 tasks x50 episodes,21.4/27.8/29.6/31.8% mean success,not saturated at 200 demonstrations
+physical_validation,flow-matching policy,20 demonstrations per task,one policy per task,8 tasks x50 physical trials,"100/40/10/0 and 80/40/10/0%",400 xArm trials but only 8 of112 tasks
+

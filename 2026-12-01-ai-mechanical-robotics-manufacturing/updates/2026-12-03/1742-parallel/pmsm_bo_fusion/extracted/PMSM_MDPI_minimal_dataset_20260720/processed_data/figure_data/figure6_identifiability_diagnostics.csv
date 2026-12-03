@@ -1,0 +1,40 @@
+panel,series,bucket_or_bin,value
+A_R_degeneracy,sin(theta_R),ID,0.021
+A_R_degeneracy,sin(theta_R),far,0.026
+A_R_degeneracy,sin(theta_R),ext,0.039
+A_R_degeneracy,condition_number_scaled_by_1e6,ID,0.0141
+A_R_degeneracy,condition_number_scaled_by_1e6,far,0.0122
+A_R_degeneracy,condition_number_scaled_by_1e6,ext,0.0101
+B_CRLB,CRLB std floor,ID,0.099
+B_CRLB,CRLB std floor,far,0.083
+B_CRLB,CRLB std floor,ext,0.069
+C_offset_bins,R_MAE,0-5%,0.0249
+C_offset_bins,R_MAE,5-10%,0.0445
+C_offset_bins,R_MAE,10-15%,0.0591
+C_offset_bins,R_MAE,15-20%,0.0753
+C_offset_bins,R_MAE,20-25%,0.0747
+C_offset_bins,R_MAE,25-30%,0.1171
+C_offset_bins,psi_MAE,0-5%,0.005
+C_offset_bins,psi_MAE,5-10%,0.007
+C_offset_bins,psi_MAE,10-15%,0.01
+C_offset_bins,psi_MAE,15-20%,0.011
+C_offset_bins,psi_MAE,20-25%,0.011
+C_offset_bins,psi_MAE,25-30%,0.0179
+C_offset_bins,R_physics_gradient_cosine,0-5%,0.946
+C_offset_bins,R_physics_gradient_cosine,5-10%,0.981
+C_offset_bins,R_physics_gradient_cosine,10-15%,0.955
+C_offset_bins,R_physics_gradient_cosine,15-20%,0.72
+C_offset_bins,R_physics_gradient_cosine,20-25%,0.848
+C_offset_bins,R_physics_gradient_cosine,25-30%,0.367
+C_ID_mid_far,R_data_gradient_cosine,ID,0.93
+C_ID_mid_far,R_data_gradient_cosine,mid,0.89
+C_ID_mid_far,R_data_gradient_cosine,far,0.93
+C_ID_mid_far,R_physics_gradient_cosine,ID,0.58
+C_ID_mid_far,R_physics_gradient_cosine,mid,0.72
+C_ID_mid_far,R_physics_gradient_cosine,far,0.38
+C_ID_mid_far,psi_data_gradient_cosine,ID,0.47
+C_ID_mid_far,psi_data_gradient_cosine,mid,0.62
+C_ID_mid_far,psi_data_gradient_cosine,far,0.5
+C_ID_mid_far,psi_physics_gradient_cosine,ID,0.84
+C_ID_mid_far,psi_physics_gradient_cosine,mid,0.8
+C_ID_mid_far,psi_physics_gradient_cosine,far,0.66
