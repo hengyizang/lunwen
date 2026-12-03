@@ -1,0 +1,9 @@
+source_type,url,checked_at_shanghai,used_for,local_copy_or_output
+dataset,https://doi.org/10.25835/9xffqwnc,2026-12-03,数据身份许可创建时间与资源入口,turning/raw/package.json
+dataset_api,https://data.uni-hannover.de/api/3/action/package_show?id=multivariate-time-series-dataset-for-predicting-surface-roughness-and-dimensional-errors-in-turning,2026-12-03,CKAN资源大小时间与许可,turning/raw/package.json
+raw_data,https://data.uni-hannover.de/dataset/2b6899b5-3ff7-4a52-8f47-2dd785682312/resource/40d471dd-1f81-4bca-a332-9d6fd88be31e/download/database.h5,2026-12-03,完整HDF5结构信号切分规模和SHA-256,turning/cleaned/audit.json
+publisher,https://doi.org/10.1016/j.dib.2026.113325,2026-12-03,论文身份首次在线日方法与限制,related_publication.csv
+fulltext,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13695100/fullTextXML,2026-12-03,表1表2实验设计75件测试和局限,turning/README.md
+license,https://creativecommons.org/licenses/by/3.0/legalcode.txt,2026-12-03,数据重分发法律文本,turning/raw/LICENSE-CC-BY-3.0.txt
+derived_experiment,updates/2026-12-03/0805-shanghai/turning/clean_and_benchmark.py,2026-12-03,四模型两特征集四切分基线,turning/baseline/model_results.csv
+

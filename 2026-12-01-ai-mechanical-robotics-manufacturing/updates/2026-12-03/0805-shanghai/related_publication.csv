@@ -1,0 +1,3 @@
+title,authors,venue,doi,first_online_date,relation_to_dataset,core_paper_decision,date_caveat
+Multivariate time series dataset for predicting surface roughness and dimensional error in longitudinal turning,"Berend Denkena; Benjamin Bergmann; Henning Buhl; Dennis Kowalke; Miriam Handrup",Data in Brief,10.1016/j.dib.2026.113325,2026-10-09,"describes DOI 10.25835/9xffqwnc and proposes the data for predictive-quality ML but reports no trained AI model result",excluded from core papers because main-paper entries require an actual AI experiment,"publisher article history says available online 2026-10-09; Crossref volume/issued field says 2026-08 and is not used as first-public date"
+

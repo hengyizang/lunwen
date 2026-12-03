@@ -1,0 +1,12 @@
+issue,observed_evidence,risk_level,interpretation,recommended_control
+Independent experiment unit,"453 cuts; 18 signals and up to millions of samples within a cut",critical for sample counts,Time points/windows from one cut are dependent,Split by complete cut before any windowing
+Physical replication,"three sample IDs K0025/K0026/K0027 map one-to-one to three materials; 151 cuts each",critical for deployment,No within-material independent specimen replication,Collect multiple shafts batches dates and machines per material
+Intended 75-cut test,"paper states 75 random parameter cuts equally across materials; HDF5 has no split flag but exactly 75 singleton triples and 25 per material",medium manifest uncertainty,Strong reconstruction but still inferred rather than author-provided,Publish explicit split IDs and preserve this inference caveat
+Random cut split,"same material specimen and acquisition series occur in every fold",high,Measures interpolation within three known entities,Do not call random-fold score cross-workpiece performance
+Chronological 70/30,"within each material the earliest 70% train and latest 30% test share the same entity",medium,Controls simple time order but not specimen identity,Add independent later sessions and new workpieces
+Leave-one-material-out,"each fold holds one complete sample ID/material; only three folds",lower direct leakage but high confounding,Material change and individual specimen change cannot be separated,Use several specimens per material and nested group validation
+Feature ablation,"75-cut holdout process-only ExtraTrees Ra R² 0.9826 vs process+signals 0.9393; diameter 0.9453 vs 0.9241",high for sensor-value claims,Same-entity quality is largely predictable from designed process parameters and hardness,Always compare process-only and signal-added models
+Tool condition,"all cuts use new inserts; tool wear deliberately excluded",high external-validity risk,Results do not cover production tool aging,Collect wear trajectories and hold out complete tools
+Unlabelled artifacts,"paper identifies chip-hit acceleration overflow and possible aluminum adhesion/built-up edge without labels",medium,Models may learn or be destabilized by undocumented events,Add artifact/tool-state annotations and robust ablations
+Schema mismatch,"paper names AccX/ForceX while HDF5 uses aX/FX; all 8154 signal_source attrs say numerical_control",medium reproducibility risk,Source attribute cannot distinguish sensor modalities,Use explicit key mapping and paper Table 2 provenance
+

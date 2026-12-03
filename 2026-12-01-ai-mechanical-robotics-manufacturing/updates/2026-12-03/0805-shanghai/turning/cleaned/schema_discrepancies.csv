@@ -1,0 +1,8 @@
+paper_table_name,hdf5_name,impact
+AccX,aX,name mismatch only; cleaning script uses HDF5 keys
+AccY,aY,name mismatch only; cleaning script uses HDF5 keys
+AccZ,aZ,name mismatch only; cleaning script uses HDF5 keys
+ForceX,FX,name mismatch only; cleaning script uses HDF5 keys
+ForceY,FY,name mismatch only; cleaning script uses HDF5 keys
+ForceZ,FZ,name mismatch only; cleaning script uses HDF5 keys
+sensor versus machine source as listed in Table 2,"signal_source=numerical_control for all 8,154 signal datasets",HDF5 source attribute cannot distinguish dynamometer/accelerometer from control signals; use the paper table for provenance

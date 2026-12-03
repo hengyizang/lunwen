@@ -1,0 +1,6 @@
+candidate,direction,decision,reason,external_evidence
+Multivariate time series dataset for predicting surface roughness and dimensional error in longitudinal turning,AI × 智能制造,accepted,"2026-10-09数据论文、CC BY 3.0完整原始时序、453次真实切削和明确75件随机参数测试设计；本批可在切削单位运行并审计AI",https://doi.org/10.25835/9xffqwnc
+LangFabric,AI × 智能制造,not added,"2026-11-22高质量视觉-语言织物数据，但外部检索后核重确认已在既往核心清单交付，不重复计数",https://doi.org/10.1038/s41597-026-08651-9
+Intelligent manufacturing system and hybrid generative-attention framework for quality prediction of high-performance aluminum alloys,AI × 智能制造,rejected,"2026-11-05研究有CTGAN-SAINT-CNN实际实验，但生产数据未提供可访问原始入口，不能满足本任务数据可访问条件",https://doi.org/10.1038/s41598-026-75584-z
+Data-driven cycle time optimisation in semiconductor manufacturing using machine learning and heuristic search algorithms,AI × 智能制造,rejected,"2026-11-01有真实96台工具和RF+GA实验，但作者明确说明数据保密，不能进入数据集主清单",https://doi.org/10.1016/j.engappai.2026.116166
+
