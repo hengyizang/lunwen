@@ -1,0 +1,3 @@
+dataset,revision,last_modified_utc,live_files,live_tree_bytes,api_used_storage_bytes,semantic_units,coverage_or_delta
+SimSure-100K,a7249542ea2023905988ee7626f25f9b62b75496,2026-12-03T21:13:32.000Z,194,191727615600,221658185703,85879 public objects / 19585 articulated,+75 visual placements: objaverse_art 69 + simready 6; index/object count unchanged
+EgoSteer-Egocentric,2eb86b5844cba37b012a8aae34b9cdc48ad3dea8,2026-12-03T21:32:36.000Z,11334,1892829388960,2233375859431,3001216 episodes / 974544367 frames,egocentric_100k: 7810/7812 data parquet; 2214/7812 RGB MP4

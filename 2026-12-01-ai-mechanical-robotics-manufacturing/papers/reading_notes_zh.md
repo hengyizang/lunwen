@@ -931,3 +931,27 @@ IJCV八基线在8,004张高分辨率工业图像上最高平均AU-PRO@0.30为58.
 论文DailyAct在60个对象、130个动作、390次扰动运行上报告rigid Action SR 100%，deformable stable/component/Action SR 98.1/95.1/90.0；24-object开发集自改进在60-object测试集把SR由64.4%升至76.4%。但当前NVIDIA固定公开包实际只有761对象/280类，而论文附录描述10,000/2,500；公开仓也没有DailyAct照片、动作标注和390-run轨迹。因此资产完整可取，benchmark只部分可复现。
 
 论文2026-12-02、公开包固定2026-12-03 · [论文](https://arxiv.org/abs/2612.03411v1) · [项目](https://nvlabs.github.io/USDCraft/v2/) · [数据](https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K) · [证据包](../updates/2026-12-04/0451-parallel/usdcraft/)
+
+## P146 · OLBC：边界扩展显著降误差，但跨几何并非零样本
+
+18个CC BY 4.0子记录合计156,672个完整FEM realization。每集训练容器8,448个、独立测试256个，论文再从训练容器分出8,192/256；RIGNO learned extension在九个弹性/超弹性集上的平均误差由30.6%降至11.0%。节点不能跨split随机拆；每集仍是固定几何/材料分布，跨几何结果包含512个目标域样本微调。
+
+数据2026-01-26、arXiv 2026-02-04、ICML/PMLR 2026-07 · [PMLR](https://proceedings.mlr.press/v306/mousavi26a.html) · [数据集合](https://doi.org/10.5281/zenodo.18377370) · [证据包](../updates/2026-12-04/0524-parallel/olbc/)
+
+## P147 · Crash-box AutoGluon：高R²伴随直接test调参
+
+官方工作簿不是简单的96×76行：除7,296条双目标时序外，还有192条单目标峰值摘要。按simulation做69/12/15后，论文又在test上比较context length 15–33并选择32，因此Weighted Ensemble energy R² 0.9750与TFT displacement R² 0.9863是test-tuned结果。本批保留官方XLSX、清洗全量和六截面代表子集。
+
+数据2026-08-20、论文2026-09-22 · [论文](https://doi.org/10.3390/engproc2026157005) · [数据](https://doi.org/10.5281/zenodo.22025565) · [证据包](../updates/2026-12-04/0524-parallel/crash_box/)
+
+## P148 · STS2R：真实域完全隔离，但只有三个物理原型
+
+1,000个合成点云按10个design groups做8/2留出，67个真实扫描完全退出训练、调参和阈值校准。PointMLP/PointNet++/PointNet在合成验证IoU为92.86/94.30/67.95%，真实测试降至29.62/15.90/26.73%。真实67次扫描嵌套于3个物理鞋面，统计不确定性必须按prototype而非scan处理。
+
+v1 2026-04-12、v2 2026-08-25、论文2026-10-01 · [论文](https://doi.org/10.1038/s41597-026-08268-y) · [v2数据](https://doi.org/10.5281/zenodo.22076622) · [证据包](../updates/2026-12-04/0524-parallel/sts2r/)
+
+## P149 · ISP-AD：真实工业缺陷丰富，patch数量不等于独立工件
+
+三模态数据含312,674个normal和246,375个defect patch，其中真实缺陷711个。ConvNeXt-Tiny仅注入10个真实缺陷即达MCC 0.96，无监督方法在ASM上最佳image AUROC约85.5%、pixel PRO低至4.0–4.5%。原始采集样本先分组是积极控制，但test patch以stride 160重叠、无validation且optimal-F1阈值来源不清；559,049不能解释为独立生产件。
+
+数据2025-03-10、论文2026-01-31 · [论文](https://doi.org/10.1007/s10845-025-02778-z) · [数据](https://doi.org/10.5281/zenodo.14911043) · [证据包](../updates/2026-12-04/0524-parallel/isp_ad/)

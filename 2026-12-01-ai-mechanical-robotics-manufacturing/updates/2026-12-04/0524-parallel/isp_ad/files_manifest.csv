@@ -1,0 +1,9 @@
+name,bytes,md5,download_url
+additional_ASM.zip,554655282,9df16fc8b764870572a285328b7f8404,https://zenodo.org/api/records/14911043/files/additional_ASM.zip/content
+README.md,7988,abcc53f2f928d7a2a2cc7e73f02c3325,https://zenodo.org/api/records/14911043/files/README.md/content
+unsupervised.zip,425983226,edfb54cb26629b53963fa08bec9e4a6b,https://zenodo.org/api/records/14911043/files/unsupervised.zip/content
+supervised_ASM.zip,5458494843,548c1e903ade648d2d379a0291accc3b,https://zenodo.org/api/records/14911043/files/supervised_ASM.zip/content
+additional_LSM_1.zip,4292880966,dd2e2ec415658d01fbef4ad873b0f8f2,https://zenodo.org/api/records/14911043/files/additional_LSM_1.zip/content
+additional_LSM_2.zip,2134110388,28074c0c63facfe5410efd34b794a9d8,https://zenodo.org/api/records/14911043/files/additional_LSM_2.zip/content
+supervised_LSM_2.zip,2022713799,9a74b548e3affbc7820747a54ad8b787,https://zenodo.org/api/records/14911043/files/supervised_LSM_2.zip/content
+supervised_LSM_1.zip,3745976563,8d315b5fb9441e0d2b90f4eebae264e8,https://zenodo.org/api/records/14911043/files/supervised_LSM_1.zip/content

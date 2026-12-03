@@ -1,0 +1,46 @@
+{
+  "configs": [
+    {
+      "repo_id": null,
+      "total_episodes": 584042,
+      "total_frames": 13770599
+    },
+    {
+      "repo_id": null,
+      "total_episodes": 1952994,
+      "total_frames": 869292000
+    },
+    {
+      "repo_id": null,
+      "total_episodes": 194225,
+      "total_frames": 47860714
+    },
+    {
+      "repo_id": null,
+      "total_episodes": 147588,
+      "total_frames": 37061953
+    },
+    {
+      "repo_id": null,
+      "total_episodes": 108077,
+      "total_frames": 4936621
+    },
+    {
+      "repo_id": null,
+      "total_episodes": 11426,
+      "total_frames": 1148545
+    },
+    {
+      "repo_id": null,
+      "total_episodes": 887,
+      "total_frames": 169881
+    },
+    {
+      "repo_id": null,
+      "total_episodes": 1977,
+      "total_frames": 304054
+    }
+  ],
+  "total_episodes": 3001216,
+  "total_frames": 974544367
+}

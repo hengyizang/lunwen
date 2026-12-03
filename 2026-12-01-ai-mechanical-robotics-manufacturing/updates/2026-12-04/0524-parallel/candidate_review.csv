@@ -1,0 +1,11 @@
+candidate,decision,reason
+OLBC 18-dataset collection,纳入D152/P146,18个固定CC BY 4.0子DOI+完整realization split+真实神经算子实验
+Crash-box AutoGluon,纳入D153/P147并严重警告,原始XLSX可取且已清洗；论文有真实AI实验但直接用test选择context length
+STS2R v2,纳入D154/P148,固定v2+group-wise synthetic split+完全隔离real test+CC BY真实点云代表原件
+ISP-AD,纳入D155/P149,固定v1.0+三模态实际AI基准+逐模态split+可核许可与文件MD5
+Real-IAD Variety,暂缓,官方HF自动门控且cardData为空；许可不可由官方页核实
+OpenNeoData_OXT,暂缓,新增6个episode文件但auto-gated且head持续移动；无法核内容/split/实验映射
+SUDA-400K,暂缓,新增5个完整part但manual gate且无许可字段
+Zenodo 24799517,排除主清单,只发布两脚本；AI实验必需的f.csv和runs.csv原始输入缺失
+TimoDS,暂缓,数据可取但未找到与固定版本闭环的已公开AI训练测试论文
+UMFDD v2,核重不新增,已作为D28/P22完整交付；本轮独立复核无新版本或新事实

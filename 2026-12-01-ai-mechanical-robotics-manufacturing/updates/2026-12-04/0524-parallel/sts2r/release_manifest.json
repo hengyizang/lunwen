@@ -1,0 +1,52 @@
+{
+  "release": "STS2R Zenodo version 2",
+  "created_utc": "2026-08-24T14:14:06.566169+00:00",
+  "figure_7_layout": true,
+  "derived_lcc_included": false,
+  "counts": {
+    "synthetic_point_clouds": 1000,
+    "real_world_scans": 67,
+    "canonical_virtual_source_templates": 60,
+    "generation_assets": 1126,
+    "shoe_upper_material_and_texture_images": 319,
+    "off_white_sole_region_material_images": 5,
+    "decorative_pattern_assets": 802
+  },
+  "files": [
+    {
+      "file": "canonical_virtual_source_templates.zip",
+      "bytes": 388944603,
+      "sha256": "e83f49816d124e50712f8d7f0b842cb537e5bcdd0cf8767a216b383666104f0e"
+    },
+    {
+      "file": "synthetic_data.zip",
+      "bytes": 4270652377,
+      "sha256": "b817beb86f3c4000f017aa9ca37894e8f90636243bf6cc7d30ccde426987fbfe"
+    },
+    {
+      "file": "real_test_data.zip",
+      "bytes": 361071009,
+      "sha256": "e261245268a5980cb28950741d8209e2d5241dee889e22fa67eb1c2e2182706f"
+    },
+    {
+      "file": "generation_assets.zip",
+      "bytes": 362808517,
+      "sha256": "0ca1461d9e3662f76b92061d8798696bd571b3ec429465ffb7d5f9de8d86c34a"
+    },
+    {
+      "file": "LICENSES.zip",
+      "bytes": 21328,
+      "sha256": "1b0ea626e567f2cba9dce273dd60bc3eeee9121b875bf8c5e94c0492f1b1980c"
+    },
+    {
+      "file": "STS2R_metadata.csv",
+      "bytes": 183949,
+      "sha256": "d077eec8641a31dcbf5478251c64c54a6d23dbde7923dcd1144590a7d8ecd1be"
+    },
+    {
+      "file": "README.md",
+      "bytes": 2065,
+      "sha256": "19be84c9c19d601e4dd900d1ed40215523f4477e38aa437231ad3b29272ffcf3"
+    }
+  ]
+}

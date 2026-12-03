@@ -1,0 +1,9 @@
+STS2R DATASET LICENSE NOTICE
+
+Unless otherwise noted, the STS2R point cloud data, annotations, metadata, canonical virtual source templates, and original documentation are distributed under the Creative Commons Attribution 4.0 International license (CC BY 4.0):
+
+https://creativecommons.org/licenses/by/4.0/
+
+The generation asset archive includes externally sourced image assets. Each such asset retains its original license. The provider, source URL, applicable license, license URL, and file checksum are recorded in STS2R_asset_provenance.csv. The CC BY 4.0 license applied to the STS2R dataset does not replace or override those original asset licenses.
+
+The software is distributed separately through the public code repository under the license stated in that repository.

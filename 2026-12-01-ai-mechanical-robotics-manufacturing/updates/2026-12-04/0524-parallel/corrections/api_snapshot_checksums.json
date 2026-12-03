@@ -1,0 +1,22 @@
+{
+  "sim_old": {
+    "sha256": "778b9379392064280bd168c81c19cae042d0c19491da60df965562b2e433e825",
+    "bytes": 36571
+  },
+  "sim_new": {
+    "sha256": "6ac952ecca505d71b3e6c93da7f072a8c300dd53fcd8f8f1e8003dee068a504a",
+    "bytes": 36571
+  },
+  "ego_old": {
+    "sha256": "65371f8c44feaa495500fa5eeb1adf9de3e2e3d1174ddaf8a9478217df3a306a",
+    "bytes": 2824394
+  },
+  "ego_new": {
+    "sha256": "db5bd5e69352a578805a9abfcb1f1850ad008049be5cdfdb0ca8269154bcfd9d",
+    "bytes": 2860014
+  },
+  "ego_final": {
+    "sha256": "655a703b6a47c327cda621f753f05b66e3f7500f9305b6889450b11511d996a6",
+    "bytes": 2896730
+  }
+}
