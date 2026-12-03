@@ -1,0 +1,19 @@
+{
+  "statistics": {
+    "tasks": 106,
+    "episodes": 8080,
+    "frames": 6248973,
+    "hours": 69.43303338
+  },
+  "representative_episode": {
+    "bytes": 1067268,
+    "sha256": "e6e38094f5da1051b9264511d1a6a9aca9a72991dbbeeeb3aefd1326fa401f88",
+    "rows": 828,
+    "columns": 18,
+    "time_start": 0.0,
+    "time_end": 33.08000183105469
+  },
+  "task_split": {
+    "train": "0:100"
+  }
+}

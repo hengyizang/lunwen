@@ -1,0 +1,20 @@
+{
+  "schema": "simready-evaluator-release-v1",
+  "version": "2.1.0",
+  "wheel": "simreadybench_eval-2.1.0-py3-none-any.whl",
+  "wheel_sha256": "50d049fc47f10aefd26c5744d730050811af2bb4e7cb045393545a95ff3fac3d",
+  "base_source_commit": "4099dd6b131b65e35adff5919223f7fea1121210",
+  "evaluator_patch_sha256": "ad654f9d1302b9d2d7ff41bc618848f1e84b48fceec4ff4b90590eeda2e9b29d",
+  "asset_payload_repo": "hcltech-robotics/simreadybench",
+  "asset_payload_revision": "c56694fe51cda7833bea4a0e4b6e6ae255f72182",
+  "formal_requirements": 46,
+  "visual_and_kinematic_formulas_changed": false,
+  "feedback_endpoint": "http://feedback:8080",
+  "feedback_calls": 5,
+  "worker_diagnostics": "simready-worker-diagnostics-v1",
+  "worker_log_max_bytes": 65536,
+  "final_seconds": 600,
+  "comparison_seconds_max": 300,
+  "renderer": "Blender 4.3.2 CPU Cycles 256 samples",
+  "subdivision_protocol": "simready-blender-catmull-clark-l3-q3-v1"
+}

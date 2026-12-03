@@ -1,0 +1,22 @@
+Audit date (Asia/Shanghai): 2026-12-03
+
+Archived minimal package validation:
+valid=True
+errors=[]
+warnings=[]
+
+Archived toy figure calculation:
+maximum_yield_percent=84.2; temperature_c=80
+
+Archive inventory:
+66 ZIP entries including directories
+44 files
+113619 total uncompressed file bytes
+
+Negative filename/content inventory checks:
+No archived filename contained gaussian, figure2, or figure3.
+No frozen generation outputs, judge outputs, run prompts/configuration, or populated scoring results were present.
+The sole result-related filename was the blank reusable template templates/results-template.csv.
+
+Final core-index deduplication:
+No match for 10.1007/s40192-026-00487-w, 21961688, Agentic Paper, or PaperBot in the existing main datasets/papers indexes.

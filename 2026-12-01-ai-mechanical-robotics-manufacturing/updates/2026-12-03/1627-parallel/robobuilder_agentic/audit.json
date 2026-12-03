@@ -1,0 +1,94 @@
+{
+  "candidate_id": "robobuilder_agentic",
+  "title": "RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop",
+  "decision": "include",
+  "domains": ["AI x mechanical design", "AI x robotics", "AI x mechatronics"],
+  "paper": {
+    "arxiv_id": "2611.23855",
+    "version": "v1",
+    "submitted_utc": "2026-11-18T05:02:07Z",
+    "doi": "10.48550/arXiv.2611.23855",
+    "publisher_doi": null,
+    "paper_counts": {
+      "simulations": 16427,
+      "distinct_robots": 12774,
+      "physical_robots": 135,
+      "paired_real_videos": 461
+    }
+  },
+  "dataset": {
+    "repository": "DeCoDELab/RoboBuilder",
+    "revision": "55b80cf4a125ba760c37f1a4894f7ce37fb64ce1",
+    "created_utc": "2026-11-17T17:30:36Z",
+    "modified_utc": "2026-11-19T20:19:03Z",
+    "used_storage_bytes": 127916242293,
+    "ui_total_file_size": "131 GB",
+    "ui_total_rows": 31097,
+    "license": "CC BY 4.0",
+    "configs": ["simulations", "robots", "final_designs", "real_videos"],
+    "release_status": "publicly accessible at fixed revision",
+    "fixed_revision_counts": {
+      "simulations": 16850,
+      "robots": 13534,
+      "final_designs_table": 296,
+      "real_videos_headline": 416,
+      "real_videos_table": 417
+    },
+    "count_conflicts": [
+      "Paper v1 reports 16,427 simulations, 12,774 distinct robots, and 461 paired real videos; the fixed HF release reports 16,850 simulations, 13,534 robots, and either 416 or 417 real videos.",
+      "Within the same fixed HF revision, the hero/API description says 416 real-world videos while the Contents table says 417 real_videos rows."
+    ]
+  },
+  "ai_experiment": {
+    "task": "coding agents co-design a buildable robot assembly and open-loop motor program to traverse obstacle courses",
+    "agents": [
+      {"model": "Opus 5.5", "harness": "Claude Code"},
+      {"model": "Sonnet 5.5", "harness": "Claude Code"},
+      {"model": "GPT-6 Astra", "harness": "Codex"},
+      {"model": "GPT-6.1 Sol", "harness": "Codex"}
+    ],
+    "reasoning_effort": "medium",
+    "obstacles": 10,
+    "levels_per_obstacle": 3,
+    "budgets": {"cross_simulations": 30, "cross_plus_print_additional": 30, "light": 50, "fast": 50, "all_in_one": 300},
+    "full_agent_repetitions_per_task": 1,
+    "baseline_types": ["single LLM call", "random search", "genetic algorithm"],
+    "key_results": {
+      "simulated_passes_crossing_real": "57/86 (66%)",
+      "level_1_2_loop_redesigns_crossing_real": "14/18",
+      "level_1_2_failure_removal_reported": "72%"
+    }
+  },
+  "physical_experiment": {
+    "experimental_unit": "one hand-built realization of one robot design",
+    "physical_robots_total": 135,
+    "breakdown": {"simulator_learning": 26, "benchmark_sim_passes": 87, "all_in_one": 4, "hardware_loop_redesigns": 18},
+    "pieces_approx": 13000,
+    "human_hours_estimated": 240,
+    "print_hours_estimated": 106,
+    "builds_per_design": 1,
+    "tries_per_build": "up to 3",
+    "real_pass_rule": "at least one try reaches the goal",
+    "not_built": ["simulation failures", "Light designs", "Fast designs"]
+  },
+  "split_and_leakage": {
+    "simulator_learning": "filmed runs split into training and validation",
+    "validation_result": "9/10 validation runs predicted; 35/38 labelled runs overall",
+    "validation_caveat": "validation runs also guided which simulator changes were kept, so the validation set is not blind",
+    "benchmark_holdout": "benchmark designs were not used for simulator fitting",
+    "selection_bias": "only simulation passes were physically built",
+    "loop_overfit_risk": "each loop correction was fitted to one failure and not checked against other filmed runs",
+    "sequential_dependence": "lessons files pass information to subsequent levels",
+    "model_harness_confound": true
+  },
+  "reproducibility": {
+    "released": ["courses and build plans", "task definitions and budgets", "inventory and validator", "simulator source and parameters", "bench checks", "designs and programs", "verdicts and simulation renders", "real videos", "hardware-loop records", "CadQuery and STL printed parts", "build packages"],
+    "closed_dependencies": ["named frontier models", "Claude Code or Codex agent harness"],
+    "physical_dependencies": ["132 part types / 3,057-piece inventory", "built obstacle courses", "manual assembly", "battery and IR controller conditions"]
+  },
+  "redistribution": {
+    "included_raw_sample": "upstream/representative_design_gpt6_astra_bridge_L1.json",
+    "upstream_license": "CC BY 4.0",
+    "attribution_file": "SOURCES.md"
+  }
+}

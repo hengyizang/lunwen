@@ -1,0 +1,8 @@
+model,id_success_pct,id_progress,ood_success_pct,ood_progress,rollouts_per_task_both_domains,total_rollouts
+LingBot-VLA-v2,52.21,70.22,1.68,11.54,100,10600
+pi_0.5,50.40,68.97,3.30,14.77,100,10600
+GR00T-N1.7,42.32,63.43,5.45,20.65,100,10600
+OpenDM-DM05,23.06,40.66,1.47,11.24,100,10600
+Galaxea_G0.5,21.68,41.73,0.77,6.47,100,10600
+Xiaomi_XR1,4.40,20.67,0.02,4.51,100,10600
+InternVLA-A1.5,1.51,8.98,0.32,4.42,100,10600

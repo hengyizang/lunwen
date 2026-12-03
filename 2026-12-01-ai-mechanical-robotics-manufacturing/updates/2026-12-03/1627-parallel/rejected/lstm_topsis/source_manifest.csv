@@ -1,0 +1,7 @@
+local_file,source_url,source_date_or_version,license,bytes,sha256,coverage
+raw/zenodo_record_23604927.json,https://zenodo.org/api/records/23604927,2026-10-23/v1,metadata-only,5188,8efcd55e961ba483472d9847edc1a79c171a81a10e92a5eeebe13598388228ba,"fixed Zenodo metadata"
+raw/LSTM_TOPSIS.zip,https://zenodo.org/api/records/23604927/files/LSTM%20TOPSIS.zip/content,2026-10-23/v1,CC-BY-4.0,1358138,7e3174b22345ccf356f97d7f52627b94094c5ac43c7d4c585b55705d2d9a9da0,"complete deposit including FD001 raw data, code, and outputs"
+raw/archive_extract/major_revision_analysis/pipeline.py,https://doi.org/10.5281/zenodo.23604927,2026-10-23/v1,CC-BY-4.0,4480,bff1896fada3e3a7164cd5c0ee021350c39d2c82d7dfdb1061f02adbe2c6766d,"real-data retraining pipeline"
+raw/archive_extract/major_revision_analysis/post_analysis.py,https://doi.org/10.5281/zenodo.23604927,2026-10-23/v1,CC-BY-4.0,11020,cd2d6094572f57caad9f1fcb01b25d41be7e4299b02bf9477341e2fb11988e78,"correlation, ablation, sensitivity, noise analysis"
+raw/archive_extract/major_revision_analysis/results/rul_predictions.npz,https://doi.org/10.5281/zenodo.23604927,2026-10-23/v1,CC-BY-4.0,4890,5a647b9d456435b882623b72d343b2324d73547b67fb8a2c996c398bb983dd25,"100-engine predictions across five seeds"
+raw/archive_extract/major_revision_analysis/results/post_analysis_results.json,https://doi.org/10.5281/zenodo.23604927,2026-10-23/v1,CC-BY-4.0,4925,25917bdda4c3e8c4d8d281d28a6453f5279b0fad2556c4f9f5b05cd237734185,"published archive analysis output"

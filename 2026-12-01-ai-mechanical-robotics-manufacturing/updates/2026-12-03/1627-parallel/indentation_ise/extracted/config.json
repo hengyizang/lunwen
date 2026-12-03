@@ -1,0 +1,32 @@
+{
+    "training_csv": "data/training/data_ISE_n.csv",
+    "materials": {
+        "e212": "data/validation/e212_results_n.csv",
+        "e426": "data/validation/e426_results_n.csv",
+        "e841": "data/validation/e841_results_n.csv",
+        "steel_spec": "data/validation/steel_spec_results_n.csv",
+        "glass": "data/validation/glass_results_n.csv"
+    },
+    "target": "Perfect_H_GPa",
+    "features": [
+        "Pmax_mN", "h_max", "Stiffness_mN_nm", "H_GPa", "Er_GPa", "hc_nm", "Ac_um2",
+        "Fit_R_Squared", "Fit_A", "Fit_hf_nm", "Fit_m", "Epsilon", "Fit_hf/hmax",
+        "H_GPa / Er_GPa", "hc / hmax", "Pmax_mN/(Stiffness_mN_nm**2)",
+        "W_tot_pJ", "W_el_pJ", "W_p_pJ", "Plasticity_Index", "Fit_n_load"
+    ],
+    "test_size": 0.10,
+    "split_seed": 42,
+    "run_seeds": [42, 43, 44, 45, 46],
+    "augmentation": {"noise_bandwidth_h": 1.0, "drift_scale": 0.02, "mixup_alpha": 0.2},
+    "conventional_models": {
+        "ridge": {"alpha": 1.0},
+        "random_forest": {"n_estimators": 100, "max_depth": null, "min_samples_leaf": 2},
+        "xgboost": {"n_estimators": 100, "learning_rate": 0.05, "max_depth": 6, "subsample": 0.8},
+        "mlp_64_8_64": {"hidden_layer_sizes": [64, 8, 64], "activation": "relu", "solver": "adam", "max_iter": 10000},
+        "mlp_64x64": {"hidden_layer_sizes": [64, 64], "activation": "relu", "solver": "adam", "max_iter": 10000}
+    },
+    "pcnn": {
+        "epochs": 600, "lr": 0.001, "weight_decay": 1e-05, "huber_delta": 0.5,
+        "lambda_q": 0.1, "lambda_load": 0.5, "q_bound_percentile": 99.0
+    }
+}

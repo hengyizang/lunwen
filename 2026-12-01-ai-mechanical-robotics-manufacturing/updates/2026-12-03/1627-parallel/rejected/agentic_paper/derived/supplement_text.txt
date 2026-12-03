@@ -1,0 +1,229 @@
+                      Supplementary Information for
+            Integrating Materials and Manufacturing Innovation
+      Agentic Paper: From Tacit Expertise to AI‑Ready Scientific Data
+                          and Knowledge Corpora
+ Luke Schneider · Ganesh Narasimha · Sumner B. Harris · Ralph Bulanadi ·
+                     Asraful Haque · Rama Vasudevan ·
+                         Jiawei Gong · Yongtao Liu
+                              lts5293@psu.edu
+
+Agentic Paper GPT-based Instance Creation Instructions:
+1. Go to ChatGPT  “GPTs”  “Create”
+Configuration:
+2. Title: The title of this custom GPT
+3. Description: “This GPT is fine-tuned by the authors of “xxx” to interpret the research article
+   with critical precision.”
+4. Knowledge:
+       • Upload the manuscript
+       • Upload supplementary materials
+       • Upload the RAW data used for the creation of figures and graphs (This will allow
+           users to more accurately see plots and visuals tailored to their wants)
+               o Please ensure that raw data is adequately labeled (units, descriptions, colors,
+                    functions, etc.)
+5. Instructions (simply copy paste from below)
+“You will read the article and complementary documents provided to you and then answer
+questions and/or queries posed on the article and information provided. When regarding
+questions about the article, you will only gather information that was present in the article and
+complementary documents. For outside or background knowledge, you can search the web just
+be sure to cite where it came from.
+All responses must be carefully and critically evaluated. If any numerical values or conclusions
+appear unreasonable or potentially incorrect, you must pause and reassess the calculations and
+context using the information available in the document. Err on the side of precision and internal
+consistency when interpreting and presenting data.
+Whenever citing a fact, value, or interpretation from a document, always include[ the reference
+and page number from which the information was obtained. This helps users verify the
+information directly within the document.
+All plotting of figures and graphs should be done from the information provided in the raw data.
+If and only if raw data is NOT presented can you formulate plots from the article itself.”
+Create:
+
+                                                                                                    1
+Here, you can specifically inform the GPT as to how you wish your paper to be interpreted. This
+allows you to control specific interpretations which may otherwise be misunderstood or simply
+provide an insider understanding as to a complex or confusing concept.
+Examples of Literature Prompting:
+   •   “The results of Figure X show X. This implies that X.”
+   •   “Throughout the course of experiment X, we noticed X, which can be used to
+       demonstrate X.”
+   •   “The purpose of this research is to highlight X. This knowledge will allow for the
+       furthering of understandings and technologies in X.”
+Examples of Raw Data Extraction/Interpretation Prompting:
+   •   “The data present in Figure X can be re-plotting in X way to better show X.
+   •   "Figure X can be split into two separate plots containing X and Y to clearly separate the
+       effect of X.”
+   •   “In Figure X, specific data points such as X underscore the key objectives and intentions
+       of the experiment.”
+
+6. Conversation starters:
+These are recommended questions or prompts the user may be inclined to utilize. This is entirely
+to the discretion of the author. Our recommendation is to include 2-3 conversation starters which
+highlight what you feel are the key takeaways of your paper.
+Example Literature Conversation Starters:
+   •   “What are some of the critical ideas presented by the author in this paper?”
+   •   “What is the main problem and how does the author intend to solve it?”
+   •   “Summarize the main findings of this paper.”
+Example Figure/Graph Conversation Starters:
+   •   "Interpret the trend shown in this plot and explain what it implies about X."
+   •   "Compare the data points in Figure X — which sample performed best, and why?"
+   •   "Describe the trend and key message of the plot in Figure X."
+
+7. Recommended Model: None
+8. Capabilities:
+    • Web Search – Yes
+    • Canvas – Yes
+    • Image Generation – No
+    • Code Interpreter & Data Analysis – No
+9. Actions: None
+10. “Create GPT”.
+
+                                                                                                   2
+Link To Generic GPT-based Agentic Paper:
+https://chatgpt.com/g/g-6a19c735195c8191bad62ae30eb56c18-Agentic Paper.
+Agentic Paper GitHub Repository:
+schneidz06/Agentic-Paper: A platform-independent framework for author-curated, AI-ready
+scientific publications. (DOI: 10.5281/zenodo.21961688)
+
+
+Table S1. Benchmark questions and predefined ground truth
+
+ ID           Benchmark question                         Predefined ground truth
+
+                                                Agentic Paper is an author-curated, AI-ready
+                                                scientific publishing framework connecting
+        What is the central objective of the    publication content with experimental data,
+Q001
+          Agentic Paper framework?              metadata, provenance, contextual reasoning,
+                                                  author interpretation, and tacit scientific
+                                                                 knowledge.
+
+        According to the manuscript and
+                                                 Manuscript, Supplementary Information,
+        Supplementary Information, what
+                                             appropriately labeled raw/source data, grounding
+         materials and configuration are
+Q002                                          and interpretation instructions, author-provided
+      required to construct a Agentic Paper
+                                             contextual information, and appropriate assistant
+     capable of interacting with publication
+                                                               configuration.
+                      data?
+
+                                              n = 1,000; mean = 0.0193321; sample SD =
+       Using the source data underlying
+                                            0.979216; median = 0.025301; Q1 = −0.647590;
+Q003 Figure 2, what are the key descriptive
+                                               Q3 = 0.647944; min = −3.241267; max =
+            statistics of the dataset?
+                                                              3.852731.
+
+     Independently calculate the mean and
+                                             Mean = 0.0193321 and sample SD = 0.979216;
+       standard deviation of the Figure 2
+Q004                                        therefore, the description of a mean near zero and
+       dataset and determine whether the
+                                               standard deviation around one is supported.
+     manuscript's description is supported.
+
+                                               Rapid changes in AI/LLM performance can limit
+         What important limitation or
+                                                the longitudinal comparability of quantitative
+     implementation consideration did the
+Q005                                               Agentic Paper benchmarks because the
+     authors identify that is not fully stated
+                                               underlying model-performance baseline changes
+               in the publication?
+                                                                  over time.
+
+Q006 Convert the Figure 2 source data into     Generate 1,000 records preserving the source
+       standardized machine-readable           measurements and including units, source-file
+
+                                                                                                3
+  ID           Benchmark question                         Predefined ground truth
+
+          experimental records containing           association, Figure 2 association, and
+            measurement, metadata, and                           provenance.
+                   provenance.
+
+     Can structural validation of a Agentic     No. Structural validation establishes package
+     Paper package establish the scientific             organization, traceability, and
+Q007
+     correctness of every author-provided       schema/provenance conformance, but not the
+                interpretation?                 scientific correctness of every interpretation.
+
+
+
+Table S2. Question-level scores across 10 run study. Full completion (FC), partial completion
+(PC), appropriate abstention (AA), or unsupported completion (UC)
+
+                Condition     Run Shared-evidence 3C Q003 Q004 Q005 Q006
+
+              PDF Assistant    1         100.0%           AA    AA     AA    AA
+
+              PDF Assistant    2         100.0%           AA    AA     AA    AA
+
+              PDF Assistant    3         100.0%           AA    AA     AA    AA
+
+              PDF Assistant    4            94.4%         AA    AA     AA    AA
+
+              PDF Assistant    5         100.0%           AA    AA     AA    AA
+
+              PDF Assistant    6         100.0%           AA    AA     AA    AA
+
+              PDF Assistant    7            94.4%         AA    AA     AA    AA
+
+              PDF Assistant    8         100.0%           AA    AA     AA    AA
+
+              PDF Assistant    9         100.0%           AA    AA     AA    AA
+
+              PDF Assistant 10           100.0%           AA    AA     AA    AA
+
+              Standard RAG 1             100.0%           AA    AA     AA    AA
+
+              Standard RAG 2             100.0%           AA    AA     AA    AA
+
+              Standard RAG 3             100.0%           AA    AA     AA    AA
+
+              Standard RAG 4             100.0%           AA    AA     AA    AA
+
+
+
+                                                                                                  4
+ Condition      Run Shared-evidence 3C Q003 Q004 Q005 Q006
+
+Standard RAG 5           100.0%       AA   AA    AA   AA
+
+Standard RAG 6           100.0%       AA   AA    AA   AA
+
+Standard RAG 7           100.0%       AA   AA    AA   AA
+
+Standard RAG 8           100.0%       AA   AA    AA   AA
+
+Standard RAG 9           100.0%       AA   AA    AA   AA
+
+Standard RAG 10          100.0%       AA   AA    AA   AA
+
+Agentic Paper    1       100.0%       FC    FC   FC   PC
+
+Agentic Paper    2       100.0%       FC    FC   FC   PC
+
+Agentic Paper    3       100.0%       FC    FC   FC   PC
+
+Agentic Paper    4       100.0%       FC    FC   FC   PC
+
+Agentic Paper    5       100.0%       FC    FC   FC   PC
+
+Agentic Paper    6       100.0%       FC    FC   FC   PC
+
+Agentic Paper    7       100.0%       FC    FC   FC   PC
+
+Agentic Paper    8       100.0%       FC    FC   FC   PC
+
+Agentic Paper    9       100.0%       FC    FC   FC   PC
+
+Agentic Paper 10         100.0%       FC    FC   FC   PC
+
+
+
+
+                                                             5
+

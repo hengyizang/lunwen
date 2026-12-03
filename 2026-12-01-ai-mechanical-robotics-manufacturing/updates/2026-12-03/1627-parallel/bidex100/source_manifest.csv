@@ -1,0 +1,9 @@
+path,role,bytes,sha256,source,license,coverage
+raw/LICENSE_CC_BY_NC_4.0.txt,official trajectory license,19346,3711f963c05d0be80d53e5923308a6dee31b203da23435c9cfb7c7b6e4dd5e19,HF fixed revision,CC BY-NC 4.0,complete license text; terminal blank line normalized
+raw/official_README.md,official dataset card,13995,682093d2f03a4ffd73694d30bb0e419024cb32db9280a0ae6a47ab83be5ca6be,HF fixed revision,repository documentation,scale schema license limitations
+raw/hf_api_summary.json,platform revision summary,684,af5318e48af157f168cb73858ae195c9e5455574004cc9780a73a1dc0a45752f,HF dataset API,platform metadata,revision dates bytes file count
+raw/dataset-statistics.csv,official per-task statistics,9569,f288b49da9783b7fd1c728e3b18e0b731ca43b6cfb547dfc3fa85de3204ef956,author project page,author-published benchmark statistics,all 106 tasks
+raw/info.json,official task schema,11848,356337032ba9238eb066ec35d157c09d6ce142fc888ef51739c7eea95535ea49,HF fixed revision,CC BY-NC 4.0,cook_egg task dimensions and paths
+raw/episodes.jsonl,official episode metadata,20599,f6d2fe88dc8d80d623f3f394bc89497e39585a2d667f32fe22b75744605a09eb,HF fixed revision,CC BY-NC 4.0,all 100 cook_egg episodes
+raw/tasks.jsonl,official task instruction,124,da1c0773830147377243ee191bad6c2996fea627c8343e2a70a033b6d52971c0,HF fixed revision,CC BY-NC 4.0,cook_egg instruction
+raw/cook_egg_episode_000000.parquet,complete original representative state/action episode,1067268,e6e38094f5da1051b9264511d1a6a9aca9a72991dbbeeeb3aefd1326fa401f88,HF fixed revision,CC BY-NC 4.0,828 rows without video

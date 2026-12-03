@@ -1,0 +1,24 @@
+{
+  "id": "DeCoDELab/RoboBuilder",
+  "sha": "55b80cf4a125ba760c37f1a4894f7ce37fb64ce1",
+  "createdAt": "2026-11-17T17:30:36.000Z",
+  "lastModified": "2026-11-19T20:19:03.000Z",
+  "usedStorage_bytes": 127916242293,
+  "license": "cc-by-4.0",
+  "size_category": "10K<n<100K",
+  "arxiv": "2611.23855",
+  "modalities": ["image", "tabular", "text", "video"],
+  "configs": [
+    {"config_name": "simulations", "data_files": "data/simulations.parquet", "default": true},
+    {"config_name": "robots", "data_files": "data/robots/*.parquet"},
+    {"config_name": "final_designs", "data_files": "data/final_designs.parquet"},
+    {"config_name": "real_videos", "data_files": "data/real_videos.parquet"}
+  ],
+  "api_description_counts": {
+    "simulations": 16850,
+    "robots": 13534,
+    "real_world_videos": 416
+  },
+  "source_url": "https://huggingface.co/api/datasets/DeCoDELab/RoboBuilder/revision/55b80cf4a125ba760c37f1a4894f7ce37fb64ce1",
+  "retrieved_utc": "2026-12-03T08:39:34Z"
+}

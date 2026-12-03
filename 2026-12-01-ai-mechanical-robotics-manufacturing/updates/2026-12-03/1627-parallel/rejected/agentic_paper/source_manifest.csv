@@ -1,0 +1,7 @@
+local_file,source_url,source_date_or_version,license,bytes,sha256,coverage
+raw/40192_2026_487_MOESM1_ESM.pdf,https://static-content.springer.com/esm/art%3A10.1007%2Fs40192-026-00487-w/MediaObjects/40192_2026_487_MOESM1_ESM.pdf,2026-12-02,CC-BY-4.0,285766,1c1ec7441e97e9a1425bf0242150c46805567b9e6dfcf7a5740ad1b140b72064,"publisher supplement; benchmark ground truth and run-level outcome classes"
+raw/zenodo_record_21961688.json,https://zenodo.org/api/records/21961688,2026-08-16/v1.0.0,metadata-only,4858,55b966675220fa38fafaaf42af54702b858c64f588342d3ccae4aab5a6bd947c,"fixed record metadata"
+raw/PaperBot-v1.0.0.zip,https://zenodo.org/api/records/21961688/files/schneidz06/PaperBot-v1.0.0.zip/content,2026-08-16/v1.0.0,MIT,50691,e8cfae1376f9bf275fbd3c17f957c6a500afa42e21d048437a17efe610418803,"complete Zenodo deposit"
+raw/archived_release/evaluation/benchmark-questions.csv,https://doi.org/10.5281/zenodo.21961688,2026-08-16/v1.0.0,MIT,987,be36761a302651fb50a01091493248ddacf0b34138429ff9bed44e97b4a84df2,"archive benchmark; differs from published benchmark"
+raw/archived_release/evaluation/evaluation-protocol.md,https://doi.org/10.5281/zenodo.21961688,2026-08-16/v1.0.0,MIT,2090,b4477164aec114b50bf033dc0c764c25a2333bd4105f78b5ff19e22883792854,"generic four-condition protocol"
+raw/archived_release/minimal_example/figure1_data.csv,https://doi.org/10.5281/zenodo.21961688,2026-08-16/v1.0.0,MIT-archive-level,60,b24726c2ba0a63c0098045eec76bc07b0d1c244816936458e965a5ab09f7ac0c,"complete four-row synthetic toy data; not paper benchmark data"

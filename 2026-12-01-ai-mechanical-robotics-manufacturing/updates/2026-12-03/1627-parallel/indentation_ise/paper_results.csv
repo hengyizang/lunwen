@@ -1,0 +1,11 @@
+evaluation,model,metric,mean,sd,unit,notes
+external_fourth_steel_all,Ridge,MAPE,3.65,0.09,percent,346 valid indentations; material holdout
+external_fourth_steel_all,Random Forest,MAPE,10.19,2.21,percent,346 valid indentations; material holdout
+external_fourth_steel_all,XGBoost,MAPE,8.51,1.53,percent,346 valid indentations; material holdout
+external_fourth_steel_all,MLP 64-8-64,MAPE,4.28,0.99,percent,346 valid indentations; material holdout
+external_fourth_steel_all,MLP 64x64,MAPE,5.31,0.61,percent,346 valid indentations; material holdout
+external_fourth_steel_all,PCNN-FI,MAPE,3.66,0.27,percent,346 valid indentations; material holdout
+external_fourth_steel_all,PCNN-DI,MAPE,4.84,0.28,percent,346 valid indentations; material holdout
+LOSO_E212_soft_out,PCNN-DI,MAPE,10.57,5.79,percent,trained on E426 and E841
+LOSO_E841_hard_out,PCNN-DI,MAPE,36.17,10.96,percent,trained on E212 and E426
+OOD_fused_silica,PCNN-DI,MAPE,31.29,24.70,percent,35 indentations; all models fail

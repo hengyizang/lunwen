@@ -1,0 +1,56 @@
+{
+  "candidate": "BiDex-100",
+  "decision": "include",
+  "paper": {
+    "title": "BiDex-100: A Comprehensive Benchmark for Bimanual Dexterous Manipulation Across 100+ Simulation Tasks",
+    "authors": ["Yong Wang", "Kecheng Zheng", "Xing Zhu", "Chao Xu", "Yujun Shen", "Shengze Cai"],
+    "arxiv": "2610.25459v1",
+    "arxiv_first_submission_utc": "2026-10-18T18:44:05Z",
+    "doi": "10.48550/arXiv.2610.25459"
+  },
+  "dataset": {
+    "project_version_label": "v2026.09",
+    "fixed_revision": "ca846b94d51302387cc6a32e124b1e38834d1974",
+    "platform_created_utc": "2026-10-15T06:31:03Z",
+    "platform_last_modified_utc": "2026-10-28T06:41:51Z",
+    "platform_used_storage_bytes": 209208882886,
+    "platform_file_count": 58421,
+    "tasks": 106,
+    "episodes": 8080,
+    "frames": 6248973,
+    "fps": 25,
+    "recorded_hours": 69.43303338,
+    "license": "CC BY-NC 4.0 for trajectories and metadata; component-specific upstream terms for assets",
+    "duplicate_layout_warning": "LeRobot v2.1 and v3.0 are alternative layouts of the same 8,080 trajectories"
+  },
+  "representative_episode": {
+    "task": "cook_egg_in_frypan",
+    "episode_index": 0,
+    "file": "raw/cook_egg_episode_000000.parquet",
+    "bytes": 1067268,
+    "sha256": "e6e38094f5da1051b9264511d1a6a9aca9a72991dbbeeeb3aefd1326fa401f88",
+    "rows": 828,
+    "columns": 18,
+    "time_start_seconds": 0.0,
+    "time_end_seconds": 33.08000183105469,
+    "time_step_seconds": 0.04,
+    "videos_included": false
+  },
+  "ai_experiment": {
+    "models": 7,
+    "tasks": 106,
+    "fixed_seeds_per_task_domain": 2,
+    "episodes_per_seed": 25,
+    "rollouts_per_model": 10600,
+    "rollouts_all_models": 74200,
+    "best_id": "LingBot-VLA-v2: 52.21% strict success / 70.22 progress",
+    "best_ood": "GR00T-N1.7: 5.45% strict success / 20.65 progress"
+  },
+  "risk_notes": [
+    "All seven models are jointly fine-tuned on demonstrations from all 106 task semantics; OOD is controlled within-task shift, not unseen-task generalization.",
+    "Per-task public LeRobot directories expose only a train split, with no demonstration-level validation/test manifest.",
+    "All benchmark rollouts are rigid-body MuJoCo simulation; teleoperation hardware does not make them real-robot trials.",
+    "Success-validated demonstrations are selected successes, not independent physical experimental repetitions.",
+    "Assets carry component-specific upstream licenses and are not covered uniformly by the trajectory CC BY-NC 4.0 license."
+  ]
+}

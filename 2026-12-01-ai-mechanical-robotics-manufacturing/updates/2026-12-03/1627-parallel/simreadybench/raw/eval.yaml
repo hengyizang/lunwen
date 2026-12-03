@@ -1,0 +1,17 @@
+name: SimReadyBench NV100
+description: "Reconstruct simulation-ready OpenUSD objects from one observation, a\
+  \ brief and dimensions. NV100 covers 100 objects with 64 authoring turns and up\
+  \ to five formal feedback calls. Evaluator 2.2.0 reports formal, visual and kinematic\
+  \ fidelity separately on a 0\u2013100 scale. Results retain model, harness, reasoning\
+  \ effort and repetition count per configuration."
+evaluation_framework: harbor
+tasks:
+- id: nv100_evaluator_2_2_0_formal_fidelity
+  config: tasks
+  split: nv100
+- id: nv100_evaluator_2_2_0_visual_fidelity
+  config: tasks
+  split: nv100
+- id: nv100_evaluator_2_2_0_kinematic_fidelity
+  config: tasks
+  split: nv100

@@ -1,0 +1,29 @@
+{
+  "id": "Robbyant-Research/BiDex-100",
+  "sha": "ca846b94d51302387cc6a32e124b1e38834d1974",
+  "createdAt": "2026-10-15T06:31:03.000Z",
+  "lastModified": "2026-10-28T06:41:51.000Z",
+  "private": false,
+  "gated": false,
+  "downloads": 11583,
+  "usedStorage": 209208882886,
+  "tags": [
+    "language:en",
+    "license:other",
+    "size_categories:10K<n<100K",
+    "modality:video",
+    "library:datasets",
+    "library:mlcroissant",
+    "library:lerobot",
+    "arxiv:2610.25459",
+    "region:us",
+    "robotics",
+    "robot-learning",
+    "imitation-learning",
+    "simulation",
+    "bimanual-manipulation",
+    "dexterous-manipulation",
+    "lerobot"
+  ],
+  "sibling_count": 58421
+}

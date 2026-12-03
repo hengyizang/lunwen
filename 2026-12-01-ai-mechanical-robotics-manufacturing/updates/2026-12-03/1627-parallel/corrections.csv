@@ -1,0 +1,6 @@
+entity_id,field,old_value,new_value,evidence
+P22,primary_date,,2026-11-20,出版方全文与Crossref均确认Available online；2027-01仅是卷期
+P22,date_type_zh,在线日期未核实，正式卷期 2027-01,出版方Available online首次公开；263 (2027) 115269仅卷期,ScienceDirect版本页
+P22,dataset_ids,,D28,Mendeley v2直接关联P22且本轮完成归档/划分审计
+P22,limitation_zh,归档划分与许可链未审计故暂解绑,实验为D28 812文件+KAGB 32文件；七来源均入train/test且CDCA使用完整类别标签,论文全文表3/表5与官方ZIP64清单
+D28,status,candidate review,promoted to core,完成v1/v2字节一致性、812文件目录、论文844文件差额、划分和许可链审计

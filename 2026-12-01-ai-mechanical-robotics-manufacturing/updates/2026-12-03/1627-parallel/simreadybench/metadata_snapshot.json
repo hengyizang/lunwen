@@ -1,0 +1,88 @@
+{
+  "accessed_at_utc": "2026-12-03T08:37:51Z",
+  "repository": "hcltech-robotics/simreadybench",
+  "current_revision": "5ecafa8612a5d16d83869587a1018bf5e3d75d00",
+  "expected_pinned_revision": "5ecafa8612a5d16d83869587a1018bf5e3d75d00",
+  "current_revision_matches_pin": true,
+  "created_at": "2026-10-20T04:40:46.000Z",
+  "last_modified": "2026-11-18T03:31:13.000Z",
+  "initial_commit": {
+    "id": "89aa1516d3428a934567ed3a212a60ab969a8a62",
+    "title": "initial commit",
+    "message": "",
+    "authors": [
+      {
+        "user": "chrisvoncsefalvay",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6515c41e4256270d6fa09259/O43dQxNqwcQ6ONnr_dDGt.jpeg"
+      }
+    ],
+    "date": "2026-10-20T04:40:47.000Z"
+  },
+  "latest_commit": {
+    "id": "5ecafa8612a5d16d83869587a1018bf5e3d75d00",
+    "title": "Complete Astra 6.2 low NV100 results publication (part 4)",
+    "message": "",
+    "authors": [
+      {
+        "user": "chrisvoncsefalvay",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6515c41e4256270d6fa09259/O43dQxNqwcQ6ONnr_dDGt.jpeg"
+      }
+    ],
+    "date": "2026-11-18T03:31:13.000Z"
+  },
+  "file_count": 99085,
+  "logical_bytes": 47951307652,
+  "used_storage_bytes": 24142979714,
+  "lfs_file_count": 74540,
+  "lfs_logical_bytes": 45959312956,
+  "dataset_card_version": "1.0.0",
+  "dataset_server": {
+    "aggregate_row_count_across_configs": 14113,
+    "aggregate_config_count": 26,
+    "aggregate_split_count": 61,
+    "aggregate_parquet_bytes": 606059061,
+    "note": "The aggregate row count sums overlapping viewer/config projections; it is not a count of independent benchmark objects.",
+    "nv100_task_rows": 100,
+    "reference_rows_total": 125,
+    "reference_rows_nv100": 100,
+    "reference_rows_nv25": 25,
+    "results_config_rows": 2400,
+    "result_attempts_config_rows": 2419
+  },
+  "version_layers": {
+    "repository_revision": "5ecafa8612a5d16d83869587a1018bf5e3d75d00",
+    "nv100_payload_revision": "c56694fe51cda7833bea4a0e4b6e6ae255f72182",
+    "nvidia_source_repository": "nvidia/simready-assets",
+    "nvidia_source_revision": "f4860aa0c75607adb50a78bf96e77510bffc040f",
+    "evaluator_version": "2.2.0",
+    "benchmark_reference_set": "nv100-v1"
+  },
+  "license_layers": {
+    "dataset_card_license_tag": "mit",
+    "dataset_card_license_link": "https://huggingface.co/datasets/hcltech-robotics/simreadybench/blob/main/NVIDIA-ASSET-LICENSE.txt",
+    "benchmark_code": "MIT (explicit in README and CODE-LICENSE.txt)",
+    "nvidia_source_assets": "CC BY 4.0 (explicit in README and NVIDIA-ASSET-LICENSE.txt)",
+    "datacite_rights_list": [],
+    "caution": "Do not collapse the MIT code layer and CC BY 4.0 NVIDIA asset layer. The audit subset removes embedded reference/candidate images."
+  },
+  "doi": {
+    "value": "10.57967/hf/11156",
+    "type": "Dataset",
+    "publisher": "Hugging Face",
+    "publication_year": 2026,
+    "registered": "2026-10-20T23:14:53.000Z",
+    "updated": "2026-10-20T23:14:53.000Z",
+    "version": "5540253",
+    "rights_list": [],
+    "url": "https://huggingface.co/datasets/hcltech-robotics/simreadybench"
+  },
+  "official_sources": {
+    "hub": "https://huggingface.co/datasets/hcltech-robotics/simreadybench",
+    "hub_api": "https://huggingface.co/api/datasets/hcltech-robotics/simreadybench",
+    "commit_api": "https://huggingface.co/api/datasets/hcltech-robotics/simreadybench/commits/main",
+    "datacite": "https://api.datacite.org/dois/10.57967/hf/11156",
+    "dataset_server_size": "https://datasets-server.huggingface.co/size?dataset=hcltech-robotics/simreadybench",
+    "dataset_server_first_rows": "https://datasets-server.huggingface.co/first-rows?dataset=hcltech-robotics/simreadybench&config=tasks&split=nv100",
+    "project_page": "https://hcltech-robotics.github.io/simreadybench/"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "official_package": {
+    "bytes": 373175,
+    "md5": "9f0ec77556417696be7df31061bc0e59",
+    "sha256": "5de7c69e922cc23380a4e658084c6f78c66785f886cfa49f8013185511c49520",
+    "members": 25,
+    "uncompressed_bytes": 877150,
+    "contains_compiled_python": true
+  },
+  "csvs": {
+    "training": {
+      "path": "extracted/data/training/data_ISE_n.csv",
+      "bytes": 283496,
+      "rows_raw": 788,
+      "rows_finite_H_and_hc": 782,
+      "columns": 30,
+      "materials": [
+        "e212",
+        "e426",
+        "e841"
+      ],
+      "target_load_counts_valid": {
+        "5.0": 192,
+        "10.0": 108,
+        "20.0": 108,
+        "50.0": 105,
+        "100.0": 81,
+        "200.0": 81,
+        "350.0": 107
+      }
+    },
+    "validation": {
+      "e212": {
+        "path": "extracted/data/validation/e212_results_n.csv",
+        "bytes": 82156,
+        "rows_raw": 239,
+        "rows_finite_H_and_hc": 238,
+        "columns": 28,
+        "materials": [
+          "e212"
+        ],
+        "target_load_counts_valid": {
+          "5.0": 54,
+          "10.0": 55,
+          "20.0": 27,
+          "50.0": 21,
+          "100.0": 27,
+          "200.0": 27,
+          "350.0": 27
+        }
+      },
+      "e426": {
+        "path": "extracted/data/validation/e426_results_n.csv",
+        "bytes": 116423,
+        "rows_raw": 242,
+        "rows_finite_H_and_hc": 241,
+        "columns": 28,
+        "materials": [
+          "e426"
+        ],
+        "target_load_counts_valid": {
+          "5.0": 50,
+          "10.0": 26,
+          "20.0": 27,
+          "50.0": 57,
+          "100.0": 27,
+          "200.0": 27,
+          "350.0": 27
+        }
+      },
+      "e841": {
+        "path": "extracted/data/validation/e841_results_n.csv",
+        "bytes": 149528,
+        "rows_raw": 311,
+        "rows_finite_H_and_hc": 307,
+        "columns": 28,
+        "materials": [
+          "e841"
+        ],
+        "target_load_counts_valid": {
+          "5.0": 92,
+          "10.0": 27,
+          "20.0": 54,
+          "50.0": 27,
+          "100.0": 27,
+          "200.0": 27,
+          "350.0": 53
+        }
+      },
+      "glass": {
+        "path": "extracted/data/validation/glass_results_n.csv",
+        "bytes": 17251,
+        "rows_raw": 35,
+        "rows_finite_H_and_hc": 35,
+        "columns": 28,
+        "materials": [
+          "glass"
+        ],
+        "target_load_counts_valid": {
+          "5.0": 4,
+          "10.0": 5,
+          "20.0": 5,
+          "50.0": 6,
+          "100.0": 5,
+          "200.0": 5,
+          "350.0": 5
+        }
+      },
+      "steel_spec": {
+        "path": "extracted/data/validation/steel_spec_results_n.csv",
+        "bytes": 179712,
+        "rows_raw": 353,
+        "rows_finite_H_and_hc": 346,
+        "columns": 28,
+        "materials": [
+          "steel_spec"
+        ],
+        "target_load_counts_valid": {
+          "3.0": 99,
+          "7.0": 42,
+          "15.0": 49,
+          "35.0": 20,
+          "75.0": 27,
+          "150.0": 55,
+          "275.0": 27,
+          "375.0": 27
+        }
+      }
+    }
+  },
+  "paper_protocol_reproduction": {
+    "eligible_training_rows": 782,
+    "split_seed": 42,
+    "training_rows": 703,
+    "development_rows": 79,
+    "feature_count": 21,
+    "run_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "material_load_groups_train": 21,
+    "material_load_groups_development": 21,
+    "development_groups_also_in_training": 21,
+    "reference_targets_GPa": {
+      "e212": [
+        2.002679798
+      ],
+      "e426": [
+        3.605241697
+      ],
+      "e841": [
+        6.49075891
+      ]
+    }
+  },
+  "identity_audit": {
+    "training_file_paths": 788,
+    "three_training_steel_validation_file_paths": 792,
+    "training_paths_also_in_validation_files": 788,
+    "training_steel_validation_is_not_independent": true,
+    "training_steel_validation_only_paths": [
+      "data/raw_data/ML_NI/e841/e841_5/Test32.csv",
+      "data/raw_data/ML_NI/e841/e841_5/Test4.csv",
+      "data/raw_data/ML_NI/e841/e841_5/Test48.csv",
+      "data/raw_data/ML_NI/e841/e841_5/Test51.csv"
+    ],
+    "published_unique_physical_paths_inventory": 1180,
+    "paper_scoring_rows": 1163,
+    "external_steel_valid_rows": 346,
+    "fused_silica_valid_rows": 35,
+    "physical_material_states": 5
+  },
+  "independent_smoke_test": [
+    {
+      "model": "ridge_original_rows",
+      "subset": "development",
+      "rows": 79,
+      "rmse_GPa": 0.29373724907766924,
+      "mape_percent": 6.07329238916609,
+      "training_augmentation": "none",
+      "split_seed": 42
+    },
+    {
+      "model": "ridge_original_rows",
+      "subset": "external_steel",
+      "rows": 346,
+      "rmse_GPa": 0.3061468108240676,
+      "mape_percent": 3.5965303775474493,
+      "training_augmentation": "none",
+      "split_seed": 42
+    },
+    {
+      "model": "rf_original_rows",
+      "subset": "development",
+      "rows": 79,
+      "rmse_GPa": 0.256930520515615,
+      "mape_percent": 2.7188705754488396,
+      "training_augmentation": "none",
+      "split_seed": 42
+    },
+    {
+      "model": "rf_original_rows",
+      "subset": "external_steel",
+      "rows": 346,
+      "rmse_GPa": 0.752858449647424,
+      "mape_percent": 8.640359492504984,
+      "training_augmentation": "none",
+      "split_seed": 42
+    }
+  ],
+  "risk_notes": [
+    "The 90/10 development split is row-random within the same three specimens and loads; all 21 material-load groups occur in both partitions.",
+    "The E212 and E426 validation CSVs repeat training paths; E841 repeats the training paths except for four 5 mN records (Test4/32/48/51.csv) that are absent from the training export and not part of the paper's reported N=303 scoring set. These exports are not independent specimen experiments.",
+    "The fourth steel is a genuine material-level holdout with 346 finite records and an offset load schedule, but it is only one external steel and resembles the hardest training steel.",
+    "Each steel supplies one specimen-level target repeated over hundreds of indentations; 782 rows are not 782 independent material states.",
+    "The release contains processed per-indentation tables and identifiers, not the raw load-displacement curves named by File_Path.",
+    "The official ZIP contains one compiled .pyc file; it is preserved only inside the byte-identical archive and excluded from the extracted delivery tree."
+  ]
+}

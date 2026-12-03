@@ -1,0 +1,66 @@
+{
+  "manifest_version": 1,
+  "package_id": "robobuilder_agentic",
+  "generated_utc": "2026-12-03T08:45:00Z",
+  "upstream_dataset": {
+    "owner": "DeCoDE Lab / RoboBuilder authors",
+    "repository": "DeCoDELab/RoboBuilder",
+    "revision": "55b80cf4a125ba760c37f1a4894f7ce37fb64ce1",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "files": [
+    {
+      "path": "upstream/representative_design_gpt6_astra_bridge_L1.json",
+      "kind": "complete representative upstream design",
+      "source_url": "https://huggingface.co/datasets/DeCoDELab/RoboBuilder/resolve/55b80cf4a125ba760c37f1a4894f7ce37fb64ce1/loop/gpt-6-astra/bridge_L1/original_design.json",
+      "upstream_path": "loop/gpt-6-astra/bridge_L1/original_design.json",
+      "upstream_response_bytes": 6218,
+      "upstream_etag": "f74c231a97260abbe182e2d4469b16365cd03191",
+      "local_bytes": 4822,
+      "local_sha256": "69729c8bfe7b14c1b5e8508ac4d271e487d95376a45b57bda723b9f38ebb3bc7",
+      "transformation": "JSON whitespace normalized; complete values retained; canonical jq -S comparison matched source",
+      "coverage": {"parts": 28, "connections": 30, "gear_meshes": 1, "motor_commands": 2},
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "upstream/hf_repository_metadata.json",
+      "kind": "fixed-revision API metadata projection",
+      "source_url": "https://huggingface.co/api/datasets/DeCoDELab/RoboBuilder/revision/55b80cf4a125ba760c37f1a4894f7ce37fb64ce1",
+      "local_bytes": 979,
+      "local_sha256": "23581c9074ceff8ee1535e50dd197d70b2a1ab6112b8c254de4530e4e496e057",
+      "transformation": "selected stable identity, time, storage, licence, config, and count fields; siblings omitted",
+      "license": "CC BY 4.0 metadata attribution retained"
+    },
+    {
+      "path": "upstream/dataset_card_counts.csv",
+      "kind": "count-statement audit table",
+      "source_urls": [
+        "https://huggingface.co/datasets/DeCoDELab/RoboBuilder/blob/55b80cf4a125ba760c37f1a4894f7ce37fb64ce1/README.md",
+        "https://arxiv.org/abs/2611.23855",
+        "https://ghadinehme.com/robobuilder.github.io/"
+      ],
+      "local_bytes": 343,
+      "local_sha256": "24a03e9663a756b25799081cb7841e8ae57a7856a5964ee1ef2e8bbcb03f56b6",
+      "transformation": "factual statements transcribed without reconciling conflicting populations",
+      "license": "CC BY 4.0 for HF data; paper/project facts attributed"
+    },
+    {
+      "path": "upstream/project_leaderboard.csv",
+      "kind": "official leaderboard factual extraction",
+      "source_url": "https://ghadinehme.com/robobuilder.github.io/",
+      "local_bytes": 712,
+      "local_sha256": "8156e0e0d6eabd95736a5351cf25db8bbf3c0024b56e1126238476c9551e34d5",
+      "transformation": "table converted to CSV; dash/missing fields left empty",
+      "coverage": "four evaluated agents plus single-call and full-inventory baselines",
+      "license": "factual extraction; project and dataset authors attributed"
+    }
+  ],
+  "excluded_large_material": [
+    "simulation and real-world MP4 files",
+    "Parquet tables",
+    "full robot-design corpus",
+    "STL meshes and image assets"
+  ],
+  "exclusion_reason": "small evidence package; official fixed-revision URLs retained for full coverage"
+}

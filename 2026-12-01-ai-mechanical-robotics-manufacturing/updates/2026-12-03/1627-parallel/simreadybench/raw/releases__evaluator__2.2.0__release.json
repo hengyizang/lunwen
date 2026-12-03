@@ -1,0 +1,33 @@
+{
+  "schema": "simready-evaluator-release-v1",
+  "version": "2.2.0",
+  "wheel": "simreadybench_eval-2.2.0-py3-none-any.whl",
+  "wheel_sha256": "caf759ff7d9b392922530567b22678da4556de366fa879ef6395299425627d52",
+  "export_release_schema": "simready-harbor-release-v2-evaluator-2.2.0",
+  "evaluator_patch_sha256": "8cc3b4eda124da934ad7a6faeca6030538862ca77be8ab3b18cf0f44cc1c2058",
+  "asset_payload_repo": "hcltech-robotics/simreadybench",
+  "asset_payload_revision": "c56694fe51cda7833bea4a0e4b6e6ae255f72182",
+  "formal_requirements": 46,
+  "formal_checks_changed": false,
+  "render_quality_changed": false,
+  "alignment_changed": false,
+  "kinematic_measurements_changed": false,
+  "geometry_scoring_changed": true,
+  "geometry_scoring_version": "simready-area-cloud-similarity-v1",
+  "correspondence_scoring_version": "neutral-usd-correspondence-v2",
+  "reference_eligibility_version": "neutral-usd-correspondence-v1",
+  "geometry_surface_points": 65536,
+  "scipy_version": "1.18.0",
+  "scipy_role": "verifier",
+  "feedback_endpoint": "http://feedback:8080",
+  "feedback_calls": 5,
+  "final_seconds": 600,
+  "comparison_seconds_max": 300,
+  "renderer": "Blender 4.3.2 CPU Cycles 256 samples",
+  "accepted_linux_tests": 95,
+  "captured_refrigerator_full_runtime_seconds": {
+    "2.1.0": 128.245,
+    "2.2.0": 60.444
+  },
+  "runtime_comparison_scope": "Offline evaluation excluding image build, installation and remote acquisition"
+}

@@ -1,0 +1,536 @@
+{
+  "codebase_version": "v2.2",
+  "robot_type": "dual_fr3v2_sharpa",
+  "total_episodes": 100,
+  "total_frames": 71156,
+  "total_tasks": 1,
+  "total_videos": 6,
+  "total_chunks": 1,
+  "chunks_size": 1000,
+  "fps": 25.0,
+  "splits": {
+    "train": "0:100"
+  },
+  "data_path": "data/chunk-{episode_chunk:03d}/episode_{episode_index:06d}.parquet",
+  "video_path": "videos/chunk-{episode_chunk:03d}/{video_key}/episode_{episode_index:06d}.mp4",
+  "features": {
+    "observation.images.head_color": {
+      "dtype": "video",
+      "shape": [
+        360,
+        480,
+        3
+      ],
+      "names": [
+        "height",
+        "width",
+        "channel"
+      ],
+      "info": {
+        "video.height": 360,
+        "video.width": 480,
+        "video.codec": "h264",
+        "video.pix_fmt": "yuv420p",
+        "video.fps": 25.0,
+        "video.channels": 3,
+        "has_audio": false
+      }
+    },
+    "observation.images.head_depth": {
+      "dtype": "video",
+      "shape": [
+        360,
+        480,
+        3
+      ],
+      "names": [
+        "height",
+        "width",
+        "channel"
+      ],
+      "info": {
+        "video.height": 360,
+        "video.width": 480,
+        "video.codec": "h264",
+        "video.pix_fmt": "yuv420p",
+        "video.fps": 25.0,
+        "video.channels": 3,
+        "has_audio": false
+      }
+    },
+    "observation.images.left_wrist_color": {
+      "dtype": "video",
+      "shape": [
+        360,
+        480,
+        3
+      ],
+      "names": [
+        "height",
+        "width",
+        "channel"
+      ],
+      "info": {
+        "video.height": 360,
+        "video.width": 480,
+        "video.codec": "h264",
+        "video.pix_fmt": "yuv420p",
+        "video.fps": 25.0,
+        "video.channels": 3,
+        "has_audio": false
+      }
+    },
+    "observation.images.left_wrist_depth": {
+      "dtype": "video",
+      "shape": [
+        360,
+        480,
+        3
+      ],
+      "names": [
+        "height",
+        "width",
+        "channel"
+      ],
+      "info": {
+        "video.height": 360,
+        "video.width": 480,
+        "video.codec": "h264",
+        "video.pix_fmt": "yuv420p",
+        "video.fps": 25.0,
+        "video.channels": 3,
+        "has_audio": false
+      }
+    },
+    "observation.images.right_wrist_color": {
+      "dtype": "video",
+      "shape": [
+        360,
+        480,
+        3
+      ],
+      "names": [
+        "height",
+        "width",
+        "channel"
+      ],
+      "info": {
+        "video.height": 360,
+        "video.width": 480,
+        "video.codec": "h264",
+        "video.pix_fmt": "yuv420p",
+        "video.fps": 25.0,
+        "video.channels": 3,
+        "has_audio": false
+      }
+    },
+    "observation.images.right_wrist_depth": {
+      "dtype": "video",
+      "shape": [
+        360,
+        480,
+        3
+      ],
+      "names": [
+        "height",
+        "width",
+        "channel"
+      ],
+      "info": {
+        "video.height": 360,
+        "video.width": 480,
+        "video.codec": "h264",
+        "video.pix_fmt": "yuv420p",
+        "video.fps": 25.0,
+        "video.channels": 3,
+        "has_audio": false
+      }
+    },
+    "observation.states.abs_end_effector": {
+      "dtype": "float32",
+      "shape": [
+        14
+      ],
+      "names": {
+        "motors": [
+          "right_x",
+          "right_y",
+          "right_z",
+          "right_qx",
+          "right_qy",
+          "right_qz",
+          "right_qw",
+          "left_x",
+          "left_y",
+          "left_z",
+          "left_qx",
+          "left_qy",
+          "left_qz",
+          "left_qw"
+        ]
+      }
+    },
+    "observation.states.dex_joint_position": {
+      "dtype": "float32",
+      "shape": [
+        44
+      ],
+      "names": {
+        "joints": [
+          "right_thumb_CMC_FE",
+          "right_thumb_CMC_AA",
+          "right_thumb_MCP_FE",
+          "right_thumb_MCP_AA",
+          "right_thumb_IP",
+          "right_index_MCP_FE",
+          "right_index_MCP_AA",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_MCP_AA",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_MCP_AA",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_CMC",
+          "right_pinky_MCP_FE",
+          "right_pinky_MCP_AA",
+          "right_pinky_PIP",
+          "right_pinky_DIP",
+          "left_thumb_CMC_FE",
+          "left_thumb_CMC_AA",
+          "left_thumb_MCP_FE",
+          "left_thumb_MCP_AA",
+          "left_thumb_IP",
+          "left_index_MCP_FE",
+          "left_index_MCP_AA",
+          "left_index_PIP",
+          "left_index_DIP",
+          "left_middle_MCP_FE",
+          "left_middle_MCP_AA",
+          "left_middle_PIP",
+          "left_middle_DIP",
+          "left_ring_MCP_FE",
+          "left_ring_MCP_AA",
+          "left_ring_PIP",
+          "left_ring_DIP",
+          "left_pinky_CMC",
+          "left_pinky_MCP_FE",
+          "left_pinky_MCP_AA",
+          "left_pinky_PIP",
+          "left_pinky_DIP"
+        ]
+      }
+    },
+    "observation.states.dex_joint_velocity": {
+      "dtype": "float32",
+      "shape": [
+        44
+      ],
+      "names": {
+        "joints": [
+          "right_thumb_CMC_FE",
+          "right_thumb_CMC_AA",
+          "right_thumb_MCP_FE",
+          "right_thumb_MCP_AA",
+          "right_thumb_IP",
+          "right_index_MCP_FE",
+          "right_index_MCP_AA",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_MCP_AA",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_MCP_AA",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_CMC",
+          "right_pinky_MCP_FE",
+          "right_pinky_MCP_AA",
+          "right_pinky_PIP",
+          "right_pinky_DIP",
+          "left_thumb_CMC_FE",
+          "left_thumb_CMC_AA",
+          "left_thumb_MCP_FE",
+          "left_thumb_MCP_AA",
+          "left_thumb_IP",
+          "left_index_MCP_FE",
+          "left_index_MCP_AA",
+          "left_index_PIP",
+          "left_index_DIP",
+          "left_middle_MCP_FE",
+          "left_middle_MCP_AA",
+          "left_middle_PIP",
+          "left_middle_DIP",
+          "left_ring_MCP_FE",
+          "left_ring_MCP_AA",
+          "left_ring_PIP",
+          "left_ring_DIP",
+          "left_pinky_CMC",
+          "left_pinky_MCP_FE",
+          "left_pinky_MCP_AA",
+          "left_pinky_PIP",
+          "left_pinky_DIP"
+        ]
+      }
+    },
+    "observation.states.arm_joint_position": {
+      "dtype": "float32",
+      "shape": [
+        14
+      ],
+      "names": {
+        "joints": [
+          "right_arm_0",
+          "right_arm_1",
+          "right_arm_2",
+          "right_arm_3",
+          "right_arm_4",
+          "right_arm_5",
+          "right_arm_6",
+          "left_arm_0",
+          "left_arm_1",
+          "left_arm_2",
+          "left_arm_3",
+          "left_arm_4",
+          "left_arm_5",
+          "left_arm_6"
+        ]
+      }
+    },
+    "observation.states.arm_joint_velocity": {
+      "dtype": "float32",
+      "shape": [
+        14
+      ],
+      "names": {
+        "joints": [
+          "right_arm_0",
+          "right_arm_1",
+          "right_arm_2",
+          "right_arm_3",
+          "right_arm_4",
+          "right_arm_5",
+          "right_arm_6",
+          "left_arm_0",
+          "left_arm_1",
+          "left_arm_2",
+          "left_arm_3",
+          "left_arm_4",
+          "left_arm_5",
+          "left_arm_6"
+        ]
+      }
+    },
+    "actions.abs_end_effector": {
+      "dtype": "float32",
+      "shape": [
+        14
+      ],
+      "names": {
+        "motors": [
+          "right_x",
+          "right_y",
+          "right_z",
+          "right_qx",
+          "right_qy",
+          "right_qz",
+          "right_qw",
+          "left_x",
+          "left_y",
+          "left_z",
+          "left_qx",
+          "left_qy",
+          "left_qz",
+          "left_qw"
+        ]
+      }
+    },
+    "actions.dex_joint_position": {
+      "dtype": "float32",
+      "shape": [
+        44
+      ],
+      "names": {
+        "joints": [
+          "right_thumb_CMC_FE",
+          "right_thumb_CMC_AA",
+          "right_thumb_MCP_FE",
+          "right_thumb_MCP_AA",
+          "right_thumb_IP",
+          "right_index_MCP_FE",
+          "right_index_MCP_AA",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_MCP_AA",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_MCP_AA",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_CMC",
+          "right_pinky_MCP_FE",
+          "right_pinky_MCP_AA",
+          "right_pinky_PIP",
+          "right_pinky_DIP",
+          "left_thumb_CMC_FE",
+          "left_thumb_CMC_AA",
+          "left_thumb_MCP_FE",
+          "left_thumb_MCP_AA",
+          "left_thumb_IP",
+          "left_index_MCP_FE",
+          "left_index_MCP_AA",
+          "left_index_PIP",
+          "left_index_DIP",
+          "left_middle_MCP_FE",
+          "left_middle_MCP_AA",
+          "left_middle_PIP",
+          "left_middle_DIP",
+          "left_ring_MCP_FE",
+          "left_ring_MCP_AA",
+          "left_ring_PIP",
+          "left_ring_DIP",
+          "left_pinky_CMC",
+          "left_pinky_MCP_FE",
+          "left_pinky_MCP_AA",
+          "left_pinky_PIP",
+          "left_pinky_DIP"
+        ]
+      }
+    },
+    "actions.arm_joint_position": {
+      "dtype": "float32",
+      "shape": [
+        14
+      ],
+      "names": {
+        "joints": [
+          "right_arm_0",
+          "right_arm_1",
+          "right_arm_2",
+          "right_arm_3",
+          "right_arm_4",
+          "right_arm_5",
+          "right_arm_6",
+          "left_arm_0",
+          "left_arm_1",
+          "left_arm_2",
+          "left_arm_3",
+          "left_arm_4",
+          "left_arm_5",
+          "left_arm_6"
+        ]
+      }
+    },
+    "button_cmd": {
+      "dtype": "int64",
+      "shape": [
+        8
+      ],
+      "names": null
+    },
+    "next.reward": {
+      "dtype": "float32",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "next.done": {
+      "dtype": "bool",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "timestamp": {
+      "dtype": "float32",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "frame_index": {
+      "dtype": "int64",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "episode_index": {
+      "dtype": "int64",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "index": {
+      "dtype": "int64",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "task_index": {
+      "dtype": "int64",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "observation.states.abs_end_effector_camera": {
+      "dtype": "float32",
+      "shape": [
+        14
+      ],
+      "names": {
+        "motors": [
+          "right_x",
+          "right_y",
+          "right_z",
+          "right_qx",
+          "right_qy",
+          "right_qz",
+          "right_qw",
+          "left_x",
+          "left_y",
+          "left_z",
+          "left_qx",
+          "left_qy",
+          "left_qz",
+          "left_qw"
+        ]
+      }
+    },
+    "actions.abs_end_effector_camera": {
+      "dtype": "float32",
+      "shape": [
+        14
+      ],
+      "names": {
+        "motors": [
+          "right_x",
+          "right_y",
+          "right_z",
+          "right_qx",
+          "right_qy",
+          "right_qz",
+          "right_qw",
+          "left_x",
+          "left_y",
+          "left_z",
+          "left_qx",
+          "left_qy",
+          "left_qz",
+          "left_qw"
+        ]
+      }
+    }
+  }
+}

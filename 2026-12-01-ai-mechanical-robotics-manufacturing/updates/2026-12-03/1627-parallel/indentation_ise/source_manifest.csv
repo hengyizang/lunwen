@@ -1,0 +1,24 @@
+path,bytes,sha256,license_or_status,source
+derived/audit_summary.json,6380,6f4741c34f36a71ca8304fdb0d3b39c99e83c67c50d20bf2ded31871204997a9,local audit output,derived from official v1.0.0
+derived/independent_smoke_results.csv,395,58ed2762890024c2c499ce4a0e059fe1b14bdd27a9aac973af3a5dce342cc46d,local audit output,derived from official v1.0.0
+derived/split_manifest_seed42.csv,50445,97565fa75a4abb5703c32f4fb2f6df8f92c906c61313bafea5d8cb48b960b3ce,local audit output,derived from official v1.0.0
+extracted/LICENSE,1086,13a8ef9226ad87ac828fc476908f606221dc89c8aa58e1a9864a5f0d8e2a59e3,MIT,https://zenodo.org/records/23472790
+extracted/README.md,1672,bc407603ec5d7f3a648ee8b8aa303dffbd2bc544cb1b5deabc572691827950f7,MIT,https://zenodo.org/records/23472790
+extracted/config.json,1567,415717e59767762a011ffabb4f749a952a82352a8331076f8748e4cf6c5ab0b1,MIT,https://zenodo.org/records/23472790
+extracted/data/LICENSE,394,44d5fc21c9d4829b612503dddf36a089acd6dda5d10c2e7925f71a1c5f6fc635,CC BY 4.0,https://zenodo.org/records/23472790
+extracted/data/README.md,1409,bbbd42d1ec4f1da33eac9c3103ef90f0f447ee38ed08695994a6c5cef67b24b8,CC BY 4.0,https://zenodo.org/records/23472790
+extracted/data/training/data_ISE_n.csv,283496,f4629c7e06558609d504d0fdc5b012cb1cb91472727ddbbefa1caf58182651db,CC BY 4.0,https://zenodo.org/records/23472790
+extracted/data/validation/e212_results_n.csv,82156,6350a1198f57fda4107ad59fa1f3e3844c2546eb2fb8057a75d37ba68f987fb8,CC BY 4.0,https://zenodo.org/records/23472790
+extracted/data/validation/e426_results_n.csv,116423,db093813d9a9516395eda6ebd61e57e4b3ca13b7c81956d04f4efbb7fab68257,CC BY 4.0,https://zenodo.org/records/23472790
+extracted/data/validation/e841_results_n.csv,149528,81586f78581a82d47b8028c7a22302d2b41360f93757c9e016c11f837cb0ab1b,CC BY 4.0,https://zenodo.org/records/23472790
+extracted/data/validation/glass_results_n.csv,17251,424a231305192ba5f385896dd18f72df981df376ead1113874bcbde0fa3fd85b,CC BY 4.0,https://zenodo.org/records/23472790
+extracted/data/validation/steel_spec_results_n.csv,179712,06a0dc4465c476ec6e55ad89a80cc689511ca3111169d3124f7d5e0d707a2281,CC BY 4.0,https://zenodo.org/records/23472790
+extracted/indentml/augmentation.py,4179,0871614be3da3fb3f18b88cf9297ad02e029a2b7e1db6f609db822de3d9ccd35,MIT,https://zenodo.org/records/23472790
+extracted/indentml/conventional.py,1432,31f9a644d2bdc4b328a8fcd6324ff75b2d98b134fd29391067dca475c8a25606,MIT,https://zenodo.org/records/23472790
+extracted/indentml/data.py,2310,576c807e6014187a4b1ac132cffa33ff1ec7a9ba457f224c91c36d0c7c7518d8,MIT,https://zenodo.org/records/23472790
+extracted/indentml/pcnn.py,9994,43b750eb8ad541523a678f21d5e320d7a73074f0c1ead111daefff7639e27e4f,MIT,https://zenodo.org/records/23472790
+extracted/requirements.txt,103,81adc4eb7cf3c0e3ec483afbf1fcc5e5443218f2775f1d929b0fa6d79e51f93b,MIT,https://zenodo.org/records/23472790
+extracted/shap_pca.py,5695,c0e3019bbdc6a02d4925a641c3cf529a6da78e2b55a91463c6e2565614f35731,MIT,https://zenodo.org/records/23472790
+extracted/tables.py,9589,c8739c2dcced68d81c0063f83a861d498658fd8c8797217954e0e2cc87d00a62,MIT,https://zenodo.org/records/23472790
+extracted/train.py,6296,0d4bd475a4133c048fa0ec532657ad9a50cd35e6ed6c7915eaef527e1554b652,MIT,https://zenodo.org/records/23472790
+raw/Data-efficient_ISE_mitigation_ML.zip,373175,5de7c69e922cc23380a4e658084c6f78c66785f886cfa49f8013185511c49520,mixed: data CC BY 4.0; code MIT,https://zenodo.org/records/23472790

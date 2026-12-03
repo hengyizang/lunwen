@@ -1,0 +1,70 @@
+{
+  "audit_date_shanghai": "2026-12-03",
+  "dataset": {
+    "id": "D28",
+    "title": "Universal Machinery Fault Diagnosis Dataset (UMFDD)",
+    "version": 2,
+    "doi": "10.17632/3bz24t6tf4.2",
+    "published": "2026-11-23",
+    "license_record": "CC BY 4.0",
+    "archive_filename": "universal_machinery_datasets.zip",
+    "archive_size_bytes": 8651604818,
+    "archive_sha256": "ff70d134a7102c27a5ebe370e0158451b033a356a1a9fd9b2ce9ac3b9d68c571",
+    "zip_entries": 817,
+    "csv_files": 812,
+    "csv_uncompressed_bytes": 22386433473,
+    "class_file_counts": {
+      "healthy": 163,
+      "bearing": 337,
+      "gearbox": 108,
+      "induction_motor": 204
+    },
+    "v1_same_archive_bytes": true,
+    "v2_change_scope": "metadata-only: DOI/version/dates/modified_on and P22 related link"
+  },
+  "paper": {
+    "id": "P22",
+    "doi": "10.1016/j.ymssp.2026.115269",
+    "available_online": "2026-11-20",
+    "volume_issue_label": "Mechanical Systems and Signal Processing 263 (2027) 115269",
+    "experiment_files": 844,
+    "experiment_single_channel_raw_samples": 456737849,
+    "experiment_two_channel_values": 913475698,
+    "extra_dataset_outside_umfdd": "KAGB",
+    "extra_files": 32,
+    "split": "stratified raw-file-level 70/15/15 train/validation/test",
+    "seeds": 5,
+    "window_samples": 2048,
+    "window_overlap": 0.5,
+    "patch_length": 128,
+    "training": {
+      "pretrain_epochs": 200,
+      "finetune_epochs": 200,
+      "optimizer": "Adam",
+      "learning_rate": 0.0001,
+      "weight_decay": 0.0001,
+      "batch_size": 32,
+      "schedule": "cosine annealing",
+      "hardware": "Google Colab H100"
+    },
+    "accuracy_percent": {
+      "umfd_10_labels": "84.67 +/- 1.48",
+      "umfd_25_labels": "92.53 +/- 1.19",
+      "umfd_50_labels": "95.61 +/- 0.97",
+      "umfd_100_labels": "97.60 +/- 0.74",
+      "sspl_100_labels": "93.03 +/- 2.16"
+    }
+  },
+  "leakage_and_scope": {
+    "same_record_windows_cross_split": false,
+    "all_source_datasets_present_in_train_and_test": true,
+    "unseen_dataset_evaluation": false,
+    "cdca_pretraining_uses_full_class_labels": true,
+    "fixed_split_manifest_publicly_found": false,
+    "complete_official_code_publicly_found": false
+  },
+  "redistribution": {
+    "raw_values_in_this_package": false,
+    "reason": "aggregated third-party provenance; CWRU explicit reuse licence not found; package keeps metadata and ZIP inventory only"
+  }
+}

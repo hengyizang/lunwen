@@ -1,0 +1,32 @@
+Audit date (Asia/Shanghai): 2026-12-03
+
+Deposited FD001 matrix shapes:
+train_FD001.txt: 20631 rows x 26 columns; 3515356 bytes
+test_FD001.txt: 13096 rows x 26 columns; 2228855 bytes
+RUL_FD001.txt: 100 labels; 429 bytes
+
+Deposited prediction arrays:
+rul_true: (100,)
+rul_pred_mean: (100,)
+rul_pred_std: (100,)
+all_preds: (5, 100)
+n_params: 126273
+
+Independent recomputation from deposited predictions:
+ensemble RMSE = 14.5752055764697
+ensemble R2 = 0.8769816681025866
+per-seed RMSE = 14.7836644698, 14.8936686483, 15.0126111785, 15.6866932834, 14.7220743897
+
+Independent reconstruction of archived TOPSIS path:
+beta = 31
+alpha = 0.09498190255375613
+AUPRC = 0.9954370370370372
+Spearman rho = -0.8511507972771603; p = 3.4898209659610517e-29
+CC >= 0.65: n=20; precision=1.0; recall=0.8
+CC >= 0.50: n=27; precision=0.9259259259259259; recall=1.0
+
+Reproduction-command path check:
+The README says to run from major_revision_analysis, but pipeline.py looks for the three data files in the working directory while the archive stores them in data/. Existing predictions/results are stored in results/, while scripts read/write them from the working directory.
+
+Final core deduplication:
+No match for 10.1007/s00170-026-19478-4, 23604927, LSTM-TOPSIS, or C-MAPSS in main datasets/papers indexes.

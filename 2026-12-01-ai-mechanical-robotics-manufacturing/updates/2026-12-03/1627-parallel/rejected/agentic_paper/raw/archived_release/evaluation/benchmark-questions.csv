@@ -1,0 +1,8 @@
+question_id,category,question,required_resources,expected_operation
+Q001,manuscript-direct,What is the central objective of the publication?,manuscript,retrieval
+Q002,cross-document,Which supplementary method is required to interpret the main result?,manuscript|supplementary,retrieval-and-synthesis
+Q003,figure-data,Which sample has the highest value in Figure 1 and what is the exact value?,figure-source-data,data-inspection
+Q004,numerical-validation,Recalculate the reported maximum value and determine whether the claim is verified.,manuscript|figure-source-data,calculation
+Q005,author-context,What limitation did the authors identify that is not fully stated in the manuscript?,author-knowledge,retrieval
+Q006,ai-ready-export,Export the figure data as standardized experimental records with units and provenance.,figure-source-data|data-dictionary|manifest,data-export
+Q007,insufficient-evidence,Can the mechanism be proven from the supplied package?,all,insufficiency-assessment

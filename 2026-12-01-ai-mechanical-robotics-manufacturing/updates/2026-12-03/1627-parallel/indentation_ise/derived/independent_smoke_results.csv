@@ -1,0 +1,5 @@
+model,subset,rows,rmse_GPa,mape_percent,training_augmentation,split_seed
+ridge_original_rows,development,79,0.29373724907766924,6.07329238916609,none,42
+ridge_original_rows,external_steel,346,0.3061468108240676,3.5965303775474493,none,42
+rf_original_rows,development,79,0.256930520515615,2.7188705754488396,none,42
+rf_original_rows,external_steel,346,0.752858449647424,8.640359492504984,none,42

@@ -1,0 +1,10 @@
+candidate,domain,decision,reason,official_url
+Indentation ISE,机械,include D99/P90,完整第四钢材料级外测且小型原件/代码/划分可审计；内部行拆分与材料数限制已明确,https://doi.org/10.5281/zenodo.23472790
+BiDex-100,机器人,include D100/P91,8080演示与七VLA统一74200次rollout公开；OOD仅同任务域变换且许可为非商业,https://huggingface.co/datasets/Robbyant-Research/BiDex-100
+RoboBuilder agentic co-design,机电一体化,include D101/P92,实际公开大规模设计/仿真/实体build及失败闭环；单次build和工具链混杂已限定,https://huggingface.co/datasets/DeCoDELab/RoboBuilder
+SimReadyBench,智能制造,include D102,官方项目有13配置与完整formal/visual/kinematic评测；无论文DOI且资产许可分层,https://huggingface.co/datasets/hcltech-robotics/simreadybench
+UMFDD v2 / P22,机电一体化,promote D28 and restore P22 link,归档812文件与KAGB 32文件共同构成论文844文件实验；v1/v2字节相同,https://data.mendeley.com/datasets/3bz24t6tf4/2
+Agentic Paper,智能制造,defer,30-run实验存在但固定Zenodo只有四行toy数据且缺论文1000点数据/全部生成和judge工件,https://doi.org/10.1007/s40192-026-00487-w
+LSTM-TOPSIS maintenance,智能制造,defer,Zenodo重训包与版本论文的划分/特征/校准/参数量/结果不一致且C-MAPSS原数据许可不明,https://doi.org/10.1007/s00170-026-19478-4
+RoboBuilder precision assembly,机器人,defer,论文有真实精密装配实验但任务与指标仍写will release，未实际发布数据,https://arxiv.org/abs/2611.41336
+SafeCasa / DexEmpla / Robo-EMG,机器人,defer,原始数据入口尚未公开或项目仍标coming soon/acceptance后发布,

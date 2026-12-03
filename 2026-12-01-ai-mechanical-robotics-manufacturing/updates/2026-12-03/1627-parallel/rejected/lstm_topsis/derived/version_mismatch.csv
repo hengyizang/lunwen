@@ -1,0 +1,8 @@
+field,version_of_record,zenodo_major_revision_archive,impact
+tensorflow,2.20,2.21.0,"environment mismatch"
+retained_features,"14; std threshold 0.01","17; std threshold 0.0001","different model input dimensionality"
+validation_split,"80/20 engine-level; validation-loss curves","none in deposited pipeline; trains all official train engines and monitors training loss","cannot reproduce VOR model selection"
+sigmoid_calibration,"beta 12; alpha 0.244","beta 31; alpha 0.0949819","different failure-probability criterion"
+lstm_parameters,124737,126273,"different network shape caused by input count"
+prediction_result,"RMSE 15.369 +/- 0.589; R2 0.863 +/- 0.010","ensemble RMSE 14.575206; R2 0.876982","not the VOR run"
+scheduling_result,"AUPRC 0.9923; Spearman -0.624","reconstructed AUPRC 0.995437; Spearman -0.851151","not the VOR ranking statistics"

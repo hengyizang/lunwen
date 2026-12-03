@@ -1,0 +1,49 @@
+{
+  "audit_date_shanghai": "2026-12-03",
+  "article": {
+    "doi": "10.1007/s40192-026-00487-w",
+    "published": "2026-12-02",
+    "license": "CC-BY-4.0",
+    "reported_figure_data_observations": 1000,
+    "conditions": 3,
+    "runs_per_condition": 10,
+    "total_runs": 30
+  },
+  "zenodo_record": {
+    "doi": "10.5281/zenodo.21961688",
+    "title": "PaperBot: Platform-Independent Scientific Publication Package Specification and Validator",
+    "publication_date": "2026-08-16",
+    "version": "v1.0.0",
+    "license": "MIT",
+    "archive_bytes": 50691,
+    "archive_entries_including_directories": 66,
+    "archive_files": 44,
+    "uncompressed_file_bytes": 113619,
+    "archive_sha256": "e8cfae1376f9bf275fbd3c17f957c6a500afa42e21d048437a17efe610418803"
+  },
+  "minimal_example": {
+    "data_rows": 4,
+    "bytes": 60,
+    "sha256": "b24726c2ba0a63c0098045eec76bc07b0d1c244816936458e965a5ab09f7ac0c",
+    "validator_valid": true,
+    "validator_errors": [],
+    "validator_warnings": [],
+    "maximum_yield_percent": 84.2,
+    "maximum_yield_temperature_c": 80
+  },
+  "presence_checks": {
+    "paper_gaussian_1000_point_data": false,
+    "paper_figure_2_or_3_source_file": false,
+    "frozen_run_outputs": false,
+    "judge_outputs": false,
+    "scoring_results": false,
+    "exact_model_snapshot_or_run_parameters": false
+  },
+  "mismatches": [
+    "Published Q003/Q004 require Gaussian descriptive statistics and independent numerical validation; archived Q003/Q004 ask for the highest value and recalculated maximum in a four-row temperature/yield toy table.",
+    "Article labels the Gaussian data as Figure 3; publisher supplement labels it Figure 2; archive contains only Figure 1 toy data.",
+    "Article evaluates three conditions; archived generic protocol specifies four conditions.",
+    "Published results depend on 1000 source observations and 30 run outputs, but neither is present in the cited fixed archive."
+  ],
+  "decision": "defer/reject from main list pending a corrected versioned deposit"
+}
