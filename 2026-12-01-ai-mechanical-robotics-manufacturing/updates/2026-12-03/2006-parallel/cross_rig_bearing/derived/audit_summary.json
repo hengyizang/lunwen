@@ -1,0 +1,106 @@
+{
+  "paper_doi": "10.3390/machines14121429",
+  "official_supplement": {
+    "path": "supplement.zip",
+    "bytes": 3598363,
+    "sha256": "184eeaf09eb68c0dcb17faeff335971f567edbe84a4186a6a8224b5aa36153e5",
+    "members": 364,
+    "total_uncompressed_bytes": 12702442
+  },
+  "headline_reversal_audit": {
+    "pair_comparisons": 216,
+    "sign_reversed": 106,
+    "holm_change_supported": 89,
+    "both_endpoints_supported": 31
+  },
+  "by_direction": {
+    "cwru->pu": {
+      "pairs": 36,
+      "sign_reversed": 20,
+      "holm_change_supported": 17,
+      "both_endpoints_supported": 4
+    },
+    "cwru->seu": {
+      "pairs": 36,
+      "sign_reversed": 22,
+      "holm_change_supported": 20,
+      "both_endpoints_supported": 8
+    },
+    "pu->cwru": {
+      "pairs": 36,
+      "sign_reversed": 15,
+      "holm_change_supported": 9,
+      "both_endpoints_supported": 0
+    },
+    "pu->seu": {
+      "pairs": 36,
+      "sign_reversed": 14,
+      "holm_change_supported": 12,
+      "both_endpoints_supported": 3
+    },
+    "seu->cwru": {
+      "pairs": 36,
+      "sign_reversed": 18,
+      "holm_change_supported": 15,
+      "both_endpoints_supported": 8
+    },
+    "seu->pu": {
+      "pairs": 36,
+      "sign_reversed": 17,
+      "holm_change_supported": 16,
+      "both_endpoints_supported": 8
+    }
+  },
+  "common_test_audit": {
+    "windows": 576,
+    "bearings": [
+      "K006",
+      "KA30",
+      "KI21"
+    ],
+    "measurements": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "windows_by_true_group": {
+      "IR": 192,
+      "N": 192,
+      "OR": 192
+    },
+    "unique_files": 72,
+    "unique_window_indices": 576
+  },
+  "identical_test_checks": 18,
+  "performance_macro_f1_ranges": {
+    "bearing_disjoint": {
+      "min": 0.3776843911932526,
+      "max": 0.435922593574474,
+      "models": 3
+    },
+    "recording_overlap": {
+      "min": 0.8636819145693168,
+      "max": 0.9164697261259388,
+      "models": 3
+    }
+  },
+  "transfer_table": {
+    "rows": 324,
+    "source_target_k_cells": 36,
+    "models_per_cell": 9,
+    "shot_levels_in_this_table": [
+      0,
+      1,
+      5,
+      20
+    ]
+  },
+  "interpretation": {
+    "main_unit": "1024-sample window; windows from a recording are dependent",
+    "physical_entity_check": "one prespecified PU triplet, seeds 42-44, unequal training sizes",
+    "not_claimed": "arbitrary-machine, field, or embedded generalization"
+  }
+}

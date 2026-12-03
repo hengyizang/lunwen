@@ -1,0 +1,12 @@
+Official fixed archive: smolvla-latency-knob-v1.2.0.tar.gz
+Official record DOI: 10.5281/zenodo.23610014
+Compressed bytes: 5794598
+Zenodo MD5: c8c3ff8689f804988b5e92cd88ec481a
+Independent SHA-256: d7e449005da584d27ef6556eff4f7a811df8338ee8250b336c6ef78cf79132a8
+Unpacked regular files: 1566 (including MANIFEST.sha256)
+Official manifest entries checked: 1565
+Official manifest result: PASS (all 1565 entries OK)
+Unpacked bytes: 52754680
+eval_info.json files: 873
+Stored episode outcomes across eval_info.json files: 59646
+Verification date: 2026-12-03 (Asia/Shanghai date)

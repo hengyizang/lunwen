@@ -1,0 +1,6 @@
+record_id,field,old_value,new_value,evidence_url,reason
+D111,version_or_revision,fixed record 20807885（无显式version）,v1；fixed record 20807885,https://zenodo.org/records/20807885,Zenodo落地页明确显示Version v1
+D111,first_release_date,2026-06-23,2026-11-16,https://zenodo.org/records/20807885,06-23是technical Created；页面Published与v1公开日为11-16
+D111,version_release_date,2026-11-24,2026-11-16,https://zenodo.org/records/20807885,11-24是metadata Modified而非新文件版本；v1公开日为11-16
+P100,revision_date,,2026-08-13,https://www.mdpi.com/1424-8220/26/16/5118/notes,MDPI列出次日Updated version of record与HTML update
+P101,title,"SPARC: RoboCup Standard Platform for Autonomous Rescue Competition with Initial Datasets Software and Simulation Environments","SPARC: RoboCup Standard Platform for Autonomous Rescue Competition with Initial Datasets, Software, and Simulation Environments",https://arxiv.org/abs/2611.15443v1,恢复arXiv正式题名标点

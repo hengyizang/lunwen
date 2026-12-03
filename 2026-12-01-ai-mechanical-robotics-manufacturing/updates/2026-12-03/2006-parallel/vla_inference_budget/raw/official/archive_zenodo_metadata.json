@@ -1,0 +1,57 @@
+{
+  "title": "Measurement and analysis archive for: Training-Free Inference-Budget Reduction in Flow-Matching Vision-Language-Action Models for Robot Manipulation: A Prespecified Evaluation Against a Fixed Task-Success Margin",
+  "version": "1.2.0",
+  "upload_type": "dataset",
+  "description": "<p>Companion archive for the manuscript <em>Training-Free Inference-Budget Reduction in Flow-Matching Vision-Language-Action Models for Robot Manipulation: A Prespecified Evaluation Against a Fixed Task-Success Margin</em>. It contains every closed-loop evaluation cell, latency and energy measurement, protocol document and analysis script behind the paper's tables.</p><p><strong>Contents.</strong> 838 LIBERO and 35 Meta-World <code>eval_info.json</code> closed-loop grids carrying per-episode outcomes and task identity; two-platform latency artifacts (NVIDIA GB10 and NVIDIA Jetson AGX Thor) with full hardware, protocol, thermal and GPU co-tenancy metadata; Thor board-energy measurements across four nvpmodel power modes; the prespecified non-inferiority protocol including its amendments; and the measurement harness.</p><p><strong>Reproducibility.</strong> Each latency record stores all 30 raw timings, thermal samples at the cell boundaries, peak device memory, a dtype census and a platform snapshot taken before and after the run. Per-run directories are kept alongside aggregates so a median-of-three can be re-derived rather than trusted. Latency is timed on a dummy zero-input batch of the declared observation shapes; a real-observation check quantifying that choice is included. Board energy is the largest single hwmon rail on the Thor module, which carries no label, so ratios between settings are insensitive to its calibration while absolute joules are not; energy is Thor-only because the GB10 exposes no comparable rail.</p><p><strong>Changes in 1.2.0.</strong> Adds the revision experiments (E1, E1b, E3, E7, E8, E9, E10, E11, E12, E13, E14) with their frozen plans, a revision record and a hash ledger, plus per-episode seed/state audit logs for every confirmatory and per-cell cell. Also adds the protocol files that v1.1.0 omitted although the manuscript cites them: the machine-readable protocol and its SHA-256, the per-cell protocol and the deviation log.</p><p><strong>Changes in 1.1.0.</strong> Adds the second-platform latency study, board energy, a six-point pi0.5 latency curve verifying the affine cost model, a real-observation latency check, and a task-identity clustered bootstrap sensitivity analysis declared before it was run. Also restores evaluation grids omitted from 1.0.0, including the co-primary confirmation behind Table 4 and the per-cell resolution study behind Table A7.</p><p>Code is released under Apache-2.0; generated data and reports under CC BY 4.0. External assets are not mirrored; sources are listed in the manuscript's Data Availability Statement.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "vision-language-action",
+    "VLA",
+    "flow matching",
+    "inference latency",
+    "training-free acceleration",
+    "denoising steps",
+    "action chunking",
+    "LIBERO",
+    "SmolVLA",
+    "pi0.5",
+    "robot learning",
+    "embedded inference",
+    "NVIDIA Jetson AGX Thor",
+    "energy efficiency",
+    "non-inferiority testing",
+    "paired bootstrap",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/huggingface/lerobot",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Latency measurements use a dummy zero-input batch of the declared observation shapes; a paired real-observation check is included as results/benchmark/thor/results_realobs_gb10_stage2.json. Thor board energy is module-level, not idle-subtracted, and has no GB10 counterpart. Derivative PushT weights are not redistributed because the base repository declares no license; the archive ships the complete fine-tuning recipe instead. Funding: KEIT/MOTIE National Standards and Technology Advancement Program, Project Number 00435977.",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Lee, Jungwoo",
+      "affiliation": "Korea Institute of Robotics and Technology Convergence (KIRO), Pohang, Korea",
+      "orcid": "0000-0001-9091-1729"
+    },
+    {
+      "name": "Lee, Jong-Deuk",
+      "affiliation": "Korea Institute of Robotics and Technology Convergence (KIRO), Pohang, Korea"
+    },
+    {
+      "name": "Choi, Young-Ho",
+      "affiliation": "Korea Institute of Robotics and Technology Convergence (KIRO), Pohang, Korea"
+    },
+    {
+      "name": "Chung, Goobong",
+      "affiliation": "Korea Institute of Robotics and Technology Convergence (KIRO), Pohang, Korea"
+    }
+  ],
+  "grants": []
+}

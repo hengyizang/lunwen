@@ -1,0 +1,6 @@
+source_id,source_type,title,url,accessed_date,evidence_role,license_or_terms,redistributed
+S1,publisher_article,Architectural Behavior in Cross-Rig and Few-Shot Bearing Fault Diagnosis,https://www.mdpi.com/2075-1702/14/12/1429,2026-12-03,"DOI,date,methods,results,splits,limitations,data availability",CC BY 4.0,no
+S2,publisher_version_notes,Article Version Notes,https://www.mdpi.com/2075-1702/14/12/1429/notes,2026-12-03,"Version of Record and supplement upload timestamps",MDPI page terms,no
+S3,publisher_supplement,Supplementary evidence package,https://mdpi-res.com/d_attachment/machines/machines-14-01429/article_deploy/machines-14-01429-s001.zip,2026-12-03,"Split manifests,seed-level results,predictions,statistics",Article CC BY 4.0; no separate contrary notice observed,yes-selected-subset-and-zip
+S4,institution_dataset,CWRU Bearing Data Center,https://engineering.case.edu/bearingdatacenter/download-data-file,2026-12-03,"Original CWRU access,signal formats and sampling rates",No explicit data license found on checked pages,no
+S5,institution_dataset,Paderborn KAt Bearing DataCenter,https://mb.uni-paderborn.de/en/kat/research/bearing-datacenter,2026-12-03,"Original PU access,size and license",CC BY-NC 4.0,no

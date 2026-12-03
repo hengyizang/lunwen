@@ -1,0 +1,101 @@
+{
+  "interpretation": "The landing-page 'Completed' counts match grasp_success=true (25 PPF, 10 GMCNet), not placement_success=true (18 PPF, 8 GMCNet); placement_retreat_failed accounts for the difference.",
+  "methods": {
+    "gmcnet": {
+      "author_completed_category_grasp_success_true": 10,
+      "displacement_counts": {
+        "4D": 24,
+        "6D": 24
+      },
+      "end_to_end_placement_success_true": 8,
+      "failure_reasons": {
+        "no_feasible_grasp_roll_variant": 22,
+        "none": 8,
+        "placement_retreat_failed": 2,
+        "suction_grasp_failed": 16
+      },
+      "grasp_execution_failure_grasp_success_false": 16,
+      "no_feasible_grasp_grasp_success_null": 22,
+      "objects": 8,
+      "pose_success_true": 48,
+      "trials": 48
+    },
+    "ppf": {
+      "author_completed_category_grasp_success_true": 25,
+      "displacement_counts": {
+        "4D": 24,
+        "6D": 24
+      },
+      "end_to_end_placement_success_true": 18,
+      "failure_reasons": {
+        "no_feasible_grasp_roll_variant": 8,
+        "none": 18,
+        "placement_retreat_failed": 7,
+        "suction_grasp_failed": 15
+      },
+      "grasp_execution_failure_grasp_success_false": 15,
+      "no_feasible_grasp_grasp_success_null": 8,
+      "objects": 8,
+      "pose_success_true": 48,
+      "trials": 48
+    }
+  },
+  "offline_previews": [
+    {
+      "first_scene": "0",
+      "last_scene": "0",
+      "member_compressed_bytes": 258224290,
+      "member_uncompressed_bytes": 610079550,
+      "method": "3dsmoothnet_teaser",
+      "preview_columns": 54,
+      "preview_rows": 100,
+      "source_crc32_hex": "7bf27f20",
+      "source_member": "Zenodo/Offline_Evaluation/results/3dsmoothnet_teaser/results.csv"
+    },
+    {
+      "first_scene": "0",
+      "last_scene": "0",
+      "member_compressed_bytes": 254206283,
+      "member_uncompressed_bytes": 597491497,
+      "method": "fpfh_teaser",
+      "preview_columns": 53,
+      "preview_rows": 100,
+      "source_crc32_hex": "5b991957",
+      "source_member": "Zenodo/Offline_Evaluation/results/fpfh_teaser/results.csv"
+    },
+    {
+      "first_scene": "0",
+      "last_scene": "0",
+      "member_compressed_bytes": 220531555,
+      "member_uncompressed_bytes": 536643604,
+      "method": "gmcnet",
+      "preview_columns": 53,
+      "preview_rows": 100,
+      "source_crc32_hex": "ddbc5ce2",
+      "source_member": "Zenodo/Offline_Evaluation/results/gmcnet/results.csv"
+    },
+    {
+      "first_scene": "0",
+      "last_scene": "0",
+      "member_compressed_bytes": 250569180,
+      "member_uncompressed_bytes": 596006851,
+      "method": "omnet",
+      "preview_columns": 53,
+      "preview_rows": 100,
+      "source_crc32_hex": "e49b5012",
+      "source_member": "Zenodo/Offline_Evaluation/results/omnet/results.csv"
+    },
+    {
+      "first_scene": "0",
+      "last_scene": "0",
+      "member_compressed_bytes": 253362583,
+      "member_uncompressed_bytes": 589596371,
+      "method": "ppf",
+      "preview_columns": 52,
+      "preview_rows": 100,
+      "source_crc32_hex": "36bd76c0",
+      "source_member": "Zenodo/Offline_Evaluation/results/ppf/results.csv"
+    }
+  ],
+  "trial_rows": 96
+}

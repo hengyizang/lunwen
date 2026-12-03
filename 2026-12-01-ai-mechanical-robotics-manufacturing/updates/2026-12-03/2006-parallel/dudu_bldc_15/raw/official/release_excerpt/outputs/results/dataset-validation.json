@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "raw_files": 50,
+  "recordings": 50,
+  "motors": 5,
+  "processed_rows": 400,
+  "windows_per_recording": 8,
+  "class_counts": {
+    "Healthy": 80,
+    "Mech_Damage": 80,
+    "Elec_Damage": 120,
+    "Mech_Elec_Damage": 120
+  },
+  "raw_checksums_verified": 50,
+  "invalid_roto_harmonics_identical_rowwise": true
+}

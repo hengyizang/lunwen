@@ -1,0 +1,14 @@
+file,rows,columns,label_column,label_values,all_acceleration_zero
+PD_recording1.csv,55163,9,Label,0,False
+PD_recording2.csv,26704,9,Label,0,False
+PD_recording3.csv,11094,9,Label,0,False
+hex_recording1.csv,55572,9,Label,2,False
+hex_recording2.csv,35332,9,Label,2,False
+hex_recording3.csv,49502,9,Label,2,False
+jack_recording1.csv,63408,9,Label,3,False
+jack_recording2.csv,92066,9,Label,3,False
+phil_recording1.csv,12557,9,Label,4,False
+phil_recording2.csv,36883,9,Label,4,False
+phil_recording3.csv,22999,9,Label,4,False
+phil_recording4.csv,51591,9,Label,4,False
+phil_recording5.csv,47868,9,Var9,4,False

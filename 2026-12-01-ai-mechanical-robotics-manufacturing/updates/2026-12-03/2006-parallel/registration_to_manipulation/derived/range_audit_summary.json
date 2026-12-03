@@ -1,0 +1,15 @@
+{
+  "explicit_version": null,
+  "license": "cc-by-4.0",
+  "publication_date": "2026-09-22",
+  "record_created": "2026-09-22T07:57:00.738183+00:00",
+  "record_modified": "2026-09-22T07:57:00.933753+00:00",
+  "selected_entries": 108,
+  "selected_sha256": "ca02d6d34c537dd559412d284129d38191e44e9a7d2484407299b61762eed6ff",
+  "selected_uncompressed_bytes": 421686,
+  "status": "PASS",
+  "trial_results_extracted": 96,
+  "zip_bytes": 1832626159,
+  "zip_entries": 4601,
+  "zip_platform_checksum": "md5:fae13173021d835fb8e938df0996df41"
+}

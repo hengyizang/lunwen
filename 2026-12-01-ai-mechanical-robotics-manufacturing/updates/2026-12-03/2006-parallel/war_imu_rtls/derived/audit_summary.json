@@ -1,0 +1,104 @@
+{
+  "record_id": 23266446,
+  "publication_date": "2026-10-09",
+  "record_created": "2026-10-09T16:21:29.178351+00:00",
+  "record_updated": "2026-10-20T08:41:24.106937+00:00",
+  "license": "cc-by-4.0",
+  "archive_bytes": 82946920,
+  "archive_md5": "583700a349432d6e9a311bdac5c72ac4",
+  "archive_sha256": "7d4c47fe7f110b65125685e3f5f70c05c9e286f60940ecbc34b2e01f8946164d",
+  "archive_file_count": 27,
+  "archive_uncompressed_bytes": 249789861,
+  "gross_rows": 814065,
+  "gross_feature_columns": 13,
+  "gross_label_counts": {
+    "1": 195455,
+    "3": 164562,
+    "7": 47751,
+    "2": 119024,
+    "0": 23554,
+    "4": 82977,
+    "6": 90419,
+    "5": 90323
+  },
+  "gross_split_sheet_nonempty_cells": 0,
+  "fine_full_rows": 655212,
+  "fine_full_columns": 10,
+  "fine_full_label_counts": {
+    "0": 81451,
+    "1": 317585,
+    "2": 102245,
+    "3": 81404,
+    "4": 72527
+  },
+  "fine_basic_files": 13,
+  "fine_basic_rows": 560739,
+  "fine_total_rows": 1215951,
+  "fine_complete_assembly_ranges": 49,
+  "fine_assembly_counts_by_day_operator": [
+    {
+      "RecordingDay": 1,
+      "OperatorID": 1,
+      "complete_assemblies": 5
+    },
+    {
+      "RecordingDay": 1,
+      "OperatorID": 2,
+      "complete_assemblies": 5
+    },
+    {
+      "RecordingDay": 2,
+      "OperatorID": 1,
+      "complete_assemblies": 5
+    },
+    {
+      "RecordingDay": 2,
+      "OperatorID": 2,
+      "complete_assemblies": 5
+    },
+    {
+      "RecordingDay": 3,
+      "OperatorID": 1,
+      "complete_assemblies": 5
+    },
+    {
+      "RecordingDay": 3,
+      "OperatorID": 2,
+      "complete_assemblies": 5
+    },
+    {
+      "RecordingDay": 4,
+      "OperatorID": 1,
+      "complete_assemblies": 5
+    },
+    {
+      "RecordingDay": 4,
+      "OperatorID": 2,
+      "complete_assemblies": 4
+    },
+    {
+      "RecordingDay": 5,
+      "OperatorID": 1,
+      "complete_assemblies": 5
+    },
+    {
+      "RecordingDay": 5,
+      "OperatorID": 2,
+      "complete_assemblies": 5
+    }
+  ],
+  "fine_public_columns": [
+    "Timestamp",
+    "Delta",
+    "AccX",
+    "AccY",
+    "AccZ",
+    "Qi",
+    "Qj",
+    "Qk",
+    "Label"
+  ],
+  "published_archive_has_explicit_second_imu_columns": false,
+  "published_archive_has_explicit_rfid_columns": false,
+  "phil_recording5_label_header": "Var9"
+}

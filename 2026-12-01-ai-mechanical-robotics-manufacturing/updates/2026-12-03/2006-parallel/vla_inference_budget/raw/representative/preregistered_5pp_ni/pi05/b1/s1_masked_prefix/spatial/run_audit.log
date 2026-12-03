@@ -1,0 +1,405 @@
+# extracted from outputs/libero_eval/preregistered_5pp_ni/pi05/b1/s1_masked_prefix/spatial/run.log: 404 audit lines
+[eval_with_horizon] patched LiberoEnv seed/state mapping -> start_seed=11000, offset=10
+[eval_with_horizon] patched PI05Policy.reset -> num_inference_steps=1
+[masked-prefix-elim] enabled on PI05Pytorch.embed_prefix
+[eval_with_horizon] patched SmolVLAPolicy.reset -> n_action_steps=1 (execute 1 of each chunk; ~1/1 policy calls)
+[libero-state-map] task_id=0 seed=11000 init_state_id=10
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=0 seed=11001 init_state_id=11
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=0 seed=11002 init_state_id=12
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=0 seed=11003 init_state_id=13
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=0 seed=11004 init_state_id=14
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=0 seed=11005 init_state_id=15
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=0 seed=11006 init_state_id=16
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=0 seed=11007 init_state_id=17
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=0 seed=11008 init_state_id=18
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=0 seed=11009 init_state_id=19
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=1 seed=11000 init_state_id=10
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=1 seed=11001 init_state_id=11
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=1 seed=11002 init_state_id=12
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=1 seed=11003 init_state_id=13
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=1 seed=11004 init_state_id=14
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=1 seed=11005 init_state_id=15
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=1 seed=11006 init_state_id=16
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=1 seed=11007 init_state_id=17
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=1 seed=11008 init_state_id=18
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=1 seed=11009 init_state_id=19
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=2 seed=11000 init_state_id=10
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=2 seed=11001 init_state_id=11
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=2 seed=11002 init_state_id=12
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=2 seed=11003 init_state_id=13
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=2 seed=11004 init_state_id=14
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=2 seed=11005 init_state_id=15
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=2 seed=11006 init_state_id=16
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=2 seed=11007 init_state_id=17
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=2 seed=11008 init_state_id=18
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=2 seed=11009 init_state_id=19
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=3 seed=11000 init_state_id=10
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=3 seed=11001 init_state_id=11
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=3 seed=11002 init_state_id=12
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=3 seed=11003 init_state_id=13
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=3 seed=11004 init_state_id=14
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=3 seed=11005 init_state_id=15
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=3 seed=11006 init_state_id=16
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=3 seed=11007 init_state_id=17
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=3 seed=11008 init_state_id=18
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=3 seed=11009 init_state_id=19
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=4 seed=11000 init_state_id=10
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=4 seed=11001 init_state_id=11
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=4 seed=11002 init_state_id=12
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=4 seed=11003 init_state_id=13
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=4 seed=11004 init_state_id=14
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=4 seed=11005 init_state_id=15
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=4 seed=11006 init_state_id=16
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=4 seed=11007 init_state_id=17
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=4 seed=11008 init_state_id=18
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=4 seed=11009 init_state_id=19
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=5 seed=11000 init_state_id=10
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=5 seed=11001 init_state_id=11
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=5 seed=11002 init_state_id=12
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=5 seed=11003 init_state_id=13
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=5 seed=11004 init_state_id=14
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=5 seed=11005 init_state_id=15
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=5 seed=11006 init_state_id=16
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=5 seed=11007 init_state_id=17
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=5 seed=11008 init_state_id=18
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=5 seed=11009 init_state_id=19
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=6 seed=11000 init_state_id=10
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=6 seed=11001 init_state_id=11
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=6 seed=11002 init_state_id=12
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=6 seed=11003 init_state_id=13
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=6 seed=11004 init_state_id=14
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=6 seed=11005 init_state_id=15
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=6 seed=11006 init_state_id=16
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=6 seed=11007 init_state_id=17
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=6 seed=11008 init_state_id=18
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=6 seed=11009 init_state_id=19
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=7 seed=11000 init_state_id=10
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=7 seed=11001 init_state_id=11
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=7 seed=11002 init_state_id=12
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=7 seed=11003 init_state_id=13
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=7 seed=11004 init_state_id=14
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=7 seed=11005 init_state_id=15
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=7 seed=11006 init_state_id=16
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=7 seed=11007 init_state_id=17
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=7 seed=11008 init_state_id=18
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=7 seed=11009 init_state_id=19
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=8 seed=11000 init_state_id=10
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=8 seed=11001 init_state_id=11
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=8 seed=11002 init_state_id=12
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=8 seed=11003 init_state_id=13
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=8 seed=11004 init_state_id=14
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=8 seed=11005 init_state_id=15
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=8 seed=11006 init_state_id=16
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=8 seed=11007 init_state_id=17
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=8 seed=11008 init_state_id=18
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=8 seed=11009 init_state_id=19
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=9 seed=11000 init_state_id=10
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=9 seed=11001 init_state_id=11
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=9 seed=11002 init_state_id=12
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=9 seed=11003 init_state_id=13
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=9 seed=11004 init_state_id=14
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=9 seed=11005 init_state_id=15
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=9 seed=11006 init_state_id=16
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=9 seed=11007 init_state_id=17
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=9 seed=11008 init_state_id=18
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[libero-state-map] task_id=9 seed=11009 init_state_id=19
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call
+[masked-prefix-elim] skipped 1/3 fully-masked camera(s) this call

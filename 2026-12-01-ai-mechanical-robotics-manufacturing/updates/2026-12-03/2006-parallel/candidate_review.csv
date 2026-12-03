@@ -1,0 +1,11 @@
+candidate,status,reason,evidence_package
+IMU-RTLS manufacturing WAR,include,"真实AI实验+公开原始数据；但精确split为空、49/50冲突及传感字段覆盖不足必须显式记录",war_imu_rtls/
+VLA inference-budget v1.2.0,include,"完整逐episode档案且主要结果可重算；仿真、状态重合和独立block失败范围明确",vla_inference_budget/
+DUDU-BLDC 1.5,include,"新真实台架数据与recording/motor两级评估；设备身份混杂明确",dudu_bldc_15/
+Registration to Manipulation,include_dataset_only,"公开离线与实体原始结果；关联论文DOI尚未公开",registration_to_manipulation/
+MSM HBAF,include,"旧数据新实验；实验级隔离且保留诚实跨机负结果",hbaf_msm/
+Cross-rig bearing diagnosis,include_paper_only,"旧CWRU/PU/SEU配2026新论文；不冒充新数据",cross_rig_bearing/
+Energy-efficient vibration monitoring,defer,"论文数据可用性指向GitHub且未核得稳定官方原始数据记录",-
+KUKA energy/process study,defer,"原始数据仅按请求提供，不满足可直接访问门槛",-
+HubEgo-100K R2,defer,"论文明确benchmark尚待未来发布",robotics_rejections.md
+RoboCap-10k,defer,"许可与实际机器人学习实验联合证据不足",robotics_rejections.md

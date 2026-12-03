@@ -1,0 +1,6 @@
+model,config,blocks,episodes,successes,success_pct
+pi05,base_s10,b1+b2,800,714,89.25
+pi05,s1_masked_prefix,b1+b2,800,715,89.375
+smolvla,base_s10_k1,b1+b2,800,490,61.25
+smolvla,joint_s4_k10,b1+b2,800,513,64.125
+smolvla,s3_k1,b1+b2,800,534,66.75

@@ -1,0 +1,7 @@
+source,target,n,sign,sign_only,change_sig,both_ends,both_and_change
+cwru,pu,36,20,3,23,4,4
+cwru,seu,36,22,2,28,8,8
+pu,cwru,36,15,6,19,0,0
+pu,seu,36,14,2,15,3,3
+seu,cwru,36,18,3,25,8,8
+seu,pu,36,17,1,25,8,8

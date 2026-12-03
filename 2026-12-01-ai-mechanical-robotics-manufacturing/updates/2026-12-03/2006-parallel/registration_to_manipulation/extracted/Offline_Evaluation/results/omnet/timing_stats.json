@@ -1,0 +1,93 @@
+{
+    "visible_mask": {
+        "method": "omnet",
+        "seed": 42,
+        "cameras": [
+            "realsense-d415",
+            "realsense-d435",
+            "azure-kinect",
+            "zivid"
+        ],
+        "scene_groups": {
+            "non_shelf": 691,
+            "shelf": 309
+        },
+        "network_initialization": {
+            "duration_s": 8.616030396999122,
+            "device": "cuda:0",
+            "weights": "/workspaces/PoseRegistration/OMNet/OMNet-sub/experiments/experiment_omnet/test_model_best.pth",
+            "params": "/workspaces/PoseRegistration/OMNet/OMNet-sub/experiments/experiment_omnet/params.json"
+        },
+        "gpu_warmup": {
+            "enabled": true,
+            "duration_s": 0.5667236859990226,
+            "status": "success"
+        },
+        "prewarm_models": true,
+        "model_preparation": {
+            "duration_s": 388.40483276599844,
+            "requested_models": 200,
+            "cached_models": 200,
+            "failed_object_ids": []
+        },
+        "num_trials": 758940,
+        "num_successes": 722820,
+        "success_rate_percent": 95.24073049252905,
+        "status_counts": {
+            "success": 722820,
+            "invalid_input": 36120
+        },
+        "failed_scene_sensor_pairs": 0,
+        "group_sensor_status_counts": {
+            "non_shelf|realsense-d415|success": 129284,
+            "non_shelf|realsense-d435|success": 130557,
+            "non_shelf|azure-kinect|success": 131016,
+            "non_shelf|zivid|success": 120719,
+            "non_shelf|zivid|invalid_input": 11192,
+            "non_shelf|realsense-d435|invalid_input": 1354,
+            "non_shelf|realsense-d415|invalid_input": 2627,
+            "non_shelf|azure-kinect|invalid_input": 895,
+            "shelf|realsense-d415|success": 51922,
+            "shelf|realsense-d415|invalid_input": 5902,
+            "shelf|realsense-d435|success": 55165,
+            "shelf|realsense-d435|invalid_input": 2659,
+            "shelf|azure-kinect|success": 56723,
+            "shelf|zivid|success": 47434,
+            "shelf|zivid|invalid_input": 10390,
+            "shelf|azure-kinect|invalid_input": 1101
+        },
+        "configuration": {
+            "omnet_config": {
+                "n_points": 2048,
+                "gpu_id": 0,
+                "outlier_removal": {
+                    "enabled": false,
+                    "nb_neighbors": 20,
+                    "std_ratio": 2.0
+                }
+            },
+            "icp_config": {
+                "use_icp": true,
+                "thresholds": [
+                    0.05,
+                    0.02,
+                    0.01,
+                    0.005
+                ],
+                "max_iter": 1000
+            },
+            "scene_config": {
+                "voxel_size": 0.005,
+                "use_inpainting": false
+            },
+            "input_validity_config": {
+                "min_scene_points": 50,
+                "min_model_points": 50
+            },
+            "use_segmentation": true,
+            "visible_mask": true,
+            "skip_ambiguous_same_object": false
+        },
+        "output_csv": "results/sensor_scene_comparison/omnet_corrected/results_visible_mask_part_1.csv"
+    }
+}

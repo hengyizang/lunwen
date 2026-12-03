@@ -1,0 +1,53 @@
+{
+  "protocol_id": "libero-independent-blocks-5pp-ni-v1",
+  "frozen_at": "2026-08-11T09:50:25+09:00",
+  "status": "preregistered_before_confirmatory_gpu_runs",
+  "legacy_block": {
+    "role": "planning_and_supportive_only",
+    "initial_state_indices": [0, 9],
+    "start_seed": 1000
+  },
+  "confirmatory_blocks": [
+    {
+      "id": "b1",
+      "initial_state_offset": 10,
+      "initial_state_indices": [10, 19],
+      "start_seed": 11000
+    },
+    {
+      "id": "b2",
+      "initial_state_offset": 20,
+      "initial_state_indices": [20, 29],
+      "start_seed": 21000
+    }
+  ],
+  "suites": ["spatial", "object", "goal", "long"],
+  "task_ids": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "episodes_per_task_per_block": 10,
+  "comparisons": [
+    {
+      "id": "smolvla_s3_vs_base",
+      "base": "SmolVLA S=10,K=1",
+      "variant": "SmolVLA S=3,K=1"
+    },
+    {
+      "id": "smolvla_joint_s4k10_vs_base",
+      "base": "SmolVLA S=10,K=1",
+      "variant": "SmolVLA S=4,K=10"
+    },
+    {
+      "id": "pi05_s1_masked_prefix_vs_base",
+      "base": "stock pi0.5 S=10, two observed cameras plus one masked placeholder",
+      "variant": "pi0.5 S=1, masked empty-camera prefix"
+    }
+  ],
+  "primary_endpoint": "overall closed-loop binary task success",
+  "effect": "variant minus base, percentage points",
+  "noninferiority_margin_pp": -5.0,
+  "familywise_alpha_one_sided": 0.05,
+  "multiplicity": "three co-primary comparisons; Bonferroni one-sided alpha=0.05/3",
+  "success_rule": "Bonferroni-adjusted lower confidence bound is strictly greater than -5 pp",
+  "missing_episode_rule": "count as failure unless a logged infrastructure failure occurred before policy control; then rerun both paired cells",
+  "peeking_and_stopping": "no outcome-based peeking, adaptation, or early stopping",
+  "confirmatory_data_rule": "only b1 and b2 enter the confirmatory test; legacy state indices 0..9 are supportive"
+}

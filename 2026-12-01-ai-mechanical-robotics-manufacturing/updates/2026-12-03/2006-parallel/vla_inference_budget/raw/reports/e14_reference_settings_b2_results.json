@@ -1,0 +1,68 @@
+{
+  "plan": "reports/revision/e14_reference_settings_b2_plan.md",
+  "results": {
+    "pi05_s1_masked_prefix_vs_base_k10": {
+      "n_paired_episodes": 800,
+      "delta_two_block_pp": -0.125,
+      "lower_bound_two_block_pp": -2.0,
+      "lower_bound_b2_only_pp": -2.5,
+      "lower_bound_two_block_task_identity_pp": -2.125,
+      "per_block": {
+        "b1": {
+          "base_pct": 97.5,
+          "variant_pct": 96.5,
+          "delta_pp": -1.0
+        },
+        "b2": {
+          "base_pct": 96.0,
+          "variant_pct": 96.75,
+          "delta_pp": 0.75
+        }
+      },
+      "meets_5pp_margin_two_block": true,
+      "meets_5pp_margin_b2_only": true
+    },
+    "smolvla_s3_vs_base_render256": {
+      "n_paired_episodes": 800,
+      "delta_two_block_pp": 5.625,
+      "lower_bound_two_block_pp": 1.875,
+      "lower_bound_b2_only_pp": -0.25,
+      "lower_bound_two_block_task_identity_pp": 2.0,
+      "per_block": {
+        "b1": {
+          "base_pct": 70.5,
+          "variant_pct": 76.75,
+          "delta_pp": 6.25
+        },
+        "b2": {
+          "base_pct": 70.0,
+          "variant_pct": 75.0,
+          "delta_pp": 5.0
+        }
+      },
+      "meets_5pp_margin_two_block": true,
+      "meets_5pp_margin_b2_only": true
+    },
+    "smolvla_joint_s4k10_vs_base_render256": {
+      "n_paired_episodes": 800,
+      "delta_two_block_pp": 2.375,
+      "lower_bound_two_block_pp": -1.875,
+      "lower_bound_b2_only_pp": -3.5,
+      "lower_bound_two_block_task_identity_pp": -2.125,
+      "per_block": {
+        "b1": {
+          "base_pct": 70.5,
+          "variant_pct": 73.0,
+          "delta_pp": 2.5
+        },
+        "b2": {
+          "base_pct": 70.0,
+          "variant_pct": 72.25,
+          "delta_pp": 2.25
+        }
+      },
+      "meets_5pp_margin_two_block": true,
+      "meets_5pp_margin_b2_only": true
+    }
+  }
+}

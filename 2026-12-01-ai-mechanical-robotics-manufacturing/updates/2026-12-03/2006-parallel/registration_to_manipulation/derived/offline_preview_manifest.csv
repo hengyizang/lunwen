@@ -1,0 +1,6 @@
+method,source_member,member_compressed_bytes,member_uncompressed_bytes,source_crc32_hex,preview_rows,preview_columns,first_scene,last_scene
+3dsmoothnet_teaser,Zenodo/Offline_Evaluation/results/3dsmoothnet_teaser/results.csv,258224290,610079550,7bf27f20,100,54,0,0
+fpfh_teaser,Zenodo/Offline_Evaluation/results/fpfh_teaser/results.csv,254206283,597491497,5b991957,100,53,0,0
+gmcnet,Zenodo/Offline_Evaluation/results/gmcnet/results.csv,220531555,536643604,ddbc5ce2,100,53,0,0
+omnet,Zenodo/Offline_Evaluation/results/omnet/results.csv,250569180,596006851,e49b5012,100,53,0,0
+ppf,Zenodo/Offline_Evaluation/results/ppf/results.csv,253362583,589596371,36bd76c0,100,52,0,0

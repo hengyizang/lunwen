@@ -1,0 +1,28 @@
+path,uncompressed_bytes,compressed_bytes,crc32_hex
+Data Repository/Assembly Fine WAR/DataSplit.txt,939,425,fde50c82
+Data Repository/Assembly Fine WAR/Info Assembly Fine WAR.txt,466,282,e34312f2
+Data Repository/Assembly Fine WAR/range.xlsx,11064,8594,64b5b40c
+Data Repository/Assembly Fine WAR/quat_stand.csv,414115,88962,25fe7783
+Data Repository/Assembly Fine WAR/Basic Operations/phil_recording1.csv,807488,201636,9af7ed46
+Data Repository/Assembly Fine WAR/Basic Operations/phil_recording5.csv,5280937,1695296,a287a7f8
+Data Repository/Assembly Fine WAR/Basic Operations/jack_recording1.csv,5050806,1181458,4a851606
+Data Repository/Assembly Fine WAR/basic_manipulation.ipynb,12045,2176,e2186406
+Data Repository/RMS Gross WAR/basic_manipulation.ipynb,8088,1990,c5a99751
+Data Repository/RMS Gross WAR/RTLS_Anchors.csv,235,123,a3e51fa6
+Data Repository/Assembly Fine WAR/quat2angle.m,409,227,7e299712
+Data Repository/RMS Gross WAR/WSposition.xlsx,19734,9492,f38592ec
+Data Repository/Assembly Fine WAR/Basic Operations/hex_recording1.csv,3623034,891196,0d309ef8
+Data Repository/Assembly Fine WAR/Basic Operations/phil_recording3.csv,1492013,362760,361f9bed
+Data Repository/RMS Gross WAR/GrossSplit.xlsx,53936,50438,1dcfa38b
+Data Repository/Assembly Fine WAR/Basic Operations/PD_recording2.csv,2985226,962356,aee7dfb9
+Data Repository/Assembly Fine WAR/Basic Operations/hex_recording3.csv,5503431,1787005,7b8c0282
+Data Repository/Assembly Fine WAR/Basic Operations/hex_recording2.csv,2831206,660272,79bcf00b
+Data Repository/Assembly Fine WAR/Basic Operations/phil_recording4.csv,4134085,954580,e6bb8f4e
+Data Repository/Assembly Fine WAR/Basic Operations/PD_recording3.csv,1241629,402070,3b0a72a8
+Data Repository/Assembly Fine WAR/Basic Operations/PD_recording1.csv,6173156,1990440,90c5352a
+Data Repository/RMS Gross WAR/Info RMS Gross.txt,2632,985,92f90669
+Data Repository/Assembly Fine WAR/Basic Operations/jack_recording2.csv,10260703,3325192,047a7788
+Data Repository/Assembly Fine WAR/Basic Operations/phil_recording2.csv,2388587,585069,8c5679e6
+Data Repository/Assembly Fine WAR/full_recordings.csv,57000661,12834117,88fd0b91
+Data Repository/RMS Gross WAR/label.csv,2442202,19858,530a312c
+Data Repository/RMS Gross WAR/input_gross.csv,138051034,54920613,894d9f0b

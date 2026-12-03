@@ -1,0 +1,40 @@
+OMNET PARAMETERS
+================
+
+General
+-------
+Method: OMNet
+Mask: visible/modal
+Minimum valid scene/model points: 50
+Transform: model to camera; distances in metres
+
+Network
+-------
+Weights: test_model_best.pth
+Configuration: params.json
+Device: cuda:0 (gpu_id: 0)
+Input points: 2048 per cloud
+Internal refinement iterations: loaded from params.json
+
+Input preparation
+-----------------
+Model cache: 4096 Poisson-disk surface points
+Scene voxel size: 0.005 m
+Sampling/resampling: random to the fixed input size
+Below-2048 handling: defined by the OMNet wrapper
+Normalization: source and target jointly normalized to a unit sphere
+Output transform: denormalized to metric units
+Inpainting / statistical outlier removal: disabled
+skip_ambiguous_same_object: false
+GPU warm-up and model-cache prewarming: enabled
+
+Common final ICP
+----------------
+Point-to-point thresholds: 0.05, 0.02, 0.01, 0.005 m
+Maximum iterations per threshold: 1000
+
+Timing
+------
+method_time_s includes sampling, normalization, tensor conversion, inference,
+and denormalization. Network loading, warm-up, and model-cache preparation are
+excluded. total_time_s = method_time_s + icp_time_s.

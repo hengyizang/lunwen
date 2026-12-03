@@ -1,0 +1,38 @@
+GMCNET PARAMETERS
+=================
+
+General
+-------
+Method: GMCNet
+Mask: visible/modal
+Minimum valid scene/model points: 50
+Transform: model to camera; distances in metres
+
+Network
+-------
+Weights: best_RMSE_network_pun.pth
+Configuration: gmcnet_mn40_pun.yaml
+Device: cuda:0
+Input points: 2048 per cloud
+
+Input preparation
+-----------------
+Model cache: 4096 Poisson-disk surface points
+Scene voxel size: 0.005 m
+Sampling: random; with replacement when fewer than 2048 points are available
+Normalization: source and target jointly normalized to a unit sphere
+Output transform: denormalized to metric units
+Inpainting / statistical outlier removal: disabled
+skip_ambiguous_same_object: false
+GPU warm-up and model-cache prewarming: enabled
+
+Common final ICP
+----------------
+Point-to-point thresholds: 0.05, 0.02, 0.01, 0.005 m
+Maximum iterations per threshold: 1000
+
+Timing
+------
+method_time_s includes sampling, normalization, tensor conversion, inference,
+and denormalization. Network loading, warm-up, and model-cache preparation are
+excluded. total_time_s = method_time_s + icp_time_s.

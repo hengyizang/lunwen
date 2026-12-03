@@ -1,0 +1,191 @@
+{
+  "candidate": "DUDU-BLDC 1.5",
+  "archive": {
+    "bytes": 121477675,
+    "md5": "833bc40dd564ca9fb7d030a9243b756c",
+    "sha256": "80dd51ec81e5f338695536c3dfedd1e7aeba17d7b7f5b3f9ce719a124a3e6f3a",
+    "zip_members_including_directories": 156,
+    "files": 142,
+    "uncompressed_bytes": 553640310,
+    "internal_checksum_entries_verified": 141,
+    "internal_checksum_failures": []
+  },
+  "experiment_units": {
+    "raw_recordings": 50,
+    "physical_motors": 5,
+    "processed_windows": 400,
+    "windows_per_recording": {
+      "F1-beztrytytki-01": 8,
+      "F1-beztrytytki-02": 8,
+      "F1-beztrytytki-03": 8,
+      "F1-beztrytytki-04": 8,
+      "F1-beztrytytki-05": 8,
+      "F1-trytytka-01": 8,
+      "F1-trytytka-02": 8,
+      "F1-trytytka-03": 8,
+      "F1-trytytka-04": 8,
+      "F1-trytytka-05": 8,
+      "F3-beztrytytki-01": 8,
+      "F3-beztrytytki-02": 8,
+      "F3-beztrytytki-03": 8,
+      "F3-beztrytytki-04": 8,
+      "F3-beztrytytki-05": 8,
+      "F3-trytytka-01": 8,
+      "F3-trytytka-02": 8,
+      "F3-trytytka-03": 8,
+      "F3-trytytka-04": 8,
+      "F3-trytytka-05": 8,
+      "F8-beztrytytki-01": 8,
+      "F8-beztrytytki-02": 8,
+      "F8-beztrytytki-03": 8,
+      "F8-beztrytytki-04": 8,
+      "F8-beztrytytki-05": 8,
+      "F8-trytytka-01": 8,
+      "F8-trytytka-02": 8,
+      "F8-trytytka-03": 8,
+      "F8-trytytka-04": 8,
+      "F8-trytytka-05": 8,
+      "NOWY-beztrytytki-01": 8,
+      "NOWY-beztrytytki-02": 8,
+      "NOWY-beztrytytki-03": 8,
+      "NOWY-beztrytytki-04": 8,
+      "NOWY-beztrytytki-05": 8,
+      "NOWY-trytytka-01": 8,
+      "NOWY-trytytka-02": 8,
+      "NOWY-trytytka-03": 8,
+      "NOWY-trytytka-04": 8,
+      "NOWY-trytytka-05": 8,
+      "NOWY2-beztrytytki-01": 8,
+      "NOWY2-beztrytytki-02": 8,
+      "NOWY2-beztrytytki-03": 8,
+      "NOWY2-beztrytytki-04": 8,
+      "NOWY2-beztrytytki-05": 8,
+      "NOWY2-trytytka-01": 8,
+      "NOWY2-trytytka-02": 8,
+      "NOWY2-trytytka-03": 8,
+      "NOWY2-trytytka-04": 8,
+      "NOWY2-trytytka-05": 8
+    },
+    "all_recordings_have_eight_windows": true,
+    "class_window_counts": {
+      "Elec_Damage": 120,
+      "Healthy": 80,
+      "Mech_Damage": 80,
+      "Mech_Elec_Damage": 120
+    },
+    "motor_window_counts": {
+      "F1": 80,
+      "F3": 80,
+      "F8": 80,
+      "NOWY": 80,
+      "NOWY2": 80
+    },
+    "class_motor_sets": {
+      "Elec_Damage": [
+        "F1",
+        "F3",
+        "F8"
+      ],
+      "Healthy": [
+        "NOWY",
+        "NOWY2"
+      ],
+      "Mech_Damage": [
+        "NOWY",
+        "NOWY2"
+      ],
+      "Mech_Elec_Damage": [
+        "F1",
+        "F3",
+        "F8"
+      ]
+    }
+  },
+  "risk_flags": {
+    "window_pseudoreplication": "400 windows are nested within 50 recordings; recording_id must be the split group",
+    "device_identity_confounding": "Healthy/Mech_Damage use NOWY,NOWY2; electrical-fault classes use F1,F3,F8",
+    "unseen_motor_transfer": "motor-held-out evaluation is required and is much weaker than recording-grouped evaluation"
+  },
+  "representative_subseries": [
+    {
+      "source_member": "data/input/F1-beztrytytki-01.CSV",
+      "source_archive_sha256": "80dd51ec81e5f338695536c3dfedd1e7aeba17d7b7f5b3f9ce719a124a3e6f3a",
+      "data_row_start_zero_based": 40000,
+      "data_rows": 100,
+      "sample_sha256": "b74847a9a4d570ae1e5dbe016c65359a6778e72cc341ddc66af069493a192d09",
+      "sample_bytes": 5915
+    },
+    {
+      "source_member": "data/input/F1-trytytka-01.CSV",
+      "source_archive_sha256": "80dd51ec81e5f338695536c3dfedd1e7aeba17d7b7f5b3f9ce719a124a3e6f3a",
+      "data_row_start_zero_based": 40000,
+      "data_rows": 100,
+      "sample_sha256": "a330a29a773f8b51b84e127e6b1e8381d6a73366dced323f06c789ecdd199786",
+      "sample_bytes": 5947
+    },
+    {
+      "source_member": "data/input/F3-beztrytytki-01.CSV",
+      "source_archive_sha256": "80dd51ec81e5f338695536c3dfedd1e7aeba17d7b7f5b3f9ce719a124a3e6f3a",
+      "data_row_start_zero_based": 40000,
+      "data_rows": 100,
+      "sample_sha256": "c2b3a0b87645ff25f36b13203c04c8c938f6548dbdb45c1b166fda0c13fa07aa",
+      "sample_bytes": 5952
+    },
+    {
+      "source_member": "data/input/F3-trytytka-01.CSV",
+      "source_archive_sha256": "80dd51ec81e5f338695536c3dfedd1e7aeba17d7b7f5b3f9ce719a124a3e6f3a",
+      "data_row_start_zero_based": 40000,
+      "data_rows": 100,
+      "sample_sha256": "8cb82fc1d702ac796fcff8804f4c22b1a48005dfeca843e23ffe6e07a766ff40",
+      "sample_bytes": 5955
+    },
+    {
+      "source_member": "data/input/F8-beztrytytki-01.CSV",
+      "source_archive_sha256": "80dd51ec81e5f338695536c3dfedd1e7aeba17d7b7f5b3f9ce719a124a3e6f3a",
+      "data_row_start_zero_based": 40000,
+      "data_rows": 100,
+      "sample_sha256": "36b2e23b12fe8342a399345fbaeb40eee2ef72f41db96066b59fb6bbc68852d5",
+      "sample_bytes": 5963
+    },
+    {
+      "source_member": "data/input/F8-trytytka-01.CSV",
+      "source_archive_sha256": "80dd51ec81e5f338695536c3dfedd1e7aeba17d7b7f5b3f9ce719a124a3e6f3a",
+      "data_row_start_zero_based": 40000,
+      "data_rows": 100,
+      "sample_sha256": "90b5b9297a7ca87da75422dcc6867d97590edcc2e7c4f0e3530f070b5ee16a4a",
+      "sample_bytes": 5959
+    },
+    {
+      "source_member": "data/input/NOWY-beztrytytki-01.CSV",
+      "source_archive_sha256": "80dd51ec81e5f338695536c3dfedd1e7aeba17d7b7f5b3f9ce719a124a3e6f3a",
+      "data_row_start_zero_based": 40000,
+      "data_rows": 100,
+      "sample_sha256": "ed82b1b187b2ff41e6445b60fb424805777d5b9b529eea2ea329208404da16e6",
+      "sample_bytes": 5957
+    },
+    {
+      "source_member": "data/input/NOWY-trytytka-01.CSV",
+      "source_archive_sha256": "80dd51ec81e5f338695536c3dfedd1e7aeba17d7b7f5b3f9ce719a124a3e6f3a",
+      "data_row_start_zero_based": 40000,
+      "data_rows": 100,
+      "sample_sha256": "d44142acce9c46da107d1b30918c6f2b9b7e918a1b50a28ef21a5f2daba4e78e",
+      "sample_bytes": 5955
+    },
+    {
+      "source_member": "data/input/NOWY2-beztrytytki-01.CSV",
+      "source_archive_sha256": "80dd51ec81e5f338695536c3dfedd1e7aeba17d7b7f5b3f9ce719a124a3e6f3a",
+      "data_row_start_zero_based": 40000,
+      "data_rows": 100,
+      "sample_sha256": "ec4e474b91d0ee2b71e07d59c0223d5296f33ca07c1629be2f6d5f597af5ef58",
+      "sample_bytes": 5949
+    },
+    {
+      "source_member": "data/input/NOWY2-trytytka-01.CSV",
+      "source_archive_sha256": "80dd51ec81e5f338695536c3dfedd1e7aeba17d7b7f5b3f9ce719a124a3e6f3a",
+      "data_row_start_zero_based": 40000,
+      "data_rows": 100,
+      "sample_sha256": "ca6e5ada42588b311533d7bd7f2bd761c7f610954469870da47ed1917599a95c",
+      "sample_bytes": 5806
+    }
+  ]
+}

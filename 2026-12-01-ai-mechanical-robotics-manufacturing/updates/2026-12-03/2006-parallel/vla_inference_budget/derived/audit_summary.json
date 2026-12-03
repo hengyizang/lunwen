@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "errors": [],
+  "representative": {
+    "eval_info_files": 40,
+    "run_audit_files": 40,
+    "stored_episode_outcomes": 4000,
+    "coverage": "all original co-primary B1+B2 raw cells (five model/config aggregates)",
+    "aggregate_results": [
+      {
+        "model": "pi05",
+        "config": "base_s10",
+        "blocks": "b1+b2",
+        "episodes": 800,
+        "successes": 714,
+        "success_pct": 89.25
+      },
+      {
+        "model": "pi05",
+        "config": "s1_masked_prefix",
+        "blocks": "b1+b2",
+        "episodes": 800,
+        "successes": 715,
+        "success_pct": 89.375
+      },
+      {
+        "model": "smolvla",
+        "config": "base_s10_k1",
+        "blocks": "b1+b2",
+        "episodes": 800,
+        "successes": 490,
+        "success_pct": 61.25
+      },
+      {
+        "model": "smolvla",
+        "config": "joint_s4_k10",
+        "blocks": "b1+b2",
+        "episodes": 800,
+        "successes": 513,
+        "success_pct": 64.125
+      },
+      {
+        "model": "smolvla",
+        "config": "s3_k1",
+        "blocks": "b1+b2",
+        "episodes": 800,
+        "successes": 534,
+        "success_pct": 66.75
+      }
+    ],
+    "state_ranges": {
+      "b1": "10-19",
+      "b2": "20-29"
+    },
+    "selection_overlap": {
+      "smolvla_s3": {
+        "episodes": 400,
+        "max_state_index": 18,
+        "episodes_in_b1": 149,
+        "episodes_in_b2": 0,
+        "episodes_in_b3": 0
+      },
+      "smolvla_joint_s4_k10": {
+        "episodes": 400,
+        "max_state_index": 18,
+        "episodes_in_b1": 149,
+        "episodes_in_b2": 0,
+        "episodes_in_b3": 0
+      },
+      "pi05_s10": {
+        "episodes": 400,
+        "max_state_index": 18,
+        "episodes_in_b1": 185,
+        "episodes_in_b2": 0,
+        "episodes_in_b3": 0
+      },
+      "pi05_s1_masked_prefix": {
+        "episodes": 400,
+        "max_state_index": 18,
+        "episodes_in_b1": 186,
+        "episodes_in_b2": 0,
+        "episodes_in_b3": 0
+      }
+    }
+  }
+}

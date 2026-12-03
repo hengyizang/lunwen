@@ -1,0 +1,8 @@
+record_id,fields_checked,evidence_url,conclusion
+D112,"DOI; v6 date; license",https://data.mendeley.com/datasets/ztmf3m7h5x/6,2023-02-08与CC BY 4.0正确
+D113,"revision; first/update dates; bytes; licensing",https://huggingface.co/datasets/Rapidata/image-to-video-robot-manipulation-human-feedback-benchmark,固定revision与分层许可正确
+D114,"depositor issued; record created; license",https://doi.org/10.5281/zenodo.23002951,2026-09-27与2026-10-13分列可保留
+D115,"published; created; modified; version; license",https://zenodo.org/records/17048028,2025-09-03与v1正确
+P98,"Version of Record; updated version",https://www.mdpi.com/2075-1702/14/11/1375/notes,2026-11-18/11-19分列正确
+P99,"published; Version of Record",https://www.nature.com/articles/s41596-026-01449-4,2026-11-16正确
+P102,published,https://www.mdpi.com/1996-1073/19/5/1328,2026-03-06正确

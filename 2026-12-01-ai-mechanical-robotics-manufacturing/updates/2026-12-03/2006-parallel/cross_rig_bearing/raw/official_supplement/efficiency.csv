@@ -1,0 +1,3 @@
+﻿variant,role,params_M,flops_G_thop,flops_definition,gpu_ms,cpu_ms,onnx_cpu_ms,onnx_note,gpu_note,batch,warmup,repeats,threads,num_classes
+base,MLBA-Net,0.548874,0.030462208,thop profile of one 1x3x32x32 forward; same call as E13; not converted to MACs,4.0321847999002784,5.522128399927169,1.7860196999972686,ok,NVIDIA GeForce RTX 4060 Laptop GPU,1,50,1000,1,10
+lstm_only,MLBA-Lite,0.50689,0.029721856,thop profile of one 1x3x32x32 forward; same call as E13; not converted to MACs,1.376583099947311,2.3028196999803185,0.396513000014238,ok,NVIDIA GeForce RTX 4060 Laptop GPU,1,50,1000,1,10

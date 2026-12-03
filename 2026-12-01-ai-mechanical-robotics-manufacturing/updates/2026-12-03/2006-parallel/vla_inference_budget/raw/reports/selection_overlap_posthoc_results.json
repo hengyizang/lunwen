@@ -1,0 +1,159 @@
+{
+  "note": "Post hoc (found during revision verification, 2026-10-22): overlap of the exploratory selection\ngrid with the confirmation blocks, and the co-primary analysis restricted to blocks the grid never\nreached.\n\nThe exploratory grid ran with the standard (unlocked) LIBERO harness. LiberoEnv.reset advances\ninit_state_id by 1, and LiberoEnv.step calls reset() again after a successful episode, so episode e\nof a task starts from stored state e + (number of successes in episodes 0..e-1). This reconstruction\nuses only the recorded per-episode outcomes.",
+  "selection_grid_overlap": {
+    "smolvla_s3": {
+      "episodes": 400,
+      "max_state_index": 18,
+      "episodes_in_b1": 149,
+      "episodes_in_b2": 0,
+      "episodes_in_b3": 0
+    },
+    "smolvla_joint_s4_k10": {
+      "episodes": 400,
+      "max_state_index": 18,
+      "episodes_in_b1": 149,
+      "episodes_in_b2": 0,
+      "episodes_in_b3": 0
+    },
+    "pi05_s10": {
+      "episodes": 400,
+      "max_state_index": 18,
+      "episodes_in_b1": 185,
+      "episodes_in_b2": 0,
+      "episodes_in_b3": 0
+    },
+    "pi05_s1_masked_prefix": {
+      "episodes": 400,
+      "max_state_index": 18,
+      "episodes_in_b1": 186,
+      "episodes_in_b2": 0,
+      "episodes_in_b3": 0
+    }
+  },
+  "disjoint_blocks_analysis": {
+    "b2": {
+      "smolvla_s3_vs_base": {
+        "blocks": [
+          "b2"
+        ],
+        "n_paired_episodes": 400,
+        "base_success_pct": 62.25,
+        "variant_success_pct": 66.0,
+        "delta_pp": 3.75,
+        "bonferroni_one_sided_lower_pp": -2.0,
+        "lower_bound_above_minus5pp": true,
+        "paired_discordance": {
+          "base_only": 37,
+          "variant_only": 52
+        },
+        "exact_mcnemar_p": 0.13736797135565199,
+        "per_block_delta_pp": {
+          "b2": 3.75
+        }
+      },
+      "smolvla_joint_s4k10_vs_base": {
+        "blocks": [
+          "b2"
+        ],
+        "n_paired_episodes": 400,
+        "base_success_pct": 62.25,
+        "variant_success_pct": 62.5,
+        "delta_pp": 0.25,
+        "bonferroni_one_sided_lower_pp": -6.5,
+        "lower_bound_above_minus5pp": false,
+        "paired_discordance": {
+          "base_only": 52,
+          "variant_only": 53
+        },
+        "exact_mcnemar_p": 1.0,
+        "per_block_delta_pp": {
+          "b2": 0.25
+        }
+      },
+      "pi05_s1_masked_prefix_vs_base": {
+        "blocks": [
+          "b2"
+        ],
+        "n_paired_episodes": 400,
+        "base_success_pct": 89.75,
+        "variant_success_pct": 89.25,
+        "delta_pp": -0.5,
+        "bonferroni_one_sided_lower_pp": -4.5,
+        "lower_bound_above_minus5pp": true,
+        "paired_discordance": {
+          "base_only": 23,
+          "variant_only": 21
+        },
+        "exact_mcnemar_p": 0.880395821280672,
+        "per_block_delta_pp": {
+          "b2": -0.5
+        }
+      }
+    },
+    "b2+b3": {
+      "smolvla_s3_vs_base": {
+        "blocks": [
+          "b2",
+          "b3"
+        ],
+        "n_paired_episodes": 800,
+        "base_success_pct": 63.0,
+        "variant_success_pct": 63.75,
+        "delta_pp": 0.75,
+        "bonferroni_one_sided_lower_pp": -3.25,
+        "lower_bound_above_minus5pp": true,
+        "paired_discordance": {
+          "base_only": 85,
+          "variant_only": 91
+        },
+        "exact_mcnemar_p": 0.7063708402623414,
+        "per_block_delta_pp": {
+          "b2": 3.75,
+          "b3": -2.25
+        }
+      },
+      "smolvla_joint_s4k10_vs_base": {
+        "blocks": [
+          "b2",
+          "b3"
+        ],
+        "n_paired_episodes": 800,
+        "base_success_pct": 63.0,
+        "variant_success_pct": 62.25,
+        "delta_pp": -0.75,
+        "bonferroni_one_sided_lower_pp": -5.375,
+        "lower_bound_above_minus5pp": false,
+        "paired_discordance": {
+          "base_only": 110,
+          "variant_only": 104
+        },
+        "exact_mcnemar_p": 0.7325958519969556,
+        "per_block_delta_pp": {
+          "b2": 0.25,
+          "b3": -1.75
+        }
+      },
+      "pi05_s1_masked_prefix_vs_base": {
+        "blocks": [
+          "b2",
+          "b3"
+        ],
+        "n_paired_episodes": 800,
+        "base_success_pct": 89.125,
+        "variant_success_pct": 88.625,
+        "delta_pp": -0.5,
+        "bonferroni_one_sided_lower_pp": -3.0,
+        "lower_bound_above_minus5pp": true,
+        "paired_discordance": {
+          "base_only": 46,
+          "variant_only": 42
+        },
+        "exact_mcnemar_p": 0.7493290032022806,
+        "per_block_delta_pp": {
+          "b2": -0.5,
+          "b3": -0.5
+        }
+      }
+    }
+  }
+}

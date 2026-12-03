@@ -1,0 +1,95 @@
+{
+    "visible_mask": {
+        "method": "ppf",
+        "seed": 42,
+        "cameras": [
+            "realsense-d415",
+            "realsense-d435",
+            "azure-kinect",
+            "zivid"
+        ],
+        "scene_groups": {
+            "non_shelf": 691,
+            "shelf": 309
+        },
+        "prewarm_models": true,
+        "model_preparation": {
+            "duration_s": 4904.394401152,
+            "requested_models": 200,
+            "cached_models": 200,
+            "failed_object_ids": []
+        },
+        "num_trials": 758940,
+        "num_successes": 715132,
+        "success_rate_percent": 94.22773868817035,
+        "status_counts": {
+            "success": 715132,
+            "invalid_input": 36120,
+            "method_failed": 7688
+        },
+        "failed_scene_sensor_pairs": 0,
+        "group_sensor_status_counts": {
+            "non_shelf|realsense-d415|success": 128733,
+            "non_shelf|realsense-d435|success": 130386,
+            "non_shelf|azure-kinect|success": 130581,
+            "non_shelf|zivid|success": 120473,
+            "non_shelf|zivid|invalid_input": 11192,
+            "non_shelf|realsense-d415|method_failed": 551,
+            "non_shelf|realsense-d435|invalid_input": 1354,
+            "non_shelf|realsense-d415|invalid_input": 2627,
+            "non_shelf|azure-kinect|invalid_input": 895,
+            "non_shelf|zivid|method_failed": 246,
+            "non_shelf|realsense-d435|method_failed": 171,
+            "non_shelf|azure-kinect|method_failed": 435,
+            "shelf|realsense-d415|method_failed": 2514,
+            "shelf|realsense-d415|success": 49408,
+            "shelf|realsense-d415|invalid_input": 5902,
+            "shelf|realsense-d435|success": 53789,
+            "shelf|realsense-d435|method_failed": 1376,
+            "shelf|realsense-d435|invalid_input": 2659,
+            "shelf|azure-kinect|success": 55354,
+            "shelf|azure-kinect|method_failed": 1369,
+            "shelf|zivid|success": 46408,
+            "shelf|zivid|invalid_input": 10390,
+            "shelf|zivid|method_failed": 1026,
+            "shelf|azure-kinect|invalid_input": 1101
+        },
+        "configuration": {
+            "ppf_detector_config": {
+                "n_points": 2048,
+                "rel_sampling_step": 0.05,
+                "rel_dist_step": 0.1,
+                "num_angles": 30
+            },
+            "ppf_match_config": {
+                "rel_scn_sample_step": 0.05,
+                "rel_scn_dist": 0.1
+            },
+            "scene_voxel_size": 0.005,
+            "icp_config": {
+                "thresholds": [
+                    0.05,
+                    0.02,
+                    0.01,
+                    0.005
+                ],
+                "max_iter": 1000
+            },
+            "normal_est_config": {
+                "radius": 0.02,
+                "max_nn": 30
+            },
+            "selection_config": {
+                "num_candidates": 3,
+                "refinement_threshold": 0.05,
+                "refinement_iter": 50,
+                "eval_threshold": 0.01,
+                "fitness_diff": 0.01
+            },
+            "use_segmentation": true,
+            "visible_mask": true,
+            "skip_ambiguous_same_object": false
+        },
+        "output_csv": "results/sensor_scene_comparison/ppf/results_visible_mask_part_1.csv"
+    }
+}

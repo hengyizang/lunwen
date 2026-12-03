@@ -1,0 +1,6 @@
+motor_id,electrical_state
+F1,electrical_fault_population
+F3,electrical_fault_population
+F8,electrical_fault_population
+NOWY,healthy_reference_population
+NOWY2,healthy_reference_population

@@ -1,0 +1,6 @@
+source_id,source_url,role,public_date,version_or_identifier,bytes,checksum_type,checksum,local_copy_or_coverage
+paper,https://doi.org/10.3390/robotics15110227,"publisher paper and experiment report",2026-11-04,"Robotics 15(11) 227",,,,"linked only"
+zenodo_record,https://doi.org/10.5281/zenodo.23610014,"fixed official data record",2026-10-24,"record 23610014",,,,raw/zenodo_record_23610014.json
+zenodo_archive,https://zenodo.org/api/records/23610014/files/smolvla-latency-knob-v1.2.0.tar.gz/content,"complete official archive",2026-10-24,"filename/internal v1.2.0",5794598,MD5,c8c3ff8689f804988b5e92cd88ec481a,"not mirrored; official fixed download retained"
+zenodo_archive_sha256,https://zenodo.org/api/records/23610014/files/smolvla-latency-knob-v1.2.0.tar.gz/content,"independent checksum of complete official archive",2026-10-24,"filename/internal v1.2.0",5794598,SHA-256,d7e449005da584d27ef6556eff4f7a811df8338ee8250b336c6ef78cf79132a8,"not mirrored; verified after download"
+representative_primary,https://doi.org/10.5281/zenodo.23610014,"all original B1+B2 co-primary raw cells and state audits",2026-10-24,"v1.2.0 subset",,SHA-256,"see SHA256SUMS","raw/representative/preregistered_5pp_ni; 40 eval_info + 40 run_audit; 4000 outcomes"

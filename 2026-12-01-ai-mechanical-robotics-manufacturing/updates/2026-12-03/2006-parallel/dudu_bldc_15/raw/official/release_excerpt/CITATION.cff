@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using this metadata."
+title: "DUDU-BLDC 1.5: March 2026 BLDC motor measurement dataset"
+type: dataset
+version: 1.0.0
+license: CC-BY-4.0
+authors:
+  - family-names: Karbowniczyn
+    given-names: Marek
+    email: mkarbow@student.agh.edu.pl
+    affiliation: AGH University of Krakow
+  - family-names: Kocwa
+    given-names: Paweł
+    email: kocwa@agh.edu.pl
+    affiliation: AGH University of Krakow
+  - family-names: Piątek
+    given-names: Agnieszka
+    email: piatek.agnieszka.krk@gmail.com
+    affiliation: AGH University of Krakow
+  - family-names: Piątek
+    given-names: Paweł
+    email: ppi@agh.edu.pl
+    affiliation: AGH University of Krakow
+  - family-names: Baranowski
+    given-names: Jerzy
+    email: jb@agh.edu.pl
+    affiliation: AGH University of Krakow
+abstract: >-
+  Independent March 2026 measurement campaign for robustness and
+  reproducibility studies of BLDC motor condition data under altered
+  acquisition conditions.

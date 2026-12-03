@@ -1,0 +1,101 @@
+{
+  "audit_schema": "hbaf-msm-candidate-audit-v1",
+  "dataset": {
+    "doi": "10.34740/kaggle/ds/8392825",
+    "kaggle_current_version": 2,
+    "kaggle_dataset_id": 8392825,
+    "kaggle_last_updated_utc": "2026-03-13T20:01:40.34Z",
+    "kaggle_total_bytes": 40412136430,
+    "kaggle_v2_zip_bytes": 14203163495,
+    "license": "CC BY 4.0",
+    "title": "Metal milling anomaly dataset / Multi-Sensor and MTConnect (MSM)",
+    "v1_date_note": "Current official API does not expose an exact v1 release date; DOI metadata states 2025 only.",
+    "v1_first_release_exact_date": null,
+    "version_note": "Equipment-name typo imi_vm30i corrected to imi_vmx30ui; no raw sensor changes."
+  },
+  "experiment_disjoint_verified": true,
+  "machine_summary": {
+    "imi_vm20i": {
+      "experiments": 37,
+      "labels": {
+        "0": 1173,
+        "1": 325,
+        "2": 87
+      },
+      "paths": 1585,
+      "positives": 412
+    },
+    "imi_vmx30ui": {
+      "experiments": 19,
+      "labels": {
+        "0": 704,
+        "1": 133,
+        "2": 90
+      },
+      "paths": 927,
+      "positives": 223
+    }
+  },
+  "paper": {
+    "data_relation": "No new primary data; AI experiments analyze the older MSM dataset.",
+    "doi": "10.3390/a19110915",
+    "online_publication_date": "2026-10-24"
+  },
+  "representative_mtc_files": [
+    {
+      "bytes": 858088,
+      "columns": 52,
+      "first_time_s": 0.0,
+      "last_time_s": 321.916527,
+      "path": "source_subset/imi_vm20i/dataset26/20240302_083620.043000_mtc.csv",
+      "rows": 2150,
+      "sha256": "4d3c432577d480042168e5a2fea1ebe3a9f68d804fb2db7156123595915a8f3f"
+    },
+    {
+      "bytes": 497686,
+      "columns": 56,
+      "first_time_s": 0.0,
+      "last_time_s": 224.128609,
+      "path": "source_subset/imi_vmx30ui/dataset19/20240302_073702.874000_mtc.csv",
+      "rows": 1483,
+      "sha256": "c1dcdb98297cd9851b1edeb19347fb9fc24f0aa0f15f834cf2b97446645e6883"
+    },
+    {
+      "bytes": 877547,
+      "columns": 56,
+      "first_time_s": 0.0,
+      "last_time_s": 408.042237,
+      "path": "source_subset/imi_vmx30ui/dataset6/20240227_073847.667402_mtc.csv",
+      "rows": 2666,
+      "sha256": "07c33ec3bf364810affb2d5a9a02c4782c5462b0cb7eb9ab90a853a2dab95c7b"
+    }
+  ],
+  "rows_total": 2512,
+  "source_subset_file_count": 62,
+  "split_summary": {
+    "external": {
+      "experiments": 37,
+      "paths": 1585,
+      "positive_bearing_experiments": 22,
+      "positives": 412
+    },
+    "internal_test": {
+      "experiments": 5,
+      "paths": 172,
+      "positive_bearing_experiments": 3,
+      "positives": 32
+    },
+    "train": {
+      "experiments": 11,
+      "paths": 563,
+      "positive_bearing_experiments": 5,
+      "positives": 127
+    },
+    "validation": {
+      "experiments": 3,
+      "paths": 192,
+      "positive_bearing_experiments": 1,
+      "positives": 64
+    }
+  }
+}

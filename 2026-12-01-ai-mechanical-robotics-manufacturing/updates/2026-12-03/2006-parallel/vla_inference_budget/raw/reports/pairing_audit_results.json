@@ -1,0 +1,446 @@
+{
+  "n_cells": 112,
+  "n_episodes": 11200,
+  "issues": [],
+  "overlap": {
+    "smolvla": {
+      "episode_identity_shared": {},
+      "stored_state_shared_any_seed": {
+        "preregistered_5pp_ni/smolvla/b2 + revision_e7/smolvla/b2s22000": 400,
+        "revision_e3/smolvla/b3 + revision_e7/smolvla/b3s32000": 400
+      }
+    },
+    "pi05": {
+      "episode_identity_shared": {
+        "preregistered_5pp_ni/pi05/b1 + revision_e1/pi05/b1 + revision_e1b/pi05/b1": 400,
+        "preregistered_5pp_ni/pi05/b2 + revision_e1/pi05/b2 + revision_e1b/pi05/b2": 400
+      },
+      "stored_state_shared_any_seed": {
+        "preregistered_5pp_ni/pi05/b1 + revision_e1/pi05/b1 + revision_e1b/pi05/b1": 400,
+        "preregistered_5pp_ni/pi05/b2 + revision_e1/pi05/b2 + revision_e1b/pi05/b2": 400
+      }
+    }
+  },
+  "configuration_table": {
+    "preregistered_5pp_ni/pi05/b1/base_s10": {
+      "checkpoint": [
+        "outputs/pi05_libero"
+      ],
+      "S": [
+        "10"
+      ],
+      "K": [
+        "50"
+      ],
+      "seed_offset": [
+        "11000, offset=10"
+      ],
+      "masked_prefix": false
+    },
+    "preregistered_5pp_ni/pi05/b1/s1_masked_prefix": {
+      "checkpoint": [
+        "outputs/pi05_libero"
+      ],
+      "S": [
+        "1"
+      ],
+      "K": [
+        "50"
+      ],
+      "seed_offset": [
+        "11000, offset=10"
+      ],
+      "masked_prefix": true
+    },
+    "preregistered_5pp_ni/pi05/b2/base_s10": {
+      "checkpoint": [
+        "outputs/pi05_libero"
+      ],
+      "S": [
+        "10"
+      ],
+      "K": [
+        "50"
+      ],
+      "seed_offset": [
+        "21000, offset=20"
+      ],
+      "masked_prefix": false
+    },
+    "preregistered_5pp_ni/pi05/b2/s1_masked_prefix": {
+      "checkpoint": [
+        "outputs/pi05_libero"
+      ],
+      "S": [
+        "1"
+      ],
+      "K": [
+        "50"
+      ],
+      "seed_offset": [
+        "21000, offset=20"
+      ],
+      "masked_prefix": true
+    },
+    "preregistered_5pp_ni/smolvla/b1/base_s10_k1": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "10"
+      ],
+      "K": [
+        "1"
+      ],
+      "seed_offset": [
+        "11000, offset=10"
+      ],
+      "masked_prefix": false
+    },
+    "preregistered_5pp_ni/smolvla/b1/joint_s4_k10": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "4"
+      ],
+      "K": [
+        "10"
+      ],
+      "seed_offset": [
+        "11000, offset=10"
+      ],
+      "masked_prefix": false
+    },
+    "preregistered_5pp_ni/smolvla/b1/s3_k1": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "3"
+      ],
+      "K": [
+        "1"
+      ],
+      "seed_offset": [
+        "11000, offset=10"
+      ],
+      "masked_prefix": false
+    },
+    "preregistered_5pp_ni/smolvla/b2/base_s10_k1": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "10"
+      ],
+      "K": [
+        "1"
+      ],
+      "seed_offset": [
+        "21000, offset=20"
+      ],
+      "masked_prefix": false
+    },
+    "preregistered_5pp_ni/smolvla/b2/joint_s4_k10": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "4"
+      ],
+      "K": [
+        "10"
+      ],
+      "seed_offset": [
+        "21000, offset=20"
+      ],
+      "masked_prefix": false
+    },
+    "preregistered_5pp_ni/smolvla/b2/s3_k1": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "3"
+      ],
+      "K": [
+        "1"
+      ],
+      "seed_offset": [
+        "21000, offset=20"
+      ],
+      "masked_prefix": false
+    },
+    "revision_e1/pi05/b1/s10_masked_prefix": {
+      "checkpoint": [
+        "outputs/pi05_libero"
+      ],
+      "S": [
+        "10"
+      ],
+      "K": [
+        "50"
+      ],
+      "seed_offset": [
+        "11000, offset=10"
+      ],
+      "masked_prefix": true
+    },
+    "revision_e1/pi05/b2/s10_masked_prefix": {
+      "checkpoint": [
+        "outputs/pi05_libero"
+      ],
+      "S": [
+        "10"
+      ],
+      "K": [
+        "50"
+      ],
+      "seed_offset": [
+        "21000, offset=20"
+      ],
+      "masked_prefix": true
+    },
+    "revision_e1b/pi05/b1/base_s10_rerun": {
+      "checkpoint": [
+        "outputs/pi05_libero"
+      ],
+      "S": [
+        "10"
+      ],
+      "K": [
+        "50"
+      ],
+      "seed_offset": [
+        "11000, offset=10"
+      ],
+      "masked_prefix": false
+    },
+    "revision_e1b/pi05/b2/base_s10_rerun": {
+      "checkpoint": [
+        "outputs/pi05_libero"
+      ],
+      "S": [
+        "10"
+      ],
+      "K": [
+        "50"
+      ],
+      "seed_offset": [
+        "21000, offset=20"
+      ],
+      "masked_prefix": false
+    },
+    "revision_e3/pi05/b3/base_s10": {
+      "checkpoint": [
+        "outputs/pi05_libero"
+      ],
+      "S": [
+        "10"
+      ],
+      "K": [
+        "50"
+      ],
+      "seed_offset": [
+        "31000, offset=30"
+      ],
+      "masked_prefix": false
+    },
+    "revision_e3/pi05/b3/s1_masked_prefix": {
+      "checkpoint": [
+        "outputs/pi05_libero"
+      ],
+      "S": [
+        "1"
+      ],
+      "K": [
+        "50"
+      ],
+      "seed_offset": [
+        "31000, offset=30"
+      ],
+      "masked_prefix": true
+    },
+    "revision_e3/smolvla/b3/base_s10_k1": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "10"
+      ],
+      "K": [
+        "1"
+      ],
+      "seed_offset": [
+        "31000, offset=30"
+      ],
+      "masked_prefix": false
+    },
+    "revision_e3/smolvla/b3/joint_s4_k10": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "4"
+      ],
+      "K": [
+        "10"
+      ],
+      "seed_offset": [
+        "31000, offset=30"
+      ],
+      "masked_prefix": false
+    },
+    "revision_e3/smolvla/b3/s3_k1": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "3"
+      ],
+      "K": [
+        "1"
+      ],
+      "seed_offset": [
+        "31000, offset=30"
+      ],
+      "masked_prefix": false
+    },
+    "revision_e7/smolvla/b2s22000/base_s10_k1": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "10"
+      ],
+      "K": [
+        "1"
+      ],
+      "seed_offset": [
+        "22000, offset=20"
+      ],
+      "masked_prefix": false
+    },
+    "revision_e7/smolvla/b2s22000/joint_s4_k10": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "4"
+      ],
+      "K": [
+        "10"
+      ],
+      "seed_offset": [
+        "22000, offset=20"
+      ],
+      "masked_prefix": false
+    },
+    "revision_e7/smolvla/b2s22000/s3_k1": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "3"
+      ],
+      "K": [
+        "1"
+      ],
+      "seed_offset": [
+        "22000, offset=20"
+      ],
+      "masked_prefix": false
+    },
+    "revision_e7/smolvla/b3s32000/base_s10_k1": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "10"
+      ],
+      "K": [
+        "1"
+      ],
+      "seed_offset": [
+        "32000, offset=30"
+      ],
+      "masked_prefix": false
+    },
+    "revision_e7/smolvla/b3s32000/joint_s4_k10": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "4"
+      ],
+      "K": [
+        "10"
+      ],
+      "seed_offset": [
+        "32000, offset=30"
+      ],
+      "masked_prefix": false
+    },
+    "revision_e7/smolvla/b3s32000/s3_k1": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "3"
+      ],
+      "K": [
+        "1"
+      ],
+      "seed_offset": [
+        "32000, offset=30"
+      ],
+      "masked_prefix": false
+    },
+    "revision_e7/smolvla/b4s42000/base_s10_k1": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "10"
+      ],
+      "K": [
+        "1"
+      ],
+      "seed_offset": [
+        "42000, offset=40"
+      ],
+      "masked_prefix": false
+    },
+    "revision_e7/smolvla/b4s42000/joint_s4_k10": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "4"
+      ],
+      "K": [
+        "10"
+      ],
+      "seed_offset": [
+        "42000, offset=40"
+      ],
+      "masked_prefix": false
+    },
+    "revision_e7/smolvla/b4s42000/s3_k1": {
+      "checkpoint": [
+        "cache/huggingface/hub/models--HuggingFaceVLA--smolvla_libero/snapshots/6721902bc4d61e50a3bfdb11dfb4cb626f05d102"
+      ],
+      "S": [
+        "3"
+      ],
+      "K": [
+        "1"
+      ],
+      "seed_offset": [
+        "42000, offset=40"
+      ],
+      "masked_prefix": false
+    }
+  }
+}
