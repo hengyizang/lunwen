@@ -1,0 +1,13 @@
+protocol,model,test_mode,n,correct,accuracy,macro_f1
+cross_mode,nearest_centroid,both,56,15,0.26785714,0.22895463
+cross_mode,nearest_centroid,no,28,7,0.25000000,0.15865385
+cross_mode,nearest_centroid,yes,28,8,0.28571429,0.18205128
+cross_mode,rbf_svm,both,56,15,0.26785714,0.22692308
+cross_mode,rbf_svm,no,28,9,0.32142857,0.25277778
+cross_mode,rbf_svm,yes,28,6,0.21428571,0.17596154
+within_mode,nearest_centroid,both,56,25,0.44642857,0.42528869
+within_mode,nearest_centroid,no,28,12,0.42857143,0.38869048
+within_mode,nearest_centroid,yes,28,13,0.46428571,0.41017316
+within_mode,rbf_svm,both,56,23,0.41071429,0.39876193
+within_mode,rbf_svm,no,28,10,0.35714286,0.28250000
+within_mode,rbf_svm,yes,28,13,0.46428571,0.42765152

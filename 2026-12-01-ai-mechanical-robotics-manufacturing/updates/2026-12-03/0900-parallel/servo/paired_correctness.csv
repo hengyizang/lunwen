@@ -1,0 +1,9 @@
+model,within_mode,cross_mode,n
+nearest_centroid,False,False,18
+nearest_centroid,False,True,13
+nearest_centroid,True,False,23
+nearest_centroid,True,True,2
+rbf_svm,False,False,23
+rbf_svm,False,True,10
+rbf_svm,True,False,18
+rbf_svm,True,True,5

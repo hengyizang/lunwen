@@ -1,0 +1,4 @@
+filename,bytes,sha256,pinned_url
+episodes.jsonl,6647,e80d93f788cb9d85aff4d1273286724104ac229158693fe7a7491bf31e579684,https://huggingface.co/datasets/RoboDyna/robodyna-benchmark-v2/resolve/a68f1ba8bed77aa20a1a34fe9f5361b1ad3b1bcc/lerobot/hit_target/opt1/meta/episodes.jsonl
+episodes_stats.jsonl,326269,ef1d58547010e2ca2f632b7560e0724a5e0c9749db9bbf910a57345d2a3ecf36,https://huggingface.co/datasets/RoboDyna/robodyna-benchmark-v2/resolve/a68f1ba8bed77aa20a1a34fe9f5361b1ad3b1bcc/lerobot/hit_target/opt1/meta/episodes_stats.jsonl
+info.json,3913,1ba2dd0f27e8450e21c367008e8951624ac3cc4aa489209a38bec903d50f7bde,https://huggingface.co/datasets/RoboDyna/robodyna-benchmark-v2/resolve/a68f1ba8bed77aa20a1a34fe9f5361b1ad3b1bcc/lerobot/hit_target/opt1/meta/info.json

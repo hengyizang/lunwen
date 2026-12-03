@@ -1,0 +1,42 @@
+{
+  "packages": {
+    "v1": {
+      "bytes": 1416863,
+      "md5": "3ec26914e6a28429881f5bc3d434bd8b",
+      "sha256": "0522f161cc8ff5e7e3257ad250d93843cdb255e5015b65d514fd0e2d69d57fe0"
+    },
+    "v2": {
+      "bytes": 1268368,
+      "md5": "9f269c5042b59fbc0703aab521eea5ec",
+      "sha256": "9feed6c5ae90eb1ea86b8fa357ce912c7491af5385b6be0a059ef8d5b30fd133"
+    }
+  },
+  "numpy": "2.3.5",
+  "scikit_learn": "1.8.0",
+  "v1": {
+    "rows": 13200,
+    "families": 22,
+    "unique_exact": 5072,
+    "unique_up_to_grid_D4": 4928,
+    "unique_within_families_sum": 5112,
+    "hashes_in_multiple_families": 40
+  },
+  "v2_benchmark": {
+    "rows": 3096,
+    "families": 18,
+    "unique_exact": 3096,
+    "unique_up_to_grid_D4": 3071,
+    "unique_within_families_sum": 3096,
+    "hashes_in_multiple_families": 0
+  },
+  "v2_pool": {
+    "rows": 7190,
+    "families": 29,
+    "unique_exact": 7078,
+    "unique_up_to_grid_D4": 6892,
+    "unique_within_families_sum": 7190,
+    "hashes_in_multiple_families": 112
+  },
+  "benchmark_exact_in_pool": 3096,
+  "benchmark_exact_in_v1": 1875
+}

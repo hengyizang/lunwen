@@ -1,0 +1,7 @@
+resource,url,role
+v2 Zenodo,https://zenodo.org/records/22167146,"2026-08-29, v2.0.0; rights, correction, data ZIP and official MD5"
+v2 archive,https://zenodo.org/records/22167146/files/zenodo_metaxfam_v2%20%281%29.zip?download=1,"Complete download, local SHA-256 in audit.json"
+22-family first release,https://zenodo.org/records/21597151,2026-07-26 first archived 22-family dataset and manuscript; ZIP contains PAPER_DRAFT.md and PAPER.pdf
+22-family old comparison release,https://zenodo.org/records/21734948,2026-08-01 Zenodo record v3 packages the old MetaXFam22 dataset v1
+22-family source,https://github.com/davidmashiah/metaxfam22/blob/a7d5485ea560bf5d4b5256adc0eee150ad4e32a2/PAPER_DRAFT.md,"22-family original model protocol, manuscript not yet submitted"
+author correction,https://davidmashiah.com/notes/training-set-choice-moves-the-error,July 28 author note; August 30 correction states the old selection studies were not rerun

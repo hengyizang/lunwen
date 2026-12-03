@@ -1,0 +1,7 @@
+release,identity,train,test,test_with_train_match
+v1,exact,9900,3300,2281
+v1,D4,9900,3300,2320
+v2_benchmark,exact,2322,774,0
+v2_benchmark,D4,2322,774,14
+v2_pool,exact,5392,1798,46
+v2_pool,D4,5392,1798,114
