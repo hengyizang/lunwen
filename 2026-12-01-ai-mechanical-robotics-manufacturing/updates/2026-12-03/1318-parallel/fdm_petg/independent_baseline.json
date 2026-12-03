@@ -1,0 +1,73 @@
+{
+  "status": "fresh independent grouped smoke-test baseline",
+  "model": "fixed RandomForestRegressor; no hyperparameter tuning",
+  "outer_split": "LeaveOneGroupOut by Exp (111 folds); all 3 same-plate replicates held out together",
+  "evaluation_unit": "333 specimen rows; pooled OOF metrics",
+  "with_FL": {
+    "include_FL": true,
+    "overall": {
+      "n_rows": 333,
+      "n_Exp_groups": 111,
+      "RMSE_MPa": 5.910212581481485,
+      "MAE_MPa": 4.23458513187555,
+      "R2": 0.3685131400704237
+    },
+    "by_orientation": {
+      "X": {
+        "n_rows": 111,
+        "n_Exp_groups": 37,
+        "RMSE_MPa": 6.52996864109574,
+        "MAE_MPa": 4.357521623766624,
+        "R2": -0.3209883524020578
+      },
+      "Y": {
+        "n_rows": 111,
+        "n_Exp_groups": 37,
+        "RMSE_MPa": 5.596505851590381,
+        "MAE_MPa": 4.228600025308778,
+        "R2": 0.27207294395562576
+      },
+      "Z": {
+        "n_rows": 111,
+        "n_Exp_groups": 37,
+        "RMSE_MPa": 5.552519254746171,
+        "MAE_MPa": 4.117633746551245,
+        "R2": -0.007431895040577174
+      }
+    }
+  },
+  "without_FL": {
+    "include_FL": false,
+    "overall": {
+      "n_rows": 333,
+      "n_Exp_groups": 111,
+      "RMSE_MPa": 6.081389788780222,
+      "MAE_MPa": 4.5102088543251035,
+      "R2": 0.3314039675801316
+    },
+    "by_orientation": {
+      "X": {
+        "n_rows": 111,
+        "n_Exp_groups": 37,
+        "RMSE_MPa": 6.076186850329773,
+        "MAE_MPa": 4.371800408086658,
+        "R2": -0.1437708868452996
+      },
+      "Y": {
+        "n_rows": 111,
+        "n_Exp_groups": 37,
+        "RMSE_MPa": 6.22061286123305,
+        "MAE_MPa": 4.676998991117739,
+        "R2": 0.1006675059547244
+      },
+      "Z": {
+        "n_rows": 111,
+        "n_Exp_groups": 37,
+        "RMSE_MPa": 5.944226970749233,
+        "MAE_MPa": 4.4818271637709115,
+        "R2": -0.1545860812927662
+      }
+    }
+  },
+  "caution": "This is a point-prediction loading check, not a reproduction of the paper's probabilistic intervals or model-selection procedure."
+}

@@ -1,0 +1,186 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/EXxk4VkHKHId5zBmUgJOGoau6G8</id>
+  <title>arXiv Query: search_query=&amp;id_list=2612.04362&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T05:13:50Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2612.04362" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04362v1</id>
+    <title>EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</title>
+    <updated>2026-12-02T18:59:55Z</updated>
+    <link href="https://arxiv.org/abs/2612.04362v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04362v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:59:55Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Chengyang Li</name>
+    </author>
+    <author>
+      <name>Bai Xu</name>
+    </author>
+    <author>
+      <name>Chi Su</name>
+    </author>
+    <author>
+      <name>Anqi Li</name>
+    </author>
+    <author>
+      <name>Haowen Sun</name>
+    </author>
+    <author>
+      <name>Kui Wu</name>
+    </author>
+    <author>
+      <name>Li Lin</name>
+    </author>
+    <author>
+      <name>Yiming Shi</name>
+    </author>
+    <author>
+      <name>Jinshan Ren</name>
+    </author>
+    <author>
+      <name>Fengrui Tian</name>
+    </author>
+    <author>
+      <name>Chenhao Li</name>
+    </author>
+    <author>
+      <name>Maximilian Schmitz</name>
+    </author>
+    <author>
+      <name>Zhiyang Dou</name>
+    </author>
+    <author>
+      <name>Zhen Wu</name>
+    </author>
+    <author>
+      <name>Zihan Wang</name>
+    </author>
+    <author>
+      <name>Shuangyu Xie</name>
+    </author>
+    <author>
+      <name>Kaiyuan Chen</name>
+    </author>
+    <author>
+      <name>Yuxin Chen</name>
+    </author>
+    <author>
+      <name>Thomas Tian</name>
+    </author>
+    <author>
+      <name>Boris Ivanovic</name>
+    </author>
+    <author>
+      <name>Yi Ru Wang</name>
+    </author>
+    <author>
+      <name>Kolento Hou</name>
+    </author>
+    <author>
+      <name>Yuxuan Kuang</name>
+    </author>
+    <author>
+      <name>Xiangtong Yao</name>
+    </author>
+    <author>
+      <name>Yi Xie</name>
+    </author>
+    <author>
+      <name>Jiahui Lei</name>
+    </author>
+    <author>
+      <name>Wentao Zhu</name>
+    </author>
+    <author>
+      <name>Yizhou Wang</name>
+    </author>
+    <author>
+      <name>Yueqi Duan</name>
+    </author>
+    <author>
+      <name>Mingsheng Long</name>
+    </author>
+    <author>
+      <name>Mingyu Ding</name>
+    </author>
+    <author>
+      <name>Alois Knoll</name>
+    </author>
+    <author>
+      <name>Jan Peters</name>
+    </author>
+    <author>
+      <name>Danica Kragic</name>
+    </author>
+    <author>
+      <name>Aude Billard</name>
+    </author>
+    <author>
+      <name>Robert Katzschmann</name>
+    </author>
+    <author>
+      <name>Dhruv Shah</name>
+    </author>
+    <author>
+      <name>Wojciech Matusik</name>
+    </author>
+    <author>
+      <name>Marco Pavone</name>
+    </author>
+    <author>
+      <name>Abhishek Gupta</name>
+    </author>
+    <author>
+      <name>Dieter Fox</name>
+    </author>
+    <author>
+      <name>Masayoshi Tomizuka</name>
+    </author>
+    <author>
+      <name>Ken Goldberg</name>
+    </author>
+    <author>
+      <name>Jitendra Malik</name>
+    </author>
+    <author>
+      <name>Zhaoshuo Li</name>
+    </author>
+    <author>
+      <name>C. Karen Liu</name>
+    </author>
+    <author>
+      <name>Jiajun Wu</name>
+    </author>
+    <author>
+      <name>Jianfei Yang</name>
+    </author>
+    <author>
+      <name>Shuran Song</name>
+    </author>
+    <author>
+      <name>Linxi "Jim" Fan</name>
+    </author>
+    <author>
+      <name>Ming-Yu Liu</name>
+    </author>
+    <author>
+      <name>Pieter Abbeel</name>
+    </author>
+    <author>
+      <name>Jialong Wu</name>
+    </author>
+    <author>
+      <name>Fangfu Liu</name>
+    </author>
+    <author>
+      <name>Jiangran Lyu</name>
+    </author>
+  </entry>
+</feed>

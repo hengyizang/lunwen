@@ -1,0 +1,6 @@
+path,role,bytes,sha256,source,license,notes
+source/Supplementary_Material.zip,complete official package,61044336,158fb2226b1897fde7c2ab381702a16f2426f3964e56ed57267d93994fabaec3,https://data.mendeley.com/datasets/6c7b7w57dh/1,CC BY 4.0,official Mendeley file created 2026-11-27T12:33:11.415Z
+derived/temporal_test_stratified_312.csv,representative chronological test subset,303557,85992f95f6d3a4fd89869915983bd88653c480ad984e1208a70e17e44a0e5f6c,DOI 10.17632/6c7b7w57dh.1,CC BY 4.0,"312 test cases; one per year x city x design x fabric group; identifiers, 60 declared predictors and Q24_kg target"
+audit_laundry.py,independent audit code,10064,2f79ce4be79984eee521a5da8db05ae3b616afd8774589434c3d155da624e4cd,local audit,not separately licensed,"verifies package structure, splits and saved metrics"
+audit_summary.json,independent audit output,7628,90cbb6effefa7c24d8e2d653d3ec6e75dfb1caef76a77f169fad4024a9bd2dbb,local audit,not separately licensed,machine-readable results
+README.md,candidate evidence note,4871,eaa1ab1250a8b850dbdc92042d5cc00c0c2f26e2b41e7080ad72a6bd1b8abb0a,primary sources listed in file,not separately licensed,inclusion decision and limitations

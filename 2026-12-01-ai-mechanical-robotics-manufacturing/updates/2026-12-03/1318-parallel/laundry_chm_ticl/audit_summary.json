@@ -1,0 +1,246 @@
+{
+  "deposit": {
+    "doi": "10.17632/6c7b7w57dh.1",
+    "version": 1,
+    "published": "2026-11-27",
+    "license": "CC BY 4.0",
+    "zip_bytes": 61044336,
+    "zip_sha256": "158fb2226b1897fde7c2ab381702a16f2426f3964e56ed57267d93994fabaec3",
+    "official_zip_sha256": "158fb2226b1897fde7c2ab381702a16f2426f3964e56ed57267d93994fabaec3",
+    "zip_members": 127,
+    "zip_uncompressed_bytes": 69824777,
+    "derived_test_subset": {
+      "path": "derived/temporal_test_stratified_312.csv",
+      "rows": 312,
+      "bytes": 303557,
+      "sha256": "85992f95f6d3a4fd89869915983bd88653c480ad984e1208a70e17e44a0e5f6c",
+      "attribution": "Xin Wei, Pufan Song, Tianbao Wu, Ziyi Wang; DOI 10.17632/6c7b7w57dh.1; CC BY 4.0"
+    }
+  },
+  "core_cases": {
+    "rows": 55296,
+    "columns": 132,
+    "unique_case_ids": 55296,
+    "candidate_ids_in_cases": 3741,
+    "candidate_ids_in_public_index": 3744,
+    "patches": 156,
+    "cities": 13,
+    "weather_windows_in_cases": 3432,
+    "designs": 54,
+    "fabrics": 2,
+    "predictors": 60,
+    "duplicate_complete_feature_vectors": 0,
+    "feature_vectors_spanning_splits": 0,
+    "split_summary": {
+      "test": {
+        "rows": 9072,
+        "years": [
+          2024,
+          2025
+        ],
+        "candidates": 64,
+        "patches": 64,
+        "weather_windows": 756,
+        "designs": 6
+      },
+      "train": {
+        "rows": 37044,
+        "years": [
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022
+        ],
+        "candidates": 3741,
+        "patches": 156,
+        "weather_windows": 1911,
+        "designs": 54
+      },
+      "validation": {
+        "rows": 9180,
+        "years": [
+          2023
+        ],
+        "candidates": 64,
+        "patches": 64,
+        "weather_windows": 765,
+        "designs": 6
+      }
+    },
+    "entity_overlap_across_splits": {
+      "train_vs_validation": {
+        "candidate_id": 64,
+        "patch_id": 64,
+        "window_id": 0,
+        "design_id": 6
+      },
+      "train_vs_test": {
+        "candidate_id": 64,
+        "patch_id": 64,
+        "window_id": 0,
+        "design_id": 6
+      },
+      "validation_vs_test": {
+        "candidate_id": 64,
+        "patch_id": 64,
+        "window_id": 0,
+        "design_id": 6
+      }
+    }
+  },
+  "saved_prediction_audit": {
+    "temporal_prediction_rows": 91260,
+    "recomputed": {
+      "LightGBM|test_2024_2025": {
+        "n": 9072,
+        "MAE_kg": 0.8073089108198788,
+        "RMSE_kg": 1.6861641446473894,
+        "R2": 0.8036412765489879,
+        "bias_kg": -0.0875761484460597
+      },
+      "LightGBM|validation_2023": {
+        "n": 9180,
+        "MAE_kg": 0.7409964117720504,
+        "RMSE_kg": 1.58963103147587,
+        "R2": 0.8329443546410521,
+        "bias_kg": -0.0820484581972966
+      },
+      "LightGBM_full|test_2024_2025": {
+        "n": 9072,
+        "MAE_kg": 0.7297785405865571,
+        "RMSE_kg": 1.606860167539112,
+        "R2": 0.8216772839514608,
+        "bias_kg": -0.11935355893271953
+      },
+      "LightGBM_full|validation_2023": {
+        "n": 9180,
+        "MAE_kg": 0.6401736817412961,
+        "RMSE_kg": 1.4633343748584842,
+        "R2": 0.8584350820833404,
+        "bias_kg": -0.07001721956686327
+      },
+      "TabICLv2|test_2024_2025": {
+        "n": 9072,
+        "MAE_kg": 0.46716177123708763,
+        "RMSE_kg": 1.365381790031009,
+        "R2": 0.8712465980756596,
+        "bias_kg": -0.03914747689911364
+      },
+      "TabICLv2|validation_2023": {
+        "n": 9180,
+        "MAE_kg": 0.43031993423822273,
+        "RMSE_kg": 1.3005336413082782,
+        "R2": 0.8881820119693136,
+        "bias_kg": -0.032878183996052864
+      },
+      "XGBoost|test_2024_2025": {
+        "n": 9072,
+        "MAE_kg": 0.8282179511527377,
+        "RMSE_kg": 1.737779841000908,
+        "R2": 0.7914356819233368,
+        "bias_kg": -0.08089049228939788
+      },
+      "XGBoost|validation_2023": {
+        "n": 9180,
+        "MAE_kg": 0.7421152809309004,
+        "RMSE_kg": 1.6007710932058,
+        "R2": 0.8305947136212949,
+        "bias_kg": -0.07320604219417015
+      },
+      "XGBoost_full|test_2024_2025": {
+        "n": 9072,
+        "MAE_kg": 0.746397118432234,
+        "RMSE_kg": 1.6361110529458587,
+        "R2": 0.815125906660127,
+        "bias_kg": -0.11617916213331005
+      },
+      "XGBoost_full|validation_2023": {
+        "n": 9180,
+        "MAE_kg": 0.6538486932959456,
+        "RMSE_kg": 1.4795161756016248,
+        "R2": 0.8552868731364348,
+        "bias_kg": -0.10090175519885815
+      }
+    },
+    "absolute_differences_from_reported": {
+      "TabICLv2|validation_2023": {
+        "MAE_kg": 5.551115123125783e-17,
+        "RMSE_kg": 0.0,
+        "R2": 0.0,
+        "bias_kg": 6.245004513516506e-17
+      },
+      "TabICLv2|test_2024_2025": {
+        "MAE_kg": 5.551115123125783e-17,
+        "RMSE_kg": 0.0,
+        "R2": 0.0,
+        "bias_kg": 4.163336342344337e-17
+      },
+      "XGBoost|validation_2023": {
+        "MAE_kg": 0.0,
+        "RMSE_kg": 0.0,
+        "R2": 1.1102230246251565e-16,
+        "bias_kg": 5.551115123125783e-17
+      },
+      "XGBoost|test_2024_2025": {
+        "MAE_kg": 0.0,
+        "RMSE_kg": 2.220446049250313e-16,
+        "R2": 0.0,
+        "bias_kg": 2.7755575615628914e-17
+      },
+      "LightGBM|validation_2023": {
+        "MAE_kg": 1.1102230246251565e-16,
+        "RMSE_kg": 0.0,
+        "R2": 0.0,
+        "bias_kg": 0.0
+      },
+      "LightGBM|test_2024_2025": {
+        "MAE_kg": 0.0,
+        "RMSE_kg": 0.0,
+        "R2": 0.0,
+        "bias_kg": 0.0
+      },
+      "XGBoost_full|validation_2023": {
+        "MAE_kg": 0.0,
+        "RMSE_kg": 0.0,
+        "R2": 0.0,
+        "bias_kg": 4.163336342344337e-17
+      },
+      "XGBoost_full|test_2024_2025": {
+        "MAE_kg": 1.1102230246251565e-16,
+        "RMSE_kg": 2.220446049250313e-16,
+        "R2": 0.0,
+        "bias_kg": 4.163336342344337e-17
+      },
+      "LightGBM_full|validation_2023": {
+        "MAE_kg": 1.1102230246251565e-16,
+        "RMSE_kg": 0.0,
+        "R2": 0.0,
+        "bias_kg": 6.938893903907228e-17
+      },
+      "LightGBM_full|test_2024_2025": {
+        "MAE_kg": 0.0,
+        "RMSE_kg": 0.0,
+        "R2": 0.0,
+        "bias_kg": 2.7755575615628914e-17
+      }
+    },
+    "detailed_physics_option_rows": 20050,
+    "detailed_physics_metrics_recomputed": {
+      "MAE_kg": 0.4849837727357593,
+      "RMSE_kg": 1.3647310827678487,
+      "R2": 0.8678444556659766,
+      "bias_kg": 0.005297284443246107
+    }
+  },
+  "risk_notes": [
+    "The temporal split is genuinely year-disjoint: train 2016-2022, validation 2023, test 2024-2025; no weather-window ID or exact 60-feature vector crosses a split.",
+    "The same 64 candidate sites, 64 neighbourhood patches and six facility designs occur in validation and test and are also present in training; the temporal test does not establish unseen-site or unseen-design generalization.",
+    "Separate held-out-city and held-out-design experiments are deposited, but they use simulation labels rather than field-measured laundry yield.",
+    "The 192-facility 'detailed physical verification' is detailed physics-model replay, not a physical field experiment.",
+    "The landing-page statement of 5,616 representative weather windows is not the count of distinct window_id values in cases.parquet, which contains 3,432; this should be reported as a scope distinction pending author clarification.",
+    "The public candidate index has 3,744 candidate locations, whereas cases.parquet contains 3,741 candidate IDs; the core ML table therefore does not contain cases for every indexed location."
+  ]
+}

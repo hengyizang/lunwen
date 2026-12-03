@@ -1,0 +1,114 @@
+{
+  "project_title": "江苏住区公共晾晒微空间：清理、模拟与鲁棒设计",
+  "output_folder": "01_research",
+  "seed": 20261119,
+  "storage_limit_GB": 200,
+  "minimum_free_GB": 5,
+  "dashboard_interval_ms": 100,
+  "workers": 29,
+  "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "split": {
+    "train_years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022
+    ],
+    "validation_years": [
+      2023
+    ],
+    "test_years": [
+      2024,
+      2025
+    ]
+  },
+  "spatial": {
+    "crs": "EPSG:32650",
+    "patch_width_m": 500,
+    "patches_per_city": 12,
+    "candidates_per_patch": 24,
+    "representative_patches": 64,
+    "demo_patches_per_city": 2,
+    "buffer_radii_m": [
+      250,
+      500,
+      1000
+    ],
+    "shadow_buffer_m": 1000,
+    "building_tile_m": 10000,
+    "height_neighbor_radius_m": 2000,
+    "building_setback_m": 2,
+    "candidate_spacing_m": 20,
+    "max_access_m": 100,
+    "minimum_footprint_m": [
+      6,
+      4
+    ],
+    "min_building_cover": 0.08,
+    "max_patch_pool_per_city": 1200,
+    "allow_subset_cities": false
+  },
+  "weather": {
+    "window_hours": 72,
+    "timezone": "UTC",
+    "time_label": "hour_start",
+    "max_short_gap_hours": 3,
+    "windows_per_patch": 36
+  },
+  "physics": {
+    "dt_seconds": 120,
+    "dry_tolerance": 0.03,
+    "dry_tolerance_sensitivity": [
+      0.01,
+      0.03,
+      0.05
+    ],
+    "detailed_cases": 36,
+    "window_hours": 72,
+    "representative_candidates": 64
+  },
+  "models": {
+    "seed": 20261119,
+    "context_cap": 8192,
+    "n_jobs": 29,
+    "target_physics_cases": 55296
+  },
+  "optimization": {
+    "budget_levels_CNY": [
+      10000,
+      30000,
+      60000
+    ],
+    "cvar_alpha": 0.9,
+    "cvar_weight": 0.5,
+    "demand_kg_per_person_day": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "demand_scenario_basis": "设计负荷情景，按人口加权；不是实测居民洗衣频率",
+    "laundry_kg_per_person_day": 0.2,
+    "demand_multipliers": [
+      0.5,
+      1,
+      1.5
+    ],
+    "walking_limit_m": 300,
+    "milp_time_limit_s": 180,
+    "milp_relative_gap": 0.01
+  }
+}

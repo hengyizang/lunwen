@@ -1,0 +1,6 @@
+artifact,official_source,role,license_or_status,coverage
+raw/README.md,https://zenodo.org/api/records/24692078/files/README.md/content,current official README,CC BY 4.0,full documentation and scope but no raw signals
+raw/zenodo_record_24692078.json,https://zenodo.org/api/records/24692078,current record API snapshot,public repository metadata,all 11 files sizes hashes dates and licence
+raw/zenodo_versions.json,https://zenodo.org/api/records/24692078/versions,version-chain API snapshot,public repository metadata,all three records and file inventories
+raw/zenodo_legacy_18824718.json,https://zenodo.org/api/records/18824718,legacy artifact API snapshot,public repository metadata,artifact actually described by June paper
+raw/arxiv_atom.xml,"https://export.arxiv.org/api/query?id_list=2603.25670,2606.19675",paper version/date snapshot,public bibliographic metadata,official version dates titles authors and abstracts

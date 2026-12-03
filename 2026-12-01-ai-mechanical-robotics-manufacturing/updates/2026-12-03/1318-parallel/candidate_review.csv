@@ -1,0 +1,9 @@
+candidate,direction,decision,reason,primary_url
+CHM–TICL laundry-drying surrogate,机械,include D85,"新公开55,296例仿真包且91,260条保存预测可逐项复算；时间留出清楚但不代表未见站点/设计或实测验证",https://data.mendeley.com/datasets/6c7b7w57dh/1
+FDM-PETG uncertainty-aware strength,智能制造,include D86/P76,333件真实拉伸记录、111条件分组嵌套验证、六模型和前瞻30件均可核；完整小型原件与独立基线已交付,https://zenodo.org/records/22892999
+ForEnt expanded forest entrapment,机器人,include D87/P77/P78,12月2日实质改包至16序列且当前/旧版哈希和成绩已分开；93GB仅保留官方入口,https://zenodo.org/records/24692078
+Bi³ social-robot navigation,机器人,include D88/P79/P80,12月1日数据v1首次公开且TRACER提供完整录制的学习实验；人类视频大包不镜像并标明参与者拆分风险,https://zenodo.org/records/24715011
+EmbodiVerse-100,机器人,defer restricted license,论文含10模型×100任务等真实实验但公开仓库许可为other且条款仅允许内部非商业测试、第三方权利未确认,https://arxiv.org/abs/2612.04362v1
+Wind-turbine fault-cause records,机电一体化,defer privacy/fulltext audit,"5,849行数据与LLM知识图谱论文可关联；原件有89个标识符样式匹配且开放全文不足以核对原论文模型版本/划分/数值",https://data.mendeley.com/datasets/m2rjpctxt3/1
+FS25–ROS2,机器人,reject no accessible raw files,当前Zenodo记录为零文件，不能满足可访问原始数据门槛,https://zenodo.org/
+DeepSpace,跨方向,reject no independent raw data,公开材料不足以定位可独立下载和版本化的原始数据，不进入主清单,

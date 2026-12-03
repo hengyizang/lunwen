@@ -1,0 +1,65 @@
+{
+  "source": {
+    "file": "raw/Raw-Data-Set.xlsx",
+    "bytes": 30658,
+    "sha256": "88733576a9bcdc7bb1255d0e4fe6c47bf8deed7c3aa133d479cb132fa40ff4a4"
+  },
+  "table": {
+    "rows": 333,
+    "columns": 15,
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "uts_min_MPa": 10.52,
+    "uts_max_MPa": 41.43,
+    "uts_mean_MPa": 28.23021021021021
+  },
+  "conditions": {
+    "unique_Exp": 111,
+    "replicate_count_distribution": {
+      "3": 111
+    },
+    "groups_with_multiple_settings": 0,
+    "groups_with_multiple_orientations": 0,
+    "different_Exp_with_identical_complete_settings": 0,
+    "orientation_rows": {
+      "X": 111,
+      "Y": 111,
+      "Z": 111
+    },
+    "orientation_groups": {
+      "X": 37,
+      "Y": 37,
+      "Z": 37
+    }
+  },
+  "split_audit": {
+    "correct_unit": "Exp printing condition/plate; all three rows must stay together",
+    "row_random_split_would_leak_condition_mates": true,
+    "public_scripts_use_outer_LeaveOneGroupOut_by_Exp": true,
+    "public_scripts_use_inner_GroupKFold_by_Exp": true,
+    "replicates_are_separate_builds": false,
+    "note": "The three specimens for one Exp were printed together on one plate. LOGO prevents condition-mate leakage, but cannot establish cross-printer, cross-material, cross-filament-batch, or independent-build generalisation."
+  },
+  "feature_audit": {
+    "features_in_table_including_OR_and_FL": 13,
+    "controllable_features_including_OR": 12,
+    "FL_is_slicer_derived_deterministic_feature": true,
+    "FL_is_not_label_leakage": true,
+    "FL_is_redundant_proxy_risk": true
+  },
+  "coverage_limits": {
+    "printer_platforms": 1,
+    "polymers": 1,
+    "manufacturer_filament_batches": 1,
+    "training_specimens": 333,
+    "prospective_validation_specimens_described_in_paper": 30,
+    "prospective_validation_rows_in_xlsx": 0,
+    "three_mf_examples_only": 3
+  },
+  "derived": {
+    "cleaned_csv": "cleaned_raw_data.csv",
+    "cleaned_csv_sha256": "a685bfd3f7d7a426d7c403c8e67c4baa3abecd8eed282dd8146ecf3acdb06fec",
+    "condition_manifest": "condition_manifest.csv",
+    "condition_manifest_sha256": "4efa551d101b8f73da0dc53ca3485f1443ab2359031285ceabeacc0ad56cf84a"
+  }
+}

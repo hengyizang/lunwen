@@ -1,0 +1,55 @@
+{
+  "release_id": "embodiverse-100-l1-v1.0.0",
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "tag_commit": "e3cedaeea7ac848bf30f7d9ba584c2f07deee99c",
+  "main_commit_at_audit": "70ae53bf7383ac8cca4e10d8fe40fd353cc5487e",
+  "dataset_created_at": "2026-11-24T09:54:16.000Z",
+  "dataset_last_modified_at": "2026-12-02T13:44:45.000Z",
+  "dataset_card_license": "other",
+  "task_count": 100,
+  "unique_embodiments": 100,
+  "domains": {
+    "Agriculture": 6,
+    "Engineering": 39,
+    "Science": 1,
+    "Services": 26,
+    "Transport": 28
+  },
+  "conditions": [
+    "L1"
+  ],
+  "task_versions": [
+    "1.0.0"
+  ],
+  "updated_dates": [
+    "2026-12-02"
+  ],
+  "breaking_eval_values": [
+    false
+  ],
+  "task_archive_bytes": 122514702711,
+  "core_archive_bytes": 6357929,
+  "current_binary_archive_bytes": 122521060640,
+  "current_binary_archive_gib": 114.10663,
+  "hf_api_used_storage_bytes": 122527418514,
+  "encrypted_asset_files": 163640,
+  "declared_plaintext_asset_bytes": 121230712867,
+  "release_checksum_entries": 104,
+  "manifest_checksum_errors": [],
+  "representative_task": {
+    "public_task_id": "E135-T101",
+    "internal_task_id": "E5420-T2000",
+    "archive_bytes": 27909887,
+    "archive_sha256": "8cd717c692346704ce8c82784fb2adf1cc3863715351a76c3062cb143f639b3e",
+    "manifest_sha256": "8cd717c692346704ce8c82784fb2adf1cc3863715351a76c3062cb143f639b3e",
+    "archive_hash_matches_manifest": true,
+    "tar_members": 65,
+    "encrypted_asset_files": 36,
+    "encrypted_plaintext_bytes": 27586175,
+    "condition_seed_0": true,
+    "initial_randomization": "none in this frozen version; host seed accepted without restricting seed0",
+    "readme_states_no_agent_rollout": true,
+    "readme_states_no_agent_success": true
+  }
+}

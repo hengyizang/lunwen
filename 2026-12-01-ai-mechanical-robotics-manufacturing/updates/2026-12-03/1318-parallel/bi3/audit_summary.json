@@ -1,0 +1,33 @@
+{
+  "dataset": {
+    "doi": "10.5281/zenodo.24715011",
+    "version": "v1",
+    "publication_date": "2026-12-01",
+    "repository_created_modified_display": "2026-12-02",
+    "license": "CC BY-SA 4.0",
+    "released_participants": 74,
+    "sites": 2,
+    "robot_platforms": 2,
+    "navigation_variants": 5,
+    "hours": 10.5,
+    "complete_recordings_reported_by_tracer": 185,
+    "zenodo_full_archive_display_size": "41.7 GB",
+    "zenodo_full_archive_md5": "a1eb255293f26f390fe336ec20f42030"
+  },
+  "tracer_experiment": {
+    "paper": "arXiv:2609.18776v1",
+    "split_recordings": {"train": 135, "validation": 25, "test": 25},
+    "history_steps": 9,
+    "prediction_steps": 12,
+    "seeds": 3,
+    "history_only": {"NLL": 0.1700, "ADE": 0.4457, "FDE": 0.6686},
+    "action_conditioned": {"NLL": 0.1566, "ADE": 0.4369, "FDE": 0.6598}
+  },
+  "risk_notes": [
+    "No public frozen split manifest was found to prove participant-pair or site disjointness for the 135/25/25 recording split.",
+    "Within-subject controller trials can put the same participants, site, robot and workspace in multiple recordings.",
+    "Robot platform and site are coupled, so embodiment and cultural/site effects are confounded.",
+    "The released dataset reports 74 participants while the related HRI study reports N=80; no public inclusion crosswalk was found.",
+    "The 41.7-GB human-subject video archive was not mirrored; the official Zenodo DOI and platform MD5 are retained."
+  ]
+}

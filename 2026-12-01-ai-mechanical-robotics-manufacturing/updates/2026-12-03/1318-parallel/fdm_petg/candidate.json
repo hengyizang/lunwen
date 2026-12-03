@@ -1,0 +1,53 @@
+{
+  "direction": "AI × intelligent manufacturing",
+  "recommendation": "include",
+  "novelty_note": "not a December release; high-quality previously undelivered October article with September V2 data",
+  "article": {
+    "title": "Data-Driven Machine Learning for Uncertainty-Aware Strength Modeling in FDM Additive Manufacturing: A Probabilistic Framework for Reliability-Based Process Optimization of PETG Parts",
+    "authors": ["Mana Saedan", "Watcharapong Tachajapong"],
+    "journal": "Journal of Manufacturing and Materials Processing",
+    "online_date": "2026-10-08",
+    "volume": 10,
+    "issue": 10,
+    "article_number": 411,
+    "doi": "10.3390/jmmp10100411",
+    "publisher_url": "https://www.mdpi.com/2504-4494/10/10/411"
+  },
+  "dataset": {
+    "doi": "10.5281/zenodo.22892999",
+    "version": "v2-111-conditions",
+    "publication_date": "2026-09-22",
+    "license": "CC BY 4.0",
+    "supersedes": "10.5281/zenodo.21930215 (109 conditions)",
+    "rows": 333,
+    "printing_conditions": 111,
+    "replicates_per_condition": 3,
+    "target": "UTS in MPa",
+    "raw_xlsx_sha256": "88733576a9bcdc7bb1255d0e4fe6c47bf8deed7c3aa133d479cb132fa40ff4a4"
+  },
+  "ai_experiment": {
+    "models": ["QXB", "QRF", "QLGBM", "PNN", "MCD", "MDN"],
+    "outer_split": "LeaveOneGroupOut by Exp printing condition",
+    "inner_split": "GroupKFold(5) by Exp with 50 Optuna trials per outer fold",
+    "metrics": "point accuracy and 90% interval calibration/sharpness",
+    "selection": "75% UQ rank + 25% point-accuracy rank",
+    "prospective_validation": "30 new specimens: 10 at one selected configuration per orientation"
+  },
+  "leakage_and_scope": {
+    "same_condition_replicates_cross_folds": false,
+    "replicates_are_independent_builds": false,
+    "printer_platforms": 1,
+    "materials": 1,
+    "filament_manufacturer_batches": 1,
+    "FL_is_target_leakage": false,
+    "FL_is_redundant_slicer_proxy": true,
+    "independent_model_selection_test": false,
+    "prospective_validation_raw_rows_deposited": false
+  },
+  "independent_baseline": {
+    "model": "fixed RandomForestRegressor",
+    "split": "111-fold LOGO by Exp, no test tuning",
+    "with_FL": {"RMSE_MPa": 5.9102, "MAE_MPa": 4.2346, "R2": 0.3685},
+    "without_FL": {"RMSE_MPa": 6.0814, "MAE_MPa": 4.5102, "R2": 0.3314}
+  }
+}
