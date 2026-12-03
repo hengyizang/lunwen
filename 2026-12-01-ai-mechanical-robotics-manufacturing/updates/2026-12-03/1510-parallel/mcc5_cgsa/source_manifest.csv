@@ -1,0 +1,7 @@
+path,role,bytes,sha256,source,license,coverage_note
+README.md,evidence and inclusion note,4590,5c04d4e84564f4f3ed476e9e1ba03f94ff3bbe241185737db480419f43e19e45,primary sources listed in file,not separately licensed,version experiment split and leakage audit
+SOURCES.md,primary source list,871,41dd2b58035dcd54de97b75294e2212dbd3fe8931a415466e45e4c4ddca1f3e0,publisher author and institution pages,not separately licensed,source routing
+extract_range_subset.py,reproducible ranged extraction script,6398,eac1b2f328935ca8b1a4f0b7200201f314fdb5ed0997e489eac77fdc487f283f,local audit code,not separately licensed,complete script
+range_audit_summary.json,machine-readable ranged audit,1424,2cc96cad5177d7ac7bfdd7ce7cd380d1b4344263b2fb0dbb8bab6841d666dd58,derived from fixed author mirror,not separately licensed,complete ZIP directory and selected-member prefix coverage
+speed_zip_inventory.csv,fixed-revision ZIP central-directory inventory,38542,da3502e5559703b5379b51ab4a75eff5aae38d1ae4bd42615f83be656c754c78,HF revision 897bc5d2504980418249f98e733bfd7f61056186,MIT per fixed author mirror,all 277 ZIP entries
+bearing_ball_H_20Nm_1000rpm_first200_headerless.csv,raw representative subset,20604,191c975038dc3fef7ce4fb2db14dca09297ead18ecaed6d0d3326da6a9377493,HF revision 897bc5d2504980418249f98e733bfd7f61056186 source member CRC32 eef96bbb,MIT per fixed author mirror,first 200 original headerless rows; one time plus eight signal columns

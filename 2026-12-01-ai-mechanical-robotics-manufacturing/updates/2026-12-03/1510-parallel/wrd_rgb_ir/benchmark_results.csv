@@ -1,0 +1,13 @@
+backbone,strategy,top1_percent_mean,top1_percent_sd,macro_f1_percent_mean,macro_f1_percent_sd,seeds,split_unit
+ConvNeXtV2,IR-only,78.67,0.14,72.56,0.72,3,acquisition_session
+ConvNeXtV2,RGB-only,95.45,0.14,90.61,0.22,3,acquisition_session
+ConvNeXtV2,Dual-branch,97.75,0.25,94.77,0.48,3,acquisition_session
+ConvNeXtV2,Shared-parameter,97.92,0.05,94.65,0.39,3,acquisition_session
+SwinV2,IR-only,79.62,0.17,73.79,0.21,3,acquisition_session
+SwinV2,RGB-only,96.72,0.08,92.35,0.09,3,acquisition_session
+SwinV2,Dual-branch,97.14,0.07,92.81,0.33,3,acquisition_session
+SwinV2,Shared-parameter,97.42,0.10,93.31,0.28,3,acquisition_session
+EdgeNeXt,IR-only,80.84,0.15,75.59,0.95,3,acquisition_session
+EdgeNeXt,RGB-only,97.16,0.04,93.12,0.08,3,acquisition_session
+EdgeNeXt,Dual-branch,97.50,0.05,93.90,0.04,3,acquisition_session
+EdgeNeXt,Shared-parameter,97.75,0.05,94.09,0.19,3,acquisition_session

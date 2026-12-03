@@ -1,0 +1,53 @@
+{
+  "candidate": "RIFT",
+  "decision": "conditional_include",
+  "domain": "机器人",
+  "paper": {
+    "identifier": "arXiv:2611.41314v2",
+    "submitted_utc": "2026-11-30T14:45:25Z",
+    "revised_utc": "2026-12-01T16:59:09Z",
+    "doi": "10.48550/arXiv.2611.41314",
+    "authors": ["Junhao Wu", "Haoyun Yang", "Yixiao Huo", "Alex Zhou", "Yongchao Chen"]
+  },
+  "dataset": {
+    "official_release_announced": "2026-12-01",
+    "current_commit_date": "2026-12-02",
+    "fixed_revision": "53a0e94d8b596a47aff8cff34549af4fc41c0a0a",
+    "tasks": 100,
+    "rooms": 88,
+    "categories": 10,
+    "simulators": ["MuJoCo", "Isaac Sim", "SAPIEN"],
+    "oriented_boxes": 908,
+    "articulated_parts": 703,
+    "scored_parts": 323,
+    "included_tasks": 34,
+    "scannetpp_tasks_requiring_local_generation": 66,
+    "platform_display_size": "about 173 MB",
+    "license": "mixed source terms; no unified redistribution license"
+  },
+  "experiments": {
+    "paper_v1_coding_agents": 6,
+    "paper_v1_specialized_baselines": 4,
+    "current_leaderboard_agents": 8,
+    "current_leaderboard_baselines": 4,
+    "paper_best_three_engine_mean": {"model": "Claude Opus 5.5", "score": 52.81},
+    "current_best_three_engine_mean": {"model": "GPT-6.2 Astra", "score": 60.26, "added": "2026-12-02"},
+    "real_robot_trials_per_policy": 30,
+    "unfinetuned_successes": 0,
+    "agent_reconstructed_successes": 5,
+    "human_refined_successes": 9
+  },
+  "split_and_leakage": [
+    "RIFT100 is a public evaluation suite, not a train/validation/test learning split.",
+    "Ablation30 is drawn from RIFT100 and is not an independent confirmation set.",
+    "100 tasks come from 88 rooms, so task-level observations are clustered by physical room.",
+    "Native-harness main results confound model and harness; shared-harness ablations cover only 30 tasks.",
+    "No repeated model-task-simulator seeds or confidence intervals are reported for the main table.",
+    "The paper does not audit pretraining contamination from ARKitScenes, ScanNet++ or MuSHRoom.",
+    "Post-release tuning can access evaluator/reference structure and should not be equated with the original isolated blind runs."
+  ],
+  "redistribution": {
+    "files_copied": 0,
+    "reason": "Mixed non-commercial and upstream terms; ScanNet++ images/references are not redistributed by the authors. Official fixed pointers only."
+  }
+}

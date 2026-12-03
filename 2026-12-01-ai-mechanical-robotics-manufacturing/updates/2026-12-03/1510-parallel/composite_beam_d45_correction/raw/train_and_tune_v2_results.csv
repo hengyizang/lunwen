@@ -1,0 +1,11 @@
+mode,model,n_features,cv_best_R2,test_R2,RMSE_kg,MAE_kg,MAPE_pct,search_time_s
+pure,XGBoost,27,0.99046,0.99079,1.0225,0.6683,6.44,150.64
+pure,LightGBM,27,0.98891,0.98924,1.1053,0.6989,6.644,61.67
+pure,Random Forest,27,0.97893,0.98093,1.4712,0.9273,9.252,279.45
+pure,Deep ANN (MLP),27,0.98917,0.99011,1.0594,0.697,6.855,121.75
+pure,Support Vector Regressor,27,0.99215,0.99216,0.9432,0.6216,5.942,169.44
+physics,XGBoost,36,0.99743,0.99785,0.494,0.2911,2.727,169.42
+physics,LightGBM,36,0.99662,0.99734,0.5494,0.313,3.032,113.19
+physics,Random Forest,36,0.98656,0.98838,1.1486,0.6602,6.174,591.6
+physics,Deep ANN (MLP),36,0.99794,0.99834,0.4342,0.2554,2.489,222.1
+physics,Support Vector Regressor,36,0.99974,0.99977,0.1618,0.0767,0.803,239.45

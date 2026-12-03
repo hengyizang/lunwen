@@ -1,0 +1,33 @@
+{
+  "source_record": "https://api.figshare.com/v2/articles/20130794/versions/6",
+  "source_file_id": 46844575,
+  "source_file_name": "Cleaned Event Log.zip",
+  "source_file_bytes": 1097196968,
+  "source_supplied_md5": "13a14516fc84f6265bd0626b69af5029",
+  "method": "HTTP Range inspection of ZIP64 end records, central directory, and one selected local member",
+  "archive_member_count": 3120,
+  "xes_member_count": 3119,
+  "directory_member_count": 1,
+  "central_directory_offset": 1096760211,
+  "central_directory_bytes": 436735,
+  "total_member_uncompressed_bytes": 71515662546,
+  "total_member_compressed_bytes": 1096485716,
+  "representative_selection": "minimum positive uncompressed size among .xes members, tie-broken by lexical member name",
+  "representative_member": {
+    "name": "Cleaned Event Log/1e47d75e-def0-496e-9696-6682788be317.xes",
+    "uncompressed_bytes": 3181,
+    "compressed_bytes": 714,
+    "compression_method": 8,
+    "crc32": "386f24f6",
+    "local_header_offset": 136928546,
+    "sha256": "7c36259a1f150df337456d35ba16ac0a8d30af2d5f93647d17de948a80bb4a41",
+    "xml_parse": {
+      "trace_count": 1,
+      "event_count": 1,
+      "trace_id": "1e47d75e-def0-496e-9696-6682788be317",
+      "activity": "performing a human review of the workpiece",
+      "resource": "hw_1",
+      "timestamp": "2021-07-01T10:53:34.295000"
+    }
+  }
+}

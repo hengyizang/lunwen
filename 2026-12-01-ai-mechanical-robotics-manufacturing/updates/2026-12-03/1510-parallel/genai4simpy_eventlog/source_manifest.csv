@@ -1,0 +1,7 @@
+path,origin,bytes,sha256,coverage_or_role,license
+raw/figshare_v6_record.json,https://api.figshare.com/v2/articles/20130794/versions/6,6644,40f462d1cb7d20020ed2d5f520988ba515cacc06442a8c7ae3fb54fc22944320,complete official v6 API record,metadata from CC-BY-4.0 dataset record
+raw/official_LICENSE.txt,https://ndownloader.figshare.com/files/36015236,19049,7d2b4c90f47ccf15081f6ba90538a1005e719a20f370029a51a0296309062df5,complete official license file,CC BY 4.0
+raw/official_README.md,https://ndownloader.figshare.com/files/39960181,5128,0af1597a19e878f3c31f0896034bc0e584b4bdd5be09005b3cae0211f26db16b,complete official dataset README,CC BY 4.0
+raw/1e47d75e-def0-496e-9696-6682788be317.xes,https://ndownloader.figshare.com/files/46844575,3181,7c36259a1f150df337456d35ba16ac0a8d30af2d5f93647d17de948a80bb4a41,deterministic smallest positive-size XES member from official cleaned ZIP; one trace and one event,CC BY 4.0
+derived/clean_event_log_zip_inventory.csv,https://ndownloader.figshare.com/files/46844575,297564,cf7395e67019502887f837989569642a77a6c65fd757f371ac4f15afa154f577,complete central-directory inventory of 3120 archive members,derived factual inventory; source dataset CC BY 4.0
+extract_remote_zip_member.py,local reproducibility utility,7989,08096cdf938f9e4aeecc090f1fce2f44418cc7d8f3456dcc1ea89d10d241f2e2,reproduces official metadata capture and Range-based extraction,original utility for this evidence package

@@ -1,0 +1,6 @@
+target_id,field,old_value,new_value,reason
+D45,first_release_date/version_release_date,2026-12-02,2026-12-01,Mendeley官方v1 live页明确Published 1 December 2026；本轮发现日不冒充发布日
+D45,access_zh,"仅逐文件清单和公开校验值","官方24,025,954-byte ZIP已完整隔离核验；交付完整3,255,782-byte主表与关键代码/结果",补全此前未下载的官方原件审计
+D45,tested_protocol_or_result_zh,"只概述随机分层与泄漏消融","补充目标公式可由physics特征精确重建R²=1、74.15%测试行精确铺层组已见，以及随机到铺层组留出的独立基线",近完美成绩主要是公式回收且行级切分高估未见铺层外推
+P03,dataset_ids,D04,,AIRoA公开5k artifact并非论文内部15952小时collection的固定实验版本；成员映射未公开
+P22,dataset_ids,D28,,UMFDD v2身份与论文关系明确，但归档划分/窗口/分组/seed/上游许可链尚未审计，暂不满足主清单外键门槛

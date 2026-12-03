@@ -1,0 +1,10 @@
+surface_category,train_pairs,val_pairs,test_pairs,total_pairs
+Dry concrete,61684,7720,7720,77124
+Dry sand-gravel,22416,2816,2828,28060
+Wet asphalt,20364,2572,2544,25480
+Ice,18752,2328,2344,23424
+Dry asphalt,17356,2184,2172,21712
+Snow,8856,1116,1112,11084
+Di-asphalt,6320,796,800,7916
+Wet concrete,1008,144,132,1284
+Total,156756,19676,19652,196084

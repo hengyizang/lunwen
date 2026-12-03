@@ -1,0 +1,37 @@
+Archive:  /opt/codex/downloads/d89d5d81-9450-47e1-866d-309f10ea8901/24025954-b575-43c7-979e-4d395a5b5c93
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+     3946  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/README.md
+     6320  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/code/ablation_leakage_study.py
+    10581  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/code/benchmark_experimental.py
+     4707  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/code/clt_engine.py
+     6169  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/code/generate_10k_data.py
+     5288  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/code/feature_engineering.py
+    11709  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/code/explainable_ai.py
+    22137  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/code/derive_design_equation.py
+    10819  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/code/train_and_tune_models_v2.py
+     5922  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/code/train_and_tune_models.py
+    21839  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/code/plot_separated_suites.py
+     4139  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/code/verify_specimens.py
+      724  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/data/clt_feature_correlation_matrix.csv
+     1315  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/data/ablation_leakage_results.csv
+     1960  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/data/train_and_tune_v2_best_params.json
+     4679  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/data/design_equation_fit_results.json
+      871  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/data/shap_vs_permutation_importance.csv
+     2035  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/data/experimental_ml_benchmark.csv
+     6079  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/data/bani_hani_tables.json
+     1795  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/data/experimental_benchmark.csv
+      750  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/data/train_and_tune_v2_results.csv
+  3255782  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/data/dataset_10000_LTB.csv
+   373490  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/models/physics_Deep_ANN_MLP.pkl
+   345173  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/models/pure_Deep_ANN_MLP.pkl
+   615298  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/models/pure_LightGBM.pkl
+   864700  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/models/pure_Support_Vector_Regressor.pkl
+   858065  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/models/physics_Support_Vector_Regressor.pkl
+  1204273  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/models/physics_LightGBM.pkl
+  1180757  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/models/pure_XGBoost.pkl
+  1181285  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/models/physics_XGBoost.pkl
+ 30976473  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/models/physics_Random_Forest.pkl
+ 30317180  2026-12-01 16:38   Dataset and Code for Lateral-Torsional Buckling of/models/pure_Random_Forest.pkl
+---------                     -------
+ 71306260                     32 files

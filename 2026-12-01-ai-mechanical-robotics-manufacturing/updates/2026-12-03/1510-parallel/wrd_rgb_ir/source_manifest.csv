@@ -1,0 +1,7 @@
+artifact,official_url,identifier,version_or_date,license,bytes,platform_checksum,coverage_note
+paper,https://www.nature.com/articles/s41597-026-08779-8,10.1038/s41597-026-08779-8,Published_2026-12-02,CC BY 4.0,,,publisher HTML and 10-page early-access PDF inspected
+dataset_v1,https://zenodo.org/records/19503581,10.5281/zenodo.19503581,created_and_published_2026-04-11,CC BY 4.0,19000210137,md5:679a40673323be7ecebe737cc3064a95,paper Data availability target; remote pointer only
+dataset_v2,https://zenodo.org/records/23984476,10.5281/zenodo.23984476,v2_created_and_published_2026-11-05,CC BY 4.0,18890597789,md5:507d1c796be4735beeb7092a3b413082,current official version; remote pointer only; differs from v1
+class_split_counts,class_split_counts.csv,derived_from_publisher_Table_3,2026-12-03,CC BY 4.0 derivative,347,,complete 8-class table transcription
+benchmark_results,benchmark_results.csv,derived_from_publisher_Table_5,2026-12-03,CC BY 4.0 derivative,885,,complete 12-cell three-seed table transcription
+cross_date_results,cross_date_results.csv,derived_from_publisher_Table_6,2026-12-03,CC BY 4.0 derivative,384,,complete 4-cell held-out-day table transcription

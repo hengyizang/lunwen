@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?><log xes.version="1.0" xmlns:stream="https://cpee.org/datastream/datastream.xesext" xmlns="http://code.deckfour.org/xes" xes.creator="University Trier">	<extension name="Concept" prefix="concept" uri="http://code.deckfour.org/xes/concept.xesext"/>	<extension name="Time" prefix="time" uri="http://code.deckfour.org/xes/time.xesext"/>	<extension name="Organizational" prefix="org" uri="http://code.deckfour.org/xes/org.xesext"/><extension name="Sensorstream" prefix="stream" uri="https://cpee.org/datastream/datastream.xesext"/>	<trace>
+		<string key="SubProcessID" value="1e47d75e-def0-496e-9696-6682788be317"/>
+		<event>
+			<string key="concept:name" value="performing a human review of the workpiece"/>
+			<string key="org:resource" value="hw_1"/>
+			<date key="time:timestamp" value="2021-07-01T10:53:34.295000"/>
+			<date key="operation_end_time" value="2021-07-01T10:53:34.295000"/>
+		<list key="stream:datastream">
+     <list key="stream:point" stream:system="http://iot.uni-trier.de/FTOnto#HW_1" stream:system_type="sosa:Sensor" stream:observation="http://iot.uni-trier.de/StreamDataAnnotationOnto#HW_1_Property_Current_State" stream:procedure_type="stream:discrete" stream:interaction_type="sosa:Observation">
+        <date key="stream:timestamp" value="2021-07-01T10:53:34.295000"/>
+        <string key="stream:value" value="not ready"/>
+        </list>
+     <list key="stream:point" stream:system="http://iot.uni-trier.de/FTOnto#HW_1" stream:system_type="sosa:Sensor" stream:observation="http://iot.uni-trier.de/StreamDataAnnotationOnto#HW_1_Property_Current_Task_Elapsed_Seconds_Since_Start" stream:procedure_type="stream:continuous" stream:interaction_type="sosa:Observation">
+        <date key="stream:timestamp" value="2021-07-01T10:53:34.295000"/>
+        <string key="stream:value" value="0.12502"/>
+        </list>
+     <list key="stream:point" stream:system="http://iot.uni-trier.de/FTOnto#HW_1_Manual_Switch_6" stream:system_type="sosa:Sensor" stream:observation="http://iot.uni-trier.de/FTOnto#ManualSwitchPressed" stream:procedure_type="stream:binary" stream:interaction_type="sosa:Observation">
+        <date key="stream:timestamp" value="2021-07-01T10:53:34.295000"/>
+        <string key="stream:value" value="1.0"/>
+        </list>
+     <list key="stream:point" stream:system="http://iot.uni-trier.de/FTOnto#HW_1_Manual_Switch_7" stream:system_type="sosa:Sensor" stream:observation="http://iot.uni-trier.de/FTOnto#ManualSwitchPressed" stream:procedure_type="stream:binary" stream:interaction_type="sosa:Observation">
+        <date key="stream:timestamp" value="2021-07-01T10:53:34.295000"/>
+        <string key="stream:value" value="0.0"/>
+        </list>
+     <list key="stream:point" stream:system="http://iot.uni-trier.de/FTOnto#HW_1_Light_Barrier_8" stream:system_type="sosa:Sensor" stream:observation="http://iot.uni-trier.de/FTOnto#LightBarrierInterrupted" stream:procedure_type="stream:binary" stream:interaction_type="sosa:Observation">
+        <date key="stream:timestamp" value="2021-07-01T10:53:34.295000"/>
+        <string key="stream:value" value="1.0"/>
+        </list>
+ </list></event>
+	</trace>
+</log>

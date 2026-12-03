@@ -1,0 +1,108 @@
+{
+  "official_release": {
+    "doi": "10.17632/27xts4ddtx.1",
+    "version": 1,
+    "live_page_publication_date": "2026-12-01",
+    "file_timestamp_date": "2026-12-01",
+    "license": "CC BY 4.0",
+    "download_all_bytes": 24025954,
+    "download_all_sha256": "90c54d29e2385b0e2a6fe5f05fa93a84d30e4b1074e0f6edad555bb725c4452d"
+  },
+  "dataset": {
+    "rows": 10000,
+    "columns": 24,
+    "unique_sample_ids": 10000,
+    "materials": {
+      "CFRP": 5000,
+      "GFRP": 5000
+    },
+    "regimes": {
+      "Case_1_Unidirectional_0": 1000,
+      "Case_2_Cross_Ply_0_90": 1000,
+      "Case_3_Single_OffAxis_30": 1000,
+      "Case_4_Balanced_AnglePly_45": 1000,
+      "Case_5_Symmetric_Core_0_30": 1000,
+      "Case_6_Combinatorial_Mix": 5000
+    },
+    "exact_layup_material_groups": 3032
+  },
+  "published_split_audit": {
+    "train_rows": 8000,
+    "test_rows": 2000,
+    "strata": 12,
+    "layup_groups_crossing_train_test": 314,
+    "test_rows_with_layup_group_seen_in_train": 1483,
+    "test_fraction_with_layup_group_seen_in_train": 0.7415,
+    "test_only_layup_groups": 507
+  },
+  "target_circularity": {
+    "formula": "Pcr_kg=(16.94*h/L^2)*sqrt(DY*DT-DYT^2)/9.81",
+    "max_abs_reconstruction_error": 2.842170943040401e-14,
+    "formula_r2": 1.0,
+    "unit_note": "Pcr_kg is N divided by 9.81, i.e. a kg-force-equivalent load label, not mass."
+  },
+  "official_ai_results": {
+    "best_test_row": {
+      "mode": "physics",
+      "model": "Support Vector Regressor",
+      "n_features": 36,
+      "cv_best_R2": 0.99974,
+      "test_R2": 0.99977,
+      "RMSE_kg": 0.1618,
+      "MAE_kg": 0.0767,
+      "MAPE_pct": 0.803,
+      "search_time_s": 239.45
+    },
+    "angles_only_best_test_r2": 0.49338,
+    "invariants_no_geom_best_test_r2": 0.57788,
+    "physical_benchmark_rows": 10,
+    "xgb_physics_abs_pct_vs_southwell_mean": 18.063836821615798,
+    "xgb_physics_abs_pct_vs_southwell_max": 31.29009019344224,
+    "design_equation_package_self_audit": {
+      "published_claimed_synthetic_r2": 0.9872,
+      "recomputed_synthetic_r2": 0.9769683226629539,
+      "substantiating_derivation_code_found": false,
+      "experimental_10_refit_A_and_b_LOOCV_r2": 0.9506452298174453
+    }
+  },
+  "independent_smoke": {
+    "pure": {
+      "published_like_random_stratified": {
+        "train_rows": 8000,
+        "test_rows": 2000,
+        "r2": 0.9812343141814421,
+        "mae_Pcr_kg": 0.8388853002850851
+      },
+      "exact_layup_group_holdout": {
+        "train_rows": 9061,
+        "test_rows": 939,
+        "test_groups": 607,
+        "r2": 0.9515925229248575,
+        "mae_Pcr_kg": 1.2694829116333755
+      }
+    },
+    "physics": {
+      "published_like_random_stratified": {
+        "train_rows": 8000,
+        "test_rows": 2000,
+        "r2": 0.9909349151997293,
+        "mae_Pcr_kg": 0.5752162097785367
+      },
+      "exact_layup_group_holdout": {
+        "train_rows": 9061,
+        "test_rows": 939,
+        "test_groups": 607,
+        "r2": 0.9770823022974239,
+        "mae_Pcr_kg": 0.8360036456398792
+      }
+    }
+  },
+  "risk_notes": [
+    "The current official split is row-level and stratified by regime x material, not grouped by exact layup or geometry family.",
+    "Five canonical regimes repeat the same layup within each material, so 74.15% of test rows have an exact material-plus-layup group in training.",
+    "Physics-mode features contain DY, DT, DYT, h and L, the exact ingredients of the deterministic target formula; near-perfect test R2 is therefore not independent physical validation.",
+    "The ten physical beams come from Bani Hani et al. (2024), which also supplies calibration ranges and constants for the generator; this is a small legacy benchmark, not a new independent manufacturing batch.",
+    "The deposit's own design-equation audit says the published synthetic R2 claim 0.9872 recomputes as 0.97697, the claimed derivation code was not found, and the two-parameter N=10 experimental fit falls to R2 0.95065 under leave-one-out validation.",
+    "The associated Results in Engineering manuscript is identified only by submission number RINENG-D-26-26016; no public paper DOI or accepted-version date was verified."
+  ]
+}

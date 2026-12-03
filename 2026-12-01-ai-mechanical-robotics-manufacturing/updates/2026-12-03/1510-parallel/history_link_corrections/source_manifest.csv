@@ -1,0 +1,9 @@
+case,source_type,title,url,evidence_scope
+P03,paper,arXiv abstract page,https://arxiv.org/abs/2611.40310v1,"题名、作者、v1 提交日、论文版本"
+P03,paper_fulltext,arXiv PDF,https://arxiv.org/pdf/2611.40310,"内部 15,952 小时训练集、模型配置、更新数、实机评估、非受控比较"
+P03,institution_release,AIRoA public release,https://airoa.org/ja/updates/20260803/484/,"2026-07-31 实际公开时间及官方发布背景"
+P03,official_dataset,AIRoA MoMa 5k data card,https://huggingface.co/datasets/airoa-org/airoa-moma-5k,"LeRobot v3.0、规模、场地/机器人、train-only、v2.1 文件树、采集期"
+P03,official_license,AIRoA public dataset terms,https://huggingface.co/buckets/airoa-org/airoa-moma-5k/tree/LICENSE.ja.md,"研究开发用途及禁止再分发/商业转售条款"
+P22,publisher,Mechanical Systems and Signal Processing article,https://doi.org/10.1016/j.ymssp.2026.115269,"论文 DOI 与正式出版对象"
+P22,official_dataset,UMFDD v2 Mendeley Data,https://data.mendeley.com/datasets/3bz24t6tf4/2,"v2 日期、DOI、CC BY 4.0、8.06 GB、四类、上游来源、相关论文绑定"
+P22,official_dataset,UMFDD v1 Mendeley Data,https://data.mendeley.com/datasets/3bz24t6tf4/1,"v1 日期与 DOI，用于版本区分"

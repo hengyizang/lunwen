@@ -1,0 +1,76 @@
+{
+  "reference": "Bani Hani et al. (2024), ASCE Journal of Engineering Mechanics",
+  "table_1_specimens": [
+    {"layup_id": "GFRP1", "layup": [15, 0, -15, 30], "material": "GFRP", "L_mm": 752.0, "h_mm": 50.300, "t_mm": 4.208},
+    {"layup_id": "GFRP2", "layup": [30, 30, 30, 30], "material": "GFRP", "L_mm": 752.0, "h_mm": 51.246, "t_mm": 4.010},
+    {"layup_id": "GFRP3", "layup": [30, -30, 45, -45], "material": "GFRP", "L_mm": 500.0, "h_mm": 52.426, "t_mm": 4.524},
+    {"layup_id": "GFRP4", "layup": [0, 30, -30, 0], "material": "GFRP", "L_mm": 500.0, "h_mm": 50.350, "t_mm": 4.148},
+    {"layup_id": "GFRP5", "layup": [30, -30, -30, 30], "material": "GFRP", "L_mm": 600.0, "h_mm": 48.960, "t_mm": 4.786},
+    {"layup_id": "CFRP1", "layup": [15, 0, -15, 30], "material": "CFRP", "L_mm": 565.0, "h_mm": 51.746, "t_mm": 2.758},
+    {"layup_id": "CFRP2", "layup": [15, 30, -45, 15], "material": "CFRP", "L_mm": 547.0, "h_mm": 51.586, "t_mm": 2.938},
+    {"layup_id": "CFRP3", "layup": [15, 0, -15, 30], "material": "CFRP", "L_mm": 846.0, "h_mm": 52.733, "t_mm": 2.216},
+    {"layup_id": "CFRP4", "layup": [30, 30, 30, 30], "material": "CFRP", "L_mm": 920.0, "h_mm": 54.800, "t_mm": 2.200},
+    {"layup_id": "CFRP5", "layup": [0, 30, -30, 0], "material": "CFRP", "L_mm": 540.0, "h_mm": 52.150, "t_mm": 2.542}
+  ],
+  "table_2_cfrp_fiber_dry": {
+    "product": "V-Wrap C-100",
+    "primary_direction": 0,
+    "weight_g_m2": 300,
+    "tensile_strength_MPa": 4480,
+    "tensile_modulus_Ef_MPa": 234400,
+    "thickness_tf_mm": 0.167,
+    "elongation_pct": 1.9,
+    "poisson_ratio_nuf": 0.17
+  },
+  "table_3_gfrp_fiber_dry": {
+    "product": "V-Wrap EG-50",
+    "primary_direction": 0,
+    "weight_g_m2": 915,
+    "tensile_strength_MPa": 3275,
+    "tensile_modulus_Ef_MPa": 79970,
+    "thickness_tf_mm": 1.016,
+    "elongation_pct": 2.13,
+    "poisson_ratio_nuf": 0.22
+  },
+  "table_4_epoxy_resin": {
+    "product": "V-Wrap 770 Epoxy adhesive",
+    "flexural_modulus_Em_MPa": 2620,
+    "poisson_ratio_num": 0.37
+  },
+  "table_5_cured_laminate_properties": [
+    {"layup_id": "GFRP1", "E1_MPa": 28280.79, "E2_MPa": 4981.93, "nu12": 0.320, "G12_MPa": 1827.26, "G23_MPa": 1818.22},
+    {"layup_id": "GFRP2", "E1_MPa": 29547.83, "E2_MPa": 5154.96, "nu12": 0.318, "G12_MPa": 1891.30, "G23_MPa": 1881.37},
+    {"layup_id": "GFRP3", "E1_MPa": 27603.94, "E2_MPa": 4892.60, "nu12": 0.321, "G12_MPa": 1794.22, "G23_MPa": 1785.62},
+    {"layup_id": "GFRP4", "E1_MPa": 28651.97, "E2_MPa": 5031.81, "nu12": 0.319, "G12_MPa": 1845.72, "G23_MPa": 1836.42},
+    {"layup_id": "GFRP5", "E1_MPa": 25181.76, "E2_MPa": 4589.46, "nu12": 0.326, "G12_MPa": 1682.13, "G23_MPa": 1674.98},
+    {"layup_id": "CFRP1", "E1_MPa": 58758.15, "E2_MPa": 4246.27, "nu12": 0.312, "G12_MPa": 1552.28, "G23_MPa": 1549.73},
+    {"layup_id": "CFRP2", "E1_MPa": 55318.79, "E2_MPa": 4118.15, "nu12": 0.324, "G12_MPa": 1505.27, "G23_MPa": 1502.97},
+    {"layup_id": "CFRP3", "E1_MPa": 72488.70, "E2_MPa": 4810.30, "nu12": 0.309, "G12_MPa": 1579.29, "G23_MPa": 1755.58},
+    {"layup_id": "CFRP4", "E1_MPa": 72996.83, "E2_MPa": 4832.95, "nu12": 0.309, "G12_MPa": 1767.61, "G23_MPa": 1763.85},
+    {"layup_id": "CFRP5", "E1_MPa": 63528.36, "E2_MPa": 4432.26, "nu12": 0.317, "G12_MPa": 1620.53, "G23_MPa": 1617.61}
+  ],
+  "table_6_imperfections": [
+    {"layup_id": "GFRP1", "layup": "15/0/-15/30", "material": "GFRP", "exp_beta0_rad": 0.0416, "southwell_beta0_rad": 0.0409},
+    {"layup_id": "GFRP2", "layup": "30/30/30/30", "material": "GFRP", "exp_beta0_rad": 0.0320, "southwell_beta0_rad": 0.0319},
+    {"layup_id": "GFRP3", "layup": "30/-30/45/-45", "material": "GFRP", "exp_beta0_rad": 0.0222, "southwell_beta0_rad": 0.0222},
+    {"layup_id": "GFRP4", "layup": "0/30/-30/0", "material": "GFRP", "exp_beta0_rad": 0.0187, "southwell_beta0_rad": 0.0187},
+    {"layup_id": "GFRP5", "layup": "30/-30/-30/30", "material": "GFRP", "exp_beta0_rad": 0.0369, "southwell_beta0_rad": 0.0367},
+    {"layup_id": "CFRP1", "layup": "15/0/-15/30", "material": "CFRP", "exp_beta0_rad": 0.0306, "southwell_beta0_rad": 0.0301},
+    {"layup_id": "CFRP2", "layup": "15/30/-45/15", "material": "CFRP", "exp_beta0_rad": 0.0317, "southwell_beta0_rad": 0.0311},
+    {"layup_id": "CFRP3", "layup": "15/0/-15/30", "material": "CFRP", "exp_beta0_rad": 0.0306, "southwell_beta0_rad": 0.0304},
+    {"layup_id": "CFRP4", "layup": "30/30/30/30", "material": "CFRP", "exp_beta0_rad": 0.0131, "southwell_beta0_rad": 0.0128},
+    {"layup_id": "CFRP5", "layup": "0/30/-30/0", "material": "CFRP", "exp_beta0_rad": 0.0166, "southwell_beta0_rad": 0.0163}
+  ],
+  "table_7_buckling_loads": [
+    {"layup_id": "GFRP1", "layup": "15/0/-15/30", "material": "GFRP", "P_analytical_kg": 13.98, "P_southwell_kg": 13.75, "P_eigenvalue_kg": 13.15},
+    {"layup_id": "GFRP2", "layup": "30/30/30/30", "material": "GFRP", "P_analytical_kg": 10.98, "P_southwell_kg": 8.85, "P_eigenvalue_kg": 10.04},
+    {"layup_id": "GFRP3", "layup": "30/-30/45/-45", "material": "GFRP", "P_analytical_kg": 37.31, "P_southwell_kg": 39.46, "P_eigenvalue_kg": 35.59},
+    {"layup_id": "GFRP4", "layup": "0/30/-30/0", "material": "GFRP", "P_analytical_kg": 32.01, "P_southwell_kg": 30.00, "P_eigenvalue_kg": 31.28},
+    {"layup_id": "GFRP5", "layup": "30/-30/-30/30", "material": "GFRP", "P_analytical_kg": 29.40, "P_southwell_kg": 22.93, "P_eigenvalue_kg": 27.16},
+    {"layup_id": "CFRP1", "layup": "15/0/-15/30", "material": "CFRP", "P_analytical_kg": 9.82, "P_southwell_kg": 9.11, "P_eigenvalue_kg": 9.16},
+    {"layup_id": "CFRP2", "layup": "15/30/-45/15", "material": "CFRP", "P_analytical_kg": 12.50, "P_southwell_kg": 9.86, "P_eigenvalue_kg": 11.60},
+    {"layup_id": "CFRP3", "layup": "15/0/-15/30", "material": "CFRP", "P_analytical_kg": 2.75, "P_southwell_kg": 2.18, "P_eigenvalue_kg": 2.56},
+    {"layup_id": "CFRP4", "layup": "30/30/30/30", "material": "CFRP", "P_analytical_kg": 1.64, "P_southwell_kg": 1.31, "P_eigenvalue_kg": 1.45},
+    {"layup_id": "CFRP5", "layup": "0/30/-30/0", "material": "CFRP", "P_analytical_kg": 10.20, "P_southwell_kg": 8.90, "P_eigenvalue_kg": 10.10}
+  ]
+}

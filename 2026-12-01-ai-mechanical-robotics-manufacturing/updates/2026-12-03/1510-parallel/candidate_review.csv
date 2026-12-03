@@ -1,0 +1,8 @@
+candidate,direction,decision,reason,primary_url
+WRD RGB-IR,机械,include D95/P86,2026-12-02新Scientific Data条目；真实车辆双谱数据、session隔离三种子实验齐全，v1/v2严格分离,https://doi.org/10.1038/s41597-026-08779-8
+RIFT100,机器人,conditional include D96/P87,2026-12-01数据首发且12-02榜单实质更新；100任务/真实扫描房间/仿真和真机证据齐全，但66任务需上游许可生成且许可混合,https://arxiv.org/abs/2611.41314v2
+MCC5-THU Motor + CGSA,机电一体化,conditional include D97/P88,真实282运行与十次在线自适应实验；实验绑定v1，当前v2未审计，98.4375%重叠窗与同台架外推醒目标注,https://arxiv.org/abs/2608.21302v1
+GenAI4SimPy + Figshare v6,智能制造,include D98/P89,旧开放事件日志配2026新论文；可执行Qwen多智能体SimPy实验完整，但只有单工厂且同块重建非留出预测,https://arxiv.org/abs/2611.27483v1
+Composite beam D45,机械,substantive correction,官方完整包和10000×24主表首次实取；发布日期改12-01并确认公式循环与74.15%精确铺层重叠,https://data.mendeley.com/datasets/27xts4ddtx/1
+P03→D04,机器人,unlink historical foreign key,公开AIRoA 5k并非论文内部collection的固定实验版本且成员映射未公开,https://arxiv.org/abs/2611.40310v1
+P22→D28,机电一体化,temporarily unlink historical foreign key,UMFDD v2关系明确但归档划分与泄漏/许可链未完成审计,https://doi.org/10.1016/j.ymssp.2026.115269
