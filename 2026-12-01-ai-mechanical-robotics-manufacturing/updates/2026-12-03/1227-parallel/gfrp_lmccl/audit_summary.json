@@ -1,0 +1,123 @@
+{
+  "deposit": {
+    "doi": "10.17632/d77bg5vs2y.1",
+    "version": 1,
+    "published": "2026-12-01",
+    "license": "CC BY 4.0",
+    "zip_bytes": 217380,
+    "zip_sha256": "3be09efbf6f9656add9a81633d8a2aa0291848bde6110fe503e821e611eca29a",
+    "official_zip_sha256": "3be09efbf6f9656add9a81633d8a2aa0291848bde6110fe503e821e611eca29a",
+    "frozen_xlsx_sha256": "0799355e51f553b57a137e856f8f1f674bc286ceeebf2ceac53e064b1b133936",
+    "internal_hash_entries": 65,
+    "internal_hash_mismatches": [],
+    "derived_joined_csv": {
+      "path": "derived/gfrp_316_joined.csv",
+      "rows": 316,
+      "bytes": 41373,
+      "sha256": "08c38033990003b633c5344f1b84c397be1bd371a679e8b57c0dd8518b4caaa3",
+      "derivation": "record_id inner join of deposited X_inputs, Y_targets and Trace_splits sheets; row order sorted by record_id; no value transformations",
+      "attribution": "Hoang Nam Phan, Mendeley Data DOI 10.17632/d77bg5vs2y.1, CC BY 4.0"
+    }
+  },
+  "frozen_dataset": {
+    "records": 316,
+    "unique_record_ids": 316,
+    "ids_aligned_across_X_Y_trace": true,
+    "configurations": 91,
+    "replicates_per_configuration": {
+      "3": 48,
+      "4": 43
+    },
+    "fold_record_counts": {
+      "1": 68,
+      "2": 63,
+      "3": 67,
+      "4": 56,
+      "5": 62
+    },
+    "configurations_crossing_outer_folds": [],
+    "configurations_with_nonconstant_predictors": [
+      "CFG_003",
+      "CFG_005",
+      "CFG_006",
+      "CFG_007",
+      "CFG_008",
+      "CFG_009",
+      "CFG_010",
+      "CFG_012",
+      "CFG_013",
+      "CFG_014",
+      "CFG_015",
+      "CFG_016",
+      "CFG_017",
+      "CFG_019",
+      "CFG_020",
+      "CFG_021",
+      "CFG_022",
+      "CFG_023",
+      "CFG_024",
+      "CFG_026",
+      "CFG_036"
+    ],
+    "varying_predictor_columns_within_configuration": [
+      "t_gfs_mm"
+    ],
+    "source_row_audit_status_counts": {
+      "EXCLUDED_REUSED_CONTROL": 4,
+      "RETAINED": 316,
+      "SEPARATOR": 8
+    },
+    "failure_mode_counts": {
+      "Mode 1": 36,
+      "Mode 2": 6,
+      "Mode 3": 200,
+      "Mode 4": 51,
+      "Mode 5": 2,
+      "Mode 6": 3,
+      "Mode 7": 18
+    },
+    "load_kN_min": 6.138,
+    "load_kN_max": 52.636,
+    "predictor_columns": [
+      "pgfrp_grade",
+      "gfs_stack_code",
+      "gfs_layer_count",
+      "t_gfrp_mm",
+      "t_gfm_mm",
+      "t_ud_mm",
+      "t_gfs_mm",
+      "d_mm",
+      "e_mm",
+      "w_mm",
+      "e_over_d",
+      "w_over_d"
+    ]
+  },
+  "reference_oof": {
+    "rows": 316,
+    "unique_record_ids": 316,
+    "same_record_ids_as_frozen": true,
+    "mae_kN_recomputed": 1.7015613772122649,
+    "rmse_kN_recomputed": 2.287761287576927,
+    "r2_recomputed": 0.9285062771326229,
+    "accuracy_recomputed": 0.8670886075949367,
+    "reported_mae_kN": 1.7015613772122649,
+    "reported_rmse_kN": 2.287761287576927,
+    "reported_r2": 0.9285062771326229,
+    "reported_accuracy": 0.8670886075949367,
+    "metric_absolute_differences": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "r2": 0.0,
+      "accuracy": 0.0
+    }
+  },
+  "audit_notes": [
+    "All 91 nominal configurations are confined to one fixed outer fold; no configuration-level split leakage was found.",
+    "The 316 OOF rows match the frozen specimen IDs exactly and reproduce the deposited LMCCL metrics.",
+    "Validation remains internal to three earlier campaigns from the same author group and two base profiles; it is not an external laboratory test.",
+    "Model development was informed by earlier results on this database, as declared in run_manifest.json.",
+    "Modes 5 and 6 have only 2 and 3 specimens, so per-class metrics and mode calibration are unstable even with grouped folds.",
+    "Twenty-one configurations contain replicate-to-replicate measured t_gfs_mm variation; grouping them in one fold is conservative and prevents near-replicate leakage."
+  ]
+}

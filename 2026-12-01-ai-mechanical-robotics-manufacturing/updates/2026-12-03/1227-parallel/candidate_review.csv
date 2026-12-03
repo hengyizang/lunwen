@@ -1,0 +1,10 @@
+candidate,direction,decision,reason,primary_url
+Milling-entry force and vibration recordings,智能制造,include D81,2026-12-02新公开且原始数据/许可/七模型/固定划分/逐决策可核；完整包与独立基线均已复跑,https://data.mendeley.com/datasets/y93db8mvhm/1
+Experimental single-bolt GFRP connections and LMCCL,机械,include D82,2026-12-01新整理包；316物理试件与91配置隔离OOF完整可核；旧试验日期分离披露,https://data.mendeley.com/datasets/d77bg5vs2y/1
+Centrifugal Pump Multi-Fault Vibration Dataset,机电一体化,conditional include D83,公开原始24工况和2024实际AI论文可绑定；但每类单一记录且论文拆分不可公开核验,https://data.mendeley.com/datasets/63gjxpn7s6/2
+MA-Bench / MAWAM,机器人,include D84/P75,固定数据revision与论文闭环仿真/实机实验完整；评测seed与evaluator缺口醒目标记,https://huggingface.co/datasets/EmbodiedCity/MA-Bench
+22MnB5 hot-stamping hardness,机械,reject duplicate,已在同日早批次D80收录并审计,https://data.mendeley.com/datasets/76gyw5fkrt/1
+Composite beam dataset,机械,reject duplicate,数据DOI 10.17632/27xts4ddtx.1已在D45收录,https://doi.org/10.17632/27xts4ddtx.1
+OC-SWM,机电一体化,reject unavailable raw data,论文有严格采集级划分但原始数据仅邮件索取，不满足可访问原始数据门槛,
+BLDC_LSEC_Dataset_v1,机电一体化,reject no bound AI experiment,2026-12-01公开原始数据但未找到与该版本绑定的实际AI模型与评估证据,
+3D LiDAR coal-flow point clouds,智能制造,defer,新数据页可访问但本轮未找到可核对的绑定AI实验，不进入主清单,https://doi.org/10.17632/zdvvwm9rss.1

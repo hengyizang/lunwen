@@ -1,0 +1,67 @@
+path	role	description
+FILE_INVENTORY.tsv	guide	Tab-delimited inventory giving the path, role and description of every file in this archive.
+README.md	guide	Start here: collection scope, release structure, MATLAB commands, reference checks and four experimental source articles.
+SHA256SUMS.txt	integrity	SHA-256 hashes of every other file, with paths relative to GFRP_LMCCL/.
+data/README.md	data dictionary	Worksheet columns, units, failure modes, grouping rules, duplicate controls, campaign counts and reconstruction instructions.
+data/processed/GFRP_frozen.xlsx	model input	Exact workbook used in the reference run: predictors, targets, specimen and configuration IDs, five fixed folds and QA dictionary for 316 specimens.
+data/raw/GFRP_single_bolt_source.xlsx	experimental data	Original specimen-level worksheet in data-only form: geometry, reinforcement, measured ultimate load (kN), observed mode, notes and layer-damage legend.
+data/source_row_audit.csv	row crosswalk	Disposition of each source worksheet row, including eight separator rows and the four reused controls linked to the retained specimens.
+matlab/CHECK_REFERENCE.m	reference check	Recalculates published LMCCL metrics and a mechanism comparison from the saved predictions; optionally compares a new MATLAB results workbook.
+matlab/README_MODEL.md	software guide	Software requirements, run modes, enabled model names, validation options and generated outputs.
+matlab/RUN_LMCCL.m	MATLAB entry point	Runs the proposed LMCCL model, the full ten-model benchmark or a reduced smoke check with the fixed study configuration.
+matlab/curation/gfrp_build_frozen_from_raw.m	data curation	Rebuilds model tables from the raw specimen sheet, recovers the locked fold labels and checks every field against the original frozen tables.
+matlab/curation/gfrp_curation_sha256.m	data curation	Computes the file hashes used to identify the public raw worksheet and frozen workbook before reconstruction.
+matlab/engine/RUN_ALL.m	model engine	Internal training and export driver. Use RUN_LMCCL.m to run the deposited experiment with its study-specific options.
+matlab/engine/package/gfrp_adaptive_features.m	model engine	Design-time inputs only, plus trained capacity margins.
+matlab/engine/package/gfrp_balanced_mode_head.m	model engine	Toolbox-free, group/class-balanced mode learner.
+matlab/engine/package/gfrp_figure_options.m	model engine	Scalar defaults for manuscript figure export.
+matlab/engine/package/gfrp_fit_adaptive_lmccl.m	model engine	Shared mechanical capacities, adaptive residual/head.
+matlab/engine/package/gfrp_fit_baseline.m	model engine	Fit a leakage-safe, independent comparator.
+matlab/engine/package/gfrp_fit_decoupled_lmccl.m	model engine	Task-adaptive mechanics-guided dual-output model.
+matlab/engine/package/gfrp_fit_family.m	model engine	One interface for mechanics model and comparators.
+matlab/engine/package/gfrp_fit_lmccl.m	model engine	Fit the layer-aware mechanism-competing joint predictor.
+matlab/engine/package/gfrp_fit_mechanics_cached.m	model engine	Reuses fitted mechanics only for identical training inputs and optimization settings.
+matlab/engine/package/gfrp_fit_v3_task.m	model engine	One independently selected load or mode predictor.
+matlab/engine/package/gfrp_fit_v4_calibrated.m	model engine	Training-only grouped cross-fitted postprocessing.
+matlab/engine/package/gfrp_group_bootstrap.m	model engine	Paired configuration bootstrap of OOF differences.
+matlab/engine/package/gfrp_group_folds.m	model engine	Size-balanced configuration-disjoint stratification.
+matlab/engine/package/gfrp_grouped_shap.m	model engine	Exact five-group interventional Shapley decomposition.
+matlab/engine/package/gfrp_lmccl_capacities.m	model engine	Three positive effective-strength branches, kN.
+matlab/engine/package/gfrp_lmccl_capacities_log.m	model engine	Scalar-output adapter for fminsearch.
+matlab/engine/package/gfrp_lmccl_features.m	model engine	Predictive, pre-test features of the frozen experiment.
+matlab/engine/package/gfrp_load_frozen.m	model engine	Read only frozen predictors, targets, and grouped folds.
+matlab/engine/package/gfrp_make_figures.m	model engine	Manuscript figures from stored out-of-fold predictions.
+matlab/engine/package/gfrp_make_shap_figures.m	model engine	Publication figures for grouped SHAP analyses.
+matlab/engine/package/gfrp_metric_struct_array.m	model engine	Preallocate using an actual metric schema.
+matlab/engine/package/gfrp_metrics.m	model engine	Paired load and seven-label classification metrics.
+matlab/engine/package/gfrp_model_specs.m	model engine	Prespecified candidate spaces for nested group tuning.
+matlab/engine/package/gfrp_optimizer_audit.m	model engine	Extracts solver convergence and fit diagnostics for the optimization audit.
+matlab/engine/package/gfrp_parameter_rows.m	model engine	Flatten model parameters for an audit-friendly sheet.
+matlab/engine/package/gfrp_predict_adaptive_lmccl.m	model engine	Positive loads and coherent seven-class output.
+matlab/engine/package/gfrp_predict_baseline.m	model engine	Predict load and seven failure-mode probabilities.
+matlab/engine/package/gfrp_predict_decoupled_lmccl.m	model engine	Applies the separately trained load and classification branches to new input features.
+matlab/engine/package/gfrp_predict_family.m	model engine	Always return n-by-3 mechanics capacities (NaN for baselines).
+matlab/engine/package/gfrp_predict_lmccl.m	model engine	Predict load (kN), 7 mode probabilities, 3 capacities.
+matlab/engine/package/gfrp_predict_v3_task.m	model engine	Predicts with a selected internal load or mode branch before final probability smoothing.
+matlab/engine/package/gfrp_prepare_spec.m	model engine	Shared QUICK preparation for v3 and legacy specifications.
+matlab/engine/package/gfrp_probability_policy.m	model engine	Same final positive prior mixture for all families.
+matlab/engine/package/gfrp_probability_prior.m	model engine	Positive training-only prior in configuration units.
+matlab/engine/package/gfrp_select_config.m	model engine	Train-only grouped inner CV; lower score is better.
+matlab/engine/package/gfrp_select_decoupled.m	model engine	Independent load/head selection using grouped inner OOF.
+matlab/engine/package/gfrp_selection_score.m	model engine	Prespecified v2 joint criterion, lower is better.
+matlab/engine/package/gfrp_shap_fold_tables.m	model engine	Convert one fold's grouped SHAP arrays to tables.
+matlab/engine/package/gfrp_shap_groups.m	model engine	Five primitive, physically coherent explanation groups.
+matlab/engine/package/gfrp_shap_summarize.m	model engine	Aggregate row-level OOF grouped SHAP results.
+matlab/engine/package/gfrp_subgroup_metrics.m	model engine	Descriptive LMCCL errors by grade and stack.
+matlab/engine/package/gfrp_upgrade_comparison.m	model engine	Builds pairwise model-version comparison tables when the corresponding models are enabled.
+matlab/engine/package/gfrp_v3_mode_gate.m	model engine	Conservative INNER-OOF-only mode-head admission rule.
+matlab/engine/package/gfrp_v3_selection_rows.m	model engine	Readable task selection and candidate gate evidence.
+matlab/engine/package/gfrp_v4_apply_calibration.m	model engine	Apply saved scalar transforms, never refit on X.
+matlab/engine/package/gfrp_v4_calibration.m	model engine	Guarded scalar calibration from TRAINING OOF predictions.
+matlab/engine/package/gfrp_v4_calibration_options.m	model engine	Prespecified, label-free v4 calibration controls.
+matlab/engine/package/gfrp_validate_input.m	model engine	Validate the frozen, two-target GFRP data contract.
+reference/README.md	reference guide	Column dictionary, units, computation of metrics, checks on fitted capacities, and interpretation of the grouped SHAP outputs.
+reference/grouped_shap.csv	reference explanations	45 global summaries of grouped Shapley contributions to estimated load and class probabilities, by input group.
+reference/lmccl_oof.csv	reference predictions	One held-out LMCCL prediction per specimen: observed and predicted loads and modes, fitted branch capacities and seven class probabilities.
+reference/model_ranking.csv	reference benchmark	Pooled out-of-fold regression, classification and probability metrics for all ten models, with score and rank.
+reference/run_manifest.json	run provenance	Archived full-run identifier, settings, model list, software version, row counts and workbook fingerprints; local machine paths omitted.

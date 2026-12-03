@@ -1,0 +1,16 @@
+{
+  "agent_files": 1400,
+  "joint_episodes": 700,
+  "tasks": 7,
+  "paired_control_steps": 852514,
+  "stored_agent_steps": 1705028,
+  "h5_bytes": 547578547,
+  "complete_agent_pairs": 700,
+  "within_task_duplicate_seed_episodes": 0,
+  "cross_task_reused_seed_values": 120,
+  "all_pair_seeds_equal": true,
+  "all_pair_steps_equal": true,
+  "all_ticks_consecutive": true,
+  "all_actions_finite": true,
+  "all_video_ticks_nondecreasing_and_aligned": true
+}

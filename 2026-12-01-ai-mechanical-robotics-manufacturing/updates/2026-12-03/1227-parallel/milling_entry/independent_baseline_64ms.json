@@ -1,0 +1,77 @@
+{
+  "status": "fresh independent smoke-test baseline",
+  "window_ms": 64,
+  "samples_per_channel": 768,
+  "split": "leave-one-feed-group-out; each recording tested once",
+  "model": "fixed StandardScaler + multinomial LogisticRegression(C=1.0)",
+  "selection": "no test-fold tuning; fixed duration/features/hyperparameters",
+  "forces": {
+    "folds": [
+      {
+        "held_out_feed_mm_per_tooth": "0.075",
+        "train_recordings": 36,
+        "test_recordings": 18,
+        "geometry_correct": 6,
+        "engagement_correct": 18,
+        "joint_correct": 6
+      },
+      {
+        "held_out_feed_mm_per_tooth": "0.100",
+        "train_recordings": 35,
+        "test_recordings": 19,
+        "geometry_correct": 10,
+        "engagement_correct": 19,
+        "joint_correct": 10
+      },
+      {
+        "held_out_feed_mm_per_tooth": "0.150",
+        "train_recordings": 37,
+        "test_recordings": 17,
+        "geometry_correct": 8,
+        "engagement_correct": 14,
+        "joint_correct": 6
+      }
+    ],
+    "overall": {
+      "recordings": 54,
+      "geometry_correct": 24,
+      "engagement_correct": 51,
+      "joint_correct": 22
+    }
+  },
+  "forces_plus_vibration": {
+    "folds": [
+      {
+        "held_out_feed_mm_per_tooth": "0.075",
+        "train_recordings": 36,
+        "test_recordings": 18,
+        "geometry_correct": 9,
+        "engagement_correct": 17,
+        "joint_correct": 9
+      },
+      {
+        "held_out_feed_mm_per_tooth": "0.100",
+        "train_recordings": 35,
+        "test_recordings": 19,
+        "geometry_correct": 15,
+        "engagement_correct": 19,
+        "joint_correct": 15
+      },
+      {
+        "held_out_feed_mm_per_tooth": "0.150",
+        "train_recordings": 37,
+        "test_recordings": 17,
+        "geometry_correct": 9,
+        "engagement_correct": 13,
+        "joint_correct": 6
+      }
+    ],
+    "overall": {
+      "recordings": 54,
+      "geometry_correct": 33,
+      "engagement_correct": 49,
+      "joint_correct": 30
+    }
+  },
+  "caution": "The deposit lacks tool/workpiece/batch/campaign entity identifiers. This baseline measures cross-feed generalisation only."
+}

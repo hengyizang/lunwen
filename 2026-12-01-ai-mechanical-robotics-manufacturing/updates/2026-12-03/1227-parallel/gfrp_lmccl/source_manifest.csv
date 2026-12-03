@@ -1,0 +1,6 @@
+path,role,bytes,sha256,source,license,notes
+source/GFRP_LMCCL_Mendeley_Data_v1.zip,complete official package,217380,3be09efbf6f9656add9a81633d8a2aa0291848bde6110fe503e821e611eca29a,https://data.mendeley.com/datasets/d77bg5vs2y/1,CC BY 4.0,official Mendeley file; created 2026-11-29T01:34:44.912Z
+derived/gfrp_316_joined.csv,lossless cleaned full join,41373,08c38033990003b633c5344f1b84c397be1bd371a679e8b57c0dd8518b4caaa3,DOI 10.17632/d77bg5vs2y.1,CC BY 4.0,316 rows; joined X/Y/trace by record_id; no transformed values
+audit_gfrp.py,independent audit code,11498,ef15213d3ba42f870cc08d31d0f4a6a63c66a3bc793edcfedddda213cb730e08,local audit,not separately licensed,"verifies structure, hashes, splits and OOF metrics"
+audit_summary.json,independent audit output,3824,d65a1c843afb5458d3383b929108199c330cfe42b5a7e17b2421e24bb5589096,local audit,not separately licensed,machine-readable results
+README.md,candidate evidence note,5630,d12cf5bda5dd469572acbbafa64c2604cad5f590580c7b3e6561f150e48a224a,primary sources listed in file,not separately licensed,inclusion decision and limitations

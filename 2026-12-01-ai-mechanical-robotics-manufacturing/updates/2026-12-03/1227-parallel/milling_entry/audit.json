@@ -1,0 +1,57 @@
+{
+  "dataset": "10.17632/y93db8mvhm.1",
+  "release_date": "2026-12-02",
+  "recordings": 54,
+  "samples_per_recording": 1440,
+  "sample_rate_hz": 12000,
+  "measured_channel_values": 466560,
+  "outer_test_recordings_by_feed": {
+    "0.075": 18,
+    "0.1": 19,
+    "0.15": 17
+  },
+  "train_test_record_id_overlap_each_fold": 0,
+  "unique_source_fields": {
+    "source_run_id": 54,
+    "synchronization_run_id": 54,
+    "force_source_sha256": 54,
+    "synchronized_csv_sha256": 54,
+    "native_vibration_csv_sha256": 54,
+    "force_array_sha256": 54,
+    "vibration_array_sha256": 54
+  },
+  "exact_duplicate_recording_files": 0,
+  "maximum_pairwise_standardized_waveform_correlation": 0.8575351895614659,
+  "maximum_correlation_record_ids": [
+    22,
+    31
+  ],
+  "full_factorial_cells": 54,
+  "duplicate_condition_cells": [
+    {
+      "geometry": "bez",
+      "ae_mm": 8,
+      "fz_mm_per_tooth": 0.1,
+      "recordings": 2
+    }
+  ],
+  "missing_condition_cells": [
+    {
+      "geometry": "bez",
+      "ae_mm": 8,
+      "fz_mm_per_tooth": 0.15,
+      "recordings": 0
+    }
+  ],
+  "reported_model_input_window_cells": 654,
+  "out_of_fold_recording_decisions": 35316,
+  "all_decision_heldout_feed_matches_recording_feed": true,
+  "common_64_96_ms_modality_comparison": {
+    "paired_model_window_cells": 231.0,
+    "vibration_improves": 50.0,
+    "vibration_ties": 28.0,
+    "vibration_worsens": 153.0,
+    "mean_joint_correct_delta": -3.1948051948051948
+  },
+  "risk_note": "Each model/input/window cell is evaluated on whole recordings from a held-out feed, and the documented recipe selection excludes that outer feed. Table 11 peaks and earliest threshold crossings are nevertheless selected descriptively after inspecting many outer test cells, so they are not a single sealed-duration estimate. The data do not hold out a new cutter specimen, machine, material batch or acquisition campaign."
+}

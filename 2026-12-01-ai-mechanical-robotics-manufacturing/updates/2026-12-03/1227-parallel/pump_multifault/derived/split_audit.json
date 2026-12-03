@@ -1,0 +1,25 @@
+{
+  "dataset_files": 24,
+  "total_samples": 1445888,
+  "all_files_match_upstream_size_and_sha256": true,
+  "window_samples": 2048,
+  "stride_samples": 512,
+  "sampling_hz": 2000,
+  "random_window": {
+    "train_windows": 1926,
+    "test_windows": 826,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "test_windows_overlapping_at_least_one_train_window": 826,
+    "overlap_fraction": 1.0,
+    "median_nearest_train_start_distance_samples": 512.0
+  },
+  "temporal_block_60_20_embargo_20": {
+    "train_windows": 1621,
+    "test_windows": 490,
+    "accuracy": 0.9918367346938776,
+    "macro_f1": 0.9919908466819223,
+    "minimum_nominal_train_test_gap_fraction_per_record": 0.2
+  },
+  "interpretation": "The random protocol permits heavily overlapping windows from one source recording on both sides of the split. The temporal protocol removes direct window overlap and adds an embargo, but cannot prove session/device generalization because each class has only one released record and no acquisition identifier. A group-by-file split would leave every held-out condition unseen during training."
+}

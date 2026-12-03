@@ -1,0 +1,8 @@
+task,episodes,unique_scene_seeds,duplicate_seed_episode_count,seed_min,seed_max,paired_control_steps,min_steps,max_steps,mean_steps,complete_agent_pairs,all_pair_seeds_equal,all_pair_steps_equal,all_tick_consecutive,all_action_finite,all_video_tick_ok,h5_bytes
+find_common_color,100,100,0,1000000,1000099,33570,308,360,335.7,100,True,True,True,True,True,38340035
+hold_and_scan,100,100,0,0,231,141328,1394,1447,1413.28,100,True,True,True,True,True,77433665
+joint_bowl_placing,100,100,0,0,463,228916,2210,2420,2289.16,100,True,True,True,True,True,110889949
+lift_tray_keep_objects,100,100,0,0,99,100568,990,1020,1005.68,100,True,True,True,True,True,86094356
+lift_tray_pour_food,100,100,0,0,109,97100,971,971,971.0,100,True,True,True,True,True,94205950
+open_door_place_pot,100,100,0,100003,100183,156532,1553,2001,1565.32,100,True,True,True,True,True,86253805
+pour_and_catch,100,100,0,0,99,94500,945,945,945.0,100,True,True,True,True,True,54360787
