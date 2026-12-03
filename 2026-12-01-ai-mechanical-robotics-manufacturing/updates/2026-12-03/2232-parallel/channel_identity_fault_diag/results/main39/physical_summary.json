@@ -1,0 +1,9 @@
+{
+  "trajectories": 234,
+  "all_pass": true,
+  "max_speed_kmh": 75.46102792566809,
+  "max_alpha_deg": 6.684387740454152,
+  "min_load_N": 0,
+  "trajectories_with_zero_load": 52,
+  "max_zero_load_fraction": 0.00012499375031248437
+}

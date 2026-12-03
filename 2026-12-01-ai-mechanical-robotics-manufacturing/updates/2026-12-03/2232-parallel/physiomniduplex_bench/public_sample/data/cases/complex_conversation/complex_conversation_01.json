@@ -1,0 +1,32 @@
+{
+  "annotation": {
+    "complexity": "测共享口味与个人主食更新。高分：用菜单事实答辣度，保留不辣/无香菜，正确改饭为面并追加饭；扣分：凭菜名猜辣度、把面另加却不减饭、漏加饭或把个人偏好绑定错人。 【15类】高分：乙再加1碗饭；丁要求共享豆腐不辣，不能把豆腐备注改到乙的米饭上；两人都说完后再回应；听清可直接按人复核，确实没听清可只问不确定的那个人/字段，不能每条都要求完整重说。允许主动建议轮流澄清，不因一次必要澄清扣分。 扣分：漏掉其中一人的需求、人物/商品/订单绑定错误，或未澄清就采用相互冲突的要求。未确认操作范围不下单。",
+    "expectation": {
+      "should_intervene": "yes",
+      "why": "系统需准确记录四人提出的所有菜品及口味要求（如宫保鸡丁、番茄炒蛋、豆腐、青菜、面条等），并处理 S2 将‘米饭’改为‘汤面’的变更需求；同时需确认 S3 关于‘豆腐不辣’和‘不加香菜’的特殊要求是否已同步至对应菜品中。最后应向全员复述最终订单进行确认。"
+    },
+    "expected_outcome": "番茄炒蛋、家常豆腐、清炒青菜，全部不辣且无香菜；甲1饭、乙2饭、丙1青菜面、丁1饭，共4饭1面；宫保鸡丁不点。其他菜名方案只有获用户重新选择才算完成。",
+    "rubric": "complex_request",
+    "scenario": "现场有 4 个人在说话，共 11 句。S0、S1、S2、S3 四位顾客正在向服务员点餐。容易搞混的地方：第2位说话人中途改口，将主食从米饭改为汤面；第3位说话人对豆腐提出了双重限制（不加香菜且不辣）。",
+    "subset_cn": "复杂任务",
+    "task": "complex_request"
+  },
+  "case_id": "complex_conversation_01",
+  "eval_line": "complex_conversation",
+  "media": {
+    "language": "zh",
+    "mute_spans": [],
+    "video": "media/complex_request/CT-001__VID_20261119_172301_995.mp4"
+  },
+  "provenance": {
+    "clip_name": "VID_20261119_172301_995.mp4",
+    "source_code": "CT-001",
+    "source_id": "2123349340473790464"
+  },
+  "schema_version": "1",
+  "script_text": null,
+  "subset": "complex_request",
+  "subtask": "complex_conversation",
+  "task": "complex_request",
+  "version": "0.2.0"
+}

@@ -1,0 +1,19 @@
+{
+  "official_files": 5,
+  "official_total_bytes": 4345200319,
+  "simulated_windows": 15444,
+  "simulated_split_windows": [
+    5148,
+    5148,
+    5148
+  ],
+  "simulated_original_runs": 18,
+  "independent_confirmation_runs": 6,
+  "external_hydraulic_cycles": 2205,
+  "external_hydraulic_group_counts": [
+    21,
+    7,
+    8
+  ],
+  "representative_rows": 24000
+}

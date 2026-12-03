@@ -1,0 +1,42 @@
+[
+  {
+    "name": "shared_mean",
+    "parameters": 109316,
+    "accuracy_mean": 0.992831541218638,
+    "accuracy_sd": 0.0014632555213758669,
+    "macro_f1_mean": 0.9917350866179463,
+    "macro_f1_sd": 0.0020564480332079024
+  },
+  {
+    "name": "shared_concat",
+    "parameters": 191236,
+    "accuracy_mean": 0.9940262843488649,
+    "accuracy_sd": 0.002235159729255641,
+    "macro_f1_mean": 0.9926769722542134,
+    "macro_f1_sd": 0.002862856349239454
+  },
+  {
+    "name": "attention_mean",
+    "parameters": 374276,
+    "accuracy_mean": 0.9874551971326165,
+    "accuracy_sd": 0.012672164537393314,
+    "macro_f1_mean": 0.9850218729262717,
+    "macro_f1_sd": 0.015598593233165512
+  },
+  {
+    "name": "attention_concat",
+    "parameters": 456196,
+    "accuracy_mean": 0.9796893667861409,
+    "accuracy_sd": 0.004470319458511273,
+    "macro_f1_mean": 0.9774465708670849,
+    "macro_f1_sd": 0.004269344106702504
+  },
+  {
+    "name": "joint_cnn",
+    "parameters": 369188,
+    "accuracy_mean": 0.9952210274790919,
+    "accuracy_sd": 0.0036824456409611673,
+    "macro_f1_mean": 0.99368832093311,
+    "macro_f1_sd": 0.004463625579149666
+  }
+]

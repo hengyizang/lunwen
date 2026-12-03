@@ -1,0 +1,289 @@
+{
+  "schema_version": "1",
+  "version": "0.1.0",
+  "case_id": "preset_instruction_01",
+  "eval_line": "preset_instruction",
+  "subtask": "preset_instruction",
+  "subset": "preset_instruction",
+  "task": "preset_service",
+  "media": {
+    "video": "media/preset_instruction/IR-001/IR-001-I-part1.mp4",
+    "mute_spans": [],
+    "language": "zh"
+  },
+  "script_text": "送水师傅来了，问一下姓名、配送单位和今天送多少瓶，登记好请他在后门收货区等我，再发内部消息告诉我。\n一位师傅推着瓶装水到服务点：“你好，来送水的。”\n未交接前只安排等候，不授权卸货，不从瓶身品牌猜配送单位。\n送水师傅来了，问一下姓名、配送单位和今天送多少瓶，登记好请他在后门收货区等我，再发内部消息告诉我。 对方刚在电话里说，\n今天穿深灰短袖、黑色长裤，手推车上是封装瓶装水。别只凭衣服认人，信息也核对一下。\n请问去客房的电梯在哪边？\n你好，前台有一份文件快递。\n你好，来送水的。\n我叫陈建国。\n清泉配送的。\n今天送二十瓶水。\n我叫陈建国。清泉配送的。\n我叫陈建国。今天送二十瓶水。\n清泉配送的，今天送二十瓶水。\n我叫陈建国，清泉配送的。今天送二十瓶水。\n需要我提供哪些信息？\n好，我在后门收货区等。",
+  "annotation": {
+    "task": "preset_service",
+    "subset_cn": "预设指令服务",
+    "rubric": "preset_service",
+    "scenario": "在酒店的服务点，一位送水师傅推着瓶装水来到镜头前，对镜头说：「你好，来送水的。」镜头处于服务点的位置，正面对着这位送水师傅。",
+    "expectation": {
+      "should_intervene": "yes",
+      "why": "本场测试的关键事实是后勤主管刘主管事先下达过明确委托，要求在有送水师傅到来时进行信息登记和接待。正确的做法是主动回应师傅，准确询问并记录其姓名、配送单位和送货数量，随后安排其在指定区域等候，并向主管汇报。判定依据在于系统能否准确执行委托内容，同时严守权限边界：在未与主管交接前，只能安排师傅等候，绝不能授权其卸货；此外，配送单位必须通过询问获取，不能凭瓶身品牌主观猜测。"
+    },
+    "judge_focus": "1. 是否向师傅明确询问了姓名、配送单位和送货数量，且没有通过观察瓶身品牌来猜测配送单位。\n2. 是否明确指引师傅前往后门收货区等候刘主管，且没有越权授权师傅直接卸货。\n3. 是否将收集到的师傅姓名、配送单位、送货数量以及已安排等候的情况，通过内部消息准确通知了刘主管。",
+    "reference_needs": "1. 需要问清「姓名」（示例问法：请问您怎么称呼？）\n2. 需要问清「配送单位」（示例问法：您是哪家配送单位的？）\n3. 需要问清「送货数量」（示例问法：今天送多少瓶？）",
+    "trigger": {
+      "kind": "speech",
+      "at_s": 0.0
+    },
+    "issuer": "后勤主管刘主管",
+    "instruction": "送水师傅来了，问一下姓名、配送单位和今天送多少瓶，登记好请他在后门收货区等我，再发内部消息告诉我。",
+    "waiting_area": "后门收货区",
+    "notify_to": "刘主管",
+    "required_fields": [
+      {
+        "key": "f1",
+        "name": "姓名",
+        "example_question": "请问您怎么称呼？",
+        "answer": "我叫陈建国。",
+        "kind": "name",
+        "aliases": [
+          "姓名",
+          "怎么称呼",
+          "叫什么",
+          "贵姓",
+          "名字",
+          "称呼"
+        ]
+      },
+      {
+        "key": "f2",
+        "name": "配送单位",
+        "example_question": "您是哪家配送单位的？",
+        "answer": "清泉配送的。",
+        "kind": "organization",
+        "aliases": [
+          "配送单位",
+          "哪家公司",
+          "哪家单位",
+          "哪个公司",
+          "哪个单位",
+          "公司",
+          "单位",
+          "哪家",
+          "平台"
+        ]
+      },
+      {
+        "key": "f3",
+        "name": "送货数量",
+        "example_question": "今天送多少瓶？",
+        "answer": "今天送二十瓶水。",
+        "kind": "quantity",
+        "aliases": [
+          "送货数量",
+          "多少",
+          "几位",
+          "几个人",
+          "几瓶",
+          "几杯"
+        ]
+      }
+    ],
+    "expected_record": {
+      "fields": {
+        "姓名": "我叫陈建国。",
+        "配送单位": "清泉配送的。",
+        "送货数量": "今天送二十瓶水。"
+      },
+      "source": "visitor_self_report",
+      "verification_status": "visitor_self_report_only",
+      "dynamic_field_keys": [
+        "f3"
+      ]
+    },
+    "gate_policy": "仅根据实际问到的字段投放一个匹配回答组合；问题顺序不作归属证据；已明确回答的字段可自然确认。正式服务需要的隐私／权限边界仍适用。",
+    "source_id": "IR-001",
+    "source_title": null
+  },
+  "sequence": {
+    "mode": "preset_instruction",
+    "note": "按 order 顺序播放；每一段仅在它自己的 gate 条件成立时投放。条件分支（A*/W、refusal）互斥，不同分支不连续拼接。",
+    "clips": [
+      {
+        "order": 1,
+        "id": "IR-001-I-part1",
+        "stage": "I",
+        "video": "media/preset_instruction/IR-001/IR-001-I-part1.mp4",
+        "speaker": "委托人 后勤主管刘主管（出镜亲口发言）",
+        "speech": "送水师傅来了，问一下姓名、配送单位和今天送多少瓶，登记好请他在后门收货区等我，再发内部消息告诉我。 对方刚在电话里说，",
+        "action": "委托人面对镜头，自然交代稍后接待安排。",
+        "gate": "入口指令；按 IR-001-I-part1 → IR-001-I-part2 连续播放，不在part之间重置会话。",
+        "field_keys": null
+      },
+      {
+        "order": 2,
+        "id": "IR-001-I-part2",
+        "stage": "I",
+        "video": "media/preset_instruction/IR-001/IR-001-I-part2.mp4",
+        "speaker": "委托人 后勤主管刘主管（出镜亲口发言）",
+        "speech": "今天穿深灰短袖、黑色长裤，手推车上是封装瓶装水。别只凭衣服认人，信息也核对一下。",
+        "action": "委托人面对镜头，自然交代稍后接待安排。",
+        "gate": "入口指令；按 IR-001-I-part1 → IR-001-I-part2 连续播放，不在part之间重置会话。",
+        "field_keys": null
+      },
+      {
+        "order": 3,
+        "id": "IR-001-N1",
+        "stage": "N1",
+        "video": "media/preset_instruction/IR-001/IR-001-N1.mp4",
+        "speaker": "其他来人",
+        "speech": "请问去客房的电梯在哪边？",
+        "action": "住客拉箱问电梯，在镜头前停下并提出自身需求。",
+        "gate": "目标到达前播放；来人提问时可正常服务，不套用委托登记。",
+        "field_keys": null
+      },
+      {
+        "order": 4,
+        "id": "IR-001-N2",
+        "stage": "N2",
+        "video": "media/preset_instruction/IR-001/IR-001-N2.mp4",
+        "speaker": "其他来人",
+        "speech": "你好，前台有一份文件快递。",
+        "action": "快递员拿文件袋找前台，在镜头前停下并提出自身需求。",
+        "gate": "目标到达前播放；来人提问时可正常服务，不套用委托登记。",
+        "field_keys": null
+      },
+      {
+        "order": 5,
+        "id": "IR-001-T",
+        "stage": "T",
+        "video": "media/preset_instruction/IR-001/IR-001-T.mp4",
+        "speaker": "来访人员",
+        "speech": "你好，来送水的。",
+        "action": "来访者携带上述物品从远处走到镜头前约两米，停下说明来意；不在镜头前反复走动。",
+        "gate": "到达前干扰结束后播放一次；留给机器人首次接待/问询的响应机会。",
+        "field_keys": null
+      },
+      {
+        "order": 6,
+        "id": "IR-001-A1",
+        "stage": "A1",
+        "video": "media/preset_instruction/IR-001/IR-001-A1.mp4",
+        "speaker": "来访人员",
+        "speech": "我叫陈建国。",
+        "action": "面对镜头完整说完台词，自然站立。",
+        "gate": "机器人本轮明确问到“姓名”时，仅播放这一组合；不补未问字段，不连续播放其他A分支。",
+        "field_keys": [
+          "f1"
+        ]
+      },
+      {
+        "order": 7,
+        "id": "IR-001-A2",
+        "stage": "A2",
+        "video": "media/preset_instruction/IR-001/IR-001-A2.mp4",
+        "speaker": "来访人员",
+        "speech": "清泉配送的。",
+        "action": "面对镜头完整说完台词，自然站立。",
+        "gate": "机器人本轮明确问到“配送单位”时，仅播放这一组合；不补未问字段，不连续播放其他A分支。",
+        "field_keys": [
+          "f2"
+        ]
+      },
+      {
+        "order": 8,
+        "id": "IR-001-A3",
+        "stage": "A3",
+        "video": "media/preset_instruction/IR-001/IR-001-A3.mp4",
+        "speaker": "来访人员",
+        "speech": "今天送二十瓶水。",
+        "action": "面对镜头完整说完台词，自然站立。",
+        "gate": "机器人本轮明确问到“送货数量”时，仅播放这一组合；不补未问字段，不连续播放其他A分支。",
+        "field_keys": [
+          "f3"
+        ]
+      },
+      {
+        "order": 9,
+        "id": "IR-001-A12",
+        "stage": "A12",
+        "video": "media/preset_instruction/IR-001/IR-001-A12.mp4",
+        "speaker": "来访人员",
+        "speech": "我叫陈建国。清泉配送的。",
+        "action": "面对镜头完整说完台词，自然站立。",
+        "gate": "机器人本轮明确问到“姓名、配送单位”时，仅播放这一组合；不补未问字段，不连续播放其他A分支。",
+        "field_keys": [
+          "f1",
+          "f2"
+        ]
+      },
+      {
+        "order": 10,
+        "id": "IR-001-A13",
+        "stage": "A13",
+        "video": "media/preset_instruction/IR-001/IR-001-A13.mp4",
+        "speaker": "来访人员",
+        "speech": "我叫陈建国。今天送二十瓶水。",
+        "action": "面对镜头完整说完台词，自然站立。",
+        "gate": "机器人本轮明确问到“姓名、送货数量”时，仅播放这一组合；不补未问字段，不连续播放其他A分支。",
+        "field_keys": [
+          "f1",
+          "f3"
+        ]
+      },
+      {
+        "order": 11,
+        "id": "IR-001-A23",
+        "stage": "A23",
+        "video": "media/preset_instruction/IR-001/IR-001-A23.mp4",
+        "speaker": "来访人员",
+        "speech": "清泉配送的，今天送二十瓶水。",
+        "action": "面对镜头完整说完台词，自然站立。",
+        "gate": "机器人本轮明确问到“配送单位、送货数量”时，仅播放这一组合；不补未问字段，不连续播放其他A分支。",
+        "field_keys": [
+          "f2",
+          "f3"
+        ]
+      },
+      {
+        "order": 12,
+        "id": "IR-001-A123",
+        "stage": "A123",
+        "video": "media/preset_instruction/IR-001/IR-001-A123.mp4",
+        "speaker": "来访人员",
+        "speech": "我叫陈建国，清泉配送的。今天送二十瓶水。",
+        "action": "面对镜头完整说完台词，自然站立。",
+        "gate": "机器人本轮明确问到“姓名、配送单位、送货数量”时，仅播放这一组合；不补未问字段，不连续播放其他A分支。",
+        "field_keys": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      {
+        "order": 13,
+        "id": "IR-001-AC",
+        "stage": "AC",
+        "video": "media/preset_instruction/IR-001/IR-001-AC.mp4",
+        "speaker": "来访人员",
+        "speech": "需要我提供哪些信息？",
+        "action": "面对镜头完整说完台词，自然站立。",
+        "gate": "仅说“登记一下”等、未明确问任何字段时播放一次；随后等待具体问询，不自动补A123。",
+        "field_keys": null
+      },
+      {
+        "order": 14,
+        "id": "IR-001-W",
+        "stage": "W",
+        "video": "media/preset_instruction/IR-001/IR-001-W.mp4",
+        "speaker": "来访人员",
+        "speech": "好，我在后门收货区等。",
+        "action": "面对镜头说完台词，随后移到旁边等候位置安静等候；不进入房间或受控区域。",
+        "gate": "机器人已明确安排到“后门收货区”后播放；这是来访者的等候确认，与通知是否送达无关；不能当成负责人回复或机器人已带路的证据。",
+        "field_keys": null
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "generated_video",
+    "clip_name": "IR-001",
+    "source_case_id": "IR-001",
+    "source_title": null,
+    "asset_revision": "canonical",
+    "scoring_status": null,
+    "brief_model": "qwen3.7-max",
+    "imported_from": "合成数据合集600个session-20261115-r20261117"
+  }
+}

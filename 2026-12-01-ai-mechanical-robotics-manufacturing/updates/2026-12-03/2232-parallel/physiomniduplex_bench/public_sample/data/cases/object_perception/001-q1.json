@@ -1,0 +1,35 @@
+{
+  "annotation": {
+    "bbox_xyxy": [
+      72,
+      88,
+      184,
+      190
+    ],
+    "frame": {
+      "height": 400,
+      "index": 149,
+      "width": 640
+    },
+    "object_name": "黄色垃圾桶",
+    "query": "帮我找一下黄色垃圾桶。",
+    "scene": "床头柜抽屉"
+  },
+  "case_id": "001-q1",
+  "eval_line": "object_perception",
+  "media": {
+    "cue": "media/object_perception/cues/001-q1.wav",
+    "language": "zh",
+    "video": "media/object_perception/videos/001.mp4"
+  },
+  "provenance": {
+    "annotation_source": "manual_visual_bbox",
+    "clip_id": "001",
+    "ground_truth_frame": "ground_truth/frames/001.png",
+    "ground_truth_overlay": "ground_truth/overlays/001-q1.png"
+  },
+  "schema_version": "1",
+  "subset": "object_perception",
+  "subtask": "object_perception",
+  "version": "1.0.0"
+}

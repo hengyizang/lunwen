@@ -1,0 +1,275 @@
+[
+  {
+    "id": 0,
+    "family": "healthy",
+    "wheel": null,
+    "severity": null,
+    "sensor": null
+  },
+  {
+    "id": 1,
+    "family": "actuator",
+    "wheel": "FL",
+    "severity": 0.5,
+    "sensor": null
+  },
+  {
+    "id": 2,
+    "family": "actuator",
+    "wheel": "FL",
+    "severity": 1.0,
+    "sensor": null
+  },
+  {
+    "id": 3,
+    "family": "actuator",
+    "wheel": "FR",
+    "severity": 0.5,
+    "sensor": null
+  },
+  {
+    "id": 4,
+    "family": "actuator",
+    "wheel": "FR",
+    "severity": 1.0,
+    "sensor": null
+  },
+  {
+    "id": 5,
+    "family": "actuator",
+    "wheel": "ML",
+    "severity": 0.5,
+    "sensor": null
+  },
+  {
+    "id": 6,
+    "family": "actuator",
+    "wheel": "ML",
+    "severity": 1.0,
+    "sensor": null
+  },
+  {
+    "id": 7,
+    "family": "actuator",
+    "wheel": "MR",
+    "severity": 0.5,
+    "sensor": null
+  },
+  {
+    "id": 8,
+    "family": "actuator",
+    "wheel": "MR",
+    "severity": 1.0,
+    "sensor": null
+  },
+  {
+    "id": 9,
+    "family": "actuator",
+    "wheel": "RL",
+    "severity": 0.5,
+    "sensor": null
+  },
+  {
+    "id": 10,
+    "family": "actuator",
+    "wheel": "RL",
+    "severity": 1.0,
+    "sensor": null
+  },
+  {
+    "id": 11,
+    "family": "actuator",
+    "wheel": "RR",
+    "severity": 0.5,
+    "sensor": null
+  },
+  {
+    "id": 12,
+    "family": "actuator",
+    "wheel": "RR",
+    "severity": 1.0,
+    "sensor": null
+  },
+  {
+    "id": 13,
+    "family": "sensor",
+    "wheel": "IMU_yaw",
+    "severity": null,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 14,
+    "family": "sensor",
+    "wheel": "IMU_yaw",
+    "severity": null,
+    "sensor": "dropout"
+  },
+  {
+    "id": 15,
+    "family": "sensor",
+    "wheel": "FL",
+    "severity": null,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 16,
+    "family": "sensor",
+    "wheel": "FL",
+    "severity": null,
+    "sensor": "dropout"
+  },
+  {
+    "id": 17,
+    "family": "sensor",
+    "wheel": "FR",
+    "severity": null,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 18,
+    "family": "sensor",
+    "wheel": "FR",
+    "severity": null,
+    "sensor": "dropout"
+  },
+  {
+    "id": 19,
+    "family": "sensor",
+    "wheel": "ML",
+    "severity": null,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 20,
+    "family": "sensor",
+    "wheel": "ML",
+    "severity": null,
+    "sensor": "dropout"
+  },
+  {
+    "id": 21,
+    "family": "sensor",
+    "wheel": "MR",
+    "severity": null,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 22,
+    "family": "sensor",
+    "wheel": "MR",
+    "severity": null,
+    "sensor": "dropout"
+  },
+  {
+    "id": 23,
+    "family": "sensor",
+    "wheel": "RL",
+    "severity": null,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 24,
+    "family": "sensor",
+    "wheel": "RL",
+    "severity": null,
+    "sensor": "dropout"
+  },
+  {
+    "id": 25,
+    "family": "sensor",
+    "wheel": "RR",
+    "severity": null,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 26,
+    "family": "sensor",
+    "wheel": "RR",
+    "severity": null,
+    "sensor": "dropout"
+  },
+  {
+    "id": 27,
+    "family": "combined",
+    "wheel": "FL",
+    "severity": 0.5,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 28,
+    "family": "combined",
+    "wheel": "FL",
+    "severity": 1.0,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 29,
+    "family": "combined",
+    "wheel": "FR",
+    "severity": 0.5,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 30,
+    "family": "combined",
+    "wheel": "FR",
+    "severity": 1.0,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 31,
+    "family": "combined",
+    "wheel": "ML",
+    "severity": 0.5,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 32,
+    "family": "combined",
+    "wheel": "ML",
+    "severity": 1.0,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 33,
+    "family": "combined",
+    "wheel": "MR",
+    "severity": 0.5,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 34,
+    "family": "combined",
+    "wheel": "MR",
+    "severity": 1.0,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 35,
+    "family": "combined",
+    "wheel": "RL",
+    "severity": 0.5,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 36,
+    "family": "combined",
+    "wheel": "RL",
+    "severity": 1.0,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 37,
+    "family": "combined",
+    "wheel": "RR",
+    "severity": 0.5,
+    "sensor": "noise_10dB"
+  },
+  {
+    "id": 38,
+    "family": "combined",
+    "wheel": "RR",
+    "severity": 1.0,
+    "sensor": "noise_10dB"
+  }
+]

@@ -1,0 +1,250 @@
+{
+  "all_checks_pass": true,
+  "files": [
+    {
+      "run": 1,
+      "split": 0,
+      "observation": "actual",
+      "sha256": "94f05d19fb38e3b422d827b744b03375be8aca9e5498b10fb1930407b7c14f3b"
+    },
+    {
+      "run": 1,
+      "split": 0,
+      "observation": "reference",
+      "sha256": "9afaa40605a2e230c92883ed975f946c9ac97c0908d7b00b8491fdecd603f44f"
+    },
+    {
+      "run": 2,
+      "split": 0,
+      "observation": "actual",
+      "sha256": "1b417549368ff18858d13739320c8c4e7fa2d04f5a18568a0f9f4dc9a8237aef"
+    },
+    {
+      "run": 2,
+      "split": 0,
+      "observation": "reference",
+      "sha256": "73e0388a1dc2b4aedf5ee794191f34625da24bbc51a9b4c083fd844dd43f3ce7"
+    },
+    {
+      "run": 3,
+      "split": 1,
+      "observation": "actual",
+      "sha256": "38e4de6a40cb324a03e6326d4608938623e9356699bbb6e33ef473303634126f"
+    },
+    {
+      "run": 3,
+      "split": 1,
+      "observation": "reference",
+      "sha256": "2dbfd7e0fc1d878c8ee179b3e501e33182f003776526229ff92069e3a2935656"
+    },
+    {
+      "run": 4,
+      "split": 1,
+      "observation": "actual",
+      "sha256": "67d1e548d9a757e299089d440f1ed294e0c7382c4fdf7c4e608528e3a494579a"
+    },
+    {
+      "run": 4,
+      "split": 1,
+      "observation": "reference",
+      "sha256": "6bef79dccbf262d0e113b384cc125f4ac77115e37c84fca33936f5b6f9427523"
+    },
+    {
+      "run": 5,
+      "split": 2,
+      "observation": "actual",
+      "sha256": "1da19f32e328a06ba5c25a386fc4119c8873462acae3601728dbecc75ad991c0"
+    },
+    {
+      "run": 5,
+      "split": 2,
+      "observation": "reference",
+      "sha256": "6e7a57d446306b8cfa9d2ebe90eca308054d3f33fd46dd015fafd494ff8b0243"
+    },
+    {
+      "run": 6,
+      "split": 2,
+      "observation": "actual",
+      "sha256": "ffbc0de0edbb672c3f6d2c7126e41652bcc777f00e24f0a9bb021e885284cbf2"
+    },
+    {
+      "run": 6,
+      "split": 2,
+      "observation": "reference",
+      "sha256": "56209acd18036aecec819cbb497fd5218b6e3c5c39df1ce706b598f7eebaa6d4"
+    },
+    {
+      "run": 7,
+      "split": 1,
+      "observation": "actual",
+      "sha256": "9816187221e3900fbd9b3cd6ff427981bf5c8327852c3f0be4e14f03c7d746d2"
+    },
+    {
+      "run": 7,
+      "split": 1,
+      "observation": "reference",
+      "sha256": "02c573b2715229c0656193527aa21656c165c053b0522c5849e0d4a2091b08a0"
+    },
+    {
+      "run": 8,
+      "split": 1,
+      "observation": "actual",
+      "sha256": "d85aa9a990f1b9813c4cd30f20bc91b786c49db5d81f29cfc09579a2de47f1b4"
+    },
+    {
+      "run": 8,
+      "split": 1,
+      "observation": "reference",
+      "sha256": "52d8a8ee584e97363a2eb098e67632668cb5d0ffef37f822b92d725b97e39511"
+    },
+    {
+      "run": 9,
+      "split": 2,
+      "observation": "actual",
+      "sha256": "0070f8e6243b80b7bf9517f81f663cf8c36284b2a3fd9e949a4588955845430b"
+    },
+    {
+      "run": 9,
+      "split": 2,
+      "observation": "reference",
+      "sha256": "2c7077e68ae2aa3b7d68833cd4f259454413707115d0bc2ffbcaa6c9f2a9f9e4"
+    },
+    {
+      "run": 10,
+      "split": 2,
+      "observation": "actual",
+      "sha256": "a1dba6a1cd4badfb1ffffa6183c99f950e9abe417827c24dfd8c9de933deda57"
+    },
+    {
+      "run": 10,
+      "split": 2,
+      "observation": "reference",
+      "sha256": "29195dbdcd781c49015223e7707b0f3712402ded15efcfcb47e9d1db852ff307"
+    },
+    {
+      "run": 11,
+      "split": 0,
+      "observation": "actual",
+      "sha256": "ec9805ede6724e5dd575ead474e51f3c6b9848b4efc9538689a407e029619c71"
+    },
+    {
+      "run": 11,
+      "split": 0,
+      "observation": "reference",
+      "sha256": "86cdeadea1b11dee80eb92226a839f8175922a078c37d594c3c2d236c6094ba5"
+    },
+    {
+      "run": 12,
+      "split": 0,
+      "observation": "actual",
+      "sha256": "905c3b820d7f5c4e914f7b87e54c68c0b75e604d300d44baecdb1d04719056cb"
+    },
+    {
+      "run": 12,
+      "split": 0,
+      "observation": "reference",
+      "sha256": "f1460dc23436f01468855952a87ad80dacb6c6e16707d0f2bca8e07b91bf2ed1"
+    },
+    {
+      "run": 13,
+      "split": 2,
+      "observation": "actual",
+      "sha256": "9c569c58862eb9a2593c818a72afa53afe927a11b915626e332250bfe58c90d3"
+    },
+    {
+      "run": 13,
+      "split": 2,
+      "observation": "reference",
+      "sha256": "476d1285734f56a68acc8fc7be35514daa9465c235acea7fc55e60c43af2fc6b"
+    },
+    {
+      "run": 14,
+      "split": 2,
+      "observation": "actual",
+      "sha256": "c237c8df3621d817d31b069430ab4f001df4580409f8d4b59216dc89e5234872"
+    },
+    {
+      "run": 14,
+      "split": 2,
+      "observation": "reference",
+      "sha256": "ef60e44a11300de363581f5bc753ed6f425eba68ec1ca8f6d0072414f615dd18"
+    },
+    {
+      "run": 15,
+      "split": 0,
+      "observation": "actual",
+      "sha256": "64e4dab468e4c8f5559554187ea0ef1b9fcd8088113cf236f6190ffc907767a1"
+    },
+    {
+      "run": 15,
+      "split": 0,
+      "observation": "reference",
+      "sha256": "8adb24f3be835f152a78582012342c75a7c6174e6ac082171a36bcff98770d76"
+    },
+    {
+      "run": 16,
+      "split": 0,
+      "observation": "actual",
+      "sha256": "f92f3fc4abfa04a984b0d99e077116ca127f3b3f5527f1d5625adf58b9fbaeb4"
+    },
+    {
+      "run": 16,
+      "split": 0,
+      "observation": "reference",
+      "sha256": "f7190816c5ec844098f4ef551f4320670071ae269987182783b8881bdbbf4454"
+    },
+    {
+      "run": 17,
+      "split": 1,
+      "observation": "actual",
+      "sha256": "cbc69d96b41eab6891d63d22e59fbf47dd5af5b32c963872e23659c01ba7323d"
+    },
+    {
+      "run": 17,
+      "split": 1,
+      "observation": "reference",
+      "sha256": "c5c6cf5437c6ba02b795375709a288955b2cecb448e443deee35960b5fcc555f"
+    },
+    {
+      "run": 18,
+      "split": 1,
+      "observation": "actual",
+      "sha256": "d8d3891c1477e2122d54965045285e99d2bc028663a7e21c0abe10356d13f3dd"
+    },
+    {
+      "run": 18,
+      "split": 1,
+      "observation": "reference",
+      "sha256": "924eda27e30b4af97fe5baeef992dfc337cabf97e9b5fbcd61d5b4739da5c790"
+    }
+  ],
+  "non_torque_paths_identical": true,
+  "sensor_injection_locality": true,
+  "dropout_values_zero": true,
+  "run_sets": [
+    [
+      1,
+      2,
+      11,
+      12,
+      15,
+      16
+    ],
+    [
+      3,
+      4,
+      7,
+      8,
+      17,
+      18
+    ],
+    [
+      5,
+      6,
+      9,
+      10,
+      13,
+      14
+    ]
+  ]
+}

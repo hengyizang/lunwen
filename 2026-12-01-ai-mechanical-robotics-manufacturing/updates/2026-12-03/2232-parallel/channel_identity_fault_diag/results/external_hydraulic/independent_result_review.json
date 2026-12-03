@@ -1,0 +1,16 @@
+{
+  "reviewer": "external_smoke",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "read_only": true,
+  "all_15_predictions_and_metrics_recomputed": true,
+  "checkpoint_selection_and_hashes_matched": true,
+  "all_60_epochs_preserved": true,
+  "no_protocol_change_detected": true,
+  "conclusion": "joint CNN highest mean; concatenation does not dominate across architectures; small mean differences are not established as statistically significant",
+  "shared_mean_max_logit_difference_range": [
+    1.9e-06,
+    3.8e-06
+  ],
+  "population_sd_ddof": 0
+}

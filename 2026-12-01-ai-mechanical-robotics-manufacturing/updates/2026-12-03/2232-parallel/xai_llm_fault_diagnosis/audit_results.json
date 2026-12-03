@@ -1,0 +1,181 @@
+{
+  "audit_scope": "official Zenodo software/results bundle; no raw TEP or CWRU signals included",
+  "zenodo": {
+    "concept_doi": "10.5281/zenodo.24284077",
+    "version_doi": "10.5281/zenodo.24284078",
+    "version": "v1.0",
+    "publication_date": "2026-11-16",
+    "created": "2026-11-16T15:08:44.700359+00:00",
+    "modified": "2026-11-16T15:18:19.539067+00:00",
+    "license": "mit-license",
+    "record_id": 24284078
+  },
+  "archive": {
+    "filename": "xai_llm_v1.0.zip",
+    "bytes": 2124745,
+    "official_md5": "6f5d50884309e7e556f26a498e1b0590",
+    "computed_md5": "6f5d50884309e7e556f26a498e1b0590",
+    "computed_sha256": "f8761e5070f827ee47bf168efb0ea59f996e0222daae582b758d611c17fad9d1",
+    "zip_members": 113,
+    "uncompressed_bytes": 4601387,
+    "crc_test": "pass"
+  },
+  "llm_records": {
+    "rows": 1296,
+    "unique_record_ids": 1296,
+    "by_dataset": {
+      "CWRU": 720,
+      "TEP": 576
+    },
+    "by_model": {
+      "GPT-5 Mini": 324,
+      "Qwen3.5-9B": 324,
+      "DeepSeek-V4.1-Flash-1017": 324,
+      "GLM-5.3-Flash": 324
+    },
+    "by_condition": {
+      "xai_uncertainty_grounded": 432,
+      "plain": 432,
+      "xai_grounded": 432
+    },
+    "by_status": {
+      "abstained": 64,
+      "response": 1232
+    },
+    "clean_alignment_recomputed": {
+      "TEP": {
+        "plain": {
+          "n": 96,
+          "EA_at_1": 0.3854166666666667,
+          "recall_faithfulness": 0.9513888888888888,
+          "rank_correlation": 0.3298611111111111,
+          "hallucination_rate": 0.0
+        },
+        "xai_grounded": {
+          "n": 96,
+          "EA_at_1": 0.9791666666666666,
+          "recall_faithfulness": 0.9444444444444445,
+          "rank_correlation": 0.9486111111111111,
+          "hallucination_rate": 0.0017361111111111104
+        },
+        "xai_uncertainty_grounded": {
+          "n": 96,
+          "EA_at_1": 0.9895833333333334,
+          "recall_faithfulness": 0.9166666666666666,
+          "rank_correlation": 0.9423611111111111,
+          "hallucination_rate": 0.0
+        }
+      },
+      "CWRU": {
+        "plain": {
+          "n": 120,
+          "EA_at_1": 0.3,
+          "recall_faithfulness": 0.9527777777777777,
+          "rank_correlation": -0.016666666666666666,
+          "hallucination_rate": 0.0
+        },
+        "xai_grounded": {
+          "n": 120,
+          "EA_at_1": 1.0,
+          "recall_faithfulness": 0.9833333333333333,
+          "rank_correlation": 0.9944444444444444,
+          "hallucination_rate": 0.0
+        },
+        "xai_uncertainty_grounded": {
+          "n": 120,
+          "EA_at_1": 0.9833333333333333,
+          "recall_faithfulness": 0.9638888888888889,
+          "rank_correlation": 0.9722222222222222,
+          "hallucination_rate": 0.0
+        }
+      }
+    }
+  },
+  "tep_classifier_recomputed": {
+    "1D-CNN": {
+      "fold_seed_records": 25,
+      "val_macro_f1_mean": 0.9072779932237939,
+      "val_macro_f1_sample_sd": 0.014024469186203755
+    },
+    "KAN (Kolmogorov-Arnold)": {
+      "fold_seed_records": 25,
+      "val_macro_f1_mean": 0.9024164434763936,
+      "val_macro_f1_sample_sd": 0.011180628941287551
+    },
+    "LSTM": {
+      "fold_seed_records": 25,
+      "val_macro_f1_mean": 0.8521782276163468,
+      "val_macro_f1_sample_sd": 0.02159991391101872
+    },
+    "Logistic Regression": {
+      "fold_seed_records": 25,
+      "val_macro_f1_mean": 0.6040704297780525,
+      "val_macro_f1_sample_sd": 0.0038870106670213407
+    },
+    "XGBoost": {
+      "fold_seed_records": 25,
+      "val_macro_f1_mean": 0.9211756377688431,
+      "val_macro_f1_sample_sd": 0.0013015904363209948
+    }
+  },
+  "cwru_cross_load_recomputed": {
+    "same_recording_0hp": {
+      "seeds": 5,
+      "macro_f1_mean": 1.0,
+      "macro_f1_sample_sd": 0.0,
+      "accuracy_mean": 1.0
+    },
+    "load_1hp": {
+      "seeds": 5,
+      "macro_f1_mean": 0.8131297467049114,
+      "macro_f1_sample_sd": 0.04664216637001474,
+      "accuracy_mean": 0.8734243014944769
+    },
+    "load_2hp": {
+      "seeds": 5,
+      "macro_f1_mean": 0.6861256748877234,
+      "macro_f1_sample_sd": 0.046074511090776364,
+      "accuracy_mean": 0.7829648894668401
+    },
+    "load_3hp": {
+      "seeds": 5,
+      "macro_f1_mean": 0.5150951306853815,
+      "macro_f1_sample_sd": 0.02626634596002771,
+      "accuracy_mean": 0.6764248704663213
+    }
+  },
+  "cwru_reported_window_level_fold_overlap": {
+    "fold1": {
+      "val_windows": 1454,
+      "sharing_samples_with_train": 70,
+      "fraction": 0.048143053645116916
+    },
+    "fold2": {
+      "val_windows": 1450,
+      "sharing_samples_with_train": 70,
+      "fraction": 0.04827586206896552
+    },
+    "fold3": {
+      "val_windows": 1453,
+      "sharing_samples_with_train": 70,
+      "fraction": 0.04817618719889883
+    },
+    "fold4": {
+      "val_windows": 1453,
+      "sharing_samples_with_train": 70,
+      "fraction": 0.04817618719889883
+    },
+    "fold5": {
+      "val_windows": 1456,
+      "sharing_samples_with_train": 70,
+      "fraction": 0.04807692307692308
+    }
+  },
+  "interpretation": {
+    "tep_split": "run-grouped folds; training/testing simulator seeds are non-overlapping at source",
+    "cwru_main_split": "chronological segments from the same 0 hp recordings; separately windowed before evaluation",
+    "cwru_original_cv_warning": "the archived diagnostic reports 70 validation windows per fold sharing raw samples with training windows (about 4.8%)",
+    "cwru_corrected_cv": "the later raw-segment fold_data implementation generates windows only after disjoint segment slicing",
+    "external_generalization": "0 hp training to independent 1/2/3 hp recordings; 3 hp macro-F1 collapses to about 0.515 across five seeds"
+  }
+}

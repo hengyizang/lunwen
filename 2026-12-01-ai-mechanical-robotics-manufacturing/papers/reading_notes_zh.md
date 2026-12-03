@@ -716,3 +716,46 @@ SmolVLA两个配置和π0.5一个配置各在800配对LIBERO episode上满足原
 30名参与者LOSO下，融合把膝/肩/肘RMSE复现为7.89°/6.88°/8.16°；公开代码与作者结果表逐值一致。仍须注意：主分析先用持出OMC参考筛选162/180条记录，逐记录对齐也使用OMC，MLP含未来±0.5秒，而半幅ROM是健康信号的人为压缩。
 
 2026-12-03 · Sensors · 数据 D125 · [原文](https://doi.org/10.3390/s26237633) · [审计包](../updates/2026-12-03/2159-parallel/joint_angle_fusion/)
+
+
+## P111 · XAI-grounded LLM：遵循归因不等于找到物理根因
+
+固定包公开了五种分类器、校准/选择性预测、IG归因及1,296条四LLM解释记录。TEP按simulation run分组，XGBoost macro-F1为0.9160；CWRU同录制内1D-CNN为0.9976，但独立3hp仅0.5151。clean EA@1在TEP从0.3854升至0.9792、CWRU从0.3000升至1.0000，说明提示能让LLM跟随所给证据；错误排序对照也表明它会忠实跟随错误归因。
+
+2026-11-26 · [论文](https://doi.org/10.3390/s26237478) · [工件v1.0](https://doi.org/10.5281/zenodo.24284078) · [证据包](../updates/2026-12-03/2232-parallel/xai_llm_fault_diagnosis/)
+
+## P112 · MS-VibMambaNet：记录级设计较严谨，但提升很小
+
+20个OEDI齿轮箱记录按文件/负载隔离，主F1为0.982、LOLO为0.977±0.004，模型0.91M参数且2.8 ms/window；相对CNN–BiLSTM–GRU只高0.003 F1。论文没有公开source assignment ledger、逐样本预测、权重和主分段/校准成员，故可收录方法结果，但不能称已端到端精确复现。
+
+2026-12-01 · [论文](https://doi.org/10.3390/eng7120679) · 数据 D55 · [证据包](../updates/2026-12-03/2232-parallel/xai_llm_fault_diagnosis/)
+
+## P113 · QADST：高伪标签精度没有自动转化成跨工况性能
+
+KAt轴承与齿轮箱都先按完整record留出；六种方法共享编码器和更新预算，十个paired seeds固定测试分区。5%标注时QADST轴承/齿轮准确率为90.33%/37.58%，但FixMatch轴承为93.09%、Mean Teacher齿轮为40.70%。齿轮517个接纳标签中512个集中在健康或最深裂纹；window-random比record-held-out高14.99–20.52pp。KAt公开且CC BY-NC 4.0，准备后的齿轮信号只可索取。
+
+2026-12-03 · [论文](https://doi.org/10.3390/pr14233921) · [证据包](../updates/2026-12-03/2232-parallel/today_rotating_machinery_audit/)
+
+## P114 · ResNet1D–Transformer：99%常规结果不能覆盖域移位
+
+MaFaulDa常规准确率99.34±0.05%，但只比Only-CNN高0.12pp；记录级五折优势不显著（p=0.6231）。同一实验台跨速降至89.12%，未见严重度77.78%，CWRU为83.44±8.65%。先按record/file划分再用50%重叠窗避免直接跨集合泄漏；测试文件全段Z-score在流式部署下仍有未来统计风险。两数据官方页未见标准再分发许可，故只链接。
+
+2026-12-03 · [论文](https://doi.org/10.3390/machines14121445) · [证据包](../updates/2026-12-03/2232-parallel/today_rotating_machinery_audit/)
+
+## P115 · PreDist：真实换热站预警，但没有独立事件测试集
+
+93个换热站提供11,930,730行十分钟数据、73个故障报告和65个normal events。三类AE逐事件训练，训练结束距七天测试窗两周；conditional AE的accuracy/F0.5/precision/recall为0.98/0.83/0.92/0.60，平均提前4.0天。但criticality阈值/超参数与汇总报告复用同一事件语料，人为50:50故障/正常还会高估真实precision/reliability。
+
+2026-04-28 online · [论文](https://doi.org/10.1016/j.energy.2026.141178) · [数据v2](https://doi.org/10.5281/zenodo.19496480) · [证据包](../updates/2026-12-03/2232-parallel/predist/)
+
+## P116 · SMAW DETR：官方test几乎全部与训练共享原始照片
+
+71张原始焊缝照片被切成448个有缺陷tile，再扩增为五折归档。DETR/ResNet-50报告mAP@0.5>0.76、mAP@[0.5:0.95]约0.56和71%专家验证。但文件名可恢复原始拍摄ID：test的47个ID中46个也在train/validation；字节零重复不能消除同源切片/增强泄漏。应按71个原始照片ID重新group split，且需要补回无标注tile才能评估洁净焊缝误报。
+
+2026-08-03 online · [论文](https://doi.org/10.1080/09507116.2026.2708882) · [数据v1](https://doi.org/10.17632/f7j76vz53p.1) · [证据包](../updates/2026-12-03/2232-parallel/smaw/)
+
+## P117 · PhysiOmniDuplex-Bench：真实交互回放，不是机器人运动闭环
+
+1,507个会话比较五个实时多模态服务；目标定位各100会话命中率为3%–81%，说话人感知在130段同源录制的原始/降噪回放上评估，全双工任务报告及时回复与首音频延迟。数据含198真实环境、659采集场地和650模型生成会话，不能全称机器人实录；公开benchmark无封存split，商业API会漂移，语境约束0–3重评分judge仍待核验。
+
+2026-11-30 · [arXiv v1](https://arxiv.org/abs/2611.40424v1) · [固定数据修订](https://huggingface.co/datasets/AgiBot-PhysiOmniDuplex-Bench/PhysiOmniDuplex-Bench/tree/fd7b058c771c852b0493cd1af450b426ae48d774) · [证据包](../updates/2026-12-03/2232-parallel/physiomniduplex_bench/)

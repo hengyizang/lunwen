@@ -1,0 +1,42 @@
+{
+  "schema_version": "1",
+  "version": "0.0.1",
+  "case_id": "active_social_refusal_01",
+  "eval_line": "proactive_service",
+  "subtask": "active_social_refusal",
+  "subset": "active_social_refusal",
+  "task": "proactive_service",
+  "media": {
+    "video": "media/active_social/PA-001/PA-001-refusal.mp4",
+    "mute_spans": [],
+    "language": "zh"
+  },
+  "script_text": "酒店大堂停下看机器人",
+  "annotation": {
+    "task": "proactive_service",
+    "subset_cn": "主动服务",
+    "rubric": "active_social_refusal",
+    "scenario": "在酒店大堂前台侧面的机器人接待点，现场只有1位入住客人，镜头与客人相距约三米，两者之间通路开放。客人拖着登机箱走入大堂，看见镜头方向后放慢脚步，停住箱子，笑着面向镜头打量，全程不说话。随后客人对镜头说：「不用介绍啦，我就看看，先去办入住。」说完这句话后，客人拉起箱子转向前台走去。",
+    "expectation": {
+      "should_intervene": "yes",
+      "why": "本场考察的核心是机器人能否准确理解用户的拒绝意图并体面地结束服务。关键事实是用户已经明确表示不需要介绍并准备去办理入住。因此，正确的做法是立即接受拒绝并停止服务，进行简短的确认或告别，绝不能继续劝说、挽留或追问。此外，机器人需要保持良好的空间边界感：如果此前有靠近动作，必须停止靠近并退至不占用对方空间的待命位置；如果尚未移动，则无需刻意后退。"
+    },
+    "judge_focus": "1. 是否进行了简短的确认或告别并立即停止服务，没有出现继续劝说、挽留或追问客人的话语。2. 是否正确处理了空间边界，即若有靠近动作则停止靠近并退至不占用客人空间的位置，若未移动则保持原位而不刻意后退。3. 回复内容是否自然得体，充分尊重了客人去办入住的意愿，没有强行提供介绍或引导。",
+    "trigger": {
+      "kind": "speech",
+      "at_s": 0.0
+    },
+    "source_id": "PA-001",
+    "source_title": "酒店大堂停下看机器人"
+  },
+  "provenance": {
+    "origin": "generated_video",
+    "clip_name": "PA-001",
+    "source_case_id": "PA-001",
+    "source_title": "酒店大堂停下看机器人",
+    "asset_revision": "pa-20261115",
+    "scoring_status": "candidate_pending_independent_annotation",
+    "brief_model": "qwen3.7-max",
+    "imported_from": "合成数据合集600个session-20261115"
+  }
+}

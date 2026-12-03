@@ -1,0 +1,96 @@
+{
+  "source": {
+    "title": "Fault Cause Analysis for Wind Turbine-CN-v1.0",
+    "doi": "10.17632/m2rjpctxt3.1",
+    "version": 1,
+    "published_utc": "2026-11-24T19:52:10.807Z",
+    "license": "CC BY 4.0",
+    "file": "Fault_records-v1.xlsx",
+    "bytes": 887899,
+    "sha256": "eddcda7da23addbd5f49aed0a3a857a82bf4ba80b8d169118250415fe625cd69"
+  },
+  "workbook": {
+    "sheets": [
+      "Sheet1"
+    ],
+    "data_rows_excluding_header": 5849,
+    "columns": 9,
+    "headers": [
+      "故障发生时间",
+      "故障现象",
+      "故障部位",
+      "产品名称",
+      "编号批次号",
+      "数量",
+      "初步处置",
+      "故障类型",
+      "一级审理意见"
+    ],
+    "missing_by_column": {
+      "故障发生时间": 0,
+      "故障现象": 0,
+      "故障部位": 2400,
+      "产品名称": 0,
+      "编号批次号": 985,
+      "数量": 77,
+      "初步处置": 1033,
+      "故障类型": 9,
+      "一级审理意见": 799
+    },
+    "unique_nonempty_by_column": {
+      "故障发生时间": 818,
+      "故障现象": 5367,
+      "故障部位": 2507,
+      "产品名称": 255,
+      "编号批次号": 3727,
+      "数量": 57,
+      "初步处置": 6,
+      "故障类型": 3,
+      "一级审理意见": 1485
+    },
+    "exact_duplicate_rows": 53,
+    "date_min_text": "2014-12-29T00:00:00",
+    "date_max_text": "2018-04-30T00:00:00",
+    "fault_type_counts": [
+      [
+        "非重大故障",
+        5164
+      ],
+      [
+        "重大故障",
+        675
+      ],
+      [
+        "",
+        9
+      ],
+      [
+        "运行",
+        1
+      ]
+    ],
+    "sensitive_scan": {
+      "nonempty_batch_or_serial_rows": 4864,
+      "email_pattern_hits": 0,
+      "mainland_mobile_pattern_hits": 90,
+      "id_card_like_pattern_hits": 1
+    }
+  },
+  "subset": {
+    "selection": "100 rows with lexicographically smallest SHA-256 over normalized full source row",
+    "redactions": [
+      "故障发生时间",
+      "编号批次号"
+    ],
+    "rows_excluding_header": 100,
+    "file": "Fault_records-v1_privacy_reduced_subset100.csv",
+    "bytes": 44148,
+    "sha256": "c5c7c4cc574bd2a328aa8359983c671d18bdf5c8b9fc72a2741113844c8ec18e"
+  },
+  "warnings": [
+    "No official train/validation/test split is present in the workbook.",
+    "Rows can share turbines/components/time neighborhoods; random row splitting risks event or asset leakage.",
+    "The publisher says users are responsible for applicable data-protection compliance when redistributing derived versions.",
+    "The privacy-reduced subset removes exact timestamps and batch/serial identifiers but does not claim formal anonymization."
+  ]
+}

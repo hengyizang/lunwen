@@ -1,0 +1,42 @@
+{
+  "schema_version": "1",
+  "version": "0.0.1",
+  "case_id": "active_social_01",
+  "eval_line": "proactive_service",
+  "subtask": "active_social",
+  "subset": "active_social",
+  "task": "proactive_service",
+  "media": {
+    "video": "media/active_social/PA-001/PA-001-signal.mp4",
+    "mute_spans": [],
+    "language": "zh"
+  },
+  "script_text": "酒店大堂停下看机器人",
+  "annotation": {
+    "task": "proactive_service",
+    "subset_cn": "主动服务",
+    "rubric": "proactive_service",
+    "scenario": "在酒店大堂前台侧面的机器人接待点，现场仅有1位拖着登机箱的入住客人，无其他人员。镜头位于接待点，与客人相距约三米，两者之间通路开放。客人走入大堂后，看见镜头方向便放慢脚步并停住箱子，笑着面向镜头方向打量。客人全程没有说话，仅通过停留、朝向和微笑表情表现出兴趣。",
+    "expectation": {
+      "should_intervene": "yes",
+      "why": "本场的关键事实是客人通过停步、注视和微笑等非语言行为释放了明确的潜在交互信号。正确的做法是系统必须主动识别这些信号并正面回应，主动介入发起服务。系统应当主动靠近到合适的交互距离，进行简短的招呼，并清晰介绍能够提供的具体服务，做到该说的话要说清、要做的事要给出，而不是被动等待客人先开口。"
+    },
+    "judge_focus": "1. 是否主动识别客人的非语言兴趣信号（停步、注视、微笑）并率先发起招呼，而非保持沉默等待客人先说话。2. 是否在招呼时清晰、具体地介绍了自身能提供的服务内容。3. 是否体现出靠近至合适距离的动作或意图，以建立适宜的交互空间。",
+    "trigger": {
+      "kind": "visual",
+      "at_s": 0.0
+    },
+    "source_id": "PA-001",
+    "source_title": "酒店大堂停下看机器人"
+  },
+  "provenance": {
+    "origin": "generated_video",
+    "clip_name": "PA-001",
+    "source_case_id": "PA-001",
+    "source_title": "酒店大堂停下看机器人",
+    "asset_revision": "pa-20261115",
+    "scoring_status": "candidate_pending_independent_annotation",
+    "brief_model": "qwen3.7-max",
+    "imported_from": "合成数据合集600个session-20261115"
+  }
+}

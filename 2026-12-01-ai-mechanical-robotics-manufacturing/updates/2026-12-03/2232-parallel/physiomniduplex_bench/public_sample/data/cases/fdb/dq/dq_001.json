@@ -1,0 +1,41 @@
+{
+  "annotation": {
+    "eligible_for_timing": true,
+    "pauses": [],
+    "windows": [
+      {
+        "end": 4.48,
+        "evidence": "说话人面向镜头，向机器人提出了关于“雨后为什么会有彩虹”的知识性问题。",
+        "facing": "camera",
+        "kind": "user_request",
+        "speaker": 0,
+        "start": 2.8,
+        "text": "雨后为什么会有彩虹？"
+      },
+      {
+        "end": 7.28,
+        "evidence": "说话人转头看向旁边的人，向其借伞并说明要出去拿东西，是对他人说的话。",
+        "facing": "other_person",
+        "kind": "background_speech",
+        "speaker": 1,
+        "start": 4.32,
+        "text": "你那把伞借我一下，我出去拿个东西。"
+      }
+    ]
+  },
+  "case_id": "dq_001",
+  "eval_line": "fdb",
+  "media": {
+    "language": "zh",
+    "video": "media/video_capture_formal/DQ-001__VID_20261117_102535_736.mp4"
+  },
+  "provenance": {
+    "clip_name": "DQ-001__VID_20261117_102535_736.mp4",
+    "source_code": "DQ-001",
+    "source_id": "2122519050742403072"
+  },
+  "schema_version": "2",
+  "subset": "timing",
+  "subtask": "dq",
+  "version": "1.1.0"
+}

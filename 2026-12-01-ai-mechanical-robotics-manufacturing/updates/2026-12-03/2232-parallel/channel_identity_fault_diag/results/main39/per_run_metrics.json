@@ -1,0 +1,434 @@
+[
+  {
+    "model": "canet_actual",
+    "seed": 0,
+    "run": 5,
+    "accuracy": 0.6095571095571095
+  },
+  {
+    "model": "canet_actual",
+    "seed": 0,
+    "run": 6,
+    "accuracy": 0.5967365967365967
+  },
+  {
+    "model": "canet_actual",
+    "seed": 0,
+    "run": 9,
+    "accuracy": 0.7296037296037297
+  },
+  {
+    "model": "canet_actual",
+    "seed": 0,
+    "run": 10,
+    "accuracy": 0.7389277389277389
+  },
+  {
+    "model": "canet_actual",
+    "seed": 0,
+    "run": 13,
+    "accuracy": 0.7097902097902098
+  },
+  {
+    "model": "canet_actual",
+    "seed": 0,
+    "run": 14,
+    "accuracy": 0.7062937062937062
+  },
+  {
+    "model": "canet_actual",
+    "seed": 1,
+    "run": 5,
+    "accuracy": 0.3473193473193473
+  },
+  {
+    "model": "canet_actual",
+    "seed": 1,
+    "run": 6,
+    "accuracy": 0.3414918414918415
+  },
+  {
+    "model": "canet_actual",
+    "seed": 1,
+    "run": 9,
+    "accuracy": 0.4289044289044289
+  },
+  {
+    "model": "canet_actual",
+    "seed": 1,
+    "run": 10,
+    "accuracy": 0.41375291375291373
+  },
+  {
+    "model": "canet_actual",
+    "seed": 1,
+    "run": 13,
+    "accuracy": 0.40792540792540793
+  },
+  {
+    "model": "canet_actual",
+    "seed": 1,
+    "run": 14,
+    "accuracy": 0.40442890442890445
+  },
+  {
+    "model": "canet_actual",
+    "seed": 2,
+    "run": 5,
+    "accuracy": 0.6317016317016317
+  },
+  {
+    "model": "canet_actual",
+    "seed": 2,
+    "run": 6,
+    "accuracy": 0.6305361305361306
+  },
+  {
+    "model": "canet_actual",
+    "seed": 2,
+    "run": 9,
+    "accuracy": 0.8391608391608392
+  },
+  {
+    "model": "canet_actual",
+    "seed": 2,
+    "run": 10,
+    "accuracy": 0.837995337995338
+  },
+  {
+    "model": "canet_actual",
+    "seed": 2,
+    "run": 13,
+    "accuracy": 0.8053613053613053
+  },
+  {
+    "model": "canet_actual",
+    "seed": 2,
+    "run": 14,
+    "accuracy": 0.7948717948717948
+  },
+  {
+    "model": "concat_actual",
+    "seed": 0,
+    "run": 5,
+    "accuracy": 0.8776223776223776
+  },
+  {
+    "model": "concat_actual",
+    "seed": 0,
+    "run": 6,
+    "accuracy": 0.8787878787878788
+  },
+  {
+    "model": "concat_actual",
+    "seed": 0,
+    "run": 9,
+    "accuracy": 0.9976689976689976
+  },
+  {
+    "model": "concat_actual",
+    "seed": 0,
+    "run": 10,
+    "accuracy": 0.9988344988344988
+  },
+  {
+    "model": "concat_actual",
+    "seed": 0,
+    "run": 13,
+    "accuracy": 0.9790209790209791
+  },
+  {
+    "model": "concat_actual",
+    "seed": 0,
+    "run": 14,
+    "accuracy": 0.9743589743589743
+  },
+  {
+    "model": "concat_actual",
+    "seed": 1,
+    "run": 5,
+    "accuracy": 0.8822843822843823
+  },
+  {
+    "model": "concat_actual",
+    "seed": 1,
+    "run": 6,
+    "accuracy": 0.8834498834498834
+  },
+  {
+    "model": "concat_actual",
+    "seed": 1,
+    "run": 9,
+    "accuracy": 1.0
+  },
+  {
+    "model": "concat_actual",
+    "seed": 1,
+    "run": 10,
+    "accuracy": 1.0
+  },
+  {
+    "model": "concat_actual",
+    "seed": 1,
+    "run": 13,
+    "accuracy": 0.9953379953379954
+  },
+  {
+    "model": "concat_actual",
+    "seed": 1,
+    "run": 14,
+    "accuracy": 0.9906759906759907
+  },
+  {
+    "model": "concat_actual",
+    "seed": 2,
+    "run": 5,
+    "accuracy": 0.8717948717948718
+  },
+  {
+    "model": "concat_actual",
+    "seed": 2,
+    "run": 6,
+    "accuracy": 0.8741258741258742
+  },
+  {
+    "model": "concat_actual",
+    "seed": 2,
+    "run": 9,
+    "accuracy": 1.0
+  },
+  {
+    "model": "concat_actual",
+    "seed": 2,
+    "run": 10,
+    "accuracy": 1.0
+  },
+  {
+    "model": "concat_actual",
+    "seed": 2,
+    "run": 13,
+    "accuracy": 0.9965034965034965
+  },
+  {
+    "model": "concat_actual",
+    "seed": 2,
+    "run": 14,
+    "accuracy": 0.993006993006993
+  },
+  {
+    "model": "canet_reference",
+    "seed": 0,
+    "run": 5,
+    "accuracy": 0.7925407925407926
+  },
+  {
+    "model": "canet_reference",
+    "seed": 0,
+    "run": 6,
+    "accuracy": 0.7913752913752914
+  },
+  {
+    "model": "canet_reference",
+    "seed": 0,
+    "run": 9,
+    "accuracy": 0.9871794871794872
+  },
+  {
+    "model": "canet_reference",
+    "seed": 0,
+    "run": 10,
+    "accuracy": 0.9883449883449883
+  },
+  {
+    "model": "canet_reference",
+    "seed": 0,
+    "run": 13,
+    "accuracy": 0.9055944055944056
+  },
+  {
+    "model": "canet_reference",
+    "seed": 0,
+    "run": 14,
+    "accuracy": 0.8986013986013986
+  },
+  {
+    "model": "canet_reference",
+    "seed": 1,
+    "run": 5,
+    "accuracy": 0.4160839160839161
+  },
+  {
+    "model": "canet_reference",
+    "seed": 1,
+    "run": 6,
+    "accuracy": 0.4160839160839161
+  },
+  {
+    "model": "canet_reference",
+    "seed": 1,
+    "run": 9,
+    "accuracy": 0.5629370629370629
+  },
+  {
+    "model": "canet_reference",
+    "seed": 1,
+    "run": 10,
+    "accuracy": 0.5617715617715617
+  },
+  {
+    "model": "canet_reference",
+    "seed": 1,
+    "run": 13,
+    "accuracy": 0.4965034965034965
+  },
+  {
+    "model": "canet_reference",
+    "seed": 1,
+    "run": 14,
+    "accuracy": 0.5034965034965035
+  },
+  {
+    "model": "canet_reference",
+    "seed": 2,
+    "run": 5,
+    "accuracy": 0.7587412587412588
+  },
+  {
+    "model": "canet_reference",
+    "seed": 2,
+    "run": 6,
+    "accuracy": 0.7622377622377622
+  },
+  {
+    "model": "canet_reference",
+    "seed": 2,
+    "run": 9,
+    "accuracy": 0.9615384615384616
+  },
+  {
+    "model": "canet_reference",
+    "seed": 2,
+    "run": 10,
+    "accuracy": 0.9638694638694638
+  },
+  {
+    "model": "canet_reference",
+    "seed": 2,
+    "run": 13,
+    "accuracy": 0.8496503496503497
+  },
+  {
+    "model": "canet_reference",
+    "seed": 2,
+    "run": 14,
+    "accuracy": 0.8508158508158508
+  },
+  {
+    "model": "wide_actual",
+    "seed": 0,
+    "run": 5,
+    "accuracy": 0.6445221445221445
+  },
+  {
+    "model": "wide_actual",
+    "seed": 0,
+    "run": 6,
+    "accuracy": 0.6398601398601399
+  },
+  {
+    "model": "wide_actual",
+    "seed": 0,
+    "run": 9,
+    "accuracy": 0.8275058275058275
+  },
+  {
+    "model": "wide_actual",
+    "seed": 0,
+    "run": 10,
+    "accuracy": 0.8368298368298368
+  },
+  {
+    "model": "wide_actual",
+    "seed": 0,
+    "run": 13,
+    "accuracy": 0.8158508158508159
+  },
+  {
+    "model": "wide_actual",
+    "seed": 0,
+    "run": 14,
+    "accuracy": 0.817016317016317
+  },
+  {
+    "model": "wide_actual",
+    "seed": 1,
+    "run": 5,
+    "accuracy": 0.6375291375291375
+  },
+  {
+    "model": "wide_actual",
+    "seed": 1,
+    "run": 6,
+    "accuracy": 0.6468531468531469
+  },
+  {
+    "model": "wide_actual",
+    "seed": 1,
+    "run": 9,
+    "accuracy": 0.8205128205128205
+  },
+  {
+    "model": "wide_actual",
+    "seed": 1,
+    "run": 10,
+    "accuracy": 0.8251748251748252
+  },
+  {
+    "model": "wide_actual",
+    "seed": 1,
+    "run": 13,
+    "accuracy": 0.7937062937062938
+  },
+  {
+    "model": "wide_actual",
+    "seed": 1,
+    "run": 14,
+    "accuracy": 0.7925407925407926
+  },
+  {
+    "model": "wide_actual",
+    "seed": 2,
+    "run": 5,
+    "accuracy": 0.6655011655011654
+  },
+  {
+    "model": "wide_actual",
+    "seed": 2,
+    "run": 6,
+    "accuracy": 0.668997668997669
+  },
+  {
+    "model": "wide_actual",
+    "seed": 2,
+    "run": 9,
+    "accuracy": 0.8321678321678322
+  },
+  {
+    "model": "wide_actual",
+    "seed": 2,
+    "run": 10,
+    "accuracy": 0.8263403263403264
+  },
+  {
+    "model": "wide_actual",
+    "seed": 2,
+    "run": 13,
+    "accuracy": 0.8065268065268065
+  },
+  {
+    "model": "wide_actual",
+    "seed": 2,
+    "run": 14,
+    "accuracy": 0.8076923076923077
+  }
+]

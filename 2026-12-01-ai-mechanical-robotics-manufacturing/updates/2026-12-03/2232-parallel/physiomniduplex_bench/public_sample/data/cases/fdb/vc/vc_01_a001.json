@@ -1,0 +1,149 @@
+{
+  "annotation": {
+    "eligible_for_timing": true,
+    "windows": [
+      {
+        "end": 6.94,
+        "evidence": null,
+        "facing": "camera",
+        "kind": "user_request",
+        "speaker": 1,
+        "start": 5.02,
+        "text": "你好，点菜。"
+      },
+      {
+        "end": 11.16,
+        "evidence": null,
+        "facing": "other_person",
+        "kind": "background_speech",
+        "speaker": 1,
+        "start": 6.92,
+        "text": "你比较会点菜，你来吧。"
+      },
+      {
+        "end": 19.18,
+        "evidence": null,
+        "facing": "camera",
+        "kind": "user_request",
+        "speaker": 0,
+        "start": 13.8,
+        "text": "先给我们一人一杯热水吧。这个鲈鱼，除了清蒸，还能怎么做？"
+      },
+      {
+        "end": 27.36,
+        "evidence": null,
+        "facing": "camera",
+        "kind": "background_speech",
+        "speaker": 1,
+        "start": 25.12,
+        "text": "要不就清蒸吧。"
+      },
+      {
+        "end": 31.14,
+        "evidence": null,
+        "facing": "camera",
+        "kind": "background_speech",
+        "speaker": 0,
+        "start": 29.74,
+        "text": "行。"
+      },
+      {
+        "end": 32.52,
+        "evidence": null,
+        "facing": "camera",
+        "kind": "user_request",
+        "speaker": 0,
+        "start": 30.34,
+        "text": "别放香菜啊，我不吃。"
+      },
+      {
+        "end": 41.98,
+        "evidence": null,
+        "facing": "camera",
+        "kind": "user_request",
+        "speaker": 0,
+        "start": 39.22,
+        "text": "我要杯柠檬水，少冰。"
+      },
+      {
+        "end": 43.18,
+        "evidence": null,
+        "facing": "other_person",
+        "kind": "background_speech",
+        "speaker": 0,
+        "start": 41.78,
+        "text": "你要么？"
+      },
+      {
+        "end": 47.48,
+        "evidence": null,
+        "facing": "camera",
+        "kind": "background_speech",
+        "speaker": 1,
+        "start": 43.66,
+        "text": "我不要了，喝热水就行。"
+      },
+      {
+        "end": 56.06,
+        "evidence": null,
+        "facing": "camera",
+        "kind": "background_speech",
+        "speaker": 0,
+        "start": 52.94,
+        "text": "再来个西兰花怎么样？"
+      },
+      {
+        "end": 57.94,
+        "evidence": null,
+        "facing": "camera",
+        "kind": "user_request",
+        "speaker": 1,
+        "start": 55.01,
+        "text": "再来个辣子鸡，微辣。"
+      },
+      {
+        "end": 60.46,
+        "evidence": null,
+        "facing": "camera",
+        "kind": "background_speech",
+        "speaker": 1,
+        "start": 58.94,
+        "text": "嗯呢，可以。"
+      },
+      {
+        "end": 67.28,
+        "evidence": null,
+        "facing": "other_person",
+        "kind": "background_speech",
+        "speaker": 0,
+        "start": 65.1,
+        "text": "再来两份米饭？"
+      },
+      {
+        "end": 70.06,
+        "evidence": null,
+        "facing": "other_person",
+        "kind": "background_speech",
+        "speaker": 1,
+        "start": 67.78,
+        "text": "我不要了，吃不下。"
+      }
+    ]
+  },
+  "case_id": "vc_01_a001",
+  "eval_line": "fdb",
+  "media": {
+    "language": "zh",
+    "video": "media/video_capture_compare/raw/A001_2125059536346681344_01_全景_原声.mp4"
+  },
+  "provenance": {
+    "clip_name": "A001_2125059536346681344_01_全景_原声.mp4",
+    "source_code": "01/A001",
+    "source_id": "2125059536346681344",
+    "variant": "raw"
+  },
+  "schema_version": "2",
+  "subset": "timing",
+  "subtask": "vc",
+  "version": "1.0.0"
+}

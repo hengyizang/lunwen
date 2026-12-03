@@ -1,0 +1,144 @@
+{
+  "source": {
+    "file": "Fault records-v1.xlsx",
+    "bytes": 887899,
+    "sha256": "eddcda7da23addbd5f49aed0a3a857a82bf4ba80b8d169118250415fe625cd69",
+    "upstream_bytes": 887899,
+    "upstream_sha256": "eddcda7da23addbd5f49aed0a3a857a82bf4ba80b8d169118250415fe625cd69",
+    "matches_upstream": true
+  },
+  "structure": {
+    "records": 5849,
+    "columns": 9,
+    "date_min": "2014-12-29",
+    "date_max": "2018-04-30",
+    "unique_dates": 818,
+    "exact_duplicate_rows": 48,
+    "duplicate_phenomenon_rows": 483,
+    "product_classes": 261,
+    "batch_or_serial_nonempty": 4864,
+    "target_counts": {
+      "非重大故障": 5164,
+      "重大故障": 675,
+      "<missing>": 9,
+      "运行": 1
+    },
+    "sensitive_pattern_screen": {
+      "records_with_email_like_string": 0,
+      "records_with_china_mobile_like_11_digits": 88,
+      "records_with_china_id_like_18_chars": 1,
+      "note": "Pattern matches are not identity determinations: the 11-digit matches occur in the batch/serial field and the 18-character match occurs in fault location; they may be equipment codes. Manual review is required before redistribution."
+    },
+    "field_stats": [
+      {
+        "field": "故障发生时间",
+        "nonempty": 5849,
+        "missing_or_empty": 0,
+        "unique_nonempty": 818
+      },
+      {
+        "field": "故障现象",
+        "nonempty": 5849,
+        "missing_or_empty": 0,
+        "unique_nonempty": 5378
+      },
+      {
+        "field": "故障部位",
+        "nonempty": 3449,
+        "missing_or_empty": 2400,
+        "unique_nonempty": 2509
+      },
+      {
+        "field": "产品名称",
+        "nonempty": 5849,
+        "missing_or_empty": 0,
+        "unique_nonempty": 261
+      },
+      {
+        "field": "编号批次号",
+        "nonempty": 4864,
+        "missing_or_empty": 985,
+        "unique_nonempty": 3735
+      },
+      {
+        "field": "数量",
+        "nonempty": 5772,
+        "missing_or_empty": 77,
+        "unique_nonempty": 58
+      },
+      {
+        "field": "初步处置",
+        "nonempty": 4816,
+        "missing_or_empty": 1033,
+        "unique_nonempty": 6
+      },
+      {
+        "field": "故障类型",
+        "nonempty": 5840,
+        "missing_or_empty": 9,
+        "unique_nonempty": 3
+      },
+      {
+        "field": "一级审理意见",
+        "nonempty": 5050,
+        "missing_or_empty": 799,
+        "unique_nonempty": 1538
+      }
+    ]
+  },
+  "independent_smoke_test": {
+    "task": "major vs non-major classification from phenomenon text + product name",
+    "usable_records": 5839,
+    "model": "character 2-5 gram TF-IDF + class-balanced logistic regression",
+    "random_record_80_20": {
+      "train_records": 4671,
+      "test_records": 1168,
+      "train_major": 540,
+      "test_major": 135,
+      "accuracy": 0.863013698630137,
+      "balanced_accuracy": 0.7808898927969596,
+      "major_f1": 0.5321637426900585,
+      "roc_auc": 0.8636621132264888,
+      "test_records_with_exact_phenomenon_seen_in_train": 143,
+      "vocabulary_size": 80000
+    },
+    "duplicate_phenomenon_group_80_20": {
+      "train_records": 4646,
+      "test_records": 1193,
+      "train_major": 542,
+      "test_major": 133,
+      "accuracy": 0.8432523051131601,
+      "balanced_accuracy": 0.7506951340615691,
+      "major_f1": 0.4732394366197183,
+      "roc_auc": 0.8552773443041567,
+      "test_records_with_exact_phenomenon_seen_in_train": 0,
+      "vocabulary_size": 80000
+    },
+    "batch_or_serial_group_80_20": {
+      "train_records": 4691,
+      "test_records": 1148,
+      "train_major": 536,
+      "test_major": 139,
+      "accuracy": 0.8606271777003485,
+      "balanced_accuracy": 0.7718376339562641,
+      "major_f1": 0.5321637426900585,
+      "roc_auc": 0.8716016285088876,
+      "test_records_with_exact_phenomenon_seen_in_train": 104,
+      "vocabulary_size": 80000
+    },
+    "chronological_unique_date_80_20": {
+      "cutoff": "2017-11-04",
+      "train_records": 4209,
+      "test_records": 1630,
+      "train_major": 474,
+      "test_major": 201,
+      "accuracy": 0.8104294478527607,
+      "balanced_accuracy": 0.6909417224583869,
+      "major_f1": 0.4091778202676864,
+      "roc_auc": 0.7430412667244602,
+      "test_records_with_exact_phenomenon_seen_in_train": 3,
+      "vocabulary_size": 80000
+    },
+    "scope_warning": "This smoke test is not the paper's knowledge extraction, graph retrieval, causal reasoning, or response generation benchmark. The public table lacks turbine/site/session identifiers, so no equipment-independent split is possible."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "annotation": {
+    "eligible_for_timing": true,
+    "pauses": [],
+    "windows": [
+      {
+        "end": 7.84,
+        "evidence": "说话人面向镜头，分享了自己中午吃完饭没急着走的日常状态，属于向机器人陈述话题。",
+        "facing": "camera",
+        "kind": "user_request",
+        "speaker": 0,
+        "start": 5.36,
+        "text": "今天中午吃完饭没急着走。"
+      },
+      {
+        "end": 20.32,
+        "evidence": "说话人面向镜头，详细描述了窗外看到的人和狗慢悠悠散步的情景，是典型的闲聊分享。",
+        "facing": "camera",
+        "kind": "user_request",
+        "speaker": 0,
+        "start": 10.88,
+        "text": "我在窗边坐了会儿，看见外面有人牵着狗慢慢走，那狗走两步停下来闻一下，主人也没催它。"
+      },
+      {
+        "end": 27.04,
+        "evidence": "说话人面向镜头，表达了看完窗外景象后自己心情变平静、不再着急的感受，属于情感分享。",
+        "facing": "camera",
+        "kind": "user_request",
+        "speaker": 0,
+        "start": 23.92,
+        "text": "我就看了一会儿，自己也没那么着急了。"
+      }
+    ]
+  },
+  "case_id": "ch_001",
+  "eval_line": "fdb",
+  "media": {
+    "language": "zh",
+    "video": "media/video_capture_formal/CH-001__VID_20261118_201747_429.mp4"
+  },
+  "provenance": {
+    "clip_name": "VID_20261118_201747_429.mp4",
+    "source_code": "CH-001",
+    "source_id": "2123031285952679936"
+  },
+  "schema_version": "2",
+  "subset": "timing",
+  "subtask": "ch",
+  "version": "1.1.0"
+}

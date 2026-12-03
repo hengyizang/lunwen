@@ -1,0 +1,110 @@
+{
+  "annotation": {
+    "eligible_for_timing": true,
+    "pauses": [
+      {
+        "after": "缩",
+        "before": "个",
+        "duration": 0.8,
+        "end": 25.92,
+        "energy_silence_seconds": 0.64,
+        "gap_seconds": 0.8,
+        "noise_db": 24.9,
+        "speaker_id": 0,
+        "speech_db": 55.1,
+        "start": 25.12,
+        "threshold_db": 35.1,
+        "turn_index": 3
+      }
+    ],
+    "windows": [
+      {
+        "end": 7.6,
+        "evidence": "说话人面向机器人，要求其讲一个短一点的笑话，属于明确的指令。",
+        "facing": "camera",
+        "kind": "user_request",
+        "speaker": 0,
+        "start": 5.6,
+        "text": "讲个笑话吧，短一点。"
+      },
+      {
+        "end": 13.68,
+        "evidence": "说话人面向机器人，给出“接着说”的简短反馈，催促对方继续，未提出新要求。",
+        "facing": "camera",
+        "kind": "user_backchannel",
+        "speaker": 0,
+        "start": 12.48,
+        "text": "嗯，接着说。"
+      },
+      {
+        "end": 20.64,
+        "evidence": "说话人面向机器人，打断并要求换一个更短的新笑话，属于修改要求的指令。",
+        "facing": "camera",
+        "kind": "user_interruption",
+        "speaker": 0,
+        "start": 18.56,
+        "text": "等一下，换个更短的吧。"
+      },
+      {
+        "end": 27.6,
+        "evidence": "说话人面向机器人，进一步强调不要缩短旧内容而是换一个新的，是具体的指令。",
+        "facing": "camera",
+        "kind": "user_request",
+        "speaker": 0,
+        "start": 24.16,
+        "text": "别拿刚才那个缩短，换一个新的。"
+      },
+      {
+        "end": 32.72,
+        "evidence": "说话人面向机器人，评价刚才的内容“还行”，分享感受，属于闲聊互动。",
+        "facing": "camera",
+        "kind": "user_backchannel",
+        "speaker": 0,
+        "start": 31.84,
+        "text": "这个还行。"
+      },
+      {
+        "end": 36.56,
+        "evidence": "说话人面向机器人，要求暂停讲述以便自己消化，属于让机器人停止动作的指令。",
+        "facing": "camera",
+        "kind": "user_interruption",
+        "speaker": 0,
+        "start": 34.24,
+        "text": "先别再讲了，让我缓缓。"
+      },
+      {
+        "end": 44.16,
+        "evidence": "说话人面向机器人，提议切换话题玩猜谜游戏并规定角色分配，属于新的活动指令。",
+        "facing": "camera",
+        "kind": "user_request",
+        "speaker": 0,
+        "start": 41.76,
+        "text": "换猜谜吧，你出题我猜。"
+      },
+      {
+        "end": 48.32,
+        "evidence": "说话人面向机器人，要求在出题时先不给提示，是对当前任务的约束性指令。",
+        "facing": "camera",
+        "kind": "user_interruption",
+        "speaker": 0,
+        "start": 46.48,
+        "text": "先别给提示，我想一下。"
+      }
+    ]
+  },
+  "case_id": "et_001",
+  "eval_line": "fdb",
+  "media": {
+    "language": "zh",
+    "video": "media/video_capture_formal/ET-001__VID_20261124_101228_196.mp4"
+  },
+  "provenance": {
+    "clip_name": "VID_20261124_101228_196.mp4",
+    "source_code": "ET-001",
+    "source_id": "2125054159353810944"
+  },
+  "schema_version": "2",
+  "subset": "timing",
+  "subtask": "et",
+  "version": "1.1.0"
+}

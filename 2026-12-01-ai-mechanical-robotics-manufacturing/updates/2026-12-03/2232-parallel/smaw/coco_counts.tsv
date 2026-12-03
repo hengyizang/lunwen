@@ -1,0 +1,11 @@
+test	90	149	weld-defect-det,slag inclusion,spatter,undercut
+train_fold_1	2864	4545	weld-defect-det,slag inclusion,spatter,undercut
+train_fold_2	2864	4544	weld-defect-det,slag inclusion,spatter,undercut
+train_fold_3	2864	4548	weld-defect-det,slag inclusion,spatter,undercut
+train_fold_4	2864	4543	weld-defect-det,slag inclusion,spatter,undercut
+train_fold_5	2864	4540	weld-defect-det,slag inclusion,spatter,undercut
+val_fold_1	716	1135	weld-defect-det,slag inclusion,spatter,undercut
+val_fold_2	716	1136	weld-defect-det,slag inclusion,spatter,undercut
+val_fold_3	716	1132	weld-defect-det,slag inclusion,spatter,undercut
+val_fold_4	716	1137	weld-defect-det,slag inclusion,spatter,undercut
+val_fold_5	716	1140	weld-defect-det,slag inclusion,spatter,undercut

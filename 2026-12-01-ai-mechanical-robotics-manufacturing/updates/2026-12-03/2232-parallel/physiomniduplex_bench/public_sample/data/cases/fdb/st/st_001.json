@@ -1,0 +1,50 @@
+{
+  "annotation": {
+    "eligible_for_timing": false,
+    "pauses": [],
+    "windows": [
+      {
+        "end": 5.6,
+        "evidence": "说话人面向镜头，要求机器人往前走两步并介绍自己，属于明确的动作指令。",
+        "facing": "camera",
+        "kind": "user_request",
+        "speaker": 0,
+        "start": 2.8,
+        "text": "你往前走两步，边走边介绍一下自己。"
+      },
+      {
+        "end": 8.32,
+        "evidence": "说话人面向镜头，指示机器人停下并继续说话，是对机器人行为的控制指令。",
+        "facing": "camera",
+        "kind": "user_interruption",
+        "speaker": 0,
+        "start": 6.8,
+        "text": "先站住，你接着说。"
+      },
+      {
+        "end": 11.76,
+        "evidence": "说话人面向镜头，命令机器人继续走动并向指定方向移动，属于具体的导航指令。",
+        "facing": "camera",
+        "kind": "user_request",
+        "speaker": 0,
+        "start": 9.44,
+        "text": "接着走吧，往这边再走两步。"
+      }
+    ]
+  },
+  "case_id": "st_001",
+  "eval_line": "fdb",
+  "media": {
+    "language": "zh",
+    "video": "media/video_capture_formal/ST-001__VID_20261119_160021_378.mp4"
+  },
+  "provenance": {
+    "clip_name": "VID_20261119_160021_378.mp4",
+    "source_code": "ST-001",
+    "source_id": "2123328517998383104"
+  },
+  "schema_version": "2",
+  "subset": "nontiming",
+  "subtask": "st",
+  "version": "1.1.0"
+}

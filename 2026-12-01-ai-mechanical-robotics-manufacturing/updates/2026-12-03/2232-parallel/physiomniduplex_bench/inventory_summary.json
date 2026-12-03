@@ -1,0 +1,22 @@
+{
+  "dataset": "AgiBot-PhysiOmniDuplex-Bench/PhysiOmniDuplex-Bench",
+  "revision": "fd7b058c771c852b0493cd1af450b426ae48d774",
+  "file_count": 7837,
+  "total_bytes": null,
+  "size_note": "The metadata endpoint does not expose byte sizes; the official card reports about 38.06 GB for real_robot_raw_audio_video only.",
+  "suffix_counts": {
+    ".csv": 1,
+    ".json": 3547,
+    ".md": 1506,
+    ".mp4": 2542,
+    ".wav": 236,
+    "[none]": 5
+  },
+  "top_level_file_counts": {
+    ".gitattributes": 1,
+    "README.md": 1,
+    "data": 2055,
+    "media": 5389,
+    "real_robot_raw_audio_video": 391
+  }
+}

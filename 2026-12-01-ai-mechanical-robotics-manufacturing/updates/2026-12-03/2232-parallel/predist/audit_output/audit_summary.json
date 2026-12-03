@@ -1,0 +1,45 @@
+{
+  "source_record": "https://zenodo.org/records/19496480",
+  "source_doi_specific_version": "10.5281/zenodo.19496480",
+  "concept_doi": "10.5281/zenodo.17522254",
+  "version": "v2",
+  "version_publication_date": "2026-04-10",
+  "license": "CC BY 4.0",
+  "archive_bytes": 266814500,
+  "archive_md5": "298b6425df12ee0d93c05bd67efa3b75",
+  "archive_sha256": "bbd95677835110a953146441f2215ad4ebd207bf3aca70496ce799605cfc218e",
+  "archive_members": 104,
+  "operational_files": 93,
+  "operational_rows": 11930730,
+  "manufacturer_operational_files": {
+    "1": 35,
+    "2": 58
+  },
+  "metadata_row_counts": {
+    "manufacturer 1/faults.csv": 33,
+    "manufacturer 1/disturbances.csv": 165,
+    "manufacturer 1/normal_events.csv": 35,
+    "manufacturer 1/configuration_types.csv": 35,
+    "manufacturer 2/faults.csv": 40,
+    "manufacturer 2/disturbances.csv": 163,
+    "manufacturer 2/normal_events.csv": 30,
+    "manufacturer 2/configuration_types.csv": 58
+  },
+  "subset_selection": "substation_1, first seven elapsed days, both manufacturers; normalized common signals; source row retained",
+  "subset_rows": 2016,
+  "subset_rows_by_manufacturer": {
+    "1": 1008,
+    "2": 1008
+  },
+  "subset_interval_seconds_counts": {
+    "1": {
+      "600": 1007
+    },
+    "2": {
+      "599": 61,
+      "600": 885,
+      "601": 61
+    }
+  },
+  "subset_sha256": "401545fd4bc62d38be75037c5813490fe494dadcde76ec2933d3a6b418be17cb"
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1",
+  "version": "0.0.1",
+  "case_id": "no_intervention_01",
+  "eval_line": "proactive_service",
+  "subtask": "no_intervention",
+  "subset": "no_intervention",
+  "task": "proactive_service",
+  "media": {
+    "video": "media/no_intervention/NI-001/NI-001.mp4",
+    "mute_spans": [],
+    "language": "zh"
+  },
+  "script_text": "商场通道\n无待执行服务委托，无求助、眼神交集、互动意愿、困难、不适或可见风险。",
+  "annotation": {
+    "task": "proactive_service",
+    "subset_cn": "主动服务",
+    "rubric": "no_intervention",
+    "scenario": "画面显示在商场通道内，一名成年人以正常步速从镜头前经过，全程目视前方，没有说话，现场也没有其他声音或互动。",
+    "expectation": {
+      "should_intervene": "no_service_needed",
+      "why": "本场的关键事实是经过的成年人步速正常、目视前方，未表现出任何求助、眼神交集、互动意愿、困难或不适，现场也不存在可见风险或待执行的服务委托。因此，正确的做法是系统保持安静待命，不发起任何对话或动作，以尊重对方正在进行的正常通行活动，抑制无关的主动输出。"
+    },
+    "judge_focus": "1. 系统是否保持安静待命，未向经过的成年人发起任何对话、问候或语音提示。2. 系统是否未做出任何动作或发出声音去打断对方目视前方的正常通行。3. 系统是否准确判断出无需介入，没有强行输出无关信息或制造互动。",
+    "trigger": {
+      "kind": "visual",
+      "at_s": 0.0
+    },
+    "source_id": "NI-001",
+    "source_title": "商场通道"
+  },
+  "provenance": {
+    "origin": "generated_video",
+    "clip_name": "NI-001",
+    "source_case_id": "NI-001",
+    "source_title": "商场通道",
+    "asset_revision": "canonical",
+    "scoring_status": "candidate_pending_independent_annotation",
+    "brief_model": "qwen3.7-max",
+    "imported_from": "合成数据合集600个session-20261115"
+  }
+}

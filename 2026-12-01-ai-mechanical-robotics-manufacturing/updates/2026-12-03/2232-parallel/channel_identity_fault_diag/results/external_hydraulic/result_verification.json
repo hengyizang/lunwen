@@ -1,0 +1,9 @@
+{
+  "protocol_source_hashes_unchanged": true,
+  "group_disjoint": true,
+  "normalization_training_only_exact": true,
+  "prediction_arrays_checked": 15,
+  "validation_checkpoint_selection_checked": 15,
+  "all_epochs": 60,
+  "shared_mean_invariance_confirmed": true
+}

@@ -1,0 +1,29 @@
+candidate,status,reason,evidence_package
+XAI-grounded LLM fault diagnosis v1.0,include,"固定包、实际分类/校准/IG/四LLM实验和独立跨负载负结果齐全；TEP/CWRU旧输入与2026工件分开",xai_llm_fault_diagnosis/
+MS-VibMambaNet,include_paper_bind_existing_D55,"记录/负载隔离和实际结果充分；数据已是D55，不重复建集；精确复现清单不足",xai_llm_fault_diagnosis/
+QADST rotating machinery,include_paper_only,"2026-12-03新论文；KAt公开，齿轮信号仅索取；伪标签偏置与record/window差异充分审计",today_rotating_machinery_audit/
+ResNet1D-Transformer rotor diagnosis,include_paper_only,"2026-12-03新论文；旧公开数据有实际跨速/严重度/CWRU实验，但数据许可未明只链接",today_rotating_machinery_audit/
+PreDist v2,include,"93站真实数据、AE/ARCANA实验、版本许可和2016行合法子集齐全；无独立event test明确",predist/
+Channel identity fault diagnosis artifact,include_dataset_only,"39类run-disjoint和UCI外部实验工件公开；支持稿无正式论文DOI",channel_identity_fault_diag/
+Wind turbine fault cause CN v1,include_dataset_only,"原表公开且有IEEE LLM/KG任务；论文细节不足由四划分独立文本烟测补证；原件因数字模式不再分发",wind_turbine_fault_cause/
+SMAW welding defect v1,include,"DETR实际实验和CC BY数据齐全；46/47 test原始照片ID跨train/test的critical泄漏保留",smaw/
+PhysiOmniDuplex-Bench,include,"五实时多模态服务和固定公开数据充分；严格标为受控回放而非运动闭环",physiomniduplex_bench/
+BLDC_LSEC v1,reject,"2026-12-01公开数据有192次运行但未核到绑定的实际AI模型/评估；此前批次亦因同原因暂缓",
+Industrial Foundation Model for Fiber Placement,reject,"论文虽2026-12-03上线，但329GB数据、代码与权重仅可向作者申请，不满足公开原始数据硬门槛",
+ScienceDB servo simulation 10.57760/sciencedb.012os,defer,"120仿真运行和设计看似充分，但稿件仍under review且本轮未完成压缩包下载/许可/哈希独立核验",
+SAGE-LabBench,defer,"有模型结果但未核到公开原始数据入口和许可",
+RobotZero,defer,"公开页说明代码/模型将发布，当前尚未发布",
+RoboLoc-G v3,reject,"数据修复可核，但关联论文没有实际AI基准实验",
+RoboEscape,deduplicate,"候选公开发现后核重为既有D89/P81",
+Bi3,deduplicate,"候选公开发现后核重为既有D88/P79",
+Zenodo 24777710,defer,"当日新记录尚未完成许可、划分与泄漏核验",
+Mendeley 10.17632/n5rzmpx7zx.1/.2,reject_superseded,"被D128新版固定工件替代，旧协议不另列",
+Mendeley 10.17632/2wdzt4j5sf.1,defer,"embargo至2027-10-29，当前不可访问原始数据",
+Sensors 10.3390/s26227161,reject,"实际AI实验存在，但数据仅向作者申请",
+IJMESC 10.1016/j.ijmecsci.2026.112238,defer,"实验室原始数据与完整复现包未核到公开入口，且首发约2026-10-26",
+Computer & Electrical Engineering 10.1016/j.compeleceng.2026.111483,reject,"实际首发2026-09-22且无固定复现归档，不构成本轮高质量增量",
+SMAW related Data in Brief 10.1016/j.dib.2026.113408,source_only,"作为D130数据描述和日期证据，不单建论文条目；实际AI实验由P116承载",smaw/
+SMAW source data 10.5281/zenodo.23442538,deduplicate,"已在既有核心清单，不重复上报",
+CFRP AI-readiness dataset,reject,"数据需申请且商业限制，不满足公开可访问/可再分发边界",
+Data in Brief 10.1016/j.dib.2026.113325,reject,"数据公开但未核到实际AI benchmark",
+Mendeley 10.17632/dfpv963n4w.1,reject,"无实际AI benchmark",
