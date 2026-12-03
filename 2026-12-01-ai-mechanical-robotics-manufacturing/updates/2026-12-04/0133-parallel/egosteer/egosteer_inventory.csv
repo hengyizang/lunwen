@@ -1,0 +1,9 @@
+fixed_commit,subset,episodes,frames,hours_at_30hz,current_tree_files,current_tree_bytes,media_coverage,labels_license,source_media_license_or_terms
+ebdc4cb39ab3d729548e57cd19a69ce9577a4017,ego4d,584042,13770599,127.505546,175,14655293676,labels-only,CC BY-NC 4.0,Ego4D custom agreement
+ebdc4cb39ab3d729548e57cd19a69ce9577a4017,egocentric_100k,1952994,869292000,8049.000000,6523,885194550153,RGB included,CC BY 4.0,Apache-2.0
+ebdc4cb39ab3d729548e57cd19a69ce9577a4017,egocentric_10k,194225,47860714,443.154759,356,33469557835,labels-only,CC BY 4.0,Apache-2.0
+ebdc4cb39ab3d729548e57cd19a69ce9577a4017,egodex,147588,37061953,343.166231,276,25836890080,labels-only,CC BY-NC 4.0,CC BY-NC-ND 4.0
+ebdc4cb39ab3d729548e57cd19a69ce9577a4017,epic_kitchens,108077,4936621,45.709454,56,4234901357,labels-only,CC BY-NC 4.0,CC BY-NC 4.0
+ebdc4cb39ab3d729548e57cd19a69ce9577a4017,holoassist,11426,1148545,10.634676,19,873815685,labels-only,CDLA-Permissive-2.0,CDLA-Permissive-2.0
+ebdc4cb39ab3d729548e57cd19a69ce9577a4017,oakink2,887,169881,1.572972,12,120662766,labels-only,CC BY-SA 4.0,CC BY-SA 4.0
+ebdc4cb39ab3d729548e57cd19a69ce9577a4017,taco,1977,304054,2.815315,13,217185906,labels-only,CC BY-SA 4.0,CC BY-SA 4.0

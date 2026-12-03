@@ -1,0 +1,10 @@
+candidate,decision,reason
+SimSure-100K,纳入D139/P129,固定公开数据、逐对象许可、三组真实AI实验；保留paper/release统计冲突
+AeroPartBench,纳入P128,九模型双基准及部件级误差实验；数据版本/许可冲突故不新增D
+3D-ADAM,纳入D140/P130（历史漏收）,物理工件、固定公开版本、CC BY-NC-SA、真实异常检测基准与代表样本
+The Hidden Adapter,纳入P131（旧数据+新审计）,约19700模型和26/26表复算；揭示complete-test统计量信息访问
+Statistical model distillation,纳入P132,GPL生成器、冻结合成协议、90 runs与seed42015最小生成复现
+EgoSteer-Egocentric,纳入D141/P133（实质数据更新）,固定移动main完整tree；公开8源规模大幅扩充且有实机实验
+AfterMath,暂缓,过滤后54572-clip语料及精确split manifest未公开
+Driving Events Dataset / 2612.01717,暂缓,官方单驾驶员三趟与论文三驾驶员/LODO描述冲突
+SUDA-400K,暂缓,manual gated、无许可证、视觉数量仍为计划值

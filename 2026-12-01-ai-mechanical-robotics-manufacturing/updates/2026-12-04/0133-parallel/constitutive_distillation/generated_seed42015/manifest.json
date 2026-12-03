@@ -1,0 +1,114 @@
+{
+  "truth_class": "VEVP",
+  "observation_root_seed": 42015,
+  "posterior_kind": "latent",
+  "measurement_grid_method": "spline_gradient_adaptive",
+  "configuration_source": "/workspace/scratch/eb8d67226e26/mechanical_0133/zenodo_24712444/extracted/Atharvapotnis-UQInModelDiscovery_GSM-efd4b43/configs/measurement_grid/spline_adaptive.yaml",
+  "observation_noise_streams": "independent SeedSequence-spawned stream per protocol curve",
+  "coordinate_contract": {
+    "calibration_and_gp": "gp_training_indices (70% zone-stratified)",
+    "held_out_diagnostics": "held_out_indices (30%)",
+    "gp_posterior_and_nf": "measurement_indices (100%)"
+  },
+  "curves": [
+    {
+      "curve": "T1",
+      "file": "T1_measurement_grid.npz",
+      "observation_stream_index": 0,
+      "integration_points": 204,
+      "measurement_points": 174,
+      "gp_training_points": 122,
+      "held_out_points": 52,
+      "posterior_query_points": 174,
+      "nf_training_points": 174
+    },
+    {
+      "curve": "T2",
+      "file": "T2_measurement_grid.npz",
+      "observation_stream_index": 1,
+      "integration_points": 992,
+      "measurement_points": 333,
+      "gp_training_points": 233,
+      "held_out_points": 100,
+      "posterior_query_points": 333,
+      "nf_training_points": 333
+    },
+    {
+      "curve": "T3",
+      "file": "T3_measurement_grid.npz",
+      "observation_stream_index": 2,
+      "integration_points": 417,
+      "measurement_points": 249,
+      "gp_training_points": 174,
+      "held_out_points": 75,
+      "posterior_query_points": 249,
+      "nf_training_points": 249
+    },
+    {
+      "curve": "T4",
+      "file": "T4_measurement_grid.npz",
+      "observation_stream_index": 3,
+      "integration_points": 179,
+      "measurement_points": 167,
+      "gp_training_points": 117,
+      "held_out_points": 50,
+      "posterior_query_points": 167,
+      "nf_training_points": 167
+    },
+    {
+      "curve": "T5_virgin_R1_0p05s",
+      "file": "T5_virgin_R1_0p05s_measurement_grid.npz",
+      "observation_stream_index": 4,
+      "integration_points": 341,
+      "measurement_points": 221,
+      "gp_training_points": 155,
+      "held_out_points": 66,
+      "posterior_query_points": 221,
+      "nf_training_points": 221
+    },
+    {
+      "curve": "T5_virgin_R2_0p2s",
+      "file": "T5_virgin_R2_0p2s_measurement_grid.npz",
+      "observation_stream_index": 5,
+      "integration_points": 101,
+      "measurement_points": 79,
+      "gp_training_points": 55,
+      "held_out_points": 24,
+      "posterior_query_points": 79,
+      "nf_training_points": 79
+    },
+    {
+      "curve": "T5_virgin_R3_0p75s",
+      "file": "T5_virgin_R3_0p75s_measurement_grid.npz",
+      "observation_stream_index": 6,
+      "integration_points": 43,
+      "measurement_points": 41,
+      "gp_training_points": 29,
+      "held_out_points": 12,
+      "posterior_query_points": 41,
+      "nf_training_points": 41
+    },
+    {
+      "curve": "T5_virgin_R4_3s",
+      "file": "T5_virgin_R4_3s_measurement_grid.npz",
+      "observation_stream_index": 7,
+      "integration_points": 71,
+      "measurement_points": 62,
+      "gp_training_points": 43,
+      "held_out_points": 19,
+      "posterior_query_points": 62,
+      "nf_training_points": 62
+    },
+    {
+      "curve": "T5_virgin_R5_12s",
+      "file": "T5_virgin_R5_12s_measurement_grid.npz",
+      "observation_stream_index": 8,
+      "integration_points": 129,
+      "measurement_points": 68,
+      "gp_training_points": 48,
+      "held_out_points": 20,
+      "posterior_query_points": 68,
+      "nf_training_points": 68
+    }
+  ]
+}

@@ -826,3 +826,39 @@ KPGNet以自适应小波、GCN类语义图和类别投影在HUST/CWRU十二个�
 六种coding agents在224个公开item、两个模拟器和三个时限下各运行一次，公开产物正好为8,064个agent/item/engine/budget session，最高综合分43/100。论文的超过14,000 sessions还包括不公开的私有split，不能与公开规模混写；每个cell只有一次，也不能声称随机重复。输入与evaluator-only ground truth分离较严格，但数据沿用多种上游许可，agent输出仅research use，本批因此只保存审计与官方入口。
 
 2026-12-01 · [arXiv v1](https://arxiv.org/abs/2612.00957v1) · [公开benchmark](https://huggingface.co/datasets/RoboSimReady/benchmark) · [证据包](../updates/2026-12-04/0035-parallel/robosimready/)
+
+## P128 · AeroPartBench：全局气动误差会稀释小部件误差并抵消局部力
+
+九个代理模型在DrivAerStar/DrivAerML上逐部件复核后，轮部压力RMSE比全车表面高21–79%，而DrivAerML只有4.3–17.3%的cellwise绝对阻力误差残留为净阻力误差。定向wheel guidance让Transolver/PointNet的轮压误差下降2.58–2.86%、轮力误差下降3.68–4.97%。DrivAerStar继续研究复用了已检查的1,400辆测试车；DrivAerML固定权重外测才是更严格的迁移证据。两个数据入口又存在许可、公开覆盖和当前版本冲突，本轮只增论文条目。
+
+2026-12-02 · [arXiv v1](https://arxiv.org/abs/2612.04313v1) · [证据包](../updates/2026-12-04/0133-parallel/aeropartbench/)
+
+## P129 · SimSure：行为保证比“可加载进模拟器”更严格，但发布统计尚未对齐
+
+SimSure在200资产人工基准上precision/recall/F1为88/96/92%；以22,127个关节资产训练后，在850个未见对象上joint accuracy为19%（最佳基线8%）。三项机器人任务各用300对象×20次专家尝试训练、30个未见对象测试，策略成功45/18/11%。论文的104,904对象/26,076 articulated与双仓实际106,687/24,652不一致，且精确训练/测试ID未发布；公开viewer的`train`只是存储split。
+
+2026-12-02 · [arXiv v1](https://arxiv.org/abs/2612.04156v1) · [数据](https://huggingface.co/collections/3dailab/simsure) · [证据包](../updates/2026-12-04/0133-parallel/simsure/)
+
+## P130 · 3D-ADAM：实体制造工件的RGB+3D异常检测，目录打包仍需工件清单
+
+14,120次扫描来自217个独立3D打印工件和四种工业深度传感器。PatchCore的2D image/pixel AUROC为0.962/0.865，RGB+3D基准为0.976/0.842；纯3D模型明显更弱。论文称按物理工件划分防止多视角泄漏，但当前prepared树的`validation/good`和ground-truth布局不能透明复建论文60:40缺陷工件划分。共享CAD、制造和传感域也不能外推为未见几何或设备泛化。
+
+数据2025-05公开 · [arXiv v2](https://arxiv.org/abs/2507.07838v2) · [DOI](https://doi.org/10.1109/ICRA57385.2026.11697283) · [证据包](../updates/2026-12-04/0133-parallel/3d_adam/)
+
+## P131 · Hidden Adapter：标准化本身可能偷偷使用整份目标测试集
+
+约19,700个模型覆盖12种UDA、5种source-free和8种TTA。在Paderborn FD上，仅把整份target-test自身均值/方差换成source-train统计量，四种UDA的macro-F1平均下降14.8点；类排序流下BN/TENT由70.3降到33.7/33.4。这里不是标签泄漏，而是Level-3 transductive information access。CC BY 4.0工件的26/26表已复算一致，但Paderborn旧原始信号仍按CC BY-NC处理。
+
+2026-12-02 · [arXiv v1](https://arxiv.org/abs/2612.03549v1) · [Zenodo](https://doi.org/10.5281/zenodo.24744534) · [证据包](../updates/2026-12-04/0133-parallel/hidden_adapter/)
+
+## P132 · 本构模型统计蒸馏：结构可恢复不等于参数可辨识
+
+精确GP、IAF normalizing flow和Wasserstein-1 critic在五类合成本构、九个试验、共90 runs上识别模型结构：E/VE/EVP为10/10，VEEP为9/10。但VEVP中`g_MW`和`H_iso`的95%覆盖仅22%和54%，说明响应拟合好并不保证参数可信。本批用GPL生成器和seed42015实际生成9条曲线、2,477积分点及976/418 GP训练/留出点；A100级完整NF未运行。
+
+2026-12-01 · [arXiv v1](https://arxiv.org/abs/2612.02550v1) · [Zenodo](https://doi.org/10.5281/zenodo.24712444) · [证据包](../updates/2026-12-04/0133-parallel/constitutive_distillation/)
+
+## P133 · EgoSteer：公开数据扩至300万episode，但仍不是论文完整12源语料
+
+当前固定移动main含3,001,216 episodes、974,544,367 frames、8源和约9,023.56小时。论文的Qwen3-VL-2B+flow action expert+DINOv3 world-model在10任务×10次实机试验中，scratch/3K/6K/9.6K为30/40/43/60%，同任务EgoSteer/Being-H0.5/π0.5为74/39/22%。公开包缺论文4个来源、固定规模样本清单及逐trial outcome；规模实验还同时改变steps、GPU和global batch。随机episode拆分会泄漏同`source_media`，应按源媒体分组。
+
+论文2026-06首发、10月v2 · [arXiv v2](https://arxiv.org/abs/2607.09701v2) · [当前数据](https://huggingface.co/datasets/EgoSteer/EgoSteer-Egocentric) · [证据包](../updates/2026-12-04/0133-parallel/egosteer/)

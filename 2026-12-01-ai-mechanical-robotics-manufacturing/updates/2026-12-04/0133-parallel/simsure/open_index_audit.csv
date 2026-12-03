@@ -1,0 +1,17 @@
+metric,value,unit,note
+fixed_revision,a7e484df4163182fa480ad1bc8e35a19c6c99d41,commit,public repository
+index_sha256,95107bf0730b1f8f60e905a0f08bd309ee295905411fcdc078a666180956dd1e,sha256,official index.parquet downloaded from fixed revision
+open_objects,85879,objects,index rows
+open_articulated,19585,objects,index articulated=true
+CC-BY-4.0,60238,objects,per-asset license
+CC-BY-NC-SA-4.0,13387,objects,per-asset license
+CC-BY-NC-4.0,12083,objects,per-asset license
+CC0-1.0,171,objects,per-asset license
+terms_objects,20808,objects,gated official repository
+terms_articulated,5067,objects,gated official repository
+release_total,106687,objects,open plus terms repositories
+release_articulated,24652,objects,open plus terms repositories
+paper_total,104904,objects,paper-reported; not reconciled with release
+paper_articulated,26076,objects,paper-reported; not reconciled with release
+paper_joints,45020,movable joints,paper-reported; release card has no matching total
+

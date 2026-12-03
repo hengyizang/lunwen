@@ -1,0 +1,3 @@
+id,change,evidence,risk
+D02,固定冻结revision并分离5.577TB原始归档、2.811TB仓库存储与31MB浏览parquet；重写split,HF fixed revision 7e44523d... + README + datasets-server size,原条目把上传进度revision当正式版本
+P01,撤回按任务/平台划分可检验迁移的表述,val/test仅从RoboTwin同任务池预留；RoboDojo全部train,同任务随机轨迹留出会高估迁移
