@@ -796,3 +796,33 @@ Neso-27B在LIBERO-Spatial为70.6%，由18,249条成功轨迹蒸馏并继续RL的
 固定session留出比较colour-only、ungated、random-mask和幅值门控Splatfacto-depth。primary support/all-valid ToF MAE显示ungated为118.1±4.0/260.2±2.9 mm，而gate 0.15为126.6±2.0/389.0±3.9 mm，不能声称幅值门控普遍改善几何。训练与评估是同一工作空间和同一设备链，3304帧联合位姿精化还含held-out loop/ICP边；无checkpoints，本批2732项校验只证明数值包内部一致。
 
 2026-12-02 · [Zenodo v1.0](https://doi.org/10.5281/zenodo.24755681) · [证据包](../updates/2026-12-03/2342-parallel/phone_tof/)
+
+## P123 · Festo预测维护：随机行高分在完整run留出后明显回落
+
+四个方向段以RF/GB做故障分类与压力回归。作者同时报告85/15随机行与run-wise nested CV：`forward_CB` 的RF准确率由89.2%降到62.1%，且分组结果标准差达26.0pp，直接暴露同一recording run跨集合带来的高估。数据只有单台Festo MPS500、最多16个run/段，压力还可能充当block proxy。作者数据入口未选择许可证，故本批只记录链接和审计，不复制原始CSV。
+
+2026-12-01 VoR · [论文](https://doi.org/10.3390/machines14121427) · [证据包](../updates/2026-12-04/0035-parallel/mechanical_papers/)
+
+## P124 · KPGNet：跨速度接近98%，但仍是同轴承/同台架窗口验证
+
+KPGNet以自适应小波、GCN类语义图和类别投影在HUST/CWRU十二个跨速度任务上达到98.12%/98.45%，5dB噪声下为92.73%/93.13%。目标速度不进入训练或checkpoint选择，但源域内部仍把同一recording的1024点窗口随机拆成80/20；HUST不同速度还可能来自同一只bearing。因此结果支持跨速度，不支持跨轴承或跨设备。论文给出十个clean seed和超参数，却没有代码、固定窗清单、预测或运行日志。
+
+2026-12-02 Article in Press · [论文](https://doi.org/10.1186/s13634-026-01386-0) · [证据包](../updates/2026-12-04/0035-parallel/mechanical_papers/)
+
+## P125 · ExtremeDrivingIRL：开放真实极限驾驶记录，划分单位必须是事件/赛道
+
+数据包含20个原始recording、119万原始行与230,237×61的处理表。K-means+Voronoi用车辆和驾驶员特征区分漂移/非漂移达96.8%；关联IEEE Access工作用LSTM+MLP提前200ms预测，准确率94.4%并检查跨赛道稳健性。连续采样行并非独立试验，任何随机时间行或重叠窗拆分都会造成强泄漏；应按事件、赛道和driver–vehicle configuration留出。Zenodo包为CC BY 4.0，但没有冻结完整模型训练代码。
+
+数据2026-12-03开放 · [数据](https://doi.org/10.5281/zenodo.24283333) · [论文](https://doi.org/10.1016/j.robot.2026.105692) · [证据包](../updates/2026-12-04/0035-parallel/extreme_driving_irl/)
+
+## P126 · NavOCR：当前test修正了13个重复框，论文仍绑定旧v1.0
+
+论文使用v1.0的1,554图/1,695框；当前main标为v1.0.1并删去13个重复框，剩1,682框。相同15k训练图只改变自动标签源时，PP-YOLOE的AP@0.25为0.827，对照LLM标签0.693；304图文本选择中生成器F1为0.696，最佳Qwen3.5为0.426。公开304图是检测集子集，不是额外独立样本；15k网页训练图没有发布，因此完整数据生成不可复现，公开test又没有隐藏划分。
+
+2026-12-02 · [arXiv v1](https://arxiv.org/abs/2612.03322v1) · [当前数据](https://huggingface.co/datasets/ML2/navocr-testsets) · [证据包](../updates/2026-12-04/0035-parallel/navocr/)
+
+## P127 · RoboSimReady：公开8,064个session，不等于论文全部>14,000次运行
+
+六种coding agents在224个公开item、两个模拟器和三个时限下各运行一次，公开产物正好为8,064个agent/item/engine/budget session，最高综合分43/100。论文的超过14,000 sessions还包括不公开的私有split，不能与公开规模混写；每个cell只有一次，也不能声称随机重复。输入与evaluator-only ground truth分离较严格，但数据沿用多种上游许可，agent输出仅research use，本批因此只保存审计与官方入口。
+
+2026-12-01 · [arXiv v1](https://arxiv.org/abs/2612.00957v1) · [公开benchmark](https://huggingface.co/datasets/RoboSimReady/benchmark) · [证据包](../updates/2026-12-04/0035-parallel/robosimready/)

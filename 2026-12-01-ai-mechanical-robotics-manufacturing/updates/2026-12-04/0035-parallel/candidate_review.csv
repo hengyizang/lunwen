@@ -1,0 +1,15 @@
+candidate,domain,status,reason,primary_evidence
+ExtremeDrivingIRL,机器人,include D136/P125,新开放真实原始/处理数据且有K-means+Voronoi与LSTM+MLP实际实验；连续时序需事件/赛道分组,https://zenodo.org/records/24283333
+NavOCR,机器人,include D137/P126,公开CC BY-NC测试集、双版本标注可核验且有检测/文本选择/定位/建图实验,https://arxiv.org/abs/2612.03322v1
+RoboSimReady,机器人,include D138/P127,224公开item与8064公开session固定；许可按来源且日志仅research use,https://arxiv.org/abs/2612.00957v1
+Festo predictive maintenance,机械,include P123 only,run-wise nested CV暴露随机行高估；数据无许可证所以不建D/不复制,https://doi.org/10.3390/machines14121427
+KPGNet,机械,include P124 only,十二个跨速度任务和十个seed可核；源域窗口随机拆分且数据许可未核清,https://doi.org/10.1186/s13634-026-01386-0
+EmbodiVerse,机器人,defer,固定v1.0.0为100任务而当前未正式main为98；无独立数据许可正文,https://arxiv.org/abs/2612.04362v1
+SomaWAM / EgoCo / Robots Last Exam / ActiveBench / DexUnison,机器人,defer,论文实验已公开但目标数据/场景/代码仍为soon或will release,https://arxiv.org/
+Paderborn cross-bearing leakage audit,机械,defer,随机窗与LOBO反差很有价值但归档只有PDF且镜像许可与Paderborn官方CC BY-NC冲突,https://zenodo.org/records/24774108
+TESISBOT,智能制造,defer,Zenodo CC BY 4.0与包内no-license冲突且无独立rubric/held-out,https://doi.org/10.5281/zenodo.24765770
+Soundboard multimodal dataset,智能制造,defer,许可/DOI/full-image覆盖冲突且没有公开论文结果,https://doi.org/10.5281/zenodo.24704488
+PRESS-AD / SF-DST / SelectIAD,智能制造,defer,结果充分但当前代码/固定运行产物或关键复现配置未公开,https://arxiv.org/
+Rock UCS PGML,机械,exclude,逐样本用真实UCS选择最优经验式导致目标泄漏,https://doi.org/10.32604/rimni.2026.085914
+Bi-level Pareto feature selection,机械,exclude this increment,旧preproof仅最终排版更新且仍是窗口/样本随机划分,https://doi.org/10.1016/j.rineng.2026.112528
+AI×机电本轮候选,机电一体化,no addition,两篇为P113/P114重复；其余缺公开原始数据/固定实现或并非AI实验,https://doi.org/10.3390/pr14233921

@@ -1,0 +1,367 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "NavOCR-TestSets",
+  "description": "Test sets for navigation-relevant text detection, introduced in 'NavOCR: A Dataset Generator for Navigation-Relevant Text Detection in Mobile Robots' (NeurIPS 2026 Evaluations & Datasets Track). Detection Benchmark: 1,554 street and mall images with 1,682 hand-drawn boxes (COCO). Text Selection Benchmark: a 304-image subset with hand-written lists of navigation-relevant strings. Faces are blurred and all metadata removed.",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "url": "https://huggingface.co/datasets/ML2/navocr-testsets",
+  "version": "1.0.1",
+  "datePublished": "2026-11-04",
+  "citeAs": "NavOCR: A Dataset Generator for Navigation-Relevant Text Detection in Mobile Robots. NeurIPS 2026 Evaluations & Datasets Track.",
+  "keywords": [
+    "scene text detection",
+    "OCR",
+    "robot navigation",
+    "signboards",
+    "Korean"
+  ],
+  "inLanguage": [
+    "ko",
+    "en"
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "repo",
+      "name": "repo",
+      "description": "The Hugging Face git repository.",
+      "contentUrl": "https://huggingface.co/datasets/ML2/navocr-testsets",
+      "encodingFormat": "git+https",
+      "sha256": "https://github.com/mlcommons/croissant/issues/80"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "detection-annotations",
+      "name": "detection-annotations",
+      "description": "Detection Benchmark ground truth in COCO format (1,554 images, 1,682 boxes).",
+      "contentUrl": "https://huggingface.co/datasets/ML2/navocr-testsets/resolve/main/detection_benchmark/instances_test.json",
+      "encodingFormat": "application/json",
+      "sha256": "bf222b8a59ecb2a002a0771fc0084fe503dec44e5a2943ab96444269d9129690"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "detection-image-entries",
+      "name": "detection-image-entries",
+      "description": "Same file as detection-annotations, read for its 'images' list.",
+      "contentUrl": "https://huggingface.co/datasets/ML2/navocr-testsets/resolve/main/detection_benchmark/instances_test.json",
+      "encodingFormat": "application/json",
+      "sha256": "bf222b8a59ecb2a002a0771fc0084fe503dec44e5a2943ab96444269d9129690"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "detection-images",
+      "name": "detection-images",
+      "description": "Detection Benchmark images.",
+      "encodingFormat": "image/jpeg",
+      "includes": "detection_benchmark/images/*",
+      "containedIn": {
+        "@id": "repo"
+      }
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "text-selection-gt",
+      "name": "text-selection-gt",
+      "description": "Text Selection Benchmark ground truth, one line per image: name, {sign text}, {place names from open map resources}, {translations}.",
+      "contentUrl": "https://huggingface.co/datasets/ML2/navocr-testsets/resolve/main/text_selection_benchmark/text_string_label.txt",
+      "encodingFormat": "text/plain",
+      "sha256": "d284d3692f5b2736259a1f747c290fb782af2755f18d0fdb0fce6ea0b48fc6d1"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "text-selection-images",
+      "name": "text-selection-images",
+      "description": "Text Selection Benchmark images (subset of Detection Benchmark).",
+      "encodingFormat": "image/jpeg",
+      "includes": "text_selection_benchmark/images/*",
+      "containedIn": {
+        "@id": "repo"
+      }
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "detection_images",
+      "name": "detection_images",
+      "description": "Images of detection-images.",
+      "key": {
+        "@id": "detection_images/file_name"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "detection_images/file_name",
+          "name": "file_name",
+          "description": "Image file name.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "detection-images"
+            },
+            "extract": {
+              "fileProperty": "filename"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "detection_images/image",
+          "name": "image",
+          "description": "Image content.",
+          "dataType": "sc:ImageObject",
+          "source": {
+            "fileSet": {
+              "@id": "detection-images"
+            },
+            "extract": {
+              "fileProperty": "content"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "detection_image_info",
+      "name": "detection_image_info",
+      "description": "COCO image entries of the Detection Benchmark ground truth.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "detection_image_info/id",
+          "name": "id",
+          "description": "COCO image id.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "detection-image-entries"
+            },
+            "extract": {
+              "jsonPath": "$.images[*].id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "detection_image_info/file_name",
+          "name": "file_name",
+          "description": "Image file name.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "detection-image-entries"
+            },
+            "extract": {
+              "jsonPath": "$.images[*].file_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "detection_image_info/width",
+          "name": "width",
+          "description": "Width in pixels.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "detection-image-entries"
+            },
+            "extract": {
+              "jsonPath": "$.images[*].width"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "detection_image_info/height",
+          "name": "height",
+          "description": "Height in pixels.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "detection-image-entries"
+            },
+            "extract": {
+              "jsonPath": "$.images[*].height"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "detection_boxes",
+      "name": "detection_boxes",
+      "description": "Navigation-relevant text boxes (COCO annotations, single category 'navigation-oriented-text').",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "detection_boxes/id",
+          "name": "id",
+          "description": "Annotation id.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "detection-annotations"
+            },
+            "extract": {
+              "jsonPath": "$.annotations[*].id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "detection_boxes/image_id",
+          "name": "image_id",
+          "description": "COCO image id the box belongs to.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "detection-annotations"
+            },
+            "extract": {
+              "jsonPath": "$.annotations[*].image_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "detection_boxes/category_id",
+          "name": "category_id",
+          "description": "Always 1.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "detection-annotations"
+            },
+            "extract": {
+              "jsonPath": "$.annotations[*].category_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "detection_boxes/bbox",
+          "name": "bbox",
+          "description": "Box as [x, y, width, height] in pixels.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "detection-annotations"
+            },
+            "extract": {
+              "jsonPath": "$.annotations[*].bbox"
+            }
+          },
+          "repeated": true
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "text_selection_images",
+      "name": "text_selection_images",
+      "description": "Images of text-selection-images.",
+      "key": {
+        "@id": "text_selection_images/file_name"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "text_selection_images/file_name",
+          "name": "file_name",
+          "description": "Image file name.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "text-selection-images"
+            },
+            "extract": {
+              "fileProperty": "filename"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "text_selection_images/image",
+          "name": "image",
+          "description": "Image content.",
+          "dataType": "sc:ImageObject",
+          "source": {
+            "fileSet": {
+              "@id": "text-selection-images"
+            },
+            "extract": {
+              "fileProperty": "content"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rai:dataCollection": "Photographs of storefronts and street scenes taken by the authors with smartphones (iPhone 14 Pro, iPhone 15 Pro, iPhone 17, Galaxy S24+, Galaxy S26) while walking, from a pedestrian's point of view, between October 2025 and October 2026. Mostly South Korea (mainly Seoul and Daejeon), a few signs abroad; mostly shopping malls and street-level shops.",
+  "rai:dataCollectionType": "Manual Human Curated; Direct measurement (smartphone photographs)",
+  "rai:dataCollectionRawData": "Full-resolution phone originals are not released. Images were capped at 1080 px on the long side before annotation (Lanczos, JPEG q95), so the released resolution is the annotated resolution. 191 images are 360x480 reduced exports and 13 are 1024x768.",
+  "rai:dataCollectionMissingData": "None. Every image has at least one Detection Benchmark box; Text Selection Benchmark lists one GT line per image.",
+  "rai:dataPreprocessingProtocol": "1) Long side capped at 1080 px, ground truth rescaled accordingly. 2) Faces blurred: candidate boxes from CenterFace (deface 1.5.0) and SCRFD-10G (insightface buffalo_l), then every one of the 1,554 images was reviewed by hand in a custom GUI, adding missed people (including back-of-head and side views) and removing false positives. 2,050 faces in 711 images are blurred with an elliptical downsample-then-Gaussian blur covering 1.3x the reviewed box; no blur touches a ground-truth text box. 3) All EXIF/XMP metadata (including GPS in 204 originals) and the second embedded image of MPO files were removed; images without faces keep their pixels unchanged.",
+  "rai:dataAnnotationProtocol": "Detection Benchmark (detection): one axis-aligned box per navigation-relevant text instance. Rules: one text instance per place, even when the same shop shows several signs; separate places get separate boxes; text more than about 20 m away or on surfaces more than 50 degrees off the viewing direction is not annotated. Text Selection Benchmark (text lists): for each image, the navigation-relevant strings exactly as written on the sign, the place names as listed in open map resources, such as OpenStreetMap, and their translations. Boxes were drawn by hand with no OCR pre-annotation. place names from open map resources were looked up by hand; translations were generated by an AI model.",
+  "rai:dataAnnotationPlatform": "Custom in-house box-drawing tool.",
+  "rai:dataAnnotationAnalysis": "All images with more than one box were checked against the one-per-place rule, and duplicate boxes were removed. Each image was annotated once, with no second-pass review.",
+  "rai:annotationsPerItem": "One annotator per image.",
+  "rai:annotatorDemographics": "Two of the authors.",
+  "rai:machineAnnotationTools": "Text annotations: none for boxes and on-sign strings (hand-drawn and hand-written); translations of place names (Text Selection Benchmark, field 3) generated by an AI model. Face blur: CenterFace (deface 1.5.0) and SCRFD-10G proposals, all reviewed by hand.",
+  "rai:personalSensitiveInformation": "Images are taken in public places and contain bystanders. Faces of real people are blurred after full manual review; faces printed on advertisements, posters and mannequins may remain visible. Licence plates are not masked. All EXIF metadata, including GPS coordinates and device information, is removed. Shop names and signage are public business information.",
+  "rai:dataBiases": "Geographically concentrated in South Korea (mainly Seoul and Daejeon) and dominated by commercial areas, many of them indoor shopping malls; text is mostly Korean and English. Captured with five phone models in daylight or indoor lighting. Place names favour chain brands, which a language model may recognise more easily than independent shops.",
+  "rai:dataLimitations": "Modest size (1,554 and 304 images). Ground truth reflects the navigation-relevance definition above, not all visible text. 191 images are low resolution (360x480). Blurred regions may slightly change OCR behaviour near people.",
+  "rai:dataUseCases": "Intended: evaluating detectors and OCR pipelines that find navigation-relevant text (Detection Benchmark, e.g. COCO AP) and methods that pick place names from recognised text (Text Selection Benchmark, e.g. F1 over strings). Not intended: identifying or tracking people, face recognition, surveillance, or any commercial use (CC BY-NC 4.0).",
+  "rai:dataSocialImpact": "Supports robots and assistive navigation tools that orient themselves by reading shop signs. Privacy risk to bystanders is reduced by face blurring and metadata removal; remaining identifiable content can be reported for removal.",
+  "rai:dataReleaseMaintenancePlan": "Versioned on Hugging Face; fixes are released as new revisions. Removal requests and error reports: chlee@kc-ml2.com."
+}
