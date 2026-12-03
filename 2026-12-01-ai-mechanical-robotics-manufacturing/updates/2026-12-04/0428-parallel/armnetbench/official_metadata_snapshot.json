@@ -1,0 +1,57 @@
+{
+  "armnet/armnetbench_v01_lerobot_so101": {
+    "sha": "1db69c82b589c7172ee31a6b8f7ef58d1fc2c663",
+    "createdAt": "2026-07-03T13:15:32.000Z",
+    "lastModified": "2026-09-30T13:54:13.000Z",
+    "usedStorage": 60643574258,
+    "private": false,
+    "gated": false,
+    "downloads": 5505,
+    "likes": 7,
+    "license": [
+      "apache-2.0"
+    ],
+    "siblings": 633,
+    "tags": {
+      "v1.0": "2e5e89aee0e7f081078d9d6ab3b279fc4b83ea84",
+      "preview": "bae2b96893161c63b2a6155a850b16de38b262c5"
+    }
+  },
+  "armnet/armnetbench_v01_lerobot_bimanual_so101": {
+    "sha": "c4841758bd3fd8a7144105930c16c9aa2b4e6920",
+    "createdAt": "2026-07-03T11:58:41.000Z",
+    "lastModified": "2026-09-30T13:54:14.000Z",
+    "usedStorage": 43395541025,
+    "private": false,
+    "gated": false,
+    "downloads": 3720,
+    "likes": 3,
+    "license": [
+      "apache-2.0"
+    ],
+    "siblings": 373,
+    "tags": {
+      "v1.0": "830dc23ae99b8c0ce0f3eb306298728165e55f9e",
+      "preview": "0b03fa091170bb84c0a494547387b2bc1f3e4617"
+    }
+  },
+  "armnet/armnetbench_v01_robometer": {
+    "sha": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+    "createdAt": "2026-06-28T19:43:11.000Z",
+    "lastModified": "2026-09-30T13:54:15.000Z",
+    "usedStorage": 6814731006,
+    "private": false,
+    "gated": false,
+    "downloads": 3242,
+    "likes": 2,
+    "license": [
+      "apache-2.0"
+    ],
+    "siblings": 11162,
+    "tags": {
+      "v1.0": "a5030e049922bd89417b8aa79672c3e89e0bed6d",
+      "preview": "b0ff8e0a450b822808cce2eaaa7d1f0220d53eed",
+      "sample": "8c162ce867f9b839c2cadb019ef4f081f69fb89c"
+    }
+  }
+}

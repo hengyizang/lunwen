@@ -881,3 +881,16 @@ SimSure在200资产人工基准上precision/recall/F1为88/96/92%；以22,127个
 两个2025 JHU数据集共5,000个相场断裂模拟。D1中FNO/LatentDON/UNet test MSE为2e-6/7e-6/1e-5；D2中cDDPM/UNet/FNO为0.45e-4/2.93e-4/3.85e-4，但推理约706 s/5.9 ms/0.16 s。论文没有validation：D1以test阈值控制停止并取24小时内最低test MSE，D2也保留最低test-error checkpoint。因此数值只能视作测试集参与选择后的参考上界；随机配置内划分和22→44步同轨迹插值也不证明OOD泛化。
 
 旧数据2025、论文2026-11-02 · [arXiv v1](https://arxiv.org/abs/2611.03473v1) · [D1](https://doi.org/10.7281/T1XFF19O) · [D2](https://doi.org/10.7281/T1RZFI3I) · [证据包](../updates/2026-12-04/0245-parallel/fracture_bench/)
+
+
+## P137 · ArmnetBench v0.1：真实七策略榜，但完整发布不能逐条重建核心榜
+
+12个任务、7种策略在三个共址SO-101 cell上实际执行2,518个策略rollout；每个task-policy约30次。pi0.5、pi0、GR00T N1.7严格成功率为47.6%、35.1%、29.4%，而cable_clip七策略均为0。完整发布3,718 episodes还含600示教和600额外rollout，但元数据没有标出哪2,518条属于核心。RoboMeter每episode三相机行必须成组，成功轨迹完成即截断而失败由操作者停止，长度与尾帧可成为标签捷径。
+
+2026-07-27 · [arXiv v1](https://arxiv.org/abs/2607.24481v1) · [固定数据](https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/tree/v1.0) · [证据包](../updates/2026-12-04/0428-parallel/armnetbench/)
+
+## P138 · 旋转机电系统跨转速：随机切片近满分，速度留出暴露传感器脆弱性
+
+CORA v2.0上的1,500个训练评估单元覆盖LightGBM、WDCNN和1-D ResNet。已知速度P1中电流+振动macro-F1为0.981；稳态跨速P2S中温度0.603，但振动只有0.105、电流+振动0.174。随机稳态segment split达到0.996–0.999，恰好说明同一acquisition近邻切片泄漏。论文只验证v2.0；当前v3.0的2,109文件不能自动继承结果，跨速也仅有4个held-out environment。
+
+数据2025、论文2026-11-02 · [IEEE DOI](https://doi.org/10.1109/ACCESS.2026.3749177) · [CORA](https://doi.org/10.34810/DATA2500) · [复现包](https://doi.org/10.5281/zenodo.23105650) · [证据包](../updates/2026-12-04/0428-parallel/rotating_electromechanical/)

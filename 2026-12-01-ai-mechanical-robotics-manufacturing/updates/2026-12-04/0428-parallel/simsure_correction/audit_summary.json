@@ -1,0 +1,24 @@
+{
+  "fixed_revision": "62e35f8f4904d5a37c5b127dd73ed053cea5964d",
+  "full_open_repo_rows": 85879,
+  "full_open_repo_license_counts": {
+    "CC-BY-4.0": 60238,
+    "CC-BY-NC-4.0": 12083,
+    "CC-BY-NC-SA-4.0": 13387,
+    "CC0-1.0": 171
+  },
+  "full_open_repo_source_counts": {
+    "artiverse": 1721,
+    "grutopia": 12546,
+    "objaverse": 36725,
+    "objaverse_art": 12242,
+    "palatial": 972,
+    "physxverse": 5838,
+    "simready": 2105,
+    "uniphys": 13730
+  },
+  "full_open_repo_articulated": 19585,
+  "sample15_rows": 15,
+  "redistributable_ccby_sample_rows": 9,
+  "redistributable_ccby_condition": "CC BY 4.0; attribution required; visual meshes/textures are not included by publisher; subset preserves released SimSure additions and path structure"
+}

@@ -1,8 +1,10 @@
 # AI × 机械、机器人、机电一体化与智能制造
 
-**核心清单含 137 个数据集，文献表含 136 条研究记录。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
+**核心清单含 138 个数据集，文献表含 138 条研究记录。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
 
-最新增量：[12 月 4 日 02:45 四方向并行增量、三项数据、三篇研究与EgoSteer版本修正](updates/2026-12-04/0245-parallel/)。
+最新增量：[12 月 4 日 04:28 四方向并行增量、机电跨速基准、ArmnetBench与SimSure实质修正](updates/2026-12-04/0428-parallel/)。
+
+上一轮：最新增量：[12 月 4 日 02:45 四方向并行增量、三项数据、三篇研究与EgoSteer版本修正](updates/2026-12-04/0245-parallel/)。
 
 上一轮：[12 月 4 日 01:33 四方向并行增量、三项数据、六篇研究与RoboFailAtlas实质纠错](updates/2026-12-04/0133-parallel/)。
 
@@ -32,7 +34,7 @@
 |---|---:|---|
 | AI × 机械 | 27 | [跨台架轴承研究](updates/2026-12-03/2006-parallel/cross_rig_bearing/) 用旧CWRU/PU/SEU做九架构×六方向×五监督量；216个模型对中106个端点均值反号，但物理轴承留出只有单一三轴承split且训练量不等。 |
 | AI × 机器人 | 46 | [RoboSimReady](updates/2026-12-04/0035-parallel/robosimready/) 固定224个公开item与8,064个唯一session；论文的>14,000还含未公开私有部分，且agent日志只有research-use边界。 |
-| AI × 机电一体化 | 30 | [DUDU-BLDC 1.5](updates/2026-12-03/2006-parallel/dudu_bldc_15/) 按recording分组约0.76 BAcc，但motor-held-out降至0.500/0.554；电气故障和电机身份混杂没有隐藏。 |
+| AI × 机电一体化 | 31 | [DUDU-BLDC 1.5](updates/2026-12-03/2006-parallel/dudu_bldc_15/) 按recording分组约0.76 BAcc，但motor-held-out降至0.500/0.554；电气故障和电机身份混杂没有隐藏。 |
 | AI × 智能制造 | 34 | [IMU–RTLS WAR](updates/2026-12-03/2006-parallel/war_imu_rtls/) 完整核验203万行；官方精确Split sheet为空、完整装配边界只有49而非论文声称的50。 |
 
 **如何使用。** 在主清单筛选 `domain_zh`，按 `data_origin_zh` 区分实测与仿真。最后四列说明模型、实验证据、证据类型与出处。`included_directory` 指向已归档表格；对只收录索引或论文评测结果的条目，完整图像、视频和信号从发布方获取。公开访问条件和许可逐项列出。数据及文章沿用各自的引用要求。
@@ -92,3 +94,6 @@ D139–D141 于 2026-12-04 01:33 批次并行复核。D139 将SimSure论文104,9
 
 
 D142–D144 于 2026-12-04 02:45 批次并行复核。D142固定C-PHAST的6条Spot实机记录、leave-one-recording-out划分、5×2×5检查点与预测，同时把82个重叠候选/4152个相关比较和retrospective replay边界单列；D143把FactoryNet的14,847条final real、论文41,744条synthetic与1,553条附加counterfactual分开，并明确官方当前synthetic快照尚未完整达到v5；D144把两个2025 JHU旧数据集与2026新基准论文分开，且把用test MSE停止/选checkpoint标为严重偏差。D141只更新移动main的固定revision、9,284文件和1.543TB API存储，语义episode/frame总数未变。完整证据、代表原件和校验和见02:45批次。
+
+
+D12/D139/D145 于 2026-12-04 04:28 批次并行复核。D12从50条ring_insert先行示教升级为ArmnetBench完整3,718 episodes，并把核心3,118与额外600严格分开；D139固定04:23后新revision，纠正API历史usedStorage与当前head树混写而不虚增对象；D145把2025 CORA旧数据、论文使用的v2.0、当前v3.0与2026新IEEE AI实验分开，随机segment近满分只作为acquisition泄漏证据。P137/P138分别补入七策略真实上机榜和1,500单元跨速传感器鲁棒性实验。完整代表数据、版本链、split与校验和见04:28批次。

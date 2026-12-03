@@ -1,0 +1,32 @@
+{
+  "single_arm": {
+    "parquet_bytes": 11706583,
+    "camera_rows": 7497,
+    "unique_episodes": 2499,
+    "tasks": 8,
+    "labels": {
+      "failure": 1532,
+      "suboptimal": 52,
+      "successful": 915
+    },
+    "raw_sha256": "0c249334caef8506ee4d15b5ea4d7b52ecc6afa7662010eadeff5d88d0dfc320"
+  },
+  "bimanual": {
+    "parquet_bytes": 5714574,
+    "camera_rows": 3657,
+    "unique_episodes": 1219,
+    "tasks": 4,
+    "labels": {
+      "failure": 756,
+      "suboptimal": 54,
+      "successful": 409
+    },
+    "raw_sha256": "e147be28c0b6a06ffe54ff3f4bbe37135f749c545cbb26516d4702da3c0fd6b0"
+  },
+  "combined": {
+    "camera_rows": 11154,
+    "unique_episodes": 3718,
+    "sample_rows": 28,
+    "note": "RoboMeter has exactly three camera rows per episode; split by episode_id, never row."
+  }
+}

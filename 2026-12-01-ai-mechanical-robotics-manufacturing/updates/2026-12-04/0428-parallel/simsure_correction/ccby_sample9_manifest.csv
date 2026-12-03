@@ -1,0 +1,10 @@
+id,source,sub_source,upstream_id,upstream_license,license,license_note,commercial_ok,category,name,articulated,n_joints_verified,total_mass_kg,has_interaction_profile,has_grasps,shard,offset,length
+objaverse/3efd226c2ffb4669a5f6e792e95782db,objaverse,objaverse,3efd226c2ffb4669a5f6e792e95782db,by,CC-BY-4.0,per-object license,True,,,False,0,73.2118667,True,False,objects/objaverse/objaverse_0009.tar,,
+objaverse_art/4252f36c106a4922aeda90687ece61cf,objaverse_art,objaverse_art,4252f36c106a4922aeda90687ece61cf,by,CC-BY-4.0,per-object license,True,valve,,True,1,0.5186994,True,False,objects/objaverse_art/objaverse_art_0002.tar,,
+objaverse_art/ed392d888f874d269b05fe2cb823ae9c,objaverse_art,objaverse_art,ed392d888f874d269b05fe2cb823ae9c,by,CC-BY-4.0,per-object license,True,dresser,,False,0,36.1841595,True,False,objects/objaverse_art/objaverse_art_0011.tar,,
+palatial/D00589,palatial,palatial,D00589,by,CC-BY-4.0,source license,True,knife,,False,0,0.25,True,True,objects/palatial/palatial_0000.tar,,
+palatial/D00863,palatial,palatial,D00863,by,CC-BY-4.0,source license,True,clock,,True,1,0.24,True,True,objects/palatial/palatial_0000.tar,,
+simready/coolingSystem_radiator_d01,simready,simready,coolingSystem_radiator_d01,by,CC-BY-4.0,source license,True,cooling,,True,1,5.999287,True,False,objects/simready/simready_0000.tar,,
+simready/kitchenware_spoon_d01,simready,simready,kitchenware_spoon_d01,by,CC-BY-4.0,source license,True,kitchenware,,False,0,0.173493,True,True,objects/simready/simready_0001.tar,,
+uniphys/UP_00016904,uniphys,uniphys:Objaverse,c26b9e77f8f34f89a92a67a08a7d293d,by,CC-BY-4.0,per-object license,True,Furniture/OfficeFurniture,,True,1,0.38,True,True,objects/uniphys/uniphys_0009.tar,,
+uniphys/UP_00019607,uniphys,uniphys:Objaverse,a286ecb0a5b649088ab1e14a35c82f87,by,CC-BY-4.0,per-object license,True,ContainersStorage/StorageVessel,,False,0,0.2,True,True,objects/uniphys/uniphys_0011.tar,,

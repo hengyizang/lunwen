@@ -1,0 +1,9 @@
+candidate,decision,reason
+Rotating electromechanical system / speed-shift robustness,纳入D145/P138（历史漏收升级）,CORA v2旧数据配2026 IEEE新AI实验；1500单元、冻结split与开放复现包闭环；当前v3另标
+ArmnetBench v0.1,实质修正D12并新增P137,旧条目只收50条ring_insert；正式发布3718 episodes并有七策略真实上机榜
+SimSure-100K,修正D139,02:45后revision补visual placements并重写index；对象数与许可计数不变
+EmbodiVerse,继续暂缓,SHA仍26f5ecc5；v1.0.0为100而main仅98 active shards；数据许可仍other且无独立正文
+Crashtral,继续暂缓,55049仿真无可下载派生数据/split manifest/许可；官方权重计划2027-01
+CRAFT-AD,仅保留复现审计、暂不入主清单,缺公开论文全文/论文DOI；Caxton单打印随机连续帧与目标同义泄漏
+OpenNeoData/N0-Foundation,暂缓,人工访问协议限制再分发且与卡片CC BY-NC-SA并存，语义版本无tag
+EgoCo / AnyH / DexScale,暂缓,数据、checkpoint、raw logs或许可闭环未公开
