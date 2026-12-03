@@ -1,0 +1,3 @@
+robot_model,location,model_year,max_payload,vel_max,accel_max,firmware,description,axes,reach_xy,reach_z_max,reach_z_min,ws_x_min,ws_x_max,ws_y_min,ws_y_max,ws_z_min,ws_z_max
+abb_irb4600,lps,2009,40,3500,10200,robotware_6.16,ABB IRB 4600-40/2.55,6,2552,2872,-1735,1000,2100,-1250,1250,500,2300
+abb_irb4400,lps,2005,60,3000,10200,robotware_5.16,ABB IRB 4400 Type B,6,1955,2140,-290,600,1900,-1000,1000,400,2000

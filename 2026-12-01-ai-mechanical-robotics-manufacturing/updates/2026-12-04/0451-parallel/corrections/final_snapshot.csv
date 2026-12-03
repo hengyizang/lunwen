@@ -1,0 +1,3 @@
+dataset,fixed_revision,last_modified_utc,live_files,live_tree_bytes,api_used_storage_bytes,semantic_units,coverage_note
+EgoSteer-Egocentric,40ac426d41b042d589ab64f24243496975459600,2026-12-03T21:12:17Z,11070,1806479484970,2125628366268,3001216 episodes / 974544367 frames,egocentric_100k 7810/7812 data parquet and 1950/7812 RGB MP4
+SimSure-100K,76653ef70a9c04cc813242f82dfc93d39b6a22b3,2026-12-03T20:42:43Z,194,191727540847,221596698783,85879 public objects / 19585 articulated,+202 visual placement records only

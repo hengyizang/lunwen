@@ -1,0 +1,2232 @@
+{
+  "ego4d": {
+    "codebase_version": "v3.0",
+    "robot_type": "egosmith_human",
+    "total_episodes": 584042,
+    "total_frames": 13770599,
+    "total_tasks": 1,
+    "chunks_size": 1000,
+    "data_files_size_in_mb": 100,
+    "video_files_size_in_mb": 200,
+    "fps": 30,
+    "splits": {
+      "train": "0:584042"
+    },
+    "data_path": "data/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
+    "video_path": null,
+    "features": {
+      "observation.state": {
+        "dtype": "float32",
+        "shape": [
+          74
+        ],
+        "names": [
+          "arm1_joint_link1",
+          "arm1_joint_link2",
+          "arm1_joint_link3",
+          "arm1_joint_link4",
+          "arm1_joint_link5",
+          "arm1_joint_link6",
+          "arm1_joint_link7",
+          "arm2_joint_link1",
+          "arm2_joint_link2",
+          "arm2_joint_link3",
+          "arm2_joint_link4",
+          "arm2_joint_link5",
+          "arm2_joint_link6",
+          "arm2_joint_link7",
+          "hand1_joint_link_1_1",
+          "hand1_joint_link_1_2",
+          "hand1_joint_link_2_1",
+          "hand1_joint_link_3_1",
+          "hand1_joint_link_4_1",
+          "hand1_joint_link_5_1",
+          "hand2_joint_link_1_1",
+          "hand2_joint_link_1_2",
+          "hand2_joint_link_2_1",
+          "hand2_joint_link_3_1",
+          "hand2_joint_link_4_1",
+          "hand2_joint_link_5_1",
+          "left_wrist.pos.x",
+          "left_wrist.pos.y",
+          "left_wrist.pos.z",
+          "left_wrist.rot6d.r00",
+          "left_wrist.rot6d.r10",
+          "left_wrist.rot6d.r20",
+          "left_wrist.rot6d.r01",
+          "left_wrist.rot6d.r11",
+          "left_wrist.rot6d.r21",
+          "right_wrist.pos.x",
+          "right_wrist.pos.y",
+          "right_wrist.pos.z",
+          "right_wrist.rot6d.r00",
+          "right_wrist.rot6d.r10",
+          "right_wrist.rot6d.r20",
+          "right_wrist.rot6d.r01",
+          "right_wrist.rot6d.r11",
+          "right_wrist.rot6d.r21",
+          "left_thumb_tip.x",
+          "left_thumb_tip.y",
+          "left_thumb_tip.z",
+          "left_index_tip.x",
+          "left_index_tip.y",
+          "left_index_tip.z",
+          "left_middle_tip.x",
+          "left_middle_tip.y",
+          "left_middle_tip.z",
+          "left_ring_tip.x",
+          "left_ring_tip.y",
+          "left_ring_tip.z",
+          "left_pinky_tip.x",
+          "left_pinky_tip.y",
+          "left_pinky_tip.z",
+          "right_thumb_tip.x",
+          "right_thumb_tip.y",
+          "right_thumb_tip.z",
+          "right_index_tip.x",
+          "right_index_tip.y",
+          "right_index_tip.z",
+          "right_middle_tip.x",
+          "right_middle_tip.y",
+          "right_middle_tip.z",
+          "right_ring_tip.x",
+          "right_ring_tip.y",
+          "right_ring_tip.z",
+          "right_pinky_tip.x",
+          "right_pinky_tip.y",
+          "right_pinky_tip.z"
+        ]
+      },
+      "action": {
+        "dtype": "float32",
+        "shape": [
+          74
+        ],
+        "names": [
+          "arm1_joint_link1",
+          "arm1_joint_link2",
+          "arm1_joint_link3",
+          "arm1_joint_link4",
+          "arm1_joint_link5",
+          "arm1_joint_link6",
+          "arm1_joint_link7",
+          "arm2_joint_link1",
+          "arm2_joint_link2",
+          "arm2_joint_link3",
+          "arm2_joint_link4",
+          "arm2_joint_link5",
+          "arm2_joint_link6",
+          "arm2_joint_link7",
+          "hand1_joint_link_1_1",
+          "hand1_joint_link_1_2",
+          "hand1_joint_link_2_1",
+          "hand1_joint_link_3_1",
+          "hand1_joint_link_4_1",
+          "hand1_joint_link_5_1",
+          "hand2_joint_link_1_1",
+          "hand2_joint_link_1_2",
+          "hand2_joint_link_2_1",
+          "hand2_joint_link_3_1",
+          "hand2_joint_link_4_1",
+          "hand2_joint_link_5_1",
+          "left_wrist.pos.x",
+          "left_wrist.pos.y",
+          "left_wrist.pos.z",
+          "left_wrist.rot6d.r00",
+          "left_wrist.rot6d.r10",
+          "left_wrist.rot6d.r20",
+          "left_wrist.rot6d.r01",
+          "left_wrist.rot6d.r11",
+          "left_wrist.rot6d.r21",
+          "right_wrist.pos.x",
+          "right_wrist.pos.y",
+          "right_wrist.pos.z",
+          "right_wrist.rot6d.r00",
+          "right_wrist.rot6d.r10",
+          "right_wrist.rot6d.r20",
+          "right_wrist.rot6d.r01",
+          "right_wrist.rot6d.r11",
+          "right_wrist.rot6d.r21",
+          "left_thumb_tip.x",
+          "left_thumb_tip.y",
+          "left_thumb_tip.z",
+          "left_index_tip.x",
+          "left_index_tip.y",
+          "left_index_tip.z",
+          "left_middle_tip.x",
+          "left_middle_tip.y",
+          "left_middle_tip.z",
+          "left_ring_tip.x",
+          "left_ring_tip.y",
+          "left_ring_tip.z",
+          "left_pinky_tip.x",
+          "left_pinky_tip.y",
+          "left_pinky_tip.z",
+          "right_thumb_tip.x",
+          "right_thumb_tip.y",
+          "right_thumb_tip.z",
+          "right_index_tip.x",
+          "right_index_tip.y",
+          "right_index_tip.z",
+          "right_middle_tip.x",
+          "right_middle_tip.y",
+          "right_middle_tip.z",
+          "right_ring_tip.x",
+          "right_ring_tip.y",
+          "right_ring_tip.z",
+          "right_pinky_tip.x",
+          "right_pinky_tip.y",
+          "right_pinky_tip.z"
+        ]
+      },
+      "observation.hand_presence": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "observation.camera.head_world2cam": {
+        "dtype": "float32",
+        "shape": [
+          16
+        ],
+        "names": [
+          "w2c.r0c0",
+          "w2c.r0c1",
+          "w2c.r0c2",
+          "w2c.r0c3",
+          "w2c.r1c0",
+          "w2c.r1c1",
+          "w2c.r1c2",
+          "w2c.r1c3",
+          "w2c.r2c0",
+          "w2c.r2c1",
+          "w2c.r2c2",
+          "w2c.r2c3",
+          "w2c.r3c0",
+          "w2c.r3c1",
+          "w2c.r3c2",
+          "w2c.r3c3"
+        ]
+      },
+      "source_frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "source_frame_observed": {
+        "dtype": "bool",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "timestamp": {
+        "dtype": "float32",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "episode_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "task_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      }
+    }
+  },
+  "egocentric_100k": {
+    "codebase_version": "v3.0",
+    "robot_type": "egosmith_human",
+    "total_episodes": 1952994,
+    "total_frames": 869292000,
+    "total_tasks": 1,
+    "chunks_size": 1000,
+    "data_files_size_in_mb": 100,
+    "video_files_size_in_mb": 200,
+    "fps": 30,
+    "splits": {
+      "train": "0:1952994"
+    },
+    "data_path": "data/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
+    "video_path": "videos/{video_key}/chunk-{chunk_index:03d}/file-{file_index:03d}.mp4",
+    "features": {
+      "observation.images.head": {
+        "dtype": "video",
+        "shape": [
+          256,
+          456,
+          3
+        ],
+        "names": [
+          "height",
+          "width",
+          "channels"
+        ],
+        "info": {
+          "video.height": 256,
+          "video.width": 456,
+          "video.codec": "h264",
+          "video.pix_fmt": "yuv420p",
+          "video.is_depth_map": false,
+          "video.fps": 30,
+          "video.channels": 3,
+          "video.g": 15,
+          "video.crf": 23,
+          "video.preset": "veryfast",
+          "video.fast_decode": 0,
+          "video.extra_options": {},
+          "video.video_backend": "pyav",
+          "has_audio": false,
+          "is_depth_map": false
+        }
+      },
+      "observation.state": {
+        "dtype": "float32",
+        "shape": [
+          74
+        ],
+        "names": [
+          "arm1_joint_link1",
+          "arm1_joint_link2",
+          "arm1_joint_link3",
+          "arm1_joint_link4",
+          "arm1_joint_link5",
+          "arm1_joint_link6",
+          "arm1_joint_link7",
+          "arm2_joint_link1",
+          "arm2_joint_link2",
+          "arm2_joint_link3",
+          "arm2_joint_link4",
+          "arm2_joint_link5",
+          "arm2_joint_link6",
+          "arm2_joint_link7",
+          "hand1_joint_link_1_1",
+          "hand1_joint_link_1_2",
+          "hand1_joint_link_2_1",
+          "hand1_joint_link_3_1",
+          "hand1_joint_link_4_1",
+          "hand1_joint_link_5_1",
+          "hand2_joint_link_1_1",
+          "hand2_joint_link_1_2",
+          "hand2_joint_link_2_1",
+          "hand2_joint_link_3_1",
+          "hand2_joint_link_4_1",
+          "hand2_joint_link_5_1",
+          "left_wrist.pos.x",
+          "left_wrist.pos.y",
+          "left_wrist.pos.z",
+          "left_wrist.rot6d.r00",
+          "left_wrist.rot6d.r10",
+          "left_wrist.rot6d.r20",
+          "left_wrist.rot6d.r01",
+          "left_wrist.rot6d.r11",
+          "left_wrist.rot6d.r21",
+          "right_wrist.pos.x",
+          "right_wrist.pos.y",
+          "right_wrist.pos.z",
+          "right_wrist.rot6d.r00",
+          "right_wrist.rot6d.r10",
+          "right_wrist.rot6d.r20",
+          "right_wrist.rot6d.r01",
+          "right_wrist.rot6d.r11",
+          "right_wrist.rot6d.r21",
+          "left_thumb_tip.x",
+          "left_thumb_tip.y",
+          "left_thumb_tip.z",
+          "left_index_tip.x",
+          "left_index_tip.y",
+          "left_index_tip.z",
+          "left_middle_tip.x",
+          "left_middle_tip.y",
+          "left_middle_tip.z",
+          "left_ring_tip.x",
+          "left_ring_tip.y",
+          "left_ring_tip.z",
+          "left_pinky_tip.x",
+          "left_pinky_tip.y",
+          "left_pinky_tip.z",
+          "right_thumb_tip.x",
+          "right_thumb_tip.y",
+          "right_thumb_tip.z",
+          "right_index_tip.x",
+          "right_index_tip.y",
+          "right_index_tip.z",
+          "right_middle_tip.x",
+          "right_middle_tip.y",
+          "right_middle_tip.z",
+          "right_ring_tip.x",
+          "right_ring_tip.y",
+          "right_ring_tip.z",
+          "right_pinky_tip.x",
+          "right_pinky_tip.y",
+          "right_pinky_tip.z"
+        ]
+      },
+      "action": {
+        "dtype": "float32",
+        "shape": [
+          74
+        ],
+        "names": [
+          "arm1_joint_link1",
+          "arm1_joint_link2",
+          "arm1_joint_link3",
+          "arm1_joint_link4",
+          "arm1_joint_link5",
+          "arm1_joint_link6",
+          "arm1_joint_link7",
+          "arm2_joint_link1",
+          "arm2_joint_link2",
+          "arm2_joint_link3",
+          "arm2_joint_link4",
+          "arm2_joint_link5",
+          "arm2_joint_link6",
+          "arm2_joint_link7",
+          "hand1_joint_link_1_1",
+          "hand1_joint_link_1_2",
+          "hand1_joint_link_2_1",
+          "hand1_joint_link_3_1",
+          "hand1_joint_link_4_1",
+          "hand1_joint_link_5_1",
+          "hand2_joint_link_1_1",
+          "hand2_joint_link_1_2",
+          "hand2_joint_link_2_1",
+          "hand2_joint_link_3_1",
+          "hand2_joint_link_4_1",
+          "hand2_joint_link_5_1",
+          "left_wrist.pos.x",
+          "left_wrist.pos.y",
+          "left_wrist.pos.z",
+          "left_wrist.rot6d.r00",
+          "left_wrist.rot6d.r10",
+          "left_wrist.rot6d.r20",
+          "left_wrist.rot6d.r01",
+          "left_wrist.rot6d.r11",
+          "left_wrist.rot6d.r21",
+          "right_wrist.pos.x",
+          "right_wrist.pos.y",
+          "right_wrist.pos.z",
+          "right_wrist.rot6d.r00",
+          "right_wrist.rot6d.r10",
+          "right_wrist.rot6d.r20",
+          "right_wrist.rot6d.r01",
+          "right_wrist.rot6d.r11",
+          "right_wrist.rot6d.r21",
+          "left_thumb_tip.x",
+          "left_thumb_tip.y",
+          "left_thumb_tip.z",
+          "left_index_tip.x",
+          "left_index_tip.y",
+          "left_index_tip.z",
+          "left_middle_tip.x",
+          "left_middle_tip.y",
+          "left_middle_tip.z",
+          "left_ring_tip.x",
+          "left_ring_tip.y",
+          "left_ring_tip.z",
+          "left_pinky_tip.x",
+          "left_pinky_tip.y",
+          "left_pinky_tip.z",
+          "right_thumb_tip.x",
+          "right_thumb_tip.y",
+          "right_thumb_tip.z",
+          "right_index_tip.x",
+          "right_index_tip.y",
+          "right_index_tip.z",
+          "right_middle_tip.x",
+          "right_middle_tip.y",
+          "right_middle_tip.z",
+          "right_ring_tip.x",
+          "right_ring_tip.y",
+          "right_ring_tip.z",
+          "right_pinky_tip.x",
+          "right_pinky_tip.y",
+          "right_pinky_tip.z"
+        ]
+      },
+      "observation.hand_presence": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "observation.camera.head_world2cam": {
+        "dtype": "float32",
+        "shape": [
+          16
+        ],
+        "names": [
+          "w2c.r0c0",
+          "w2c.r0c1",
+          "w2c.r0c2",
+          "w2c.r0c3",
+          "w2c.r1c0",
+          "w2c.r1c1",
+          "w2c.r1c2",
+          "w2c.r1c3",
+          "w2c.r2c0",
+          "w2c.r2c1",
+          "w2c.r2c2",
+          "w2c.r2c3",
+          "w2c.r3c0",
+          "w2c.r3c1",
+          "w2c.r3c2",
+          "w2c.r3c3"
+        ]
+      },
+      "observation.mano": {
+        "dtype": "float32",
+        "shape": [
+          110
+        ],
+        "names": [
+          "left.pca00",
+          "left.pca01",
+          "left.pca02",
+          "left.pca03",
+          "left.pca04",
+          "left.pca05",
+          "left.pca06",
+          "left.pca07",
+          "left.pca08",
+          "left.pca09",
+          "left.pca10",
+          "left.pca11",
+          "left.pca12",
+          "left.pca13",
+          "left.pca14",
+          "left.pca15",
+          "left.pca16",
+          "left.pca17",
+          "left.pca18",
+          "left.pca19",
+          "left.pca20",
+          "left.pca21",
+          "left.pca22",
+          "left.pca23",
+          "left.pca24",
+          "left.pca25",
+          "left.pca26",
+          "left.pca27",
+          "left.pca28",
+          "left.pca29",
+          "left.pca30",
+          "left.pca31",
+          "left.pca32",
+          "left.pca33",
+          "left.pca34",
+          "left.pca35",
+          "left.pca36",
+          "left.pca37",
+          "left.pca38",
+          "left.pca39",
+          "left.pca40",
+          "left.pca41",
+          "left.pca42",
+          "left.pca43",
+          "left.pca44",
+          "left.beta00",
+          "left.beta01",
+          "left.beta02",
+          "left.beta03",
+          "left.beta04",
+          "left.beta05",
+          "left.beta06",
+          "left.beta07",
+          "left.beta08",
+          "left.beta09",
+          "right.pca00",
+          "right.pca01",
+          "right.pca02",
+          "right.pca03",
+          "right.pca04",
+          "right.pca05",
+          "right.pca06",
+          "right.pca07",
+          "right.pca08",
+          "right.pca09",
+          "right.pca10",
+          "right.pca11",
+          "right.pca12",
+          "right.pca13",
+          "right.pca14",
+          "right.pca15",
+          "right.pca16",
+          "right.pca17",
+          "right.pca18",
+          "right.pca19",
+          "right.pca20",
+          "right.pca21",
+          "right.pca22",
+          "right.pca23",
+          "right.pca24",
+          "right.pca25",
+          "right.pca26",
+          "right.pca27",
+          "right.pca28",
+          "right.pca29",
+          "right.pca30",
+          "right.pca31",
+          "right.pca32",
+          "right.pca33",
+          "right.pca34",
+          "right.pca35",
+          "right.pca36",
+          "right.pca37",
+          "right.pca38",
+          "right.pca39",
+          "right.pca40",
+          "right.pca41",
+          "right.pca42",
+          "right.pca43",
+          "right.pca44",
+          "right.beta00",
+          "right.beta01",
+          "right.beta02",
+          "right.beta03",
+          "right.beta04",
+          "right.beta05",
+          "right.beta06",
+          "right.beta07",
+          "right.beta08",
+          "right.beta09"
+        ]
+      },
+      "timestamp": {
+        "dtype": "float32",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "episode_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "task_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      }
+    }
+  },
+  "egocentric_10k": {
+    "codebase_version": "v3.0",
+    "robot_type": "egosmith_human",
+    "total_episodes": 194225,
+    "total_frames": 47860714,
+    "total_tasks": 1,
+    "chunks_size": 1000,
+    "data_files_size_in_mb": 100,
+    "video_files_size_in_mb": 200,
+    "fps": 30,
+    "splits": {
+      "unknown": "0:194225"
+    },
+    "data_path": "data/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
+    "video_path": null,
+    "features": {
+      "observation.state": {
+        "dtype": "float32",
+        "shape": [
+          74
+        ],
+        "names": [
+          "arm1_joint_link1",
+          "arm1_joint_link2",
+          "arm1_joint_link3",
+          "arm1_joint_link4",
+          "arm1_joint_link5",
+          "arm1_joint_link6",
+          "arm1_joint_link7",
+          "arm2_joint_link1",
+          "arm2_joint_link2",
+          "arm2_joint_link3",
+          "arm2_joint_link4",
+          "arm2_joint_link5",
+          "arm2_joint_link6",
+          "arm2_joint_link7",
+          "hand1_joint_link_1_1",
+          "hand1_joint_link_1_2",
+          "hand1_joint_link_2_1",
+          "hand1_joint_link_3_1",
+          "hand1_joint_link_4_1",
+          "hand1_joint_link_5_1",
+          "hand2_joint_link_1_1",
+          "hand2_joint_link_1_2",
+          "hand2_joint_link_2_1",
+          "hand2_joint_link_3_1",
+          "hand2_joint_link_4_1",
+          "hand2_joint_link_5_1",
+          "left_wrist.pos.x",
+          "left_wrist.pos.y",
+          "left_wrist.pos.z",
+          "left_wrist.rot6d.r00",
+          "left_wrist.rot6d.r10",
+          "left_wrist.rot6d.r20",
+          "left_wrist.rot6d.r01",
+          "left_wrist.rot6d.r11",
+          "left_wrist.rot6d.r21",
+          "right_wrist.pos.x",
+          "right_wrist.pos.y",
+          "right_wrist.pos.z",
+          "right_wrist.rot6d.r00",
+          "right_wrist.rot6d.r10",
+          "right_wrist.rot6d.r20",
+          "right_wrist.rot6d.r01",
+          "right_wrist.rot6d.r11",
+          "right_wrist.rot6d.r21",
+          "left_thumb_tip.x",
+          "left_thumb_tip.y",
+          "left_thumb_tip.z",
+          "left_index_tip.x",
+          "left_index_tip.y",
+          "left_index_tip.z",
+          "left_middle_tip.x",
+          "left_middle_tip.y",
+          "left_middle_tip.z",
+          "left_ring_tip.x",
+          "left_ring_tip.y",
+          "left_ring_tip.z",
+          "left_pinky_tip.x",
+          "left_pinky_tip.y",
+          "left_pinky_tip.z",
+          "right_thumb_tip.x",
+          "right_thumb_tip.y",
+          "right_thumb_tip.z",
+          "right_index_tip.x",
+          "right_index_tip.y",
+          "right_index_tip.z",
+          "right_middle_tip.x",
+          "right_middle_tip.y",
+          "right_middle_tip.z",
+          "right_ring_tip.x",
+          "right_ring_tip.y",
+          "right_ring_tip.z",
+          "right_pinky_tip.x",
+          "right_pinky_tip.y",
+          "right_pinky_tip.z"
+        ]
+      },
+      "action": {
+        "dtype": "float32",
+        "shape": [
+          74
+        ],
+        "names": [
+          "arm1_joint_link1",
+          "arm1_joint_link2",
+          "arm1_joint_link3",
+          "arm1_joint_link4",
+          "arm1_joint_link5",
+          "arm1_joint_link6",
+          "arm1_joint_link7",
+          "arm2_joint_link1",
+          "arm2_joint_link2",
+          "arm2_joint_link3",
+          "arm2_joint_link4",
+          "arm2_joint_link5",
+          "arm2_joint_link6",
+          "arm2_joint_link7",
+          "hand1_joint_link_1_1",
+          "hand1_joint_link_1_2",
+          "hand1_joint_link_2_1",
+          "hand1_joint_link_3_1",
+          "hand1_joint_link_4_1",
+          "hand1_joint_link_5_1",
+          "hand2_joint_link_1_1",
+          "hand2_joint_link_1_2",
+          "hand2_joint_link_2_1",
+          "hand2_joint_link_3_1",
+          "hand2_joint_link_4_1",
+          "hand2_joint_link_5_1",
+          "left_wrist.pos.x",
+          "left_wrist.pos.y",
+          "left_wrist.pos.z",
+          "left_wrist.rot6d.r00",
+          "left_wrist.rot6d.r10",
+          "left_wrist.rot6d.r20",
+          "left_wrist.rot6d.r01",
+          "left_wrist.rot6d.r11",
+          "left_wrist.rot6d.r21",
+          "right_wrist.pos.x",
+          "right_wrist.pos.y",
+          "right_wrist.pos.z",
+          "right_wrist.rot6d.r00",
+          "right_wrist.rot6d.r10",
+          "right_wrist.rot6d.r20",
+          "right_wrist.rot6d.r01",
+          "right_wrist.rot6d.r11",
+          "right_wrist.rot6d.r21",
+          "left_thumb_tip.x",
+          "left_thumb_tip.y",
+          "left_thumb_tip.z",
+          "left_index_tip.x",
+          "left_index_tip.y",
+          "left_index_tip.z",
+          "left_middle_tip.x",
+          "left_middle_tip.y",
+          "left_middle_tip.z",
+          "left_ring_tip.x",
+          "left_ring_tip.y",
+          "left_ring_tip.z",
+          "left_pinky_tip.x",
+          "left_pinky_tip.y",
+          "left_pinky_tip.z",
+          "right_thumb_tip.x",
+          "right_thumb_tip.y",
+          "right_thumb_tip.z",
+          "right_index_tip.x",
+          "right_index_tip.y",
+          "right_index_tip.z",
+          "right_middle_tip.x",
+          "right_middle_tip.y",
+          "right_middle_tip.z",
+          "right_ring_tip.x",
+          "right_ring_tip.y",
+          "right_ring_tip.z",
+          "right_pinky_tip.x",
+          "right_pinky_tip.y",
+          "right_pinky_tip.z"
+        ]
+      },
+      "observation.hand_presence": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "observation.camera.head_world2cam": {
+        "dtype": "float32",
+        "shape": [
+          16
+        ],
+        "names": [
+          "w2c.r0c0",
+          "w2c.r0c1",
+          "w2c.r0c2",
+          "w2c.r0c3",
+          "w2c.r1c0",
+          "w2c.r1c1",
+          "w2c.r1c2",
+          "w2c.r1c3",
+          "w2c.r2c0",
+          "w2c.r2c1",
+          "w2c.r2c2",
+          "w2c.r2c3",
+          "w2c.r3c0",
+          "w2c.r3c1",
+          "w2c.r3c2",
+          "w2c.r3c3"
+        ]
+      },
+      "source_frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "source_frame_observed": {
+        "dtype": "bool",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "timestamp": {
+        "dtype": "float32",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "episode_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "task_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      }
+    }
+  },
+  "egodex": {
+    "codebase_version": "v3.0",
+    "robot_type": "egosmith_human",
+    "total_episodes": 147588,
+    "total_frames": 37061953,
+    "total_tasks": 1,
+    "chunks_size": 1000,
+    "data_files_size_in_mb": 100,
+    "video_files_size_in_mb": 200,
+    "fps": 30,
+    "splits": {
+      "train": "0:147588"
+    },
+    "data_path": "data/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
+    "video_path": null,
+    "features": {
+      "observation.state": {
+        "dtype": "float32",
+        "shape": [
+          74
+        ],
+        "names": [
+          "arm1_joint_link1",
+          "arm1_joint_link2",
+          "arm1_joint_link3",
+          "arm1_joint_link4",
+          "arm1_joint_link5",
+          "arm1_joint_link6",
+          "arm1_joint_link7",
+          "arm2_joint_link1",
+          "arm2_joint_link2",
+          "arm2_joint_link3",
+          "arm2_joint_link4",
+          "arm2_joint_link5",
+          "arm2_joint_link6",
+          "arm2_joint_link7",
+          "hand1_joint_link_1_1",
+          "hand1_joint_link_1_2",
+          "hand1_joint_link_2_1",
+          "hand1_joint_link_3_1",
+          "hand1_joint_link_4_1",
+          "hand1_joint_link_5_1",
+          "hand2_joint_link_1_1",
+          "hand2_joint_link_1_2",
+          "hand2_joint_link_2_1",
+          "hand2_joint_link_3_1",
+          "hand2_joint_link_4_1",
+          "hand2_joint_link_5_1",
+          "left_wrist.pos.x",
+          "left_wrist.pos.y",
+          "left_wrist.pos.z",
+          "left_wrist.rot6d.r00",
+          "left_wrist.rot6d.r10",
+          "left_wrist.rot6d.r20",
+          "left_wrist.rot6d.r01",
+          "left_wrist.rot6d.r11",
+          "left_wrist.rot6d.r21",
+          "right_wrist.pos.x",
+          "right_wrist.pos.y",
+          "right_wrist.pos.z",
+          "right_wrist.rot6d.r00",
+          "right_wrist.rot6d.r10",
+          "right_wrist.rot6d.r20",
+          "right_wrist.rot6d.r01",
+          "right_wrist.rot6d.r11",
+          "right_wrist.rot6d.r21",
+          "left_thumb_tip.x",
+          "left_thumb_tip.y",
+          "left_thumb_tip.z",
+          "left_index_tip.x",
+          "left_index_tip.y",
+          "left_index_tip.z",
+          "left_middle_tip.x",
+          "left_middle_tip.y",
+          "left_middle_tip.z",
+          "left_ring_tip.x",
+          "left_ring_tip.y",
+          "left_ring_tip.z",
+          "left_pinky_tip.x",
+          "left_pinky_tip.y",
+          "left_pinky_tip.z",
+          "right_thumb_tip.x",
+          "right_thumb_tip.y",
+          "right_thumb_tip.z",
+          "right_index_tip.x",
+          "right_index_tip.y",
+          "right_index_tip.z",
+          "right_middle_tip.x",
+          "right_middle_tip.y",
+          "right_middle_tip.z",
+          "right_ring_tip.x",
+          "right_ring_tip.y",
+          "right_ring_tip.z",
+          "right_pinky_tip.x",
+          "right_pinky_tip.y",
+          "right_pinky_tip.z"
+        ]
+      },
+      "action": {
+        "dtype": "float32",
+        "shape": [
+          74
+        ],
+        "names": [
+          "arm1_joint_link1",
+          "arm1_joint_link2",
+          "arm1_joint_link3",
+          "arm1_joint_link4",
+          "arm1_joint_link5",
+          "arm1_joint_link6",
+          "arm1_joint_link7",
+          "arm2_joint_link1",
+          "arm2_joint_link2",
+          "arm2_joint_link3",
+          "arm2_joint_link4",
+          "arm2_joint_link5",
+          "arm2_joint_link6",
+          "arm2_joint_link7",
+          "hand1_joint_link_1_1",
+          "hand1_joint_link_1_2",
+          "hand1_joint_link_2_1",
+          "hand1_joint_link_3_1",
+          "hand1_joint_link_4_1",
+          "hand1_joint_link_5_1",
+          "hand2_joint_link_1_1",
+          "hand2_joint_link_1_2",
+          "hand2_joint_link_2_1",
+          "hand2_joint_link_3_1",
+          "hand2_joint_link_4_1",
+          "hand2_joint_link_5_1",
+          "left_wrist.pos.x",
+          "left_wrist.pos.y",
+          "left_wrist.pos.z",
+          "left_wrist.rot6d.r00",
+          "left_wrist.rot6d.r10",
+          "left_wrist.rot6d.r20",
+          "left_wrist.rot6d.r01",
+          "left_wrist.rot6d.r11",
+          "left_wrist.rot6d.r21",
+          "right_wrist.pos.x",
+          "right_wrist.pos.y",
+          "right_wrist.pos.z",
+          "right_wrist.rot6d.r00",
+          "right_wrist.rot6d.r10",
+          "right_wrist.rot6d.r20",
+          "right_wrist.rot6d.r01",
+          "right_wrist.rot6d.r11",
+          "right_wrist.rot6d.r21",
+          "left_thumb_tip.x",
+          "left_thumb_tip.y",
+          "left_thumb_tip.z",
+          "left_index_tip.x",
+          "left_index_tip.y",
+          "left_index_tip.z",
+          "left_middle_tip.x",
+          "left_middle_tip.y",
+          "left_middle_tip.z",
+          "left_ring_tip.x",
+          "left_ring_tip.y",
+          "left_ring_tip.z",
+          "left_pinky_tip.x",
+          "left_pinky_tip.y",
+          "left_pinky_tip.z",
+          "right_thumb_tip.x",
+          "right_thumb_tip.y",
+          "right_thumb_tip.z",
+          "right_index_tip.x",
+          "right_index_tip.y",
+          "right_index_tip.z",
+          "right_middle_tip.x",
+          "right_middle_tip.y",
+          "right_middle_tip.z",
+          "right_ring_tip.x",
+          "right_ring_tip.y",
+          "right_ring_tip.z",
+          "right_pinky_tip.x",
+          "right_pinky_tip.y",
+          "right_pinky_tip.z"
+        ]
+      },
+      "observation.hand_presence": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "observation.camera.head_world2cam": {
+        "dtype": "float32",
+        "shape": [
+          16
+        ],
+        "names": [
+          "w2c.r0c0",
+          "w2c.r0c1",
+          "w2c.r0c2",
+          "w2c.r0c3",
+          "w2c.r1c0",
+          "w2c.r1c1",
+          "w2c.r1c2",
+          "w2c.r1c3",
+          "w2c.r2c0",
+          "w2c.r2c1",
+          "w2c.r2c2",
+          "w2c.r2c3",
+          "w2c.r3c0",
+          "w2c.r3c1",
+          "w2c.r3c2",
+          "w2c.r3c3"
+        ]
+      },
+      "source_frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "source_frame_observed": {
+        "dtype": "bool",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "timestamp": {
+        "dtype": "float32",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "episode_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "task_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      }
+    }
+  },
+  "epic_kitchens": {
+    "codebase_version": "v3.0",
+    "robot_type": "egosmith_human",
+    "total_episodes": 108077,
+    "total_frames": 4936621,
+    "total_tasks": 1,
+    "chunks_size": 1000,
+    "data_files_size_in_mb": 100,
+    "video_files_size_in_mb": 200,
+    "fps": 30,
+    "splits": {
+      "train": "0:108077"
+    },
+    "data_path": "data/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
+    "video_path": null,
+    "features": {
+      "observation.state": {
+        "dtype": "float32",
+        "shape": [
+          74
+        ],
+        "names": [
+          "arm1_joint_link1",
+          "arm1_joint_link2",
+          "arm1_joint_link3",
+          "arm1_joint_link4",
+          "arm1_joint_link5",
+          "arm1_joint_link6",
+          "arm1_joint_link7",
+          "arm2_joint_link1",
+          "arm2_joint_link2",
+          "arm2_joint_link3",
+          "arm2_joint_link4",
+          "arm2_joint_link5",
+          "arm2_joint_link6",
+          "arm2_joint_link7",
+          "hand1_joint_link_1_1",
+          "hand1_joint_link_1_2",
+          "hand1_joint_link_2_1",
+          "hand1_joint_link_3_1",
+          "hand1_joint_link_4_1",
+          "hand1_joint_link_5_1",
+          "hand2_joint_link_1_1",
+          "hand2_joint_link_1_2",
+          "hand2_joint_link_2_1",
+          "hand2_joint_link_3_1",
+          "hand2_joint_link_4_1",
+          "hand2_joint_link_5_1",
+          "left_wrist.pos.x",
+          "left_wrist.pos.y",
+          "left_wrist.pos.z",
+          "left_wrist.rot6d.r00",
+          "left_wrist.rot6d.r10",
+          "left_wrist.rot6d.r20",
+          "left_wrist.rot6d.r01",
+          "left_wrist.rot6d.r11",
+          "left_wrist.rot6d.r21",
+          "right_wrist.pos.x",
+          "right_wrist.pos.y",
+          "right_wrist.pos.z",
+          "right_wrist.rot6d.r00",
+          "right_wrist.rot6d.r10",
+          "right_wrist.rot6d.r20",
+          "right_wrist.rot6d.r01",
+          "right_wrist.rot6d.r11",
+          "right_wrist.rot6d.r21",
+          "left_thumb_tip.x",
+          "left_thumb_tip.y",
+          "left_thumb_tip.z",
+          "left_index_tip.x",
+          "left_index_tip.y",
+          "left_index_tip.z",
+          "left_middle_tip.x",
+          "left_middle_tip.y",
+          "left_middle_tip.z",
+          "left_ring_tip.x",
+          "left_ring_tip.y",
+          "left_ring_tip.z",
+          "left_pinky_tip.x",
+          "left_pinky_tip.y",
+          "left_pinky_tip.z",
+          "right_thumb_tip.x",
+          "right_thumb_tip.y",
+          "right_thumb_tip.z",
+          "right_index_tip.x",
+          "right_index_tip.y",
+          "right_index_tip.z",
+          "right_middle_tip.x",
+          "right_middle_tip.y",
+          "right_middle_tip.z",
+          "right_ring_tip.x",
+          "right_ring_tip.y",
+          "right_ring_tip.z",
+          "right_pinky_tip.x",
+          "right_pinky_tip.y",
+          "right_pinky_tip.z"
+        ]
+      },
+      "action": {
+        "dtype": "float32",
+        "shape": [
+          74
+        ],
+        "names": [
+          "arm1_joint_link1",
+          "arm1_joint_link2",
+          "arm1_joint_link3",
+          "arm1_joint_link4",
+          "arm1_joint_link5",
+          "arm1_joint_link6",
+          "arm1_joint_link7",
+          "arm2_joint_link1",
+          "arm2_joint_link2",
+          "arm2_joint_link3",
+          "arm2_joint_link4",
+          "arm2_joint_link5",
+          "arm2_joint_link6",
+          "arm2_joint_link7",
+          "hand1_joint_link_1_1",
+          "hand1_joint_link_1_2",
+          "hand1_joint_link_2_1",
+          "hand1_joint_link_3_1",
+          "hand1_joint_link_4_1",
+          "hand1_joint_link_5_1",
+          "hand2_joint_link_1_1",
+          "hand2_joint_link_1_2",
+          "hand2_joint_link_2_1",
+          "hand2_joint_link_3_1",
+          "hand2_joint_link_4_1",
+          "hand2_joint_link_5_1",
+          "left_wrist.pos.x",
+          "left_wrist.pos.y",
+          "left_wrist.pos.z",
+          "left_wrist.rot6d.r00",
+          "left_wrist.rot6d.r10",
+          "left_wrist.rot6d.r20",
+          "left_wrist.rot6d.r01",
+          "left_wrist.rot6d.r11",
+          "left_wrist.rot6d.r21",
+          "right_wrist.pos.x",
+          "right_wrist.pos.y",
+          "right_wrist.pos.z",
+          "right_wrist.rot6d.r00",
+          "right_wrist.rot6d.r10",
+          "right_wrist.rot6d.r20",
+          "right_wrist.rot6d.r01",
+          "right_wrist.rot6d.r11",
+          "right_wrist.rot6d.r21",
+          "left_thumb_tip.x",
+          "left_thumb_tip.y",
+          "left_thumb_tip.z",
+          "left_index_tip.x",
+          "left_index_tip.y",
+          "left_index_tip.z",
+          "left_middle_tip.x",
+          "left_middle_tip.y",
+          "left_middle_tip.z",
+          "left_ring_tip.x",
+          "left_ring_tip.y",
+          "left_ring_tip.z",
+          "left_pinky_tip.x",
+          "left_pinky_tip.y",
+          "left_pinky_tip.z",
+          "right_thumb_tip.x",
+          "right_thumb_tip.y",
+          "right_thumb_tip.z",
+          "right_index_tip.x",
+          "right_index_tip.y",
+          "right_index_tip.z",
+          "right_middle_tip.x",
+          "right_middle_tip.y",
+          "right_middle_tip.z",
+          "right_ring_tip.x",
+          "right_ring_tip.y",
+          "right_ring_tip.z",
+          "right_pinky_tip.x",
+          "right_pinky_tip.y",
+          "right_pinky_tip.z"
+        ]
+      },
+      "observation.hand_presence": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "observation.camera.head_world2cam": {
+        "dtype": "float32",
+        "shape": [
+          16
+        ],
+        "names": [
+          "w2c.r0c0",
+          "w2c.r0c1",
+          "w2c.r0c2",
+          "w2c.r0c3",
+          "w2c.r1c0",
+          "w2c.r1c1",
+          "w2c.r1c2",
+          "w2c.r1c3",
+          "w2c.r2c0",
+          "w2c.r2c1",
+          "w2c.r2c2",
+          "w2c.r2c3",
+          "w2c.r3c0",
+          "w2c.r3c1",
+          "w2c.r3c2",
+          "w2c.r3c3"
+        ]
+      },
+      "source_frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "source_frame_observed": {
+        "dtype": "bool",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "timestamp": {
+        "dtype": "float32",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "episode_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "task_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      }
+    }
+  },
+  "holoassist": {
+    "codebase_version": "v3.0",
+    "robot_type": "egosmith_human",
+    "total_episodes": 11426,
+    "total_frames": 1148545,
+    "total_tasks": 1,
+    "chunks_size": 1000,
+    "data_files_size_in_mb": 100,
+    "video_files_size_in_mb": 200,
+    "fps": 30,
+    "splits": {
+      "train": "0:11426"
+    },
+    "data_path": "data/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
+    "video_path": null,
+    "features": {
+      "observation.state": {
+        "dtype": "float32",
+        "shape": [
+          74
+        ],
+        "names": [
+          "arm1_joint_link1",
+          "arm1_joint_link2",
+          "arm1_joint_link3",
+          "arm1_joint_link4",
+          "arm1_joint_link5",
+          "arm1_joint_link6",
+          "arm1_joint_link7",
+          "arm2_joint_link1",
+          "arm2_joint_link2",
+          "arm2_joint_link3",
+          "arm2_joint_link4",
+          "arm2_joint_link5",
+          "arm2_joint_link6",
+          "arm2_joint_link7",
+          "hand1_joint_link_1_1",
+          "hand1_joint_link_1_2",
+          "hand1_joint_link_2_1",
+          "hand1_joint_link_3_1",
+          "hand1_joint_link_4_1",
+          "hand1_joint_link_5_1",
+          "hand2_joint_link_1_1",
+          "hand2_joint_link_1_2",
+          "hand2_joint_link_2_1",
+          "hand2_joint_link_3_1",
+          "hand2_joint_link_4_1",
+          "hand2_joint_link_5_1",
+          "left_wrist.pos.x",
+          "left_wrist.pos.y",
+          "left_wrist.pos.z",
+          "left_wrist.rot6d.r00",
+          "left_wrist.rot6d.r10",
+          "left_wrist.rot6d.r20",
+          "left_wrist.rot6d.r01",
+          "left_wrist.rot6d.r11",
+          "left_wrist.rot6d.r21",
+          "right_wrist.pos.x",
+          "right_wrist.pos.y",
+          "right_wrist.pos.z",
+          "right_wrist.rot6d.r00",
+          "right_wrist.rot6d.r10",
+          "right_wrist.rot6d.r20",
+          "right_wrist.rot6d.r01",
+          "right_wrist.rot6d.r11",
+          "right_wrist.rot6d.r21",
+          "left_thumb_tip.x",
+          "left_thumb_tip.y",
+          "left_thumb_tip.z",
+          "left_index_tip.x",
+          "left_index_tip.y",
+          "left_index_tip.z",
+          "left_middle_tip.x",
+          "left_middle_tip.y",
+          "left_middle_tip.z",
+          "left_ring_tip.x",
+          "left_ring_tip.y",
+          "left_ring_tip.z",
+          "left_pinky_tip.x",
+          "left_pinky_tip.y",
+          "left_pinky_tip.z",
+          "right_thumb_tip.x",
+          "right_thumb_tip.y",
+          "right_thumb_tip.z",
+          "right_index_tip.x",
+          "right_index_tip.y",
+          "right_index_tip.z",
+          "right_middle_tip.x",
+          "right_middle_tip.y",
+          "right_middle_tip.z",
+          "right_ring_tip.x",
+          "right_ring_tip.y",
+          "right_ring_tip.z",
+          "right_pinky_tip.x",
+          "right_pinky_tip.y",
+          "right_pinky_tip.z"
+        ]
+      },
+      "action": {
+        "dtype": "float32",
+        "shape": [
+          74
+        ],
+        "names": [
+          "arm1_joint_link1",
+          "arm1_joint_link2",
+          "arm1_joint_link3",
+          "arm1_joint_link4",
+          "arm1_joint_link5",
+          "arm1_joint_link6",
+          "arm1_joint_link7",
+          "arm2_joint_link1",
+          "arm2_joint_link2",
+          "arm2_joint_link3",
+          "arm2_joint_link4",
+          "arm2_joint_link5",
+          "arm2_joint_link6",
+          "arm2_joint_link7",
+          "hand1_joint_link_1_1",
+          "hand1_joint_link_1_2",
+          "hand1_joint_link_2_1",
+          "hand1_joint_link_3_1",
+          "hand1_joint_link_4_1",
+          "hand1_joint_link_5_1",
+          "hand2_joint_link_1_1",
+          "hand2_joint_link_1_2",
+          "hand2_joint_link_2_1",
+          "hand2_joint_link_3_1",
+          "hand2_joint_link_4_1",
+          "hand2_joint_link_5_1",
+          "left_wrist.pos.x",
+          "left_wrist.pos.y",
+          "left_wrist.pos.z",
+          "left_wrist.rot6d.r00",
+          "left_wrist.rot6d.r10",
+          "left_wrist.rot6d.r20",
+          "left_wrist.rot6d.r01",
+          "left_wrist.rot6d.r11",
+          "left_wrist.rot6d.r21",
+          "right_wrist.pos.x",
+          "right_wrist.pos.y",
+          "right_wrist.pos.z",
+          "right_wrist.rot6d.r00",
+          "right_wrist.rot6d.r10",
+          "right_wrist.rot6d.r20",
+          "right_wrist.rot6d.r01",
+          "right_wrist.rot6d.r11",
+          "right_wrist.rot6d.r21",
+          "left_thumb_tip.x",
+          "left_thumb_tip.y",
+          "left_thumb_tip.z",
+          "left_index_tip.x",
+          "left_index_tip.y",
+          "left_index_tip.z",
+          "left_middle_tip.x",
+          "left_middle_tip.y",
+          "left_middle_tip.z",
+          "left_ring_tip.x",
+          "left_ring_tip.y",
+          "left_ring_tip.z",
+          "left_pinky_tip.x",
+          "left_pinky_tip.y",
+          "left_pinky_tip.z",
+          "right_thumb_tip.x",
+          "right_thumb_tip.y",
+          "right_thumb_tip.z",
+          "right_index_tip.x",
+          "right_index_tip.y",
+          "right_index_tip.z",
+          "right_middle_tip.x",
+          "right_middle_tip.y",
+          "right_middle_tip.z",
+          "right_ring_tip.x",
+          "right_ring_tip.y",
+          "right_ring_tip.z",
+          "right_pinky_tip.x",
+          "right_pinky_tip.y",
+          "right_pinky_tip.z"
+        ]
+      },
+      "observation.hand_presence": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "observation.camera.head_world2cam": {
+        "dtype": "float32",
+        "shape": [
+          16
+        ],
+        "names": [
+          "w2c.r0c0",
+          "w2c.r0c1",
+          "w2c.r0c2",
+          "w2c.r0c3",
+          "w2c.r1c0",
+          "w2c.r1c1",
+          "w2c.r1c2",
+          "w2c.r1c3",
+          "w2c.r2c0",
+          "w2c.r2c1",
+          "w2c.r2c2",
+          "w2c.r2c3",
+          "w2c.r3c0",
+          "w2c.r3c1",
+          "w2c.r3c2",
+          "w2c.r3c3"
+        ]
+      },
+      "source_frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "source_frame_observed": {
+        "dtype": "bool",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "timestamp": {
+        "dtype": "float32",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "episode_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "task_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      }
+    }
+  },
+  "oakink2": {
+    "codebase_version": "v3.0",
+    "robot_type": "egosmith_human",
+    "total_episodes": 887,
+    "total_frames": 169881,
+    "total_tasks": 1,
+    "chunks_size": 1000,
+    "data_files_size_in_mb": 100,
+    "video_files_size_in_mb": 200,
+    "fps": 30,
+    "splits": {
+      "train": "0:887"
+    },
+    "data_path": "data/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
+    "video_path": null,
+    "features": {
+      "observation.state": {
+        "dtype": "float32",
+        "shape": [
+          74
+        ],
+        "names": [
+          "arm1_joint_link1",
+          "arm1_joint_link2",
+          "arm1_joint_link3",
+          "arm1_joint_link4",
+          "arm1_joint_link5",
+          "arm1_joint_link6",
+          "arm1_joint_link7",
+          "arm2_joint_link1",
+          "arm2_joint_link2",
+          "arm2_joint_link3",
+          "arm2_joint_link4",
+          "arm2_joint_link5",
+          "arm2_joint_link6",
+          "arm2_joint_link7",
+          "hand1_joint_link_1_1",
+          "hand1_joint_link_1_2",
+          "hand1_joint_link_2_1",
+          "hand1_joint_link_3_1",
+          "hand1_joint_link_4_1",
+          "hand1_joint_link_5_1",
+          "hand2_joint_link_1_1",
+          "hand2_joint_link_1_2",
+          "hand2_joint_link_2_1",
+          "hand2_joint_link_3_1",
+          "hand2_joint_link_4_1",
+          "hand2_joint_link_5_1",
+          "left_wrist.pos.x",
+          "left_wrist.pos.y",
+          "left_wrist.pos.z",
+          "left_wrist.rot6d.r00",
+          "left_wrist.rot6d.r10",
+          "left_wrist.rot6d.r20",
+          "left_wrist.rot6d.r01",
+          "left_wrist.rot6d.r11",
+          "left_wrist.rot6d.r21",
+          "right_wrist.pos.x",
+          "right_wrist.pos.y",
+          "right_wrist.pos.z",
+          "right_wrist.rot6d.r00",
+          "right_wrist.rot6d.r10",
+          "right_wrist.rot6d.r20",
+          "right_wrist.rot6d.r01",
+          "right_wrist.rot6d.r11",
+          "right_wrist.rot6d.r21",
+          "left_thumb_tip.x",
+          "left_thumb_tip.y",
+          "left_thumb_tip.z",
+          "left_index_tip.x",
+          "left_index_tip.y",
+          "left_index_tip.z",
+          "left_middle_tip.x",
+          "left_middle_tip.y",
+          "left_middle_tip.z",
+          "left_ring_tip.x",
+          "left_ring_tip.y",
+          "left_ring_tip.z",
+          "left_pinky_tip.x",
+          "left_pinky_tip.y",
+          "left_pinky_tip.z",
+          "right_thumb_tip.x",
+          "right_thumb_tip.y",
+          "right_thumb_tip.z",
+          "right_index_tip.x",
+          "right_index_tip.y",
+          "right_index_tip.z",
+          "right_middle_tip.x",
+          "right_middle_tip.y",
+          "right_middle_tip.z",
+          "right_ring_tip.x",
+          "right_ring_tip.y",
+          "right_ring_tip.z",
+          "right_pinky_tip.x",
+          "right_pinky_tip.y",
+          "right_pinky_tip.z"
+        ]
+      },
+      "action": {
+        "dtype": "float32",
+        "shape": [
+          74
+        ],
+        "names": [
+          "arm1_joint_link1",
+          "arm1_joint_link2",
+          "arm1_joint_link3",
+          "arm1_joint_link4",
+          "arm1_joint_link5",
+          "arm1_joint_link6",
+          "arm1_joint_link7",
+          "arm2_joint_link1",
+          "arm2_joint_link2",
+          "arm2_joint_link3",
+          "arm2_joint_link4",
+          "arm2_joint_link5",
+          "arm2_joint_link6",
+          "arm2_joint_link7",
+          "hand1_joint_link_1_1",
+          "hand1_joint_link_1_2",
+          "hand1_joint_link_2_1",
+          "hand1_joint_link_3_1",
+          "hand1_joint_link_4_1",
+          "hand1_joint_link_5_1",
+          "hand2_joint_link_1_1",
+          "hand2_joint_link_1_2",
+          "hand2_joint_link_2_1",
+          "hand2_joint_link_3_1",
+          "hand2_joint_link_4_1",
+          "hand2_joint_link_5_1",
+          "left_wrist.pos.x",
+          "left_wrist.pos.y",
+          "left_wrist.pos.z",
+          "left_wrist.rot6d.r00",
+          "left_wrist.rot6d.r10",
+          "left_wrist.rot6d.r20",
+          "left_wrist.rot6d.r01",
+          "left_wrist.rot6d.r11",
+          "left_wrist.rot6d.r21",
+          "right_wrist.pos.x",
+          "right_wrist.pos.y",
+          "right_wrist.pos.z",
+          "right_wrist.rot6d.r00",
+          "right_wrist.rot6d.r10",
+          "right_wrist.rot6d.r20",
+          "right_wrist.rot6d.r01",
+          "right_wrist.rot6d.r11",
+          "right_wrist.rot6d.r21",
+          "left_thumb_tip.x",
+          "left_thumb_tip.y",
+          "left_thumb_tip.z",
+          "left_index_tip.x",
+          "left_index_tip.y",
+          "left_index_tip.z",
+          "left_middle_tip.x",
+          "left_middle_tip.y",
+          "left_middle_tip.z",
+          "left_ring_tip.x",
+          "left_ring_tip.y",
+          "left_ring_tip.z",
+          "left_pinky_tip.x",
+          "left_pinky_tip.y",
+          "left_pinky_tip.z",
+          "right_thumb_tip.x",
+          "right_thumb_tip.y",
+          "right_thumb_tip.z",
+          "right_index_tip.x",
+          "right_index_tip.y",
+          "right_index_tip.z",
+          "right_middle_tip.x",
+          "right_middle_tip.y",
+          "right_middle_tip.z",
+          "right_ring_tip.x",
+          "right_ring_tip.y",
+          "right_ring_tip.z",
+          "right_pinky_tip.x",
+          "right_pinky_tip.y",
+          "right_pinky_tip.z"
+        ]
+      },
+      "observation.hand_presence": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "observation.camera.head_world2cam": {
+        "dtype": "float32",
+        "shape": [
+          16
+        ],
+        "names": [
+          "w2c.r0c0",
+          "w2c.r0c1",
+          "w2c.r0c2",
+          "w2c.r0c3",
+          "w2c.r1c0",
+          "w2c.r1c1",
+          "w2c.r1c2",
+          "w2c.r1c3",
+          "w2c.r2c0",
+          "w2c.r2c1",
+          "w2c.r2c2",
+          "w2c.r2c3",
+          "w2c.r3c0",
+          "w2c.r3c1",
+          "w2c.r3c2",
+          "w2c.r3c3"
+        ]
+      },
+      "source_frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "source_frame_observed": {
+        "dtype": "bool",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "timestamp": {
+        "dtype": "float32",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "episode_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "task_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      }
+    }
+  },
+  "taco": {
+    "codebase_version": "v3.0",
+    "robot_type": "egosmith_human",
+    "total_episodes": 1977,
+    "total_frames": 304054,
+    "total_tasks": 1,
+    "chunks_size": 1000,
+    "data_files_size_in_mb": 100,
+    "video_files_size_in_mb": 200,
+    "fps": 30,
+    "splits": {
+      "train": "0:1977"
+    },
+    "data_path": "data/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
+    "video_path": null,
+    "features": {
+      "observation.state": {
+        "dtype": "float32",
+        "shape": [
+          74
+        ],
+        "names": [
+          "arm1_joint_link1",
+          "arm1_joint_link2",
+          "arm1_joint_link3",
+          "arm1_joint_link4",
+          "arm1_joint_link5",
+          "arm1_joint_link6",
+          "arm1_joint_link7",
+          "arm2_joint_link1",
+          "arm2_joint_link2",
+          "arm2_joint_link3",
+          "arm2_joint_link4",
+          "arm2_joint_link5",
+          "arm2_joint_link6",
+          "arm2_joint_link7",
+          "hand1_joint_link_1_1",
+          "hand1_joint_link_1_2",
+          "hand1_joint_link_2_1",
+          "hand1_joint_link_3_1",
+          "hand1_joint_link_4_1",
+          "hand1_joint_link_5_1",
+          "hand2_joint_link_1_1",
+          "hand2_joint_link_1_2",
+          "hand2_joint_link_2_1",
+          "hand2_joint_link_3_1",
+          "hand2_joint_link_4_1",
+          "hand2_joint_link_5_1",
+          "left_wrist.pos.x",
+          "left_wrist.pos.y",
+          "left_wrist.pos.z",
+          "left_wrist.rot6d.r00",
+          "left_wrist.rot6d.r10",
+          "left_wrist.rot6d.r20",
+          "left_wrist.rot6d.r01",
+          "left_wrist.rot6d.r11",
+          "left_wrist.rot6d.r21",
+          "right_wrist.pos.x",
+          "right_wrist.pos.y",
+          "right_wrist.pos.z",
+          "right_wrist.rot6d.r00",
+          "right_wrist.rot6d.r10",
+          "right_wrist.rot6d.r20",
+          "right_wrist.rot6d.r01",
+          "right_wrist.rot6d.r11",
+          "right_wrist.rot6d.r21",
+          "left_thumb_tip.x",
+          "left_thumb_tip.y",
+          "left_thumb_tip.z",
+          "left_index_tip.x",
+          "left_index_tip.y",
+          "left_index_tip.z",
+          "left_middle_tip.x",
+          "left_middle_tip.y",
+          "left_middle_tip.z",
+          "left_ring_tip.x",
+          "left_ring_tip.y",
+          "left_ring_tip.z",
+          "left_pinky_tip.x",
+          "left_pinky_tip.y",
+          "left_pinky_tip.z",
+          "right_thumb_tip.x",
+          "right_thumb_tip.y",
+          "right_thumb_tip.z",
+          "right_index_tip.x",
+          "right_index_tip.y",
+          "right_index_tip.z",
+          "right_middle_tip.x",
+          "right_middle_tip.y",
+          "right_middle_tip.z",
+          "right_ring_tip.x",
+          "right_ring_tip.y",
+          "right_ring_tip.z",
+          "right_pinky_tip.x",
+          "right_pinky_tip.y",
+          "right_pinky_tip.z"
+        ]
+      },
+      "action": {
+        "dtype": "float32",
+        "shape": [
+          74
+        ],
+        "names": [
+          "arm1_joint_link1",
+          "arm1_joint_link2",
+          "arm1_joint_link3",
+          "arm1_joint_link4",
+          "arm1_joint_link5",
+          "arm1_joint_link6",
+          "arm1_joint_link7",
+          "arm2_joint_link1",
+          "arm2_joint_link2",
+          "arm2_joint_link3",
+          "arm2_joint_link4",
+          "arm2_joint_link5",
+          "arm2_joint_link6",
+          "arm2_joint_link7",
+          "hand1_joint_link_1_1",
+          "hand1_joint_link_1_2",
+          "hand1_joint_link_2_1",
+          "hand1_joint_link_3_1",
+          "hand1_joint_link_4_1",
+          "hand1_joint_link_5_1",
+          "hand2_joint_link_1_1",
+          "hand2_joint_link_1_2",
+          "hand2_joint_link_2_1",
+          "hand2_joint_link_3_1",
+          "hand2_joint_link_4_1",
+          "hand2_joint_link_5_1",
+          "left_wrist.pos.x",
+          "left_wrist.pos.y",
+          "left_wrist.pos.z",
+          "left_wrist.rot6d.r00",
+          "left_wrist.rot6d.r10",
+          "left_wrist.rot6d.r20",
+          "left_wrist.rot6d.r01",
+          "left_wrist.rot6d.r11",
+          "left_wrist.rot6d.r21",
+          "right_wrist.pos.x",
+          "right_wrist.pos.y",
+          "right_wrist.pos.z",
+          "right_wrist.rot6d.r00",
+          "right_wrist.rot6d.r10",
+          "right_wrist.rot6d.r20",
+          "right_wrist.rot6d.r01",
+          "right_wrist.rot6d.r11",
+          "right_wrist.rot6d.r21",
+          "left_thumb_tip.x",
+          "left_thumb_tip.y",
+          "left_thumb_tip.z",
+          "left_index_tip.x",
+          "left_index_tip.y",
+          "left_index_tip.z",
+          "left_middle_tip.x",
+          "left_middle_tip.y",
+          "left_middle_tip.z",
+          "left_ring_tip.x",
+          "left_ring_tip.y",
+          "left_ring_tip.z",
+          "left_pinky_tip.x",
+          "left_pinky_tip.y",
+          "left_pinky_tip.z",
+          "right_thumb_tip.x",
+          "right_thumb_tip.y",
+          "right_thumb_tip.z",
+          "right_index_tip.x",
+          "right_index_tip.y",
+          "right_index_tip.z",
+          "right_middle_tip.x",
+          "right_middle_tip.y",
+          "right_middle_tip.z",
+          "right_ring_tip.x",
+          "right_ring_tip.y",
+          "right_ring_tip.z",
+          "right_pinky_tip.x",
+          "right_pinky_tip.y",
+          "right_pinky_tip.z"
+        ]
+      },
+      "observation.hand_presence": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "observation.camera.head_world2cam": {
+        "dtype": "float32",
+        "shape": [
+          16
+        ],
+        "names": [
+          "w2c.r0c0",
+          "w2c.r0c1",
+          "w2c.r0c2",
+          "w2c.r0c3",
+          "w2c.r1c0",
+          "w2c.r1c1",
+          "w2c.r1c2",
+          "w2c.r1c3",
+          "w2c.r2c0",
+          "w2c.r2c1",
+          "w2c.r2c2",
+          "w2c.r2c3",
+          "w2c.r3c0",
+          "w2c.r3c1",
+          "w2c.r3c2",
+          "w2c.r3c3"
+        ]
+      },
+      "source_frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "source_frame_observed": {
+        "dtype": "bool",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "timestamp": {
+        "dtype": "float32",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "episode_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "task_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      }
+    }
+  }
+}

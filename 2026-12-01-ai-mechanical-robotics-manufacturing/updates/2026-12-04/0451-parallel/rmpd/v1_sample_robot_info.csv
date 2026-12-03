@@ -1,0 +1,2 @@
+robot_model,location,model_year,max_payload,vel_max,accel_max,workspace_max_x,workspace_max_y,workspace_max_z,workspace_min_x,workspace_min_y,workspace_min_z,firmware,description,axes
+abb_irb4400,lps,2005,60,3200,10200,1900,1100,2000,400,-1100,400,robotware_5.16,ABB IRB 4400 Type B,6

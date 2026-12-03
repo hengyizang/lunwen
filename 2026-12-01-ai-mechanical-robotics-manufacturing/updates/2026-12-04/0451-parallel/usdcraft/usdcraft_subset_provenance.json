@@ -1,0 +1,13 @@
+{
+  "source": "https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K",
+  "source_revision": "6bf954b8215d00cd4c66ebdac9c22dd8d02c680c",
+  "source_file": "manifest.csv",
+  "source_file_bytes": 503516,
+  "source_file_sha256": "1a0a7f96876dd5a7229ac4d3ae9565605048d8ff13069fe0b17348e24769faa2",
+  "source_rows": 761,
+  "selection": "Sort each of the seven family codes lexicographically by object_id and retain the first two rows; keep only identifiers, physical-structure counts, source object hash, and source path.",
+  "subset_rows": 14,
+  "license": "Apache-2.0",
+  "attribution": "NVIDIA and the USDCraft v2 authors; derived from USDCraft-Daily-10K manifest.csv",
+  "generated_utc": "2026-12-03T21:00:00Z"
+}

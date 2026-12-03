@@ -1,0 +1,12 @@
+{
+  "official_api": "https://huggingface.co/api/datasets/EgoSteer/EgoSteer-Egocentric/revision/40ac426d41b042d589ab64f24243496975459600?blobs=true",
+  "revision": "40ac426d41b042d589ab64f24243496975459600",
+  "last_modified_utc": "2026-12-03T21:12:17Z",
+  "live_files": 11070,
+  "live_tree_bytes": 1806479484970,
+  "api_used_storage_bytes": 2125628366268,
+  "egocentric_100k_declared_file_pairs": 7812,
+  "egocentric_100k_data_parquet_files": 7810,
+  "egocentric_100k_rgb_mp4_files": 1950,
+  "note": "Derived count-only audit snapshot; full official API response is intentionally not mirrored because it redundantly embeds 11,070 file entries."
+}

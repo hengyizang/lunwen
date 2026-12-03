@@ -894,3 +894,40 @@ SimSure在200资产人工基准上precision/recall/F1为88/96/92%；以22,127个
 CORA v2.0上的1,500个训练评估单元覆盖LightGBM、WDCNN和1-D ResNet。已知速度P1中电流+振动macro-F1为0.981；稳态跨速P2S中温度0.603，但振动只有0.105、电流+振动0.174。随机稳态segment split达到0.996–0.999，恰好说明同一acquisition近邻切片泄漏。论文只验证v2.0；当前v3.0的2,109文件不能自动继承结果，跨速也仅有4个held-out environment。
 
 数据2025、论文2026-11-02 · [IEEE DOI](https://doi.org/10.1109/ACCESS.2026.3749177) · [CORA](https://doi.org/10.34810/DATA2500) · [复现包](https://doi.org/10.5281/zenodo.23105650) · [证据包](../updates/2026-12-04/0428-parallel/rotating_electromechanical/)
+
+
+## P139 · TANGO：论文与公开production包不是同一训练快照
+
+OpenReview论文用3,200个聚合物网络报告pointwise stress R² 0.939；后发Zenodo v1.0固定包实际给2,000个带曲线网络、精确1,400/200/400 topology拆分、20,000个topology-only候选和21条MD验证曲线，production模型R²为0.9330845。两套数字不能混写。独立单位是完整network/curve，不是同曲线的应变点；manifest又没有父gelation trajectory ID，且所有标签来自CGMD。
+
+数据2026-10-25 · [OpenReview](https://openreview.net/forum?id=Qxs3Jb2Vhe) · [Zenodo](https://doi.org/10.5281/zenodo.23634159) · [证据包](../updates/2026-12-04/0451-parallel/tango/)
+
+## P140 · ROBIN：五种子固体力学模拟器结果，但几何族留出未证实
+
+ROBIN用rolling diffusion与代数多重网格层次GNN把BendingBeam位移RMSE降至29.00±1.00×10^-3，HCMT为121.53±1.87，rollout 15.03秒而高保真求解平均46.2秒。1300条simulation各400步必须整体留出；官方只给1000/100/100/+100数量，没有逐ID manifest、geometry-family隔离或additional 100用途，且没有真实梁外测。
+
+论文2025-11-18上线、数据2026-01-19 · [NeurIPS](https://doi.org/10.52202/085713-4336) · [数据](https://doi.org/10.5281/zenodo.18296526) · [证据包](../updates/2026-12-04/0451-parallel/robin/)
+
+## P141 · RMPD：v1论文结果不能迁移到新增第二机器人的v2
+
+论文在单台IRB4400的v1上，以500条query做leave-one-out；Shape cDTW的MAE/RMSE为0.023/0.041 mm，CNN为0.043/0.055。v2后来扩至88,209条实测轨迹、两台机器人和33,916条独立模拟轨迹，并自带每机器人内部LOO/conformal输出，但没有跨机器人迁移实验。v1/v2精确DOI、下载字节和恢复后安装规模分别记录。
+
+论文2026-06-30、v2数据2026-11-13 · [论文](https://doi.org/10.1007/s00170-026-18597-2) · [v2数据](https://doi.org/10.5281/zenodo.18617754) · [证据包](../updates/2026-12-04/0451-parallel/rmpd/)
+
+## P142 · 车削颤振CNN-AE：按run留出控制窗口泄漏，标签仍与输入同源
+
+公开车削外测把同一machining run的全部2.5秒窗锁在同一外折：Isolation Forest PR-AUC/F1为0.882±0.138/0.747±0.193，CNN-AE Global MAE为0.819±0.230/0.634±0.267。标签却由同一振动信号FFT谐波规则派生，而模型输入是同信号STFT；因此不是独立真值。2019开放车削数据与2026论文分开标日，保密的工业拉削主数据不冒充开放原始数据。
+
+数据2019-05-29、论文2026-10-12 · [论文](https://doi.org/10.3390/app162010082) · [数据](https://doi.org/10.17632/hvm4wh3jzx.1) · [证据包](../updates/2026-12-04/0451-parallel/turning/)
+
+## P143/P144 · MVTec AD 2：隐藏测试降低直接泄漏，但两套private是同场景配对
+
+IJCV八基线在8,004张高分辨率工业图像上最高平均AU-PRO@0.30为58.7%；VAND4隐藏测试中regular最佳SegF1约57%，zero-shot BALM为42.64/41.45。TESTpriv与TESTpriv,mix是同一场景在不同照明下的配对测试，不能算4,090个独立工件；TESTpub像素标签公开，最终泛化证据应优先隐藏服务器结果。数据也没有跨厂、跨机台或批次留出。
+
+数据2025-04-01、IJCV 2026-03-09、VAND4 2026-10-03 · [数据](https://www.mvtec.com/research-teaching/datasets/mvtec-ad-2) · [IJCV](https://doi.org/10.1007/s11263-026-02743-0) · [VAND4](https://arxiv.org/abs/2610.04392v1) · [证据包](../updates/2026-12-04/0451-parallel/mvtec_ad2/)
+
+## P145 · USDCraft v2：公开资产只有761个，不能用论文10K标题替代实包规模
+
+论文DailyAct在60个对象、130个动作、390次扰动运行上报告rigid Action SR 100%，deformable stable/component/Action SR 98.1/95.1/90.0；24-object开发集自改进在60-object测试集把SR由64.4%升至76.4%。但当前NVIDIA固定公开包实际只有761对象/280类，而论文附录描述10,000/2,500；公开仓也没有DailyAct照片、动作标注和390-run轨迹。因此资产完整可取，benchmark只部分可复现。
+
+论文2026-12-02、公开包固定2026-12-03 · [论文](https://arxiv.org/abs/2612.03411v1) · [项目](https://nvlabs.github.io/USDCraft/v2/) · [数据](https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K) · [证据包](../updates/2026-12-04/0451-parallel/usdcraft/)

@@ -1,8 +1,10 @@
 # AI × 机械、机器人、机电一体化与智能制造
 
-**核心清单含 138 个数据集，文献表含 138 条研究记录。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
+**核心清单含 144 个数据集，文献表含 145 条研究记录。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
 
-最新增量：[12 月 4 日 04:28 四方向并行增量、机电跨速基准、ArmnetBench与SimSure实质修正](updates/2026-12-04/0428-parallel/)。
+最新增量：[12 月 4 日 04:51 四方向并行增量、六项数据、七篇研究与两项移动仓修正](updates/2026-12-04/0451-parallel/)。
+
+上一轮：[12 月 4 日 04:28 四方向并行增量、机电跨速基准、ArmnetBench与SimSure实质修正](updates/2026-12-04/0428-parallel/)。
 
 上一轮：最新增量：[12 月 4 日 02:45 四方向并行增量、三项数据、三篇研究与EgoSteer版本修正](updates/2026-12-04/0245-parallel/)。
 
@@ -32,10 +34,10 @@
 
 | 方向 | 核心数据集 | 示例及所测问题 |
 |---|---:|---|
-| AI × 机械 | 27 | [跨台架轴承研究](updates/2026-12-03/2006-parallel/cross_rig_bearing/) 用旧CWRU/PU/SEU做九架构×六方向×五监督量；216个模型对中106个端点均值反号，但物理轴承留出只有单一三轴承split且训练量不等。 |
-| AI × 机器人 | 46 | [RoboSimReady](updates/2026-12-04/0035-parallel/robosimready/) 固定224个公开item与8,064个唯一session；论文的>14,000还含未公开私有部分，且agent日志只有research-use边界。 |
-| AI × 机电一体化 | 31 | [DUDU-BLDC 1.5](updates/2026-12-03/2006-parallel/dudu_bldc_15/) 按recording分组约0.76 BAcc，但motor-held-out降至0.500/0.554；电气故障和电机身份混杂没有隐藏。 |
-| AI × 智能制造 | 34 | [IMU–RTLS WAR](updates/2026-12-03/2006-parallel/war_imu_rtls/) 完整核验203万行；官方精确Split sheet为空、完整装配边界只有49而非论文声称的50。 |
+| AI × 机械 | 29 | [跨台架轴承研究](updates/2026-12-03/2006-parallel/cross_rig_bearing/) 用旧CWRU/PU/SEU做九架构×六方向×五监督量；216个模型对中106个端点均值反号，但物理轴承留出只有单一三轴承split且训练量不等。 |
+| AI × 机器人 | 48 | [RoboSimReady](updates/2026-12-04/0035-parallel/robosimready/) 固定224个公开item与8,064个唯一session；论文的>14,000还含未公开私有部分，且agent日志只有research-use边界。 |
+| AI × 机电一体化 | 32 | [DUDU-BLDC 1.5](updates/2026-12-03/2006-parallel/dudu_bldc_15/) 按recording分组约0.76 BAcc，但motor-held-out降至0.500/0.554；电气故障和电机身份混杂没有隐藏。 |
+| AI × 智能制造 | 35 | [IMU–RTLS WAR](updates/2026-12-03/2006-parallel/war_imu_rtls/) 完整核验203万行；官方精确Split sheet为空、完整装配边界只有49而非论文声称的50。 |
 
 **如何使用。** 在主清单筛选 `domain_zh`，按 `data_origin_zh` 区分实测与仿真。最后四列说明模型、实验证据、证据类型与出处。`included_directory` 指向已归档表格；对只收录索引或论文评测结果的条目，完整图像、视频和信号从发布方获取。公开访问条件和许可逐项列出。数据及文章沿用各自的引用要求。
 
@@ -97,3 +99,6 @@ D142–D144 于 2026-12-04 02:45 批次并行复核。D142固定C-PHAST的6条Sp
 
 
 D12/D139/D145 于 2026-12-04 04:28 批次并行复核。D12从50条ring_insert先行示教升级为ArmnetBench完整3,718 episodes，并把核心3,118与额外600严格分开；D139固定04:23后新revision，纠正API历史usedStorage与当前head树混写而不虚增对象；D145把2025 CORA旧数据、论文使用的v2.0、当前v3.0与2026新IEEE AI实验分开，随机segment近满分只作为acquisition泄漏证据。P137/P138分别补入七策略真实上机榜和1,500单元跨速传感器鲁棒性实验。完整代表数据、版本链、split与校验和见04:28批次。
+
+
+D146–D151 于 2026-12-04 04:51 批次并行复核。D146把TANGO论文的3,200网络/R² 0.939与Zenodo v1.0公开包的2,000监督网络、20,000候选、21条MD验证及R² 0.9330845严格分开；D147保留BendingBeam完整simulation单位、五种子结果和未定义additional 100；D148把RMPD v1论文单机器人实验与v2双机器人扩容/自带conformal输出分开；D149明确2019车削旧数据配2026新CNN-AE，并按machining run留出；D150把2025 MVTec AD 2、2026 IJCV与VAND4隐藏测试分开；D151把USDCraft论文10,000对象、当前公开761资产和DailyAct 60对象/390 runs分开。D139仅增加202条visual placement，D141虽增加文件覆盖但egocentric_100k固定树仍只有1,950/7,812 RGB视频分片；对象或episode/frame语义计数均未虚增。完整代表数据、版本链、split、许可和校验和见04:51批次。

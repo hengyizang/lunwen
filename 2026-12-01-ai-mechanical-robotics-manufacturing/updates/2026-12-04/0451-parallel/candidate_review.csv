@@ -1,0 +1,7 @@
+candidate,decision,reason,official_url
+OpenNeoData_OXT,deferred,moving auto-gated upload; no stable semantic count/split and public subset does not transparently equal paper corpus,https://huggingface.co/datasets/NeoteAI/OpenNeoData_OXT
+SUDA-400K / SUDA-Bench,deferred,"manual-gated, no declared license and no closed paper/experiment linkage found",https://huggingface.co/datasets/AmurBear/SUDA-400K
+TouchWAM-AgiBotWorld-Beta,deferred,recent data upload but no verified public AI paper/result/split linkage,https://huggingface.co/datasets/PHANES-AI/TouchWAM-AgiBotWorld-Beta
+MSC-mobilebench-boards,deferred,latest update is heartbeat/index noise and dataset declares no license,https://huggingface.co/datasets/luhr/MSC-mobilebench-boards
+WAAM predictive-reactive digital twin,excluded,training-free physics/optimization workflow; no actual AI/ML experiment and raw data only by request,https://arxiv.org/abs/2612.04040
+SoliDAIR Bosch injector data,deferred,no bound model result/fixed split; CC BY-NC-ND prevents cleaned redistribution,https://zenodo.org/records/22300180
