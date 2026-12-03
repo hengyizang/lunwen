@@ -1,0 +1,9 @@
+candidate,decision,reason
+C-PHAST,纳入D142/P134,12月3日首次公开Apache-2.0实机遥测、冻结划分、检查点与预测；Spot/Go2有实际AI评估
+FactoryNet,纳入D143/P135（历史漏收、部分公开）,真实工业数据和负迁移结果质量高；当前synthetic v5仍未完整上传，明确降级覆盖
+Fracture-Bench,纳入D144/P136（历史漏收、test选模警告）,两个JHU数据集、五类模型与固定规模可核；没有validation且test参与checkpoint选择
+EgoSteer,修正D141,官方main继续上传，语义规模不变，仅固定revision/文件数/存储规模
+SUDA-400K,继续暂缓,上海02:45后虽新增约20.8GB，但manual gated、无许可证、数据卡返回401且无论文split闭环
+Praxis-1 eval,继续暂缓数据条目,README/元数据公开但原始rollouts实际401 gated；基础预训练语料未公开
+SomaWAM/WARP/NEPD,暂缓,实际实验充分但当前缺带版本、明确许可且可访问的原始训练/实验包
+MPW-AD,暂缓,原始数据可申请但配套论文未公开，暂无可核对模型结果

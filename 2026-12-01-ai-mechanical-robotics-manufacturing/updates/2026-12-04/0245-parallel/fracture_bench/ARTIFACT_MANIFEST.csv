@@ -1,0 +1,2 @@
+file,source,version,published,bytes,license,md5,sha256,coverage,attribution
+artifacts/fracture_bench_dataset2_scripts.zip,https://archive.data.jhu.edu/file.xhtml?fileId=14976&version=1.0,V1,2025-11-03,8988,"CC BY 4.0 dataset page; MIT in institutional Software Description",ceb45dea98baabdd0db3ae6e7ce0228d,9bf87d6286e036cc2af843d61ba2265bfbc408d162f846b13fbeeccc8556b144,"3 Python scripts; 32550 uncompressed bytes","Hakimzadeh; Krishnan; Graham-Brady; Goswami"

@@ -1,0 +1,4 @@
+dataset,revision,last_modified_utc,last_modified_shanghai,used_storage_bytes,file_count,license,gating,decision,reason
+AmurBear/SUDA-400K,d967881278a317c39a99bcce9c36d305ba97fc6e,2026-12-03T18:45:11Z,2026-12-04T02:45:11+08:00,410355658107,28951,missing,manual,defer,"post-cutoff substantive upload (+20777944534 bytes vs 17:34:37Z snapshot), but raw data requires approval/auth and no redistribution license is stated"
+HubLabs/HubEgo-100K,2cd099f4db2b36d26b9c01aca4784c17a30753f2,2026-12-02T17:12:50Z,2026-12-03T01:12:50+08:00,122407471094055,100000+,CC-BY-4.0,automatic,defer,"not post-cutoff; linked v1 paper explicitly has no model benchmark and release 3 metrics are not an AI experiment"
+InnovativeRobotLab/EmbodiVerse-100,26f5ecc5ec499dcbe188c11df22d9025b9121d10,2026-12-03T16:36:55Z,2026-12-04T00:36:55+08:00,122527418514,104,other,public,defer,"before cutoff; no independent license text; 98 active tasks despite 100-task headline"

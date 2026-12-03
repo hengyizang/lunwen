@@ -1,0 +1,12 @@
+scope,path_or_config,file_count,bytes_or_rows,unit,split,license,notes
+repository,all tracked files,6668,26215447506,usedStorage bytes,n/a,per-subset/other,"HF history-aware usedStorage; not release payload size"
+hub_loader,data/*.parquet,120,13687820412,bytes,train,per-subset/other,"datasets-server exact current default config"
+hub_loader,data/*.parquet,120,40592518,rows,train,per-subset/other,"125 columns; technical train split only, not an experimental holdout"
+repository,real_csv,3077,,files,n/a,per-source,"raw real CSV tree"
+repository,sim_csv,1155,,files,n/a,MIT,"current earlier Isaac Sim 4.5.0 campaign"
+repository,gap_reports,1155,,files,n/a,MIT,"paired-gap reports"
+repository,pick_configs,1155,,files,n/a,MIT,"simulation configurations"
+repository,summary,3,,files,n/a,MIT,"summary artifacts"
+paper,headline corpus,,56591,episodes,paper protocols,per-subset/other,"14847 real + 41744 simulated"
+paper,headline corpus,,113000000,timesteps,paper protocols,per-subset/other,"paper v5; full v5 synthetic campaign not yet in current Hub snapshot"
+experiment,voraus-AD,,948,healthy training episodes,official protocol,CC BY-NC-SA 4.0,"test: 1174 episodes = 419 healthy + 755 anomalous"

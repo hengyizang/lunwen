@@ -862,3 +862,22 @@ SimSure在200资产人工基准上precision/recall/F1为88/96/92%；以22,127个
 当前固定移动main含3,001,216 episodes、974,544,367 frames、8源和约9,023.56小时。论文的Qwen3-VL-2B+flow action expert+DINOv3 world-model在10任务×10次实机试验中，scratch/3K/6K/9.6K为30/40/43/60%，同任务EgoSteer/Being-H0.5/π0.5为74/39/22%。公开包缺论文4个来源、固定规模样本清单及逐trial outcome；规模实验还同时改变steps、GPU和global batch。随机episode拆分会泄漏同`source_media`，应按源媒体分组。
 
 论文2026-06首发、10月v2 · [arXiv v2](https://arxiv.org/abs/2607.09701v2) · [当前数据](https://huggingface.co/datasets/EgoSteer/EgoSteer-Egocentric) · [证据包](../updates/2026-12-04/0133-parallel/egosteer/)
+
+
+## P134 · C-PHAST：leave-one-recording-out更可信，但重叠菜单不是独立硬件试验
+
+组合式port-Hamiltonian世界模型在6条Spot记录上得到10.96 W功率RMSE和64.5 J的20秒功误差；90.47%的菜单选择位于实测最优能耗1%内，模型只有35,461参数。公开包给出82-candidate输入、5 folds×2 seeds×5 models检查点和held-out预测。不过82个20秒候选时间重叠，4,152个比较彼此依赖；replay还使用记录到的body wrench和arm motion，不能解释成command-only闭环规划。Go2的20情景动作选择平均存活121.80步，对nominal 114.65。
+
+论文2026-12-02首发、数据12-03公开 · [arXiv v1](https://arxiv.org/abs/2612.03677v1) · [固定数据](https://huggingface.co/datasets/cvc-lab/c-phast-artifacts/tree/95c7a51a2304bf5f20ae97a99b54dd7022bb4c8f) · [证据包](../updates/2026-12-04/0245-parallel/cphast/)
+
+## P135 · FactoryNet：真实工业负结果有价值，但当前synthetic公开覆盖仍不完整
+
+论文v5主规模为56,591 episodes/约113M timesteps，其中14,847条real已经final、41,744条Isaac Sim五臂synthetic是论文范围；另有1,553条real counterfactual，不能并入主数。官方当前快照仍在补传v5 synthetic，因此条目标成“部分公开”。voraus官方948/1,174 episode split上，Setpoint→torque Feedback MLP为94.8±0.3 AUROC；未校准sim→real fault的全部置信区间包含0.5。单UR3 payload校准把0.61提高到0.91–0.98只是case study，真实fault又受session/program/day/speed混杂。
+
+数据2026-03创建、论文v5 2026-10 · [arXiv v5](https://arxiv.org/abs/2605.09081v5) · [固定数据](https://huggingface.co/datasets/Forgis/FactoryNet/tree/3bea3cfc10545d898604f93170108576fd46d518) · [证据包](../updates/2026-12-04/0245-parallel/factorynet/)
+
+## P136 · Fracture-Bench：五种代理模型可比较，但测试集参与停止和选模
+
+两个2025 JHU数据集共5,000个相场断裂模拟。D1中FNO/LatentDON/UNet test MSE为2e-6/7e-6/1e-5；D2中cDDPM/UNet/FNO为0.45e-4/2.93e-4/3.85e-4，但推理约706 s/5.9 ms/0.16 s。论文没有validation：D1以test阈值控制停止并取24小时内最低test MSE，D2也保留最低test-error checkpoint。因此数值只能视作测试集参与选择后的参考上界；随机配置内划分和22→44步同轨迹插值也不证明OOD泛化。
+
+旧数据2025、论文2026-11-02 · [arXiv v1](https://arxiv.org/abs/2611.03473v1) · [D1](https://doi.org/10.7281/T1XFF19O) · [D2](https://doi.org/10.7281/T1RZFI3I) · [证据包](../updates/2026-12-04/0245-parallel/fracture_bench/)
