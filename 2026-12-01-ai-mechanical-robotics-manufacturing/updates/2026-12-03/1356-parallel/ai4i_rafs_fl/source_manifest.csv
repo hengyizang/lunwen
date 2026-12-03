@@ -1,0 +1,4 @@
+path,role,bytes,sha256,source,license,notes
+raw/ai4i2020.csv,complete official extracted data,522048,dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e,https://doi.org/10.24432/C5HS5C,CC BY 4.0,"10,000 rows; 14 columns; extracted from official 522,170-byte ZIP"
+audit_ai4i.py,independent audit and fixed RF smoke test,5459,2b17aeefd0fb7bbcd76650dcfd9ed91372c105ab58289f5a830b8197063f7d97,local audit,not separately licensed,does not reproduce RAFS-FL
+audit_summary.json,machine-readable audit output,2556,6872aa064468c0a0f57995fbdd1ee90c68bebf35625b7e0eadcd2968c6dbfebc,local audit,not separately licensed,contains source hashes and split-risk results

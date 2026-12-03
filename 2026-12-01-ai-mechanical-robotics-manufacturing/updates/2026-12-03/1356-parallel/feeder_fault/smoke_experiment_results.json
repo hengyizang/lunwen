@@ -1,0 +1,41 @@
+{
+  "purpose": "independent end-to-end smoke test, not a claimed paper-score reproduction",
+  "model": "scikit-learn ExtraTrees; fixed hyperparameters; no tuning or validation use",
+  "task_units": "event-level classification/regression",
+  "train_partition": {
+    "split": 0,
+    "events": 8372,
+    "groups": 224
+  },
+  "evaluations": [
+    {
+      "set": "main held-out split=2",
+      "events": 1794,
+      "fault_events": 1095,
+      "detection_accuracy": 0.9977703455964325,
+      "detection_macro_f1": 0.9976585533932052,
+      "six_class_accuracy": 0.9899665551839465,
+      "six_class_macro_f1": 0.9873478202609366,
+      "localization_mae_km_all_fault_types": 0.7023388791422303,
+      "localization_rmse_km_all_fault_types": 1.1072956660656117
+    },
+    {
+      "set": "fresh2 location-disjoint",
+      "events": 4000,
+      "fault_events": 2404,
+      "detection_accuracy": 0.999,
+      "detection_macro_f1": 0.9989578980386599,
+      "six_class_accuracy": 0.99375,
+      "six_class_macro_f1": 0.9918283244857555,
+      "localization_mae_km_all_fault_types": 0.7872955399767808,
+      "localization_rmse_km_all_fault_types": 1.280898148844566
+    }
+  ],
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0"
+  },
+  "seed": 1356
+}

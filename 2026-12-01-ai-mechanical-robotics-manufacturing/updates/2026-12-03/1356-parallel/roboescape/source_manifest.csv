@@ -1,0 +1,5 @@
+path,role,bytes,sha256,source,license,coverage
+raw/README.md,official fixed-revision release card,4812,42216ff0f958b2a4190c71c3d4eedcdb0b411ae78099751b4084fb78b5f4c318,https://huggingface.co/FudanCVL/RoboEscape/raw/09e972677244e83b437f7c4c903a3b011c831b60/README.md,CC BY 4.0 with provider-terms caveat,scope/license/file semantics
+raw/episodes_index.jsonl,official scored-attempt index,131730,c4c3d77f6d84e4b548e66b73773bafeeee58ef33845441ddd406463e94434056,https://huggingface.co/FudanCVL/RoboEscape/resolve/09e972677244e83b437f7c4c903a3b011c831b60/episodes/index.jsonl,CC BY 4.0 with provider-terms caveat,all 560 scored attempts
+raw/levels_index.json,official level index,4496,9623038eaa68257a4fbf345116314d00c89e91cd510e259199cdb98b26b014b1,https://huggingface.co/FudanCVL/RoboEscape/resolve/09e972677244e83b437f7c4c903a3b011c831b60/levels/index.json,CC BY 4.0,all 100 frozen levels
+derived/audit_summary.json,independent structural audit,5170,03a47ad22f4f79ce1935d903fc7f4b2a5782533fbd3039440ace4b3c2cb10d31,derived from fixed-revision indexes,local audit output,counts coverage escape results and hashes

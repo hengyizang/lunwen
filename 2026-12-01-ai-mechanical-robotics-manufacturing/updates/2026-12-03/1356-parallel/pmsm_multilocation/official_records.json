@@ -1,0 +1,116 @@
+[
+  {
+    "record_id": 19717375,
+    "created": "2026-04-24T00:26:51.228269+00:00",
+    "updated": "2026-08-10T06:01:44.212050+00:00",
+    "publication_date": "2026-04-24",
+    "title": "In-house PMSM Multi-Location Vibration Dataset for Fault Diagnosis under Physically Induced Disturbances",
+    "doi": "10.5281/zenodo.19717375",
+    "conceptdoi": "10.5281/zenodo.19550318",
+    "license": "cc-by-4.0",
+    "files": [
+      {
+        "key": "Motor_Data.zip",
+        "size": 77538455,
+        "checksum": "md5:58de6d377ca525f62059c9e703af0c61",
+        "url": "https://zenodo.org/api/records/19717375/files/Motor_Data.zip/content"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": false,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "19550318"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "record_id": 22039010,
+    "created": "2026-08-21T05:08:50.477701+00:00",
+    "updated": "2026-08-23T07:41:02.769975+00:00",
+    "publication_date": "2026-08-21",
+    "title": "In-house PMSM Multi-Speed and Multi-Location Vibration Dataset for Fault Diagnosis under Physically Induced Disturbances",
+    "doi": "10.5281/zenodo.22039010",
+    "conceptdoi": "10.5281/zenodo.19550318",
+    "license": "cc-by-4.0",
+    "files": [
+      {
+        "key": "Multi_Motor_Data.zip",
+        "size": 268113106,
+        "checksum": "md5:695d60d0fd3149042b2d475c1f8d18f7",
+        "url": "https://zenodo.org/api/records/22039010/files/Multi_Motor_Data.zip/content"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 2,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "19550318"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "record_id": 22075368,
+    "created": "2026-08-24T04:59:24.020140+00:00",
+    "updated": "2026-08-24T04:59:24.428121+00:00",
+    "publication_date": "2026-08-24",
+    "title": "Inference Code and Trained Models for PMSM Fault Diagnosis under Sensor Relocation",
+    "doi": "10.5281/zenodo.22075368",
+    "conceptdoi": "10.5281/zenodo.22039306",
+    "license": "cc-by-4.0",
+    "files": [
+      {
+        "key": "best_1000rpm_Train.pth",
+        "size": 2293426,
+        "checksum": "md5:2deaeb05456d4b909642cd1378f29449",
+        "url": "https://zenodo.org/api/records/22075368/files/best_1000rpm_Train.pth/content"
+      },
+      {
+        "key": "inference_evaluation.py",
+        "size": 34964,
+        "checksum": "md5:0dd9c997e824d3734c087b2dd76248d5",
+        "url": "https://zenodo.org/api/records/22075368/files/inference_evaluation.py/content"
+      },
+      {
+        "key": "best_750rpm_Train.pth",
+        "size": 2293384,
+        "checksum": "md5:bef9d50bf38ed44bc7f42d0e8878ff6e",
+        "url": "https://zenodo.org/api/records/22075368/files/best_750rpm_Train.pth/content"
+      },
+      {
+        "key": "best_500rpm_Train.pth",
+        "size": 2293952,
+        "checksum": "md5:df07fed518d110ec2678ddf22c433ddc",
+        "url": "https://zenodo.org/api/records/22075368/files/best_500rpm_Train.pth/content"
+      },
+      {
+        "key": "train.py",
+        "size": 14331,
+        "checksum": "md5:e0b4759937159ce97d553b883f533d09",
+        "url": "https://zenodo.org/api/records/22075368/files/train.py/content"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "22039306"
+          }
+        }
+      ]
+    }
+  }
+]

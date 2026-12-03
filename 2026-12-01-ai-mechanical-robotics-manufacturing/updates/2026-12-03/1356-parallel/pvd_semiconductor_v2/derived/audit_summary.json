@@ -1,0 +1,71 @@
+{
+  "source": {
+    "record": "https://zenodo.org/records/23442538",
+    "doi": "10.5281/zenodo.23442538",
+    "bytes": 15316543,
+    "md5": "e62fe8e15a1fa330588ef1b30765c5fa",
+    "sha256": "32af2d4508da45b0c7235db7b6923f3e1b19729d91e3b593a0d0135eba6a74b1",
+    "license": "CC BY 4.0"
+  },
+  "table": {
+    "rows": 5208,
+    "columns": 178,
+    "process_features": 110,
+    "thickness_targets": 17,
+    "lots": 2951,
+    "equipment_ids": 16,
+    "machine_ids": 6,
+    "time_min": "2021-07-31 06:51:54",
+    "time_max": "2025-05-31 17:04:14",
+    "duplicate_complete_rows": 0,
+    "rows_in_duplicate_process_feature_vectors": 0,
+    "process_missing_cells": 75316,
+    "max_abs_resistivity_minus_thickness_times_resistance": 0.25694761823899703
+  },
+  "fixed_extra_trees_baseline": {
+    "model": "ExtraTreesRegressor(200 trees, min_samples_leaf=2, max_features=0.7, random_state=20261203)",
+    "inputs": "110 process aggregates only; no metadata or post-process outputs",
+    "targets": "17 RAW_VALUE_t_* thickness outputs",
+    "random_80_20": {
+      "train_rows": 4166,
+      "test_rows": 1042,
+      "mae_arbitrary_units": 1.249126475292353,
+      "rmse_arbitrary_units": 1.6696708314989277,
+      "r2_uniform_average": 0.7134849280137333,
+      "train_test_lot_overlap": 593,
+      "train_test_equipment_overlap": 16,
+      "test_time_min": "2021-08-03 18:38:28",
+      "test_time_max": "2025-05-31 17:02:27"
+    },
+    "chronological_80_20": {
+      "train_rows": 4166,
+      "test_rows": 1042,
+      "mae_arbitrary_units": 1.4121252144080851,
+      "rmse_arbitrary_units": 1.85897576534314,
+      "r2_uniform_average": 0.6172693514383916,
+      "train_test_lot_overlap": 0,
+      "train_test_equipment_overlap": 13,
+      "test_time_min": "2024-07-31 17:05:11",
+      "test_time_max": "2025-05-31 17:04:14"
+    },
+    "lot_group_80_20": {
+      "train_rows": 4156,
+      "test_rows": 1052,
+      "mae_arbitrary_units": 1.2472830271298343,
+      "rmse_arbitrary_units": 1.7029921823899343,
+      "r2_uniform_average": 0.6988649716593476,
+      "train_test_lot_overlap": 0,
+      "train_test_equipment_overlap": 16,
+      "test_time_min": "2021-08-08 09:51:00",
+      "test_time_max": "2025-05-28 10:30:46"
+    }
+  },
+  "representative_subset": {
+    "path": "derived/alcu_v2_equipment_time_160.csv",
+    "rows": 160,
+    "selection": "ten deterministic time-spread rows per each of 16 equipment IDs",
+    "bytes": 475527,
+    "sha256": "d180ed5c039da9659add39f38bccd86f65bfc41ffc15850141a392cd7923e042",
+    "license": "CC BY 4.0; attribution to Mevic, Laber and Krivic, DOI 10.5281/zenodo.23442538"
+  }
+}

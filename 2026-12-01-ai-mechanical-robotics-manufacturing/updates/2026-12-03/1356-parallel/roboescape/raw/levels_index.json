@@ -1,0 +1,322 @@
+{
+ "gen-401-0002": {
+  "tier": "easy"
+ },
+ "gen-401-0003": {
+  "tier": "easy"
+ },
+ "gen-401-0006": {
+  "tier": "easy"
+ },
+ "gen-401-0019": {
+  "tier": "easy"
+ },
+ "gen-401-0031": {
+  "tier": "easy"
+ },
+ "gen-401-0033": {
+  "tier": "easy"
+ },
+ "gen-401-0036": {
+  "tier": "easy"
+ },
+ "gen-401-0039": {
+  "tier": "easy"
+ },
+ "gen-401-0047": {
+  "tier": "easy"
+ },
+ "gen-401-0048": {
+  "tier": "easy"
+ },
+ "gen-401-0054": {
+  "tier": "easy"
+ },
+ "gen-401-0055": {
+  "tier": "easy"
+ },
+ "gen-402-0003": {
+  "tier": "medium"
+ },
+ "gen-402-0012": {
+  "tier": "medium"
+ },
+ "gen-402-0018": {
+  "tier": "medium"
+ },
+ "gen-402-0021": {
+  "tier": "medium"
+ },
+ "gen-402-0029": {
+  "tier": "medium"
+ },
+ "gen-402-0047": {
+  "tier": "medium"
+ },
+ "gen-402-0057": {
+  "tier": "medium"
+ },
+ "gen-402-0061": {
+  "tier": "medium"
+ },
+ "gen-402-0090": {
+  "tier": "medium"
+ },
+ "gen-402-0098": {
+  "tier": "medium"
+ },
+ "gen-402-0126": {
+  "tier": "medium"
+ },
+ "gen-402-0136": {
+  "tier": "medium"
+ },
+ "gen-402-0137": {
+  "tier": "medium"
+ },
+ "gen-402-0140": {
+  "tier": "medium"
+ },
+ "gen-402-0150": {
+  "tier": "medium"
+ },
+ "gen-402-0159": {
+  "tier": "medium"
+ },
+ "gen-402-0162": {
+  "tier": "medium"
+ },
+ "gen-402-0176": {
+  "tier": "medium"
+ },
+ "gen-402-0197": {
+  "tier": "medium"
+ },
+ "gen-402-0209": {
+  "tier": "medium"
+ },
+ "gen-403-0107": {
+  "tier": "hard"
+ },
+ "gen-403-0221": {
+  "tier": "hard"
+ },
+ "gen-403-0232": {
+  "tier": "hard"
+ },
+ "gen-403-0269": {
+  "tier": "hard"
+ },
+ "gen-403-0401": {
+  "tier": "hard"
+ },
+ "gen-403-0480": {
+  "tier": "hard"
+ },
+ "gen-403-0506": {
+  "tier": "hard"
+ },
+ "gen-403-0598": {
+  "tier": "hard"
+ },
+ "gen-403-0860": {
+  "tier": "hard"
+ },
+ "gen-403-0889": {
+  "tier": "hard"
+ },
+ "gen-411-0003": {
+  "tier": "easy"
+ },
+ "gen-411-0006": {
+  "tier": "easy"
+ },
+ "gen-411-0007": {
+  "tier": "easy"
+ },
+ "gen-411-0009": {
+  "tier": "easy"
+ },
+ "gen-411-0011": {
+  "tier": "easy"
+ },
+ "gen-413-0000": {
+  "tier": "hard"
+ },
+ "gen-413-0025": {
+  "tier": "hard"
+ },
+ "gen-413-0032": {
+  "tier": "hard"
+ },
+ "gen-413-0036": {
+  "tier": "hard"
+ },
+ "gen-413-0053": {
+  "tier": "hard"
+ },
+ "gen-413-0057": {
+  "tier": "hard"
+ },
+ "gen-413-0077": {
+  "tier": "hard"
+ },
+ "gen-413-0087": {
+  "tier": "hard"
+ },
+ "gen-413-0099": {
+  "tier": "hard"
+ },
+ "gen-413-0108": {
+  "tier": "hard"
+ },
+ "gen-421-0127": {
+  "tier": "easy"
+ },
+ "gen-421-0173": {
+  "tier": "easy"
+ },
+ "gen-421-0178": {
+  "tier": "easy"
+ },
+ "gen-437-0208": {
+  "tier": "pro"
+ },
+ "gen-438-0216": {
+  "tier": "pro"
+ },
+ "gen-438-0434": {
+  "tier": "pro"
+ },
+ "gen-439-0275": {
+  "tier": "pro"
+ },
+ "gen-4412-0150": {
+  "tier": "pro"
+ },
+ "gen-4561-0179": {
+  "tier": "pro"
+ },
+ "gen-4581-0117": {
+  "tier": "pro"
+ },
+ "gen-4581-0241": {
+  "tier": "pro"
+ },
+ "gen-4582-0247": {
+  "tier": "pro"
+ },
+ "gen-4592-0086": {
+  "tier": "pro"
+ },
+ "gen-4592-0201": {
+  "tier": "pro"
+ },
+ "gen-4592-0364": {
+  "tier": "pro"
+ },
+ "gen-46101-0254": {
+  "tier": "pro"
+ },
+ "gen-46101-0306": {
+  "tier": "pro"
+ },
+ "gen-4681-0138": {
+  "tier": "pro"
+ },
+ "gen-4681-0425": {
+  "tier": "pro"
+ },
+ "gen-4682-0102": {
+  "tier": "pro"
+ },
+ "gen-4691-0073": {
+  "tier": "pro"
+ },
+ "gen-4691-0175": {
+  "tier": "pro"
+ },
+ "gen-4692-0438": {
+  "tier": "pro"
+ },
+ "gen-601-0000": {
+  "tier": "basic",
+  "family": "tag"
+ },
+ "gen-602-0000": {
+  "tier": "basic",
+  "family": "keypad"
+ },
+ "gen-603-0000": {
+  "tier": "basic",
+  "family": "flip"
+ },
+ "gen-604-0000": {
+  "tier": "basic",
+  "family": "button"
+ },
+ "gen-605-0000": {
+  "tier": "basic",
+  "family": "dial"
+ },
+ "gen-606-0000": {
+  "tier": "basic",
+  "family": "laser_mirror"
+ },
+ "gen-607-0000": {
+  "tier": "basic",
+  "family": "illumination"
+ },
+ "gen-608-0000": {
+  "tier": "basic",
+  "family": "scale"
+ },
+ "gen-610-0000": {
+  "tier": "basic",
+  "family": "readout"
+ },
+ "gen-611-0000": {
+  "tier": "basic",
+  "family": "plate"
+ },
+ "gen-612-0000": {
+  "tier": "basic",
+  "family": "lever"
+ },
+ "gen-615-0000": {
+  "tier": "basic",
+  "family": "slider"
+ },
+ "gen-616-0000": {
+  "tier": "basic",
+  "family": "slot"
+ },
+ "gen-617-0000": {
+  "tier": "basic",
+  "family": "plug"
+ },
+ "gen-618-0000": {
+  "tier": "basic",
+  "family": "crank"
+ },
+ "gen-619-0000": {
+  "tier": "basic",
+  "family": "drawer"
+ },
+ "gen-620-0000": {
+  "tier": "basic",
+  "family": "interlock"
+ },
+ "gen-631-0000": {
+  "tier": "basic",
+  "family": "tag"
+ },
+ "gen-632-0000": {
+  "tier": "basic",
+  "family": "plate"
+ },
+ "gen-633-0000": {
+  "tier": "basic",
+  "family": "flip"
+ }
+}

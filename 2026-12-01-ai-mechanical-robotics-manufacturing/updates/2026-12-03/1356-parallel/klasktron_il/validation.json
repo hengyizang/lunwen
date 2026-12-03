@@ -1,0 +1,25 @@
+{
+  "source_revision": "037c9acae8e84f22d6f09b9e9ebbfe3940295019",
+  "source_file": "raw/klasktron_human_full.parquet",
+  "source_bytes": 7152881,
+  "source_sha256": "d4891ca4f2a30b8ec79a76a9c083c275a74f856124811e23fd91b1506728c89b",
+  "source_rows": 80591,
+  "source_episodes": 111,
+  "subset_file": "subset/klasktron_human_10episodes_leakage_mitigated.parquet",
+  "subset_bytes": 1261854,
+  "subset_sha256": "dbe9b054cf380a9ac8f74c387ff459f7ad697156b3bec1bcdf8519ee5a7818cb",
+  "selected_episode_ids": [0, 12, 24, 37, 49, 61, 73, 86, 98, 110],
+  "subset_rows": 6514,
+  "subset_episodes": 10,
+  "complete_episode_checks_passed": 10,
+  "terminal_count_one_per_episode": true,
+  "transition_pairs_compared": 6504,
+  "next_obs_mismatch_pairs_at_1e-6": 0,
+  "transformation": {
+    "dropped_columns": ["rew"],
+    "reason": "official card states rew is an all-zero placeholder",
+    "added_columns": ["obs_leakage_mitigated", "next_obs_leakage_mitigated"],
+    "velocity_indices_zeroed": [2, 3, 8, 9, 10, 11],
+    "original_columns_retained": ["obs", "next_obs"]
+  }
+}

@@ -1,0 +1,10 @@
+candidate,direction,decision,reason,primary_url
+RoboEscape,机器人,include D89/P81,2026-12-01首发且100关/560次评分attempt固定索引可独立复算；无重复rollout和仿真/harness混杂已醒目标注,https://arxiv.org/abs/2612.02012v1
+AI4I 2020 + RAFS-FL,机械,conditional include D90/P82,旧合成数据配2026-12-01新联邦论文；实际模型/基线/消融完整但人工client和相邻行随机拆分外推风险高,https://doi.org/10.37965/jdmd.2026.1716
+Infineon PVD AlCu v2,智能制造,include D91/P83,真实半导体数据当前v2与旧论文版本分离；160行代表子集与当前v2三划分基线已审计,https://zenodo.org/records/23442538
+KlaskTron-IL,机器人,include D92/P84,35204完整episode和多种子闭环/硬件实验可核；官方train-only及速度观测标签泄漏已给episode级缓解子集,https://arxiv.org/abs/2611.03091v1
+Rangpur 11 kV feeder faults,机电一体化,include D93,2026-12-01新发布且固定group/fresh2/存档模型结果及独立烟测齐全；纯解析仿真且无独立论文DOI,https://data.mendeley.com/datasets/t78rhzbptv/1
+PMSM multi-location v2,机电一体化,conditional include D94/P85,真实450记录并按记录拆分、Loc A/B严格未见位置；类别设备身份混杂且论文引用旧v1,https://doi.org/10.1038/s41598-026-73197-0
+RoboBuilder,机器人,defer raw benchmark unavailable,论文有精密装配实验但作者仍称will release tasks and metrics，当前不满足可访问原始基准门槛,https://arxiv.org/abs/2611.41336
+SAGE-LabBench / LocoMan / PersonaRobotBench / LumiBench,机器人,defer data or license,近期论文有实验但数据尚未发布或许可不足以支持主清单可访问/再现要求,
+BLDC_LSEC / EV traction simulation / UMFDD v2,机电一体化,reject no bound AI experiment,开放数据存在但未找到与当前版本绑定的实际AI训练与评估证据,

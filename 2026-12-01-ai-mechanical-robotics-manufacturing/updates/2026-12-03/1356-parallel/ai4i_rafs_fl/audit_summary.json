@@ -1,0 +1,95 @@
+{
+  "source": {
+    "official_url": "https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset",
+    "doi": "10.24432/C5HS5C",
+    "donated": "2020-08-29",
+    "license": "CC BY 4.0",
+    "zip_bytes": 522170,
+    "zip_sha256": "f601f14294bcf190f9d720676b7f0aea46a26cde9ab8ebc7b4f8174d9d26b252",
+    "csv_bytes": 522048,
+    "csv_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e"
+  },
+  "data": {
+    "rows": 10000,
+    "columns": 14,
+    "missing": 0,
+    "unique_udi": 10000,
+    "faults": 339,
+    "target_differs_from_or_of_fault_indicators": 27
+  },
+  "paper_protocol_audit": {
+    "paper_date": "2026-12-01",
+    "paper_doi": "10.37965/jdmd.2026.1716",
+    "declared_split": "stratified 64/16/20",
+    "declared_fixed_seed_value": null,
+    "declared_clients": 20,
+    "declared_dirichlet_alpha": 0.5,
+    "declared_clients_per_round": 6,
+    "declared_rounds": 20,
+    "declared_local_epochs": 2,
+    "test_faults_from_paper_confusion_matrix": 68,
+    "seed42_test_faults": 68,
+    "seed42_test_rows_with_uid_adjacent_train_row": 1736,
+    "seed42_test_rows_with_uid_adjacent_development_row": 1926,
+    "seed42_test_rows": 2000
+  },
+  "independent_fixed_rf_smoke_test": {
+    "note": "Not a reproduction of RAFS-FL; fixed RF and seed 42 only. Validation chooses threshold. The paper does not disclose its seed or code.",
+    "random_stratified_64_16_20": {
+      "train_val_test": [
+        6400,
+        1600,
+        2000
+      ],
+      "positive_counts": [
+        217,
+        54,
+        68
+      ],
+      "validation_selected_threshold": 0.47,
+      "test_confusion_matrix": [
+        [
+          1916,
+          16
+        ],
+        [
+          30,
+          38
+        ]
+      ],
+      "test_macro_f1": 0.8055445176235849,
+      "test_fault_f1": 0.6229508196721312,
+      "test_fault_recall": 0.5588235294117647,
+      "test_roc_auc": 0.9702457069784436,
+      "test_pr_auc": 0.7353896367634457
+    },
+    "chronological_64_16_20": {
+      "train_val_test": [
+        6400,
+        1600,
+        2000
+      ],
+      "positive_counts": [
+        265,
+        35,
+        39
+      ],
+      "validation_selected_threshold": 0.36,
+      "test_confusion_matrix": [
+        [
+          1952,
+          9
+        ],
+        [
+          14,
+          25
+        ]
+      ],
+      "test_macro_f1": 0.8395373093197428,
+      "test_fault_f1": 0.684931506849315,
+      "test_fault_recall": 0.6410256410256411,
+      "test_roc_auc": 0.9589233645837419,
+      "test_pr_auc": 0.6859224034560487
+    }
+  }
+}

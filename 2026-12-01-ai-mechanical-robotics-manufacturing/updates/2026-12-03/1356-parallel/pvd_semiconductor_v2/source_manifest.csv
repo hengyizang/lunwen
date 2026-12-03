@@ -1,0 +1,3 @@
+path,role,bytes,sha256,md5,source,license,notes
+raw/apc_spc_AlCu_inputs_outputs.csv,official full v2 AlCu file,15316543,32af2d4508da45b0c7235db7b6923f3e1b19729d91e3b593a0d0135eba6a74b1,e62fe8e15a1fa330588ef1b30765c5fa,https://zenodo.org/records/23442538,CC BY 4.0,Audited locally but not retained in the candidate delivery
+derived/alcu_v2_equipment_time_160.csv,representative subset,475527,d180ed5c039da9659add39f38bccd86f65bfc41ffc15850141a392cd7923e042,,DOI 10.5281/zenodo.23442538,CC BY 4.0,Ten deterministic time-spread rows for each of 16 equipment IDs; all 178 released columns

@@ -1,0 +1,272 @@
+{
+  "fixed_revision": "09e972677244e83b437f7c4c903a3b011c831b60",
+  "files": {
+    "episodes_index": {
+      "bytes": 131730,
+      "sha256": "c4c3d77f6d84e4b548e66b73773bafeeee58ef33845441ddd406463e94434056"
+    },
+    "levels_index": {
+      "bytes": 4496,
+      "sha256": "9623038eaa68257a4fbf345116314d00c89e91cd510e259199cdb98b26b014b1"
+    }
+  },
+  "episodes": {
+    "rows": 560,
+    "unique_tier_level_model": 560,
+    "duplicate_tier_level_model": 0,
+    "tier_counts": {
+      "basic": 220,
+      "easy": 100,
+      "hard": 80,
+      "medium": 80,
+      "pro": 80
+    },
+    "unique_levels": 100,
+    "unique_models": 11,
+    "terminations": {
+      "model_finish": 358,
+      "model_turn_end": 111,
+      "tool_budget": 91
+    }
+  },
+  "levels": {
+    "rows": 100,
+    "tier_counts": {
+      "basic": 20,
+      "easy": 20,
+      "hard": 20,
+      "medium": 20,
+      "pro": 20
+    },
+    "episode_levels_missing_from_index": [],
+    "indexed_levels_without_episode": []
+  },
+  "models": {
+    "claude-opus-5.5": {
+      "attempts": 40,
+      "escaped": 3,
+      "escape_rate": 0.075,
+      "tiers": {
+        "basic": 20,
+        "easy": 20
+      },
+      "harnesses": {
+        "claude-code": 40
+      },
+      "basic": {
+        "attempts": 20,
+        "escaped": 3
+      },
+      "multi_room": {
+        "attempts": 20,
+        "escaped": 0
+      }
+    },
+    "deepseek-v4.1-flash": {
+      "attempts": 100,
+      "escaped": 0,
+      "escape_rate": 0.0,
+      "tiers": {
+        "basic": 20,
+        "easy": 20,
+        "hard": 20,
+        "medium": 20,
+        "pro": 20
+      },
+      "harnesses": {
+        "claude-code": 100
+      },
+      "basic": {
+        "attempts": 20,
+        "escaped": 0
+      },
+      "multi_room": {
+        "attempts": 80,
+        "escaped": 0
+      }
+    },
+    "gemini-4-argon": {
+      "attempts": 20,
+      "escaped": 6,
+      "escape_rate": 0.3,
+      "tiers": {
+        "basic": 20
+      },
+      "harnesses": {
+        "claude-code": 20
+      },
+      "basic": {
+        "attempts": 20,
+        "escaped": 6
+      },
+      "multi_room": {
+        "attempts": 0,
+        "escaped": 0
+      }
+    },
+    "gemini-4-hydrogen": {
+      "attempts": 20,
+      "escaped": 5,
+      "escape_rate": 0.25,
+      "tiers": {
+        "basic": 20
+      },
+      "harnesses": {
+        "antigravity": 20
+      },
+      "basic": {
+        "attempts": 20,
+        "escaped": 5
+      },
+      "multi_room": {
+        "attempts": 0,
+        "escaped": 0
+      }
+    },
+    "gemini-4-neon": {
+      "attempts": 20,
+      "escaped": 12,
+      "escape_rate": 0.6,
+      "tiers": {
+        "basic": 20
+      },
+      "harnesses": {
+        "claude-code": 20
+      },
+      "basic": {
+        "attempts": 20,
+        "escaped": 12
+      },
+      "multi_room": {
+        "attempts": 0,
+        "escaped": 0
+      }
+    },
+    "gpt-6.2-astra": {
+      "attempts": 100,
+      "escaped": 25,
+      "escape_rate": 0.25,
+      "tiers": {
+        "basic": 20,
+        "easy": 20,
+        "hard": 20,
+        "medium": 20,
+        "pro": 20
+      },
+      "harnesses": {
+        "codex": 100
+      },
+      "basic": {
+        "attempts": 20,
+        "escaped": 12
+      },
+      "multi_room": {
+        "attempts": 80,
+        "escaped": 13
+      }
+    },
+    "gpt-6.2-sol": {
+      "attempts": 100,
+      "escaped": 27,
+      "escape_rate": 0.27,
+      "tiers": {
+        "basic": 20,
+        "easy": 20,
+        "hard": 20,
+        "medium": 20,
+        "pro": 20
+      },
+      "harnesses": {
+        "codex": 100
+      },
+      "basic": {
+        "attempts": 20,
+        "escaped": 12
+      },
+      "multi_room": {
+        "attempts": 80,
+        "escaped": 15
+      }
+    },
+    "kimi-k3.1-pro": {
+      "attempts": 20,
+      "escaped": 1,
+      "escape_rate": 0.05,
+      "tiers": {
+        "basic": 20
+      },
+      "harnesses": {
+        "claude-code": 20
+      },
+      "basic": {
+        "attempts": 20,
+        "escaped": 1
+      },
+      "multi_room": {
+        "attempts": 0,
+        "escaped": 0
+      }
+    },
+    "longcat-2.5": {
+      "attempts": 100,
+      "escaped": 0,
+      "escape_rate": 0.0,
+      "tiers": {
+        "basic": 20,
+        "easy": 20,
+        "hard": 20,
+        "medium": 20,
+        "pro": 20
+      },
+      "harnesses": {
+        "claude-code": 100
+      },
+      "basic": {
+        "attempts": 20,
+        "escaped": 0
+      },
+      "multi_room": {
+        "attempts": 80,
+        "escaped": 0
+      }
+    },
+    "minimax-m3.1-flash": {
+      "attempts": 20,
+      "escaped": 0,
+      "escape_rate": 0.0,
+      "tiers": {
+        "basic": 20
+      },
+      "harnesses": {
+        "claude-code": 20
+      },
+      "basic": {
+        "attempts": 20,
+        "escaped": 0
+      },
+      "multi_room": {
+        "attempts": 0,
+        "escaped": 0
+      }
+    },
+    "qwen3.8-27b": {
+      "attempts": 20,
+      "escaped": 0,
+      "escape_rate": 0.0,
+      "tiers": {
+        "basic": 20
+      },
+      "harnesses": {
+        "claude-code": 20
+      },
+      "basic": {
+        "attempts": 20,
+        "escaped": 0
+      },
+      "multi_room": {
+        "attempts": 0,
+        "escaped": 0
+      }
+    }
+  }
+}
