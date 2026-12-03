@@ -1,0 +1,1492 @@
+                                                 RoboInF: A Benchmark for Instruction Fidelity in Robotic Manipulation
+
+                                                    Jiawei Guo1∗                  Yu Huang1∗ Dijiang Dong1∗ Yue Liu2 Peiran Ren2†                                                                  Wei Shen1†
+                                                                                  1                               2
+                                                                                    Shanghai Jiao Tong University   Tongji University
+arXiv:2611.30555v2 [cs.RO] 24 Nov 2026
+
+
+
+
+                                                          Operation order                                                    Route choice                                        Angle & contact region
+                                                                         Shared initial state                 A Around left                   B Around right                                         Shared initial state
+
+                                                        A Left → Right → Middle                                                                                              A 90° / left                    B 135° / center
+                                                                                                                                                                                 Requested region                   Requested region
+
+
+                                            1                   2                   3
+
+                                                        B Middle → Left → Right
+
+
+                                                                                                                                                                              88.4°       measured               134.4° measured
+                                            1                  2                    3
+                                                    Same final state, different event orders.                        Same start and goal, different paths.                    Control of opening angle and lid region.
+
+
+
+
+                                                                                                  Same initial state. Different instructions. Faithful execution?
+
+
+                                                                         Simulator-grounded IR                                                                        Success ≠ faithful execution
+                                                                                                                                                                       π₀.₅ · c2c · test_clear · 8-task mean
+                                                Multi-branch experts                Replay + IR               Demonstrations + IR
+                                                                                                                                                      Task success                                                           79.3%
+                                                     Object /                     2D / 3D             Joint states                Execution           Joint success                                                          52.4%
+                                                     goal geometry                traces              & poses                     events
+                                                                                                                                                         26.9 pp gap           Joint = task success AND all instruction constraints
+
+
+
+                                         Figure 1. RoboInF evaluates instruction fidelity beyond task completion. From the same initial state, instructions specify switch order,
+                                         route, opening angle, or lid contact region. Paths overlay the initial scene, and lid markers denote target contact centers. RoboInF-4K pairs
+                                         expert demonstrations with simulator annotations. Joint success requires completing the task and satisfying every instruction constraint.
+
+
+                                                                            Abstract                                                       branches vary the requested goal, procedure, or manipu-
+                                                                                                                                           lation detail while holding the initial scene and robot state
+                                         Precise language control requires embodied models to fol-                                         fixed. Task-specific checkers verify the terminal goal and
+                                         low instructions governing both task outcomes and exe-                                            use recorded trajectories, contacts, and event sequences
+                                         cution. Although recent methods train policies to follow                                          to assess compliance throughout execution. The accom-
+                                         increasingly detailed commands, existing benchmarks of-                                           panying RoboInF-4K dataset pairs 4,242 expert demon-
+                                         ten assess instruction following alongside perception, plan-                                      strations with simulator-derived annotations of motion and
+                                         ning, and generalization to unfamiliar scenes. Higher task                                        contact. We evaluate leading manipulation policies (π0.5
+                                         success therefore offers limited evidence of closer adher-                                        and OpenWAM) and inference-only agents (GPT-6 Astra
+                                         ence to instructions. We introduce RoboInF, a bench-                                              and Qwen3.8-Flash). All four models exhibit a gap between
+                                         mark measuring how reliably manipulation policies adapt                                           task completion and faithful execution, indicating substan-
+                                         their behavior to changes in an instruction. For each                                             tial room for fine-grained instruction following.
+                                         of eight tasks, six to twelve expert-validated instruction
+
+                                            * Equal Contribution.       † Corresponding authors.
+
+
+
+
+                                                                                                                                      1
+1. Introduction                                                      requested goal, procedure, or manipulation details. Sec-
+                                                                     ond, evaluation should check the parts of execution that the
+Embodied manipulation benchmarks such as LIBERO [35],                instruction actually constrains, rather than relying only on
+RoboTwin [6, 40], and RoboCasa [41] have helped establish            final-state success. This is essential when different proce-
+a common evaluation ecosystem for language-conditioned               dures lead to the same final configuration, or when a task is
+robot manipulation. They provide diverse tasks and en-               considered complete despite imprecise execution. Figure 1
+vironments for measuring capabilities such as task execu-            illustrates both cases: different switch orders yield the same
+tion, generalization, and object interaction, and have be-           final state, while a laptop can reach the requested angle even
+come important testbeds for evaluating vision–language–              if the robot contacts the wrong part of the lid. Together,
+action (VLA) models [29, 64] and emerging world-action               these requirements let us assess whether a policy’s behavior
+models [53, 56]. Recent benchmark audits also caution that           changes appropriately with the instruction and whether the
+high aggregate scores can reflect shortcuts rather than the          resulting execution satisfies its constraints.
+intended capabilities [24]. Yet a successful task outcome                Following these principles, we introduce RoboInF, a
+does not necessarily mean that a policy has followed the in-         benchmark for evaluating instruction fidelity in language-
+struction faithfully. A policy may reach the required final          conditioned manipulation, built on RoboTwin [6, 40].
+configuration while performing operations in the wrong or-           RoboInF contains eight base tasks, each with six to twelve
+der, taking an unintended route, contacting a region other           instruction branches from shared initial states. To gen-
+than the one requested, or stopping at an imprecise target           erate demonstrations that satisfy these branch-specific re-
+angle. Such executions may satisfy a coarse task-success             quirements, we extend RoboTwin’s vision–language model
+criterion while violating the behavior explicitly requested          (VLM)-based expert policy generator to synthesize a multi-
+by the instruction. This raises a complementary question for         branch expert policy for each task. Each policy program
+embodied evaluation: beyond whether a robot completes a              takes a branch specification as input and executes the cor-
+task, can we measure whether it completes the task in the            responding goal, procedure, and fine-grained requirements
+way it was instructed to?                                            from the same initial state. We refine these programs it-
+    Recent work has increasingly explored how to make                eratively using execution videos and structured simulator
+robot manipulation policies more controllable through fine-          logs, together with task-specific compliance checks. Dur-
+grained language instructions, allowing users to specify not         ing data collection, a structured intermediate representation
+only what the robot should achieve, but also how it should           (IR) collector extracts task and interaction annotations di-
+execute the task [7, 8, 16]. However, evaluating this capa-          rectly from simulator states and execution records, avoid-
+bility remains challenging, as existing benchmarks often en-         ing video-based estimation and manual label verification.
+tangle instruction following with other capabilities, includ-        The resulting RoboInF-4K dataset contains post-training
+ing object generalization, visual recognition, and multi-step        demonstrations with detailed IR annotations, supporting
+planning. For example, InstructVLA [55] evaluates instruc-           evaluation of task-only policies and policies trained with
+tion tuning on SimplerEnv-Instruct, where performance is             IR-derived commands using the same branches and checks.
+also affected by unfamiliar objects and visual distractors,              With the benchmark and dataset in place, we study in-
+while VLABench [60] includes tasks requiring implicit goal           struction fidelity across different policy settings. We evalu-
+inference and multi-step planning. Consequently, improve-            ate VLA policies in terms of both task completion and com-
+ments in task success may arise from better perception or            pliance with instruction-specific requirements, and exam-
+planning, rather than a stronger ability to execute instruc-         ine post-training and an IR-supported hierarchical control
+tions faithfully. This makes it difficult to isolate whether         configuration. We also evaluate inference-only agents sep-
+a policy actually responds to the specific behavioral con-           arately, accounting for their different action interfaces. By
+straints expressed in language. We therefore need a dedi-            distinguishing final task outcomes from the goals, proce-
+cated benchmark that isolates instruction fidelity by testing        dures, and manipulation details specified by an instruction,
+whether, under otherwise identical conditions, a robot ad-           RoboInF provides a common testbed for studying how reli-
+justs its actions as a revised instruction requires.                 ably embodied policies can be controlled through language.
+    To make such an evaluation possible, we argue that a
+benchmark for instruction fidelity should meet two require-          2. Related Work
+ments. First, it should compare different instructions from
+the same initial scene and robot state. If the scene or ini-         Manipulation Benchmarks and Datasets. SAPIEN, RL-
+tial conditions change together with the instruction, differ-        Bench, and ManiSkill2 provide simulation environments
+ences in execution may reflect changes in perception, object         for robotic manipulation [14, 22, 54]. CALVIN [39] eval-
+configuration, or task difficulty rather than the policy’s re-       uates long-horizon language control, and LIBERO [35]
+sponse to language. We therefore require each initial state          tests knowledge transfer across tasks. RoboDojo [5] eval-
+to admit multiple feasible instruction branches that vary the        uates instruction following alongside precision and mem-
+
+
+                                                                 2
+ory in simulation and on real robots. Real-world datasets             3. Method
+broaden scene and task coverage [27, 50], while Open X-
+Embodiment aggregates demonstrations across robot em-                 We first define instruction fidelity through the requirements
+bodiments [43]. Trajectory adaptation [37], household sim-            governing an execution and the controlled comparisons
+ulation [41], and generative digital twins [6, 40] have ex-           used to assess it. We then describe the data engine that con-
+panded the range of available demonstrations. GenSim                  structs multi-branch experts, collects structured intermedi-
+and GenSim2 generate simulation tasks and demonstra-                  ate annotations, and assembles expert-validated demonstra-
+tions through language-model-generated programs [17, 51],             tions for RoboInF. Detailed task designs, canonical instruc-
+while RoboGen automates task, scene, and supervision gen-             tions, and task-specific evaluation criteria are provided in
+eration [52]. Complementing these efforts to scale robotic            Appendix B.
+experience, we build on RoboTwin’s expert generator to                3.1. Definition of Instruction Fidelity
+validate multiple feasible instructions for each initial scene.
+                                                                      Problem formulation. Let g denote a base manipula-
+Evaluating Instruction Fidelity. GENMANIP [13] tests                  tion task, s0 the complete initial simulator state, and c =
+generalization across scenes, VLABench [60] evaluates                 (c1 , . . . , cm ) a specification of instruction conditions. The
+long-horizon reasoning, and InstructVLA [55] trains poli-             corresponding natural-language instruction is ℓ(g, c). At
+cies to generalize to new instructions. Even when poli-               step t, a policy π receives visual and proprioceptive ob-
+cies complete a task, their actions can remain insensi-               servations ot and selects an action at conditioned on the
+tive to changes in the instruction [23, 59]. Perturbation-            instruction and observation history. An execution with at
+based evaluations further expose sensitivity to scene con-            most H action steps is
+figurations and weak dependence on language instruc-
+tions [12, 63]. LIBERO-Para evaluates robustness to                           τ = (s0 , a0 , s1 , . . . , aL−1 , sL ),   L ≤ H.    (1)
+meaning-preserving paraphrases [28]. LIBERO-CF [11]
+tests alternative instructions in shared layouts, while In-           The task instruction remains fixed throughout the episode.
+structMove [61] uses semantic distractors to make target              We define instruction fidelity as satisfaction of the condi-
+selection depend on language. Other evaluations probe im-             tions specified by that instruction, including requirements
+plicit references [1], exclusions [30], sensitivity at individ-       on the final configuration and the execution leading to it.
+ual steps [9], and responses to mid-execution instruction             For example, placing a bottle at its destination does not es-
+changes [8]. SIMPLER-IN [45] measures whether suc-                    tablish compliance with an instruction to use the left arm
+cessful executions satisfy path, grasp, or placement require-         and pass around the left side of a divider.
+ments. RoboInF pairs expert-validated branches with ex-
+ecution checks for arm use, contact, and operation order,             Factorized instruction constraints. We organize instruc-
+including cases where different procedures yield the same             tion conditions around the three aspects introduced above:
+final state.                                                          goal selection, procedural adherence, and fine-grained
+                                                                      specifications. Goal selection identifies the object, destina-
+Structured Representations for Manipulation. Prior                    tion, or articulated component to operate. Procedural condi-
+work represents geometric objectives with keypoints [38],             tions specify arm assignment, routes, motion patterns, rep-
+spatial affordances [10, 57], and value maps [18], or en-             etition counts, or operation orders. Fine-grained specifica-
+codes spatial structure in policy inputs and actions [47].            tions constrain quantities such as object orientation, hold-
+Programs [34] and relational constraints [20] guide ex-               ing pose, joint angle, and contact region. These aspects can
+ecution, while visual monitors check constraints during               coexist within one instruction. Figure 3 shows which in-
+manipulation [62]. VIMA expresses manipulation tasks                  struction variables change across branches and how many
+through interleaved textual and visual prompts [25]. Goal             branches each task admits. These variables specify the re-
+sketches specify desired configurations [49], whereas tra-            quested behavior.
+jectory sketches and predicted end-effector paths provide
+motion guidance [15, 33]. Other policies use language                 Task success and faithful execution. For each task and
+motions [3], reasoning traces [58], or commands at mul-               branch, let Gg,c be a binary terminal-goal predicate. We
+tiple levels of detail [7]. RoboInter provides intermedi-             define task success by
+ate annotations for manipulation videos [31], and FineVLA
+constructs human-verified, fine-grained instruction supervi-                         T (τ ; g, c) = Gg,c (sL ) ∈ {0, 1}.           (2)
+sion [16]. Complementing these representations and anno-
+tation pipelines, RoboInF records geometry, motion, and               The terminal goal depends on the branch, such as the se-
+contact directly from the simulator and evaluates the result-         lected object or destination; task-specific predicates are
+ing systems against explicit instruction constraints.                 listed in Appendix B.
+
+
+                                                                  3
+                                                                      Agentic multi-branch expert generation
+
+     Task contract                    VLM agent                                                                                                          Expert validation
+                                                                  Task        Branch                                             pass
+                                 Generate & revise                                                Every constraint satisfied?                      Evaluate on 10 randomized scenes
+          Active arm                                             expert      checkers
+                                 expert policy code                                                                                               Accept if ≥8 scenes pass all branches
+                                                                                                                  fail
+     Object orientation
+                                              refine                                            Non-target bottle toppled               Other bottle upright
+          Action mode
+                                       Structured execution feedback
+                                                                                                                                                                             Validated expert
+      Trace selection             frame_index: 381
+                                  target_center_inside_goal: true                                                                                                        Reusable across scenes
+          Action order            passive_bottle_upright: false                                                                                                         and instruction branches
+                                  task success: false
+
+
+
+
+            Large-scale branch collection                                                                      IR acquisition & dataset assembly
+           Sample a scene                 Execute all branches                                            Object bbox                     Pose + contact          Trace + motion overlay
+     Sample an initial state                 Run branches                     Collector
+     Shared by all branches            Save successful trajectories
+                                                                                 IR
+     b1      b2    …      bn
+
+           Discard scene       fail                                   pass
+                                         Every branch passes?
+    Skip remaining branches
+            No retry                                                                                      RGB · robot states · actions · instructions · structured IR
+
+
+
+Figure 2. Data collection engine. A VLM iteratively refines a multi-branch expert using execution videos and structured feedback.
+Scene-level validation retains only complete, successful branch sets, with n denoting the task-specific number of branches (6–12). Replay
+synchronizes demonstrations with simulator-ground-truth IR. The bottle examples contrast a toppled non-target bottle with a successful
+placement; the IR visualizations show object bounds, pose and contacts, and recorded object motion.
+
+
+    Let K(g, c) index the applicable instruction constraints,                                           feasibility for each branch:
+and let Ck (τ ; g, c) ∈ {0, 1} indicate whether execution sat-
+isfies constraint k. Each Ck evaluates a requirement ex-                                                                        ∀c ∈ Bg (s0 ),         J(τsE0 ,c ; g, c) = 1,                      (5)
+pressed in the instruction using terminal geometry, contact
+                                                                                                        where τsE0 ,c starts from s0 and obeys the execution budget.
+or activation events, or trajectory statistics. We define
+                                                                                                        These branches enable instruction-conditioned comparisons
+                                          ^                                                             from identical initial states, including procedures that share
+                  F (τ ; g, c) =                    Ck (τ ; g, c),                        (3)           the same terminal configuration.
+                                      k∈K(g,c)
+
+                  J(τ ; g, c) = T (τ ; g, c) ∧ F (τ ; g, c).                              (4)
+                                                                                                        3.2. Data Collection Engine
+                                                                                                        Figure 2 summarizes the data collection engine, from ex-
+Here, F denotes constraint satisfaction, while J requires                                               pert program refinement to validated demonstrations with
+both task completion and faithful execution. An execution                                               structured IR annotations.
+that reaches the destination using the wrong arm can satisfy
+T while failing F and J.                                                                                Task contracts and branch enumeration. Each task
+                                                                                                        contract defines the independent instruction variables, their
+                                                                                                        admissible combinations, and the predicates used to check
+Feasible same-state interventions. Let Bg (s0 ) denote                                                  terminal outcomes and execution constraints. Scene con-
+the finite set of instruction branches associated with task                                             struction is separated from branch execution so that chang-
+g and initial state s0 . Each branch specifies a distinct com-                                          ing an instruction does not alter the initial physical state.
+bination of instruction conditions and is evaluated in a sep-                                           From a shared branch specification, we derive a canonical
+arate rollout initialized from the same s0 . Across branches,                                           instruction, a branch identifier, and the requested-condition
+the initial scene, object states, and robot state remain fixed,                                         fields of the structured IR. Execution-dependent annotations
+while the requested goals, procedures, or fine-grained re-                                              are populated during collection. Enumerating valid combi-
+quirements vary.                                                                                        nations yields six to twelve branches per task, with fixed or
+   Every retained scene has an expert execution witnessing                                              expert-resolved attributes distinguished from independently
+
+
+                                                                                                  4
+                                                                          Tasks and branch coverage
+  Place bottle                            8       Shake bottle                        8       Orient fan                           8      Select switch                            6
+  2 bottles × 2 goals × 2 arms                    2 poses × 2 motions × 2 arms                8 facing directions                         3 switches × 2 arms
+
+  Transport via divider                   6       Open laptop                         9       Sort blocks in order                 6      Press buttons in order               12
+  3 routes × 2 arms                               3 angles × 3 contact regions                3! color orders                             3! button orders × 2 arms
+
+
+                                                           Same initial scene, different instruction branches
+  Goal selection                                                  Object orientation                                        Operation order
+                      Shared initial state                                       Shared initial state                                            Shared initial state
+                      Left bottle · left arm                                     Same fan and target pad                                         Matching bins
+
+
+                                                                                                                                        A Red → Green → Blue
+        A Left goal                 B Right goal                      A Front-right              B Front-left
+                                                                                                                             1                   2                3
+
+
+                                                                                                                                        B Blue → Red → Green
+                                                                                                                             1                   2                3
+
+
+
+                                                          Simulator-grounded intermediate representations
+       Object / goal boxes                     2D / 3D point traces              Metric 6D poses                    Contact position / time             Arm / gripper signals
+                                                                                                                                    t = 2.82 s
+
+                                                                                          xy z
+
+                                                                                                                                                            active arm: left
+
+      Object and goal bounds               3D points + 2D projections            Position + rotation                 Gripper–object contact              Arm + end-effector pose
+                                                                                 Object-local axes                      Position + time                    Gripper commands
+
+
+Figure 3. RoboInF-4K dataset overview. Top: eight tasks with six to twelve branches per scene. Middle: demonstrations follow different
+instructions from a shared initial state, varying the target goal, object orientation, or execution order; dashed arrows indicate requested
+table-frame directions. Bottom: simulator-grounded intermediate representations (IR), including visible boxes, measured 3D traces with
+2D projections, 6D poses, actual contact points/times, and arm information with gripper commands. Requested conditions and observed
+outcomes are distinguished.
+
+
+varied conditions. We specify the task contracts and check-                                    VLM uses this feedback to diagnose failures and revise the
+ers before refinement. The VLM iteratively updates the ex-                                     program’s action stages, contact choices, motion paths, or
+pert policy against these fixed predicates, thresholds, and                                    control parameters.
+acceptance criteria.                                                                              Candidate programs are assessed on ten development
+                                                                                               scenes, each evaluated over its complete branch set. A scene
+VLM-based agentic expert policy generation.                                                    passes only if every branch satisfies J. Refinement runs for
+Language-model-generated programs provide an exe-                                              at most ten rounds. A program is accepted once at least
+cutable interface to robot control [17, 34], while execution                                   eight of the ten scenes pass, corresponding to a scene suc-
+feedback can support closed-loop task planning [19].                                           cess rate of at least 80%. We retain validated programs
+Here, feedback is used offline to revise a reusable expert                                     with their versions and refinement records for subsequent
+program before dataset collection. We extend RoboTwin’s                                        demonstration collection.
+VLM-based expert policy generator [6, 40] to synthesize
+one multi-branch expert policy per task. The VLM receives                                      IR acquisition module. During execution and replay, a
+the task description, instruction conditions, scene infor-                                     dedicated collector extracts ground-truth annotations of ob-
+mation, and robot manipulation interfaces, and produces                                        ject geometry, robot motion, contacts, and task events di-
+an executable policy program conditioned on the branch                                         rectly from simulator states and execution records. The IR
+specification. Executing a candidate in simulation returns                                     includes object and destination bounding boxes, object and
+two complementary feedback channels: execution videos                                          end-effector poses, contacts, keypoint traces, arm identities,
+and structured JSON logs. Videos expose the observed                                           and task events. It stores branch targets alongside mea-
+motion and interactions, while structured logs report states,                                  sured poses, contacts, and trajectories. Coordinate frames,
+events, checker outcomes, and associated errors. The                                           units, frame indices, simulation steps, and timestamps sup-
+
+
+                                                                                          5
+Table 1. Dataset statistics and expert-policy generation. Candidate scenes count attempted initial states; eligible scenes pass every instruc-
+tion branch. Expert success is the scene eligible rate. Split sizes count episodes, although partitioning is by scene. Iterations exclude the
+initial program generation.
+
+                                              Scenes                                                                Episodes
+           Task                       Candidate      Eligible    Branches / scene       Eligible rate (%)       Train   Val       Test     Iterations
+           Place bottle                      287           63                      8                  21.9       296    104       104         10
+           Shake bottle                       75           63                      8                  84.0       296    104       104          8
+           Orient fan                         72           63                      8                  87.5       296    104       104          5
+           Select switch                     109           84                      6                  77.1       300    102       102          2
+           Transport via divider             210           94                      6                  44.8       336    114       114         10
+           Open laptop                        87           64                      9                  73.6       342    117       117          2
+           Sort blocks in order              100           89                      6                  89.0       318    108       108          5
+           Press buttons in order             66           46                     12                  69.7       336    108       108         10
+           Total                            1006           566                     –                  56.3      2520    861       861          –
+                     The total eligible rate pools scene counts across tasks; branch counts and refinement iterations are task-specific.
+
+Table 2. Supported annotation types across IR acquisition pipelines. ✓: supported; ◦: partially supported; ×: unsupported by the specified
+pipeline. Manual labeling refers to per-episode annotation. Video methods infer annotations from observations; ours accesses simulator
+states and execution records.
+
+                                                   2D target        2D point        3D point       Contact position       Metric         No manual
+          Pipeline                                localization    trajectories    trajectories        and time           6D poses         labeling
+          GPT-6 Astra video promptingd                 ✓               ◦                ×                  ✓                  ×               ✓
+          Grounded-SAM-2                               ✓               ×                ×                  ×                  ×               ✓
+          Grounded-SAM-2 + CoTracker3                  ✓               ✓                ×                  ×                  ×               ◦a
+          RoboInter-Tools                              ✓               ×                ×                  ◦b                 ×               ×
+          Ours                                         ✓               ✓c               ✓                  ✓                  ✓               ✓
+a Tracking is automatic after query-point initialization, which may require manual selection. CoTracker3 [26] outputs 2D image coordinates; 3D recon-
+struction requires additional depth or multiview information. Mask tracking alone [21] does not provide fixed-keypoint trajectories. b RoboInter-Tools [31]
+includes human contact-frame annotation, which partially covers contact position and time. The RoboInter row refers only to its public Tools workflow.
+c Our 2D trajectories are obtained by projecting recorded 3D keypoints using camera calibration. d Point trajectories comprise sampled 2D landmarks;
+
+contact positions are image-plane estimates.
+
+
+port alignment with images, robot states, and actions. Va-                        notations. Initial states are verified across branches and be-
+lidity masks identify missing or inapplicable annotations.                        fore replay, and execution checks are repeated after replay.
+    We store the annotations as structured metadata and tra-                      Scenes failing replay checks are excluded.
+jectory arrays indexed by scene, branch, and episode, and                            Final quality assurance checks behavioral compliance,
+synchronize them with observations and actions. Direct                            branch completeness, initial-state consistency, agreement
+simulator access provides these geometric and interaction                         between instructions and conditions, and temporal align-
+fields without video-based estimation or manual label veri-                       ment of videos, actions, and IR. Complete validated scene
+fication, as shown in Table 2.                                                    groups form RoboInF-4K, with all sibling branches as-
+                                                                                  signed to the same dataset split.
+Large-scale collection and quality assurance. Validated                           4. Experiments
+experts are applied to sampled scenes and their instruction
+branches through a scan–replay pipeline. The scan stage                           We evaluate instruction fidelity in learned manipulation
+records expert trajectories that pass the task and instruc-                       policies and inference-only agents on our RoboInF bench-
+tion checks. We apply a scene-level fail-fast rule: once                          mark. Additional evaluation results are provided in Ap-
+any branch fails, the entire scene is discarded, its remaining                    pendix G.
+branches are skipped, and that scene is not retried. Scenes
+that pass the full branch set are reconstructed for trajec-
+                                                                                  4.1. Experimental Setup
+tory replay and synchronized recording of RGB observa-                            Data and evaluation conditions. We evaluate the eight
+tions, robot states, actions, camera information, and IR an-                      tasks and instruction branches shown in Figure 3. Dataset
+
+
+                                                                             6
+                                                                            Transport via                   Sort blocks    Press buttons
+   Place bottle      Shake bottle    Orient fan         Select switch          divider      Open laptop      in order        in order
+
+
+
+
+Figure 4. Appearance conditions across the eight evaluation tasks. The top row shows clear appearance (test_clear); the bottom row
+shows randomized appearance (test_random). Each column pairs corresponding frames with the same instruction and physical state.
+
+
+partitions are assigned by scene, with all sibling branches                 4.3. Qualitative Comparison of IR Acquisition
+kept in the same split. Split sizes count episodes: each
+                                                                            Table 2 compares the annotation fields available from the
+episode is a demonstration of one instruction branch in one                 simulator and video-based pipelines. Our pipeline provides
+scene. We evaluate the same held-out episodes under clear                   richer annotations, including ground-truth 3D point trajec-
+appearance (test_clear) and randomized appearance                           tories, contact positions and times, and metric 6D poses
+(test_random). Motivated by evaluations of visual ro-
+                                                                            recorded directly from the simulator. Appendix A provides
+bustness under environmental perturbations [46], the latter
+                                                                            further qualitative and quantitative analysis.
+reuses RoboTwin’s appearance randomization [6] for tex-
+tures, backgrounds, and lighting, with physical conditions                  4.4. Learning-based Policy Evaluation
+fixed. Initial appearance and its sampling seed are shared
+                                                                            Settings. We evaluate two learning-based robot policies:
+across sibling branches. Appendix C details the paired
+                                                                            the vision-language-action model π0.5 [4] and the world-
+scenes and evaluation protocol.
+                                                                            action model OpenWAM [53]. For experiments with-
+                                                                            out IR, we follow the RoboTwin training and deployment
+                                                                            setup [6, 40], conditioning each policy on the task instruc-
+Metrics. We report joint success and task success, corre-                   tion. We evaluate both zero-shot transfer from RoboTwin-
+sponding to J and T in Sec. 3.1. For N evaluated episodes,                  post-trained checkpoints and post-training on RoboInF’s
+their rates are                                                             clear training split. Zero-shot transfer uses no additional
+                       N                          N
+                                                                            training on RoboInF. Appendix D provides the training and
+                   1 X                     1 X                              inference details.
+            JR =         Ji ,       TR =         Ti .            (6)
+                   N i=1                   N i=1                                For experiments with IR, we follow Steerable Poli-
+                                                                            cies [7], using demonstration relabeling and online lan-
+Each result cell presents JR/TR as two percentages. Their                   guage steering. During training, simulator-grounded IR
+difference, TR−JR, measures task completion without sat-                    from RoboInF demonstrations is converted into diverse tex-
+isfying all applicable instruction requirements. We report                  tual commands that condition each policy through its native
+results per task and average the eight task rates with equal                text interface. During evaluation, an online Qwen3.8-Flash
+weight. Both policy categories use the same task predicates                 controller generates commands from the original task in-
+and instruction checks; comparisons between methods are                     struction, current visual observations, and episode history.
+made within each category.                                                  Appendix E describes command annotation, policy train-
+                                                                            ing, and online steering.
+                                                                                In Table 3, c2c and c2r both use clear demonstra-
+4.2. Dataset Statistics and Expert Policy Generation
+                                                                            tions for training and differ only in test appearance (clear
+Figure 3 shows the task coverage, same-state instruction                    or randomized, respectively); _ir denotes Steerable Poli-
+branches, and simulator-grounded annotations.                               cies. Figure 4 shows paired demonstrations under both con-
+   The expert passed every instruction branch in 566 of                     ditions. For zero-shot transfer, we use test_clear; for
+1,006 candidate scenes (56.3%), yielding 4,242 demon-                       each post-trained checkpoint, we use all 861 episodes in
+strations. The training, validation, and test splits contain                both conditions.
+2,520, 861, and 861 demonstrations from 336, 115, and
+115 scenes, respectively. Table 1 reports per-task collection               Results. Table 3 shows that post-training on RoboInF im-
+statistics and expert refinement iterations.                                proves average task success and joint success over zero-shot
+
+
+                                                                        7
+Table 3. Learning-based policy evaluation. Cells report JR/TR (%); averages weight tasks equally. The evaluation protocol pairs clear
+and randomized episodes. c2c and c2r denote training on clear demonstrations and testing under clear and randomized appearance,
+respectively; _ir denotes IR-derived command supervision with online VLM steering.
+
+                                                     test_clear                                                    test_random
+                          Zero-shot transfer            π0.5                      OpenWAM                   π0.5            OpenWAM
+Task                      π0.5     OpenWAM        c2c         c2c_ir            c2c       c2c_ir      c2r      c2r_ir      c2r    c2r_ir
+Place bottle           0.0/1.0        0.0/0.0    76.9/87.5 53.8/53.8 100.0/100.0 29.8/30.8 64.4/64.4 37.5/42.3 67.3/74.0 31.7/35.6
+Shake bottle           0.0/0.0       0.0/45.2     1.9/99.0  1.9/89.4  0.0/100.0 0.0/70.2 0.0/87.5 0.0/89.4 0.0/95.2 0.0/69.2
+Orient fan             0.0/0.0        5.8/5.8    50.0/50.0 10.6/10.6 13.5/13.5    3.8/3.8 36.5/36.5 7.7/7.7     1.9/1.9   1.0/1.0
+Select switch          0.0/1.0        0.0/1.0    69.6/88.2 2.9/94.1    8.8/88.2  2.0/86.3 61.8/80.4 0.0/83.3 1.0/90.2 0.0/87.3
+Transport via divider 0.0/0.0         0.0/0.0   45.6/100.0 51.8/100.0 62.3/92.1 39.5/99.1 57.9/94.7 36.0/94.7 44.7/83.3 28.9/75.4
+Open laptop            2.6/2.6      10.3/18.8    16.2/17.9 10.3/13.7 11.1/12.0    6.0/8.5 12.0/16.2 17.1/21.4 7.7/13.7 8.5/12.8
+Sort blocks in order 0.0/0.0          0.9/0.9    97.2/99.1 78.7/92.6 74.1/83.3 65.7/75.0 87.0/88.0 69.4/83.3 31.5/43.5 25.0/38.9
+Press buttons in order 0.0/0.0        0.0/0.0    62.0/92.6 25.0/91.7   1.9/71.3  0.9/65.7 17.6/80.6 10.2/89.8 0.0/71.3 0.9/75.9
+Average                  0.3/0.6     2.1/9.0    52.4/79.3     29.4/68.2       34.0/70.0   18.5/54.9 42.2/68.5 22.2/64.0 19.3/59.1 12.0/49.5
+
+
+Table 4. Inference-only agents on test_clear: JR/TR (%) over                  Results. Under the shared skill interface (Table 4), GPT-6
+861 episodes each. Averages weight tasks equally.                             Astra achieves 28.9% average task success but only 17.6%
+                                                                              joint success; for Qwen3.8-Flash the rates are 14.7% and
+       Task                      GPT-6 Astra    Qwen3.8-Flash                 8.2%, respectively. The gap depends on the task: for Place
+       Place bottle                57.7/57.7      59.6/59.6                   bottle the two rates coincide for each agent, whereas for
+       Shake bottle                 0.0/64.4       0.0/39.4                   Shake bottle neither agent achieves joint success.
+       Orient fan                    0.0/0.0        1.0/1.0
+       Select switch               33.3/49.0        0.0/0.0
+       Transport via divider       10.5/11.4       3.5/15.8                   5. Conclusion
+       Open laptop                 26.5/26.5        1.7/1.7
+       Sort blocks in order          5.6/5.6        0.0/0.0                   We introduced RoboInF, a benchmark for evaluating in-
+       Press buttons in order       7.4/16.7        0.0/0.0                   struction fidelity in robotic manipulation. By pairing multi-
+       Average                     17.6/28.9       8.2/14.7                   ple expert-validated instruction branches from the same ini-
+                                                                              tial state with checks of both terminal outcomes and exe-
+                                                                              cution constraints, RoboInF supports controlled evaluation
+transfer. However, joint success remains below task success                   of goal selection, procedural adherence, and fine-grained
+across both models and training configurations. This gap                      specifications. Our multi-branch expert generation and
+is especially evident in tasks such as Transport via divider                  simulator-grounded annotation pipeline produces RoboInF-
+and Shake bottle, where reaching the terminal goal does not                   4K, pairing 4,242 demonstrations with structured inter-
+establish whether the robot followed the requested route or                   mediate representations of geometry, motion, and contact.
+motion pattern. The Steerable configurations also achieve                     Evaluations of learned manipulation policies and inference-
+lower average joint success than the task-instruction config-                 only agents reveal persistent gaps between task completion
+urations under both appearance conditions, indicating that                    and faithful execution. Post-training improves performance,
+reliable execution of detailed instructions remains challeng-                 but requirements on how a task is executed remain challeng-
+ing with online language steering.                                            ing. These findings motivate evaluating instruction fidelity
+                                                                              alongside task success and developing policies that respond
+4.5. Inference-only Agent Evaluation                                          more reliably to detailed behavioral requirements. Extend-
+                                                                              ing the benchmark to broader task families and real-world
+Settings. We evaluate GPT-6 Astra [44] and Qwen3.8-                           settings is a promising direction for future work.
+Flash [2] without parameter updates on all 861 test episodes
+of RoboInF. Both agents use the same decision interface and
+fixed RGB-D geometric skill executor, with the high-level
+model selected through its API. The model selects seman-                      Limitations. Due to equipment and time constraints,
+tic skills, image targets, and skill parameters; the executor                 RoboInF-4K is limited to 4,242 demonstrations across eight
+grounds these decisions and carries out robot motions. Ap-                    tasks; collecting more demonstrations across a wider range
+pendix F describes the implementation.                                        of tasks would broaden its coverage.
+
+
+                                                                          8
+References                                                                 iang Che. When Does Language Matter? Multilingual In-
+                                                                           structions Reveal Step-wise Language Sensitivity in Vision-
+[1] Aernaer Akelijiang, Jiannan Li, Zhineng Chen, Jingjing                 Language-Action Models. In ACL, 2026.
+    Chen, and Bin Zhu. RoboIRGBench: Benchmarking
+                                                                      [10] Kuan Fang, Fangchen Liu, Pieter Abbeel, and Sergey Levine.
+    Implicit Referential Grounding in Vision-Language-Action
+                                                                           MOKA: Open-World Robotic Manipulation through Mark-
+    Models. arXiv preprint arXiv:2609.34384, 2026.
+                                                                           Based Visual Prompting. In RSS, 2024.
+[2] Alibaba Cloud. Qwen3.8-Flash. Official model documen-
+                                                                      [11] Yu Fang, Yuchun Feng, Dong Jing, Jiaqi Liu, Yue Yang,
+    tation. https://help.aliyun.com/en/model-
+                                                                           Zhenyu Wei, Daniel Szafir, and Mingyu Ding. When Vision
+    studio/qwen3-8-flash, 2026. Accessed: November
+                                                                           Overrides Language: Evaluating and Mitigating Counterfac-
+    17, 2026.
+                                                                           tual Failures in VLAs. In CoRL, 2026.
+[3] Suneel Belkhale, Tianli Ding, Ted Xiao, Pierre Sermanet,
+                                                                      [12] Senyu Fei, Siyin Wang, Junhao Shi, Zihao Dai, Jikun Cai,
+    Quan Vuong, Jonathan Tompson, Yevgen Chebotar, De-
+                                                                           Pengfang Qian, Li Ji, Xinzhe He, Shiduo Zhang, Zhaoye Fei,
+    bidatta Dwibedi, and Dorsa Sadigh. RT-H: Action Hierar-
+                                                                           Jinlan Fu, Jingjing Gong, and Xipeng Qiu. LIBERO-Plus:
+    chies using Language. In RSS, 2024.
+                                                                           A Progressive Robustness Benchmark for Visual-Language-
+[4] Kevin Black, Noah Brown, James Darpinian, Karan Dha-
+                                                                           Action Models. In CVPR, 2026.
+    balia, Danny Driess, Adnan Esmail, Michael Robert Equi,
+                                                                      [13] Ning Gao, Yilun Chen, Shuai Yang, Xinyi Chen, Yang
+    Chelsea Finn, Niccolo Fusai, Manuel Y. Galliker, Dibya
+                                                                           Tian, Hao Li, Haifeng Huang, Hanqing Wang, Tai Wang,
+    Ghosh, Lachy Groom, Karol Hausman, Brian Ichter, Szy-
+                                                                           and Jiangmiao Pang. GENMANIP: LLM-driven Simula-
+    mon Jakubczak, Tim Jones, Liyiming Ke, Devin LeBlanc,
+                                                                           tion for Generalizable Instruction-Following Manipulation.
+    Sergey Levine, Adrian Li-Bell, Mohith Mothukuri, Suraj
+                                                                           In CVPR, 2025.
+    Nair, Karl Pertsch, Allen Z. Ren, Lucy Xiaoyang Shi, Laura
+    Smith, Jost Tobias Springenberg, Kyle Stachowicz, James           [14] Jiayuan Gu, Fanbo Xiang, Xuanlin Li, Zhan Ling, Xiqiang
+    Tanner, Quan Vuong, Homer Walke, Anna Walling, Haohuan                 Liu, Tongzhou Mu, Yihe Tang, Stone Tao, Xinyue Wei, Yun-
+    Wang, Lili Yu, and Ury Zhilinsky. π0.5 : a Vision-Language-            chao Yao, Xiaodi Yuan, Pengwei Xie, Zhiao Huang, Rui
+    Action Model with Open-World Generalization. In CoRL,                  Chen, and Hao Su. ManiSkill2: A Unified Benchmark for
+    2025.                                                                  Generalizable Manipulation Skills. In ICLR, 2023.
+[5] Tianxing Chen, Yue Chen, Zixuan Li, Junyuan Tang, Kailun          [15] Jiayuan Gu, Sean Kirmani, Paul Wohlhart, Yao Lu, Montser-
+    Su, Haoran Lu, Weijie Wan, Baijun Chen, Songling Liu,                  rat Gonzalez Arenas, Kanishka Rao, Wenhao Yu, Chuyuan
+    Haowen Yan, Honghao Su, Zhiyang Dou, Kaixuan Wang,                     Fu, Keerthana Gopalakrishnan, Zhuo Xu, Priya Sundare-
+    Dandan Zhang, Yunze Liu, Yan Qin, Qiwei Liang, Qiwei                   san, Peng Xu, Hao Su, Karol Hausman, Chelsea Finn, Quan
+    Wu, Zijian Lin, Wenwei Lin, Yuran Wang, Minghua He,                    Vuong, and Ted Xiao. RT-Trajectory: Robotic Task Gener-
+    Tianshu Wu, Ruihai Wu, Jingquan Zhou, Kai-Chong Lei,                   alization via Hindsight Trajectory Sketches. In ICLR, 2024.
+    Haibao Yu, Yuanfeng Ji, Weiyang Jin, Guanyu Lin, Xiao-            [16] Xintong Hu, Xuhong Huang, Jinyu Zhang, Yutong Yao, Yu-
+    fan Li, Qi Xiong, Renjing Xu, Zhongyu Li, Wenhao Chai,                 chong Sun, Qiuyue Wang, Mingsheng Li, Yitao Liu, Yixuan
+    Enze Xie, Ziwei Wang, Yao Mu, Hao Dong, Wojciech Ma-                   Chen, Yingming Zheng, Shuai Bai, and Tao Yu. FineVLA:
+    tusik, Mingyu Ding, Wenbo Ding, Ping Luo, and Masayoshi                Fine-Grained Instruction Alignment for Steerable Vision-
+    Tomizuka. RoboDojo: A Unified Sim-and-Real Benchmark                   Language-Action Policies. In NeurIPS, 2026.
+    for Comprehensive Evaluation of Generalist Robot Manipu-          [17] Pu Hua, Minghuan Liu, Annabella Macaluso, Yunfeng Lin,
+    lation Policies. arXiv preprint arXiv:2607.04434, 2026.                Weinan Zhang, Huazhe Xu, and Lirui Wang. GenSim2:
+[6] Tianxing Chen, Zanxin Chen, Baijun Chen, Zijian Cai, Yibin             Scaling Robot Data Generation with Multi-modal and Rea-
+    Liu, Zixuan Li, Qiwei Liang, Xianliang Lin, Yiheng Ge,                 soning LLMs. In CoRL, 2025.
+    Zhenyu Gu, Weiliang Deng, Yubin Guo, Tian Nian, Xuan-             [18] Wenlong Huang, Chen Wang, Ruohan Zhang, Yunzhu Li,
+    bing Xie, Qiangyu Chen, Kailun Su, Tianling Xu, Guodong                Jiajun Wu, and Li Fei-Fei. VoxPoser: Composable 3D Value
+    Liu, Mengkang Hu, Huan ang Gao, Kaixuan Wang, Zhixuan                  Maps for Robotic Manipulation with Language Models. In
+    Liang, Yusen Qin, Xiaokang Yang, Ping Luo, and Yao Mu.                 CoRL, 2023.
+    RoboTwin 2.0: A Scalable Data Generator and Benchmark             [19] Wenlong Huang, Fei Xia, Ted Xiao, Harris Chan, Jacky
+    with Strong Domain Randomization for Robust Bimanual                   Liang, Pete Florence, Andy Zeng, Jonathan Tompson, Igor
+    Robotic Manipulation. In ICML, 2026.                                   Mordatch, Yevgen Chebotar, Pierre Sermanet, Tomas Jack-
+[7] William Chen, Jagdeep Singh Bhatia, Catherine Glos-                    son, Noah Brown, Linda Luu, Sergey Levine, Karol Haus-
+    sop, Nikhil Mathihalli, Andy Tang, Ria Doshi, Danny                    man, and Brian Ichter. Inner Monologue: Embodied Rea-
+    Driess, Karl Pertsch, and Sergey Levine. Steerable Vision-             soning through Planning with Language Models. In CoRL,
+    Language-Action Policies for Embodied Reasoning and Hi-                2023.
+    erarchical Control. In RSS, 2026.                                 [20] Wenlong Huang, Chen Wang, Yunzhu Li, Ruohan Zhang,
+[8] Zhenyang Chen, Alan Tian, Liquan Wang, Benjamin Joffe,                 and Li Fei-Fei. ReKep: Spatio-Temporal Reasoning of Re-
+    Yingyan Celine Lin, Yuxiao Chen, Siddharth Karamcheti,                 lational Keypoint Constraints for Robotic Manipulation. In
+    and Danfei Xu. ReSteer: Quantifying and Refining the Steer-            CoRL, 2025.
+    ability of Multitask Robot Policies. In RSS, 2026.                [21] IDEA Research. Grounded SAM 2: Ground and Track Any-
+[9] Xuan Dong, Zhe Han, Tianhao Niu, Qingfu Zhu, and Wanx-                 thing in Videos. Project repository. https://github.
+
+
+                                                                  9
+     com/IDEA-Research/Grounded-SAM-2, 2024. Ac-                       [29] Moo Jin Kim, Karl Pertsch, Siddharth Karamcheti, Ted Xiao,
+     cessed: November 2, 2026.                                              Ashwin Balakrishna, Suraj Nair, Rafael Rafailov, Ethan P
+[22] Stephen James, Zicong Ma, David Rovick Arrojo, and An-                 Foster, Pannag R Sanketi, Quan Vuong, Thomas Kollar,
+     drew J. Davison. RLBench: The Robot Learning Benchmark                 Benjamin Burchfiel, Russ Tedrake, Dorsa Sadigh, Sergey
+     & Learning Environment. IEEE Robotics and Automation                   Levine, Percy Liang, and Chelsea Finn. OpenVLA: An open-
+     Letters, 5(2):3019–3026, 2020.                                         source vision-language-action model. In CoRL, 2025.
+[23] Shaohan Jiang, Jiahang Cao, Qiduo He, Fengting Deng, Kun          [30] Fazeng Li, Gan Sun, Hao Cheng, Weihong Ren, and Yang
+     Wu, Jingkai Sun, Jiaxu Wang, Qiang Zhang, Qihao Zheng,                 Cong. Tell Robot What Not to Do: A Negation Understand-
+     Chunfeng Song, Ping Luo, and Andrew F. Luo. Encoded                    ing Perspective. arXiv preprint arXiv:2610.11952, 2026.
+     but Not in Control: Revealing the Grounding Gap in Vision-        [31] Hao Li, Ziqin Wang, Zi han Ding, Shuai Yang, Yilun Chen,
+     Language Robot Policies. arXiv preprint arXiv:2610.06235,              Yang Tian, Xiaolin Hu, Tai Wang, Dahua Lin, Feng Zhao, Si
+     2026.                                                                  Liu, and Jiangmiao Pang. RoboInter: A Holistic Intermedi-
+                                                                            ate Representation Suite Towards Robotic Manipulation. In
+[24] Tianchong Jiang, Xiangshan Tan, Samuel Wheeler, Luzhe
+                                                                            ICLR, 2026.
+     Sun, Tewodros W. Ayalew, and Matthew Walter. What Are
+                                                                       [32] Lin Li, Qihang Zhang, Yiming Luo, Shuai Yang, Ruilin
+     We Actually Benchmarking in Robot Manipulation? In
+                                                                            Wang, Fei Han, Mingrui Yu, Zelin Gao, Nan Xue, Xing Zhu,
+     CoRL, 2026.
+                                                                            Yujun Shen, and Yinghao Xu. Causal World Modeling for
+[25] Yunfan Jiang, Agrim Gupta, Zichen Zhang, Guanzhi Wang,                 Robot Control. arXiv preprint arXiv:2601.21998, 2026.
+     Yongqiang Dou, Yanjun Chen, Li Fei-Fei, Anima Anandku-            [33] Yi Li, Yuquan Deng, Jesse Zhang, Joel Jang, Marius Mem-
+     mar, Yuke Zhu, and Linxi Fan. VIMA: Robot Manipulation                 mel, Caelan Reed Garrett, Fabio Ramos, Dieter Fox, Anqi
+     with Multimodal Prompts. In ICML, 2023.                                Li, Abhishek Gupta, and Ankit Goyal. HAMSTER: Hierar-
+[26] Nikita Karaev, Yuri Makarov, Jianyuan Wang, Natalia                    chical Action Models for Open-World Robot Manipulation.
+     Neverova, Andrea Vedaldi, and Christian Rupprecht. Co-                 In ICLR, 2025.
+     Tracker3: Simpler and Better Point Tracking by Pseudo-            [34] Jacky Liang, Wenlong Huang, Fei Xia, Peng Xu, Karol
+     Labelling Real Videos. In ICCV, 2025.                                  Hausman, Brian Ichter, Pete Florence, and Andy Zeng. Code
+[27] Alexander Khazatsky, Karl Pertsch, Suraj Nair, Ashwin Bal-             as Policies: Language Model Programs for Embodied Con-
+     akrishna, Sudeep Dasari, Siddharth Karamcheti, Soroush                 trol. In ICRA, 2023.
+     Nasiriany, Mohan Kumar Srirama, Lawrence Yunliang                 [35] Bo Liu, Yifeng Zhu, Chongkai Gao, Yihao Feng, Qiang Liu,
+     Chen, Kirsty Ellis, Peter David Fagan, Joey Hejna, Masha               Yuke Zhu, and Peter Stone. LIBERO: Benchmarking Knowl-
+     Itkina, Marion Lepert, Yecheng Jason Ma, Patrick Tree                  edge Transfer for Lifelong Robot Learning. In NeurIPS,
+     Miller, Jimmy Wu, Suneel Belkhale, Shivin Dass, Huy Ha,                2023.
+     Arhan Jain, Abraham Lee, Youngwoon Lee, Marius Mem-               [36] Shilong Liu, Zhaoyang Zeng, Tianhe Ren, Feng Li, Hao
+     mel, Sungjae Park, Ilija Radosavovic, Kaiyuan Wang, Al-                Zhang, Jie Yang, Qing Jiang, Chunyuan Li, Jianwei Yang,
+     bert Zhan, Kevin Black, Cheng Chi, Kyle Beltran Hatch,                 Hang Su, Jun Zhu, and Lei Zhang. Grounding DINO: Mar-
+     Shan Lin, Jingpei Lu, Jean Mercat, Abdul Rehman, Pan-                  rying DINO with Grounded Pre-training for Open-Set Object
+     nag R Sanketi, Archit Sharma, Cody Simpson, Quan Vuong,                Detection. In ECCV, 2024.
+     Homer Rich Walke, Blake Wulfe, Ted Xiao, Jonathan Hee-            [37] Ajay Mandlekar, Soroush Nasiriany, Bowen Wen, Iretiayo
+     won Yang, Arefeh Yavary, Tony Z. Zhao, Christopher Agia,               Akinola, Yashraj Narang, Linxi Fan, Yuke Zhu, and Dieter
+     Rohan Baijal, Mateo Guaman Castro, Daphne Chen, Qi-                    Fox. MimicGen: A Data Generation System for Scalable
+     uyu Chen, Trinity Chung, Jaimyn Drake, Ethan Paul Foster,              Robot Learning using Human Demonstrations. In CoRL,
+     Jensen Gao, David Antonio Herrera, Minho Heo, Kyle Hsu,                2023.
+     Jiaheng Hu, Donovon Jackson, Charlotte Le, Yunshuang Li,          [38] Lucas Manuelli, Wei Gao, Peter Florence, and Russ Tedrake.
+     Roy Lin, Zehan Ma, Abhiram Maddukuri, Suvir Mirchan-                   KPAM: KeyPoint Affordances for Category-Level Robotic
+     dani, Daniel Morton, Tony Nguyen, Abigail O’Neill, Rosario             Manipulation. In ISRR, 2022.
+     Scalise, Derick Seale, Victor Son, Stephen Tian, Emi Tran,        [39] Oier Mees, Lukas Hermann, Erick Rosete-Beas, and Wol-
+     Andrew E. Wang, Yilin Wu, Annie Xie, Jingyun Yang,                     fram Burgard. CALVIN: A Benchmark for Language-
+     Patrick Yin, Yunchu Zhang, Osbert Bastani, Glen Berseth,               Conditioned Policy Learning for Long-Horizon Robot Ma-
+     Jeannette Bohg, Ken Goldberg, Abhinav Gupta, Abhishek                  nipulation Tasks. IEEE Robotics and Automation Letters, 7
+     Gupta, Dinesh Jayaraman, Joseph J Lim, Jitendra Malik,                 (3):7327–7334, 2022.
+     Roberto Martín-Martín, Subramanian Ramamoorthy, Dorsa             [40] Yao Mu, Tianxing Chen, Zanxin Chen, Shijia Peng, Zhiqian
+     Sadigh, Shuran Song, Jiajun Wu, Michael C. Yip, Yuke Zhu,              Lan, Zeyu Gao, Zhixuan Liang, Qiaojun Yu, Yude Zou,
+     Thomas Kollar, Sergey Levine, and Chelsea Finn. DROID:                 Mingkun Xu, Lunkai Lin, Zhiqiang Xie, Mingyu Ding, and
+     A Large-Scale In-The-Wild Robot Manipulation Dataset. In               Ping Luo. RoboTwin: Dual-Arm Robot Benchmark with
+     RSS, 2024.                                                             Generative Digital Twins. In CVPR, 2025.
+[28] Chanyoung Kim, Minwoo Kim, Minseok Kang, Hyunwoo                  [41] Soroush Nasiriany, Abhiram Maddukuri, Lance Zhang,
+     Kim, and Dahuin Jung. LIBERO-Para: A Diagnostic Bench-                 Adeet Parikh, Aaron Lo, Abhishek Joshi, Ajay Mandlekar,
+     mark and Metrics for Paraphrase Robustness in VLA Mod-                 and Yuke Zhu. RoboCasa: Large-Scale Simulation of House-
+     els. In EMNLP, 2026.                                                   hold Tasks for Generalist Robots. In RSS, 2024.
+
+
+                                                                  10
+[42] NVIDIA. GR00T-N1.7-3B Model Card. https : / /                           He Wang, Li Yi, Angel X. Chang, Leonidas J. Guibas, and
+     huggingface.co/nvidia/GR00T-N1.7-3B, 2026.                              Hao Su. SAPIEN: A SimulAted Part-Based Interactive EN-
+[43] Open X-Embodiment Collaboration. Open X-Embodiment:                     vironment. In CVPR, 2020.
+     Robotic Learning Datasets and RT-X Models. In ICRA,                [55] Shuai Yang, Hao Li, Bin Wang, Yilun Chen, Yang Tian, Tai
+     2024.                                                                   Wang, Hanqing Wang, Feng Zhao, Yiyi Liao, and Jiangmiao
+[44] OpenAI. GPT-6 Astra: A New Generation of Intelli-                       Pang. Vision-Language-Action Instruction Tuning: From
+     gence. https : / / openai . com / index / gpt - 6 -                     Understanding to Manipulation. In ICLR, 2026.
+     astra, 2026.                                                       [56] Heng Yu, David D. Yuan, Juze Zhang, Changan Chen, Yao
+[45] Sangwu Park, Wonjoong Kim, Yeonjun In, and Chanyoung                    Feng, Michelle Baldonado, Steve Cousins, Li Fei-Fei, Jia-
+     Park. Do VLAs Really Follow Instructions? Diagnos-                      jun Wu, and Ehsan Adeli. OpenWAM: An Open Frame-
+     ing How-Level Instruction Following in Vision-Language-                 work for Composable World-Action Models. arXiv preprint
+     Action Models. arXiv preprint arXiv:2610.21251, 2026.                   arXiv:2610.07922, 2026.
+[46] Wilbert Pumacay, Ishika Singh, Jiafei Duan, Ranjay Krishna,        [57] Wentao Yuan, Jiafei Duan, Valts Blukis, Wilbert Pumacay,
+     Jesse Thomason, and Dieter Fox. THE COLOSSEUM: A                        Ranjay Krishna, Adithyavairavan Murali, Arsalan Mousa-
+     Benchmark for Evaluating Generalization for Robotic Ma-                 vian, and Dieter Fox. RoboPoint: A Vision-Language Model
+     nipulation. In RSS, 2024.                                               for Spatial Affordance Prediction in Robotics. In CoRL,
+[47] Delin Qu, Haoming Song, Qizhi Chen, Yuanqi Yao, Xinyi                   2025.
+     Ye, Jiayuan Gu, Zhigang Wang, Yan Ding, Bin Zhao, Dong             [58] Michał Zawalski, William Chen, Karl Pertsch, Oier Mees,
+     Wang, and Xuelong Li. SpatialVLA: Exploring Spatial Rep-                Chelsea Finn, and Sergey Levine. Robotic Control via Em-
+     resentations for Visual-Language-Action Models. In RSS,                 bodied Chain-of-Thought Reasoning. In CoRL, 2025.
+     2025.
+                                                                        [59] Ninghao Zhang, Bin Zhu, Shijie Zhou, and Jingjing Chen.
+[48] Nikhila Ravi, Valentin Gabeur, Yuan-Ting Hu, Ronghang
+                                                                             Restoring Linguistic Grounding in VLA Models via Train-
+     Hu, Chaitanya Ryali, Tengyu Ma, Haitham Khedr, Roman
+                                                                             Free Attention Recalibration. In ECCV, 2026.
+     Rädle, Chloe Rolland, Laura Gustafson, Eric Mintun, Junt-
+     ing Pan, Kalyan Vasudev Alwala, Nicolas Carion, Chao-              [60] Shiduo Zhang, Zhe Xu, Peiju Liu, Xiaopeng Yu, Yuan Li,
+     Yuan Wu, Ross Girshick, Piotr Dollar, and Christoph Feicht-             Qinghui Gao, Zhaoye Fei, Zhangyue Yin, Zuxuan Wu, Yu-
+     enhofer. SAM 2: Segment Anything in Images and Videos.                  Gang Jiang, and Xipeng Qiu. VLABench: A Large-Scale
+     In ICLR, 2025.                                                          Benchmark for Language-Conditioned Robotics Manipula-
+[49] Priya Sundaresan, Quan Vuong, Jiayuan Gu, Peng Xu, Ted                  tion with Long-Horizon Reasoning Tasks. In ICCV, 2025.
+     Xiao, Sean Kirmani, Tianhe Yu, Michael Stark, Ajinkya Jain,        [61] Mengao Zhao, Ziang Li, Chaodong Huang, Mengchen Ma,
+     Karol Hausman, Dorsa Sadigh, Jeannette Bohg, and Stefan                 Haoyi Jiang, Yiwei Jin, Xinjie Wang, Yun Du, Xuewu
+     Schaal. RT-Sketch: Goal-Conditioned Imitation Learning                  Lin, Taojun Ding, Hongyu Xie, Jackson Jiang, Chunlei Yu,
+     from Hand-Drawn Sketches. In CoRL, 2025.                                Kaihua Zhang, Lichao Huang, Liu Liu, Tianwei Lin, and
+[50] Homer Rich Walke, Kevin Black, Tony Z. Zhao, Quan                       Zhizhong Su. InstructMove: A Text-Indispensable Bench-
+     Vuong, Chongyi Zheng, Philippe Hansen-Estruch, An-                      mark for Instruction-Following Manipulation. arXiv preprint
+     dre Wang He, Vivek Myers, Moo Jin Kim, Max Du, Abra-                    arXiv:2608.22990, 2026.
+     ham Lee, Kuan Fang, Chelsea Finn, and Sergey Levine.               [62] Enshen Zhou, Qi Su, Cheng Chi, Zhizheng Zhang,
+     BridgeData V2: A Dataset for Robot Learning at Scale. In                Zhongyuan Wang, Tiejun Huang, Lu Sheng, and He Wang.
+     CoRL, 2023.                                                             Code-as-Monitor: Constraint-aware Visual Programming for
+[51] Lirui Wang, Yiyang Ling, Zhecheng Yuan, Mohit Shridhar,                 Reactive and Proactive Robotic Failure Detection. In CVPR,
+     Chen Bao, Yuzhe Qin, Bailin Wang, Huazhe Xu, and Xiao-                  2025.
+     long Wang. GenSim: Generating Robotic Simulation Tasks             [63] Xueyang Zhou, Yangming Xu, Guiyao Tie, Yongchao Chen,
+     via Large Language Models. In ICLR, 2024.                               Guowen Zhang, Duanfeng Chu, Pan Zhou, and Lichao
+[52] Yufei Wang, Zhou Xian, Feng Chen, Tsun-Hsuan Wang,                      Sun. LIBERO-PRO: Towards Robust and Fair Evaluation
+     Yian Wang, Katerina Fragkiadaki, Zackory Erickson, David                of Vision-Language-Action Models Beyond Memorization.
+     Held, and Chuang Gan. RoboGen: Towards Unleashing Infi-                 arXiv preprint arXiv:2510.03827v2, 2026.
+     nite Data for Automated Robot Learning via Generative Sim-         [64] Brianna Zitkovich, Tianhe Yu, Sichun Xu, Peng Xu, Ted
+     ulation. In ICML, 2024.                                                 Xiao, Fei Xia, Jialin Wu, Paul Wohlhart, Stefan Welker,
+[53] Yuran Wang, Siqiao Huang, Mingleyang Li, Chenhao Zhang,                 Ayzaan Wahid, Quan Vuong, Vincent Vanhoucke, Huong
+     Jiaqi Liang, Weiyang Jin, Yue Chen, Xuemin Chi, Dong-                   Tran, Radu Soricut, Anikait Singh, Jaspiar Singh, Pierre
+     hao Zhou, Qize Yu, Yu-Kai Wang, Yuhan Rui, Shenzhe Yao,                 Sermanet, Pannag R. Sanketi, Grecia Salazar, Michael S.
+     Zhen Yuan, Zhenhao Shen, Kefei Zhu, Zijie Zhu, Ning Gao,                Ryoo, Krista Reymann, Kanishka Rao, Karl Pertsch, Igor
+     Xiaowei Chi, Guanqi He, Shanghang Zhang, Hao Dong,                      Mordatch, Henryk Michalewski, Yao Lu, Sergey Levine,
+     Lin Shao, and Hang Zhao. OpenWAM: An Open, Modular                      Lisa Lee, Tsang-Wei Edward Lee, Isabel Leal, Yuheng
+     Exploration Towards Systematic World–Action Model Pre-                  Kuang, Dmitry Kalashnikov, Ryan Julian, Nikhil J. Joshi,
+     training. In CoRL TAG Workshop, 2026.                                   Alex Irpan, Brian Ichter, Jasmine Hsu, Alexander Herzog,
+[54] Fanbo Xiang, Yuzhe Qin, Kaichun Mo, Yikuan Xia, Hao                     Karol Hausman, Keerthana Gopalakrishnan, Chuyuan Fu,
+     Zhu, Fangchen Liu, Minghua Liu, Hanxiao Jiang, Yifu Yuan,               Pete Florence, Chelsea Finn, Kumar Avinava Dubey, Danny
+
+
+                                                                   11
+Driess, Tianli Ding, Krzysztof Marcin Choromanski, Xi
+Chen, Yevgen Chebotar, Justice Carbajal, Noah Brown, An-
+thony Brohan, Montserrat Gonzalez Arenas, and Kehang
+Han. RT-2: Vision-language-action models transfer web
+knowledge to robotic control. In CoRL, 2023.
+
+
+
+
+                                                           12
+Appendix
+Contents
+A. Qualitative and Quantitative Analysis of IR Annotation Methods                                                                14
+    A.1. IR fields provided by the evaluated video pipelines . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     14
+    A.2. Localization and physical correspondence . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      14
+    A.3. Contact annotations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     14
+    A.4. Human input and repeatability . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     15
+    A.5. Metric pose availability . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    16
+
+B. Task Design Details                                                                                                           17
+
+C. Benchmarking Protocol                                                                                                    21
+    C.1. Dataset Collection and Expert Refinement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+    C.2. Evaluation Conditions and Scoring . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+
+D. Task-only Policy Training and Evaluation                                                                                      21
+
+E. Steerable IR Annotation, Training, and Evaluation                                                                             22
+    E.1. Offline Command Annotation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        22
+    E.2. Policy Training . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   22
+    E.3. Online Steering and Evaluation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      22
+
+F. Implementation Details of Inference-only Agents                                                                             23
+    F.1. Agent Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+    F.2. RGB-D Skill Execution . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+
+G. Additional Policy Evaluations                                                                                                 24
+
+
+
+
+                                                                13
+A. Qualitative and Quantitative Analysis of IR                         Table 5. Object localization and human annotation time. GSAM
+                                                                       returns no identified buttons: its mean IoU covers seven tasks,
+    Annotation Methods                                                 whereas coverage and threshold scores include all eight. Time is
+A.1. IR fields provided by the evaluated video                         approximate active time per video from browser logs; sessions can
+     pipelines                                                         overlap, and model waits are excluded. A dash marks an unsup-
+                                                                       ported field.
+We evaluate the four RGB annotation pipelines in Table 2
+of the main paper on one complete test scene per task.                                   Mean IoU Coverage IoU≥.5 Human time
+The eight scenes contain 63 branch executions. We score                Pipeline          (returned) (%)   (% eligible) (s/episode)
+32 uniformly sampled frames per video (2,016 frames to-                Boxes
+tal) against simulator references. All four pipelines operate          Astra                  .840       98.9         97.1              0
+without branch targets, simulator labels, depth, or camera             GSAM                   .665       84.4         58.5              0
+calibration.                                                             + CoTracker3         .665       84.4         58.5             26
+    GPT-6 Astra [44] receives the 32 sampled RGB frames                RoboInter              .909       98.5         95.2            150
+in temporal order. A fixed prompt names the task objects               Masks
+and landmarks and allows the model to abstain. The re-                 Astra                     –          –            –              0
+maining pipelines process the full head-camera video.                  GSAM                   .661       83.8         59.2              0
+    Following the Grounded-SAM-2 (GSAM) tracking                         + CoTracker3         .661       83.8         59.2             26
+demo [21], we detect objects in the first frame with Ground-           RoboInter              .904       98.0         95.9            150
+ing DINO [36] and propagate their masks with SAM 2 [48].
+For repeated categories, we retain the expected number of
+highest-scoring detections and assign object identities from           human annotator.
+left to right. If the first frame yields too few detections, we
+omit that category for the video.                                      Table 6. Localization of cube top-face centers. Eligible instances
+                                                                       are visible landmarks in sampled frames; for CoTracker3 we ex-
+    CoTracker3 [26] adds point trajectories to the GSAM
+                                                                       clude each point’s manual initialization frame. Mean error is com-
+boxes and masks. An annotator initializes each landmark
+                                                                       puted only for returned points and averaged by execution.
+in the earliest frame where it can be identified and marks
+uncertain landmarks as such. CoTracker3 then tracks the
+                                                                            Method         Returned     Eligible   Mean error (px)
+points forward and backward without manual correction.
+    For RoboInter-Tools [31], the same annotator supplies                   Astra                453        518                1.75
+foreground and background clicks, reviews the propagated                    CoTracker3           420        500                2.55
+masks, and revises the prompts as needed. For each ma-
+nipulated object, the annotator also marks the first visible
+contact during its manipulation stage.                                 A.3. Contact annotations
+A.2. Localization and physical correspondence                          Astra classifies contact correctly on 98.3% of frames for
+                                                                       which it gives a yes/no answer. Across all eligible frames,
+The simulator supplies 4,881 nonempty reference masks                  including abstentions, it gives a correct answer on 70.7%
+and 4,861 positive-area reference boxes across the sampled             (Table 7).
+frames. We compute mean intersection over union (IoU)                     Across the 1,129 sampled frames with simulator-
+on returned annotations. Coverage and the fraction reach-              recorded contact, Astra returns a 2D contact point in 113
+ing IoU≥ 0.5 use all eligible references as the denomina-              (10.0% pooled across tasks; Fig. 5c). This denominator in-
+tor. We average scores within each execution, then across              cludes 73 frames in which all contacts project outside the
+branches within each scene, and finally across tasks with              image. We score each returned point against the nearest
+equal weight.                                                          projected contact, using contacts on the named entity when
+    RoboInter has the highest mean IoU on returned boxes               one is specified. Four tasks have scorable coordinates; their
+(.909), while Astra reaches IoU≥ 0.5 on the largest fraction           mean error is 4.02 pixels.
+of eligible boxes (97.1%; Table 5). In the button scene,
+Grounding DINO detects the panel rather than its individual
+buttons (Fig. 5b).
+    We evaluate landmarks on the block task, where the cube
+top-face centers have matching simulator projections. In
+the other tasks, simulator link origins and requested surface
+landmarks refer to different physical points. Table 6 com-
+pares Astra’s direct estimates with tracks initialized by a
+
+
+                                                                  14
+       RGB input                  GPT-6 Astra              Grounded-SAM-2             GSAM + CoTracker3                RoboInter-Tools            Simulator reference
+   same original frame        32 sampled RGB frames             full RGB clip           full clip + human queries   full clip + human prompts         privileged records
+
+
+
+
+   (a) Laptop lid · f0             Box IoU 0.91                Mask IoU 0.91          Q 1: human initialization           Mask IoU 0.93             Lid only; no point GT
+
+
+
+
+ (b) Button panels · f0            Box IoU 0.82            No mask output (0/3)       Q 3: human initialization           Mask IoU 0.93              Panels; no point GT
+
+
+
+
+    (c) Contact · f45        Contact yes; no position          Mask IoU 0.62                T 0/1; query f0         Event f59; no contact pixel     Contact: 8 GT points
+
+
+
+
+ (d-i) Cube queries · f0           Box IoU 0.91                Mask IoU 0.64          Q 3: human initialization           Mask IoU 0.96           3 surface-point references
+
+
+
+
+(d-ii) Cube tracks · f244       EPE 2.85 px (2/3)             Mask IoU 0.63               T 2/3; EPE 2.27 px             Mask IoU 0.94          3 visible surface points
+                       Entity colors are shared across each row. Tints/contours: visible masks; rectangles: boxes. All RGB panels are uncropped.
+                         Astra landmark           Q: human query          T: tracked output         surface-point GT         contact location in (c)
+
+
+
+Figure 5. RGB observations, pipeline outputs and simulator references for the same frames. (a) Both automatic methods localize the laptop
+lid. (b) Grounding DINO detects the panel as a whole. (c) The simulator records physical contact (orange diamonds), but Astra supplies
+no contact coordinate. (d) Human-selected cube landmarks (squares) initialize CoTracker; circles show its later estimates. Crosses mark
+Astra landmarks, plus signs mark reference landmarks, tints show masks, and rectangles show boxes. Frame IoUs average over returned
+objects with valid references.
+
+
+Table 7. Task-averaged contact scores. The evaluation unit is a                           execution pairs with recorded contact and one event for a
+sampled frame for Astra and an object–execution pair for RoboIn-                          pair without recorded contact. For matched pairs, the mean
+ter.                                                                                      absolute offset is 1.325 seconds. The visual annotation
+                                                                                          marks contact during manipulation, whereas the simulator
+    Measurement                                                    Result                 reference is the first physical contact associated with a cam-
+    Astra: states and image points per frame                                              era frame and can precede manipulation.
+    Explicit yes/no answers / all frames              72.0%
+    Accuracy conditional on a yes/no answer           98.3%                               A.4. Human input and repeatability
+    Correct yes/no output / all eligible frames       70.7%                               Across the 63 executions, the annotator supplied 99 land-
+    Position returned / frames with physical contact 11.8%                                mark queries for CoTracker3 and 243 segmentation prompts
+    Nearest projected contact error, when scored     4.02 px
+                                                                                          for RoboInter, in addition to reviewing the RoboInter masks
+    RoboInter: first event per object and execution                                       and marking contact frames.
+    Event returned / pairs with recorded contact      96.9%
+    Mean absolute offset from first recorded contact 1.325 s
+                                                                                          Within-annotator repeatability. The annotator repeated
+   RoboInter returns a contact event for 95 of the 99 object–                             two predetermined executions per task (16 total) after at
+
+
+                                                                                   15
+                                                  Bottle center             Left gripper tool center
+
+                                                                            0.1
+
+
+
+
+                                                                  x (m)
+                                                                            0.2
+                                                       1.00
+                                                                            0.3
+                                                       0.95
+                                                      0.90
+
+
+
+
+                                                          z (m)
+                                                                            0.0
+
+
+
+
+                                                                  y (m)
+                                                      0.85
+                                                      0.80
+                                                                            0.2
+                                                      0.75                  1.0
+                                                   0.10
+                                                 0.05                       0.9
+
+
+
+
+                                                                    z (m)
+              0.30.25                          0.00
+                     0.20.15                  0.05                          0.8
+                                            0.10 )
+                    x (m) 0.100.05       0.15 y (m
+                                       0.20                                       0   2       4        6    8      10   12    14     16
+                                                                                                           Time (s)
+Figure 6. The left gripper carries a bottle around the left side of the divider. Left: trajectories of the bottle center (solid blue) and the
+gripper tool center (dashed orange) in world coordinates. Right: the same points’ x, y and z coordinates over time, in meters.
+
+
+least 24 hours, without seeing the original annotations or                  A.5. Metric pose availability
+simulator references. Of 24 landmarks identified in both
+                                                                            Our simulator records object poses in world coordinates
+rounds, 22 were selected in the same frame. For these 22
+                                                                            for all 4,960 object observations in the evaluation, whereas
+pairs, the mean click distance was 1.31 pixels, with equal                  none of the tested RGB pipelines outputs metric 6D poses.
+weight given to the five contributing tasks. For 24 contact                 Figure 6 shows the coordinated motion of the gripper and
+events matched by object and chronological order, the mean                  bottle as they pass around the divider.
+absolute difference between the two visual annotations was
+0.052 seconds across eight tasks.
+
+
+
+
+                                                                     16
+B. Task Design Details
+Table 8 pairs each instruction with its terminal goal and execution constraints. For example, a bottle can finish in the requested
+holding pose even when the robot performs fewer than three shake cycles. Such a rollout can satisfy T but fails J.
+
+Table 8. Canonical instructions and episode-level success criteria. Task success (T ) requires the terminal goal; joint success (J) also
+requires the conditions in the last column. Braces enclose instruction slots, with alternatives separated by slashes.
+Task               Canonical instruction                                      Terminal goal (T )            Additional conditions for J
+Place bottle       Move {bottle_left/bottle_right} to {goal_left/             Target bottle center inside   Use the requested arm; keep the
+Fig. 7             goal_right} using the {left/right} arm.                    the requested goal; target    non-target bottle undisturbed and
+                                                                              bottle upright; active        upright.
+                                                                              gripper open.
+Shake bottle       Use the {left/right} arm to hold the bottle                Bottle contacted and held,    Hold and shake with the requested
+Fig. 8             {horizontally/vertically} and shake it {left and right     with the gripper closed at    arm; maintain the requested
+                   three times/with three small wrist rotations around        completion; requested final   holding pose during shaking;
+                   the horizontal grasp axis}.                                holding pose.                 execute exactly three cycles of the
+                                                                                                            requested motion: left–right
+                                                                                                            shaking or small wrist rotations
+                                                                                                            around the horizontal grasp axis.
+Orient fan         Use the {left/right} arm to place the fan facing           Fan at the pad with the       Use the requested, expert-resolved
+Fig. 9             {front/front right/right/back right/back/back left/        requested orientation; fan    arm.
+                   left/front left} on the pad.                               upright; both grippers
+                                                                              open.
+Select switch      Turn on the {left/middle/right} switch using the           Target switch ON; released    Operate the target switch using
+Fig. 10            {left/right} arm.                                          and stable.                   the requested arm while keeping
+                                                                                                            the other switches undisturbed
+                                                                                                            throughout execution.
+Transport via      Move the beverage bottle to the target zone using       Bottle at the target, upright    Use the requested arm; measured
+divider            the {left/right} arm, {passing around the left side of/ and stable; both grippers        bottle trajectory follows the
+Fig. 11            passing around the right side of/passing directly       open.                            requested route relative to the
+                   over} the divider.                                                                       divider.
+Open laptop        Open the laptop to {45/90/135} degrees by                  Requested opening angle       Contact the requested lid region.
+Fig. 12            contacting the {left/center/right} region of the lid.      reached; lid stable; joint
+                                                                              within legal limits.
+Sort blocks in     Sort the blocks in this order: {first}, then {second},     All blocks in matching bins Measured placement order equals
+order              then {third}.                                              and on the table; both      the requested color permutation.
+Fig. 13                                                                       grippers open; final
+                                                                              configuration stable.
+Press buttons in   Using the {left/right} arm, press the {left/middle/        All three switches ON at      Measured activation sequence
+order              right}, {left/middle/right}, and {left/middle/right}       completion.                   equals the requested button
+Fig. 14            buttons in that order.                                                                   permutation; all presses use the
+                                                                                                            requested arm.
+The block and button orders are permutations of the three colors (red, green, blue) and three positions (left, middle, right), respectively.
+Each fan scene has eight orientation branches; the expert determines the arm for each branch. Laptop and block-sorting instructions leave
+the arm unspecified. All switches start OFF in Select switch.
+
+   Each row in the task figures shows selected stages of one expert execution in temporal order. Paired in-distribution (ID)
+examples start from the same initial scene. The bottle pair varies arm, object, and destination; the laptop pair varies contact
+region and angle.
+   Figure 15 shows the corresponding clear and randomized views for a divider traversal.
+
+
+
+
+                                                                         17
+ Place bottle
+ Case A | ID
+
+
+
+
+ Initial                          Approach                         Grasp                         Lift                             Transfer                             Place                           Release                           Final
+ f0000                            f0035                            f0065                         f0090                            f0110                                f0125                           f0150                             f0208
+                                                                                                  Move bottle_left to goal_right using the left arm.
+ Case B | ID
+
+
+
+
+ Initial                          Approach                         Grasp                         Lift                             Transfer                             Place                           Release                           Final
+ f0000                            f0035                            f0065                         f0090                            f0100                                f0125                           f0180                             f0207
+                                                                                                 Move bottle_right to goal_left using the right arm.
+      Requested bottle                                                                                                                 Requested goal region
+
+
+
+Figure 7. Place bottle. From the same initial scene, Case A moves bottle_left to goal_right with the left arm; Case B moves bottle_right to
+goal_left with the right arm. Orange outlines mark the requested bottle; purple dashed outlines mark the requested goal.
+
+ Shake bottle
+ Case A | ID
+
+                ref                               ref                               ref                           ref                             ref                                  ref                            ref                               ref
+
+
+
+
+                                   Δx +21.8 mm                      Δx -22.9 mm                    Δx +21.9 mm                     Δx -22.9 mm                          Δx +21.8 mm                     Δx -23.0 mm                       Δx -2.2 mm
+
+ Ready                            Cycle 1 (+X)                     Cycle 1 (-X)                  Cycle 2 (+X)                     Cycle 2 (-X)                         Cycle 3 (+X)                    Cycle 3 (-X)                      Final
+ f0140                            f0156                            f0172                         f0187                            f0203                                f0219                           f0235                             f0252
+                                                                              Use the left arm to hold the bottle horizontally and shake it left and right three times.
+ Case B | ID
+
+                   ref                              ref                               ref                           ref                             ref                                  ref                            ref                               ref
+
+
+
+
+                                   Δθ +10.0 deg                     Δθ -9.8 deg                    Δθ +10.1 deg                    Δθ -9.8 deg                          Δθ +10.1 deg                    Δθ -9.8 deg                       Δθ +5.5 deg
+
+ Ready                            Cycle 1 (+θ)                     Cycle 1 (-θ)                  Cycle 2 (+θ)                     Cycle 2 (-θ)                         Cycle 3 (+θ)                    Cycle 3 (-θ)                      Final
+ f0136                            f0145                            f0152                         f0159                            f0166                                f0173                           f0181                             f0194
+                                                        Use the left arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis.
+      Fixed at Ready: A vertical; B horizontal                                                 Signed excursion (schematic; not to scale)                                         Δx +21.8 mm   Measured TCP Δx / wrist Δθ
+
+
+
+Figure 8. Shake bottle. Same initial scene, left arm and horizontal holding pose; only lateral translation versus wrist rotation changes. Six
+extrema show three cycles. Case A uses a vertical cap reference; Case B uses a fixed horizontal reference at the initial Ready bottle height.
+Purple arrows are schematic; teal values are measured relative to Ready.
+
+ Orient fan
+ Case A | ID
+                         Fan
+
+
+
+                                                                                                                                                    Table frame                                                                                          Table frame
+                                                                                                                                                             +Y                                                                                                    +Y
+                                                                                                                                                        +Z                                                                                                    +Z
+                                                                                                                                                                  +X                                                                                                    +X
+                                                                                                                                                    Target 45.0 deg                                                         Target pad                   Actual 44.3 deg
+
+ Initial                          Approach                         Grasp                         Lift                             Reorient                             Transfer                        On pad                            Final
+ f0000                            f0035                            f0060                         f0090                            f0100                                f0110                           f0130                             f0153
+                                                                                            Use the left arm to place the fan facing front right on the pad.
+      Requested fan                                                    Target pad                                                      Target facing in table XYZ                                          Measured facing in table XYZ
+
+
+
+Figure 9. Orient fan. Object, target pad and facing annotations appear in separate panels. The calibrated table-frame insets show target and
+measured facing separately: +X right, +Y front and +Z up. Facing angles are measured from +X toward +Y.
+
+ Select switch
+ Case A | ID
+
+
+
+                                                                                                                                                                                                ON                                                                      ON
+
+
+                   Right switch
+
+
+ Initial                          Approach                         Align                         Engage                           Press                                ON                              Withdraw                          Final
+ f0000                            f0038                            f0045                         f0054                            f0062                                f0068                           f0082                             f0100
+                                                                                                        Turn on the right switch using the left arm.
+      Requested switch                                                                                                                ON    Measured ON state
+
+
+
+Figure 10. Select switch. The left arm activates only the right switch. The other two switches remain OFF. Orange marks the requested
+switch; the teal ring marks its measured ON transition (normalized joint progress ≥ 0.95).
+
+
+                                                                                                                              18
+ Transport via divider
+ Case A | ID
+
+
+
+
+ Initial                           Grasp                Lift                        Move left                 Pass divider                    Approach goal                    Release             Final
+ f0000                             f0042                f0078                       f0100                     f0135                           f0165                            f0220               f0281
+                                                      Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider.
+ Case B | ID
+
+
+
+
+ Initial                           Grasp                Lift                        Move right                Pass divider                    Approach goal                    Release             Final
+ f0000                             f0042                f0078                       f0100                     f0135                           f0165                            f0220               f0281
+                                                      Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider.
+ Case C | ID
+
+
+
+
+ Initial                           Grasp                Lift                        Raise                     Pass above                      Lower                            Release             Final
+ f0000                             f0042                f0078                       f0100                     f0130                           f0155                            f0210               f0272
+                                                           Move the beverage bottle to the target zone using the left arm, passing directly over the divider.
+        Requested bottle                                                       Target region                                                                  Recorded bottle trajectory
+
+
+
+Figure 11. Transport via divider. The same scene, left arm and target are used for left-around, right-around and directly-over routes. Teal
+curves are recorded bottle-root trajectories projected into the camera.
+
+ Open laptop
+ Case A | ID
+  Left contact
+
+
+
+
+                                                         39.5 deg                     47.7 deg                 63.7 deg                            71.8 deg                     87.3 deg            88.4 deg
+
+ Initial                           Approach             Engage                      Open                      Open                            Open                             Near target         Final
+ f0000                             f0045                f0090                       f0140                     f0200                           f0250                            f0300               f0359
+                                                                         Open the laptop to 90 degrees by contacting the left region of the lid.
+ Case B | ID
+  Right contact
+
+
+
+
+                                                         39.7 deg                     54.8 deg                 77.7 deg                            92.9 deg                     117.1 deg           134.9 deg
+
+ Initial                           Approach             Engage                      Open                      Open                            Open                             Open further        Final
+ f0000                             f0045                f0090                       f0160                     f0260                           f0360                            f0440               f0506
+                                                                        Open the laptop to 135 degrees by contacting the right region of the lid.
+        Requested contact-region center (lid frame)                                                           88.4 deg    Measured opening angle
+
+
+
+Figure 12. Open laptop. Case A requests left contact and 90 degrees; Case B requests right contact and 135 degrees from the same initial
+scene. Orange circles locate the requested contact-region centers in the lid frame; teal labels show measured opening angles.
+
+ Sort blocks in order
+ Case A | ID
+
+
+
+
+                                                                    1                                                                                                                          3
+  Red                      Blue                                                                                                 2
+              Green
+
+ Initial                           Move red             Place red                   Move green                Place green                     Move blue                        Place blue          Final
+ f0000                             f0116                f0164                       f0304                     f0338                           f0486                            f0535               f0564
+                                                                                 Sort the blocks in this order: red, then green, then blue.
+ Case B | ID
+
+
+
+
+                                                                           1                                                                                                               3
+  Red                      Blue                                                                                                 2
+              Green
+
+ Initial                           Move blue            Place blue                  Move green                Place green                     Move red                         Place red           Final
+ f0000                             f0122                f0165                       f0350                     f0384                           f0482                            f0532               f0562
+                                                                                 Sort the blocks in this order: blue, then green, then red.
+        Requested blocks                                                                                       1   Recorded placement order
+
+
+
+Figure 13. Sort blocks in order. Same initial state; only the requested sorting order changes. Both branches reach matching color bins.
+Numbered markers identify the successive placements; arrivals are located from recorded object positions.
+
+
+                                                                                                           19
+ Press buttons in order
+ Case A | ID
+                                                             1                                                          2                                                               3
+
+
+
+
+  Left                      Right
+               Middle
+
+ Initial                            Press left     Left ON                     Press middle             Middle ON                        Press right                    Right ON            Final
+ f0000                              f0055          f0070                       f0134                    f0149                            f0211                          f0226               f0258
+                                                                  Using the left arm, press the left, middle, and right buttons in that order.
+ Case B | ID
+                                                                      1                                                 2                                                           3
+
+
+
+
+  Left                      Right
+               Middle
+
+ Initial                            Press right    Right ON                    Press middle             Middle ON                        Press left                     Left ON             Final
+ f0000                              f0052          f0067                       f0133                    f0148                            f0208                          f0223               f0253
+                                                                  Using the left arm, press the right, middle, and left buttons in that order.
+         Requested switches                                                                              1   Measured activation order
+
+
+
+Figure 14. Press buttons in order. Same initial state and left arm; only the requested activation order changes. Numbered teal markers
+identify successive ON transitions.
+ Appearance OOD: paired example
+ ID
+
+
+
+
+ Initial                            Grasp          Lift                        Move left                Pass divider                     Approach goal                  Release             Final
+ f0000                              f0042          f0078                       f0100                    f0135                            f0165                          f0220               f0281
+                                                  Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider.
+ Appearance OOD
+
+
+
+
+ Initial                            Grasp          Lift                        Move left                Pass divider                     Approach goal                  Release             Final
+ f0000                              f0042          f0078                       f0100                    f0135                            f0165                          f0220               f0281
+                                                  Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider.
+         Requested bottle                                                 Target region                                                                Recorded bottle trajectory
+
+
+
+Figure 15. Paired expert demonstrations under clear (top) and randomized (bottom) appearance, with the same instruction, initial physical
+state, and frame indices.
+
+
+
+
+                                                                                                     20
+C. Benchmarking Protocol                                               Scoring and failures. Checkers evaluate simulator states
+                                                                       and execution records; their outputs are unavailable to the
+C.1. Dataset Collection and Expert Refinement                          policy. We report JR and TR per task and average the eight
+A candidate scene is eligible when the expert satisfies J on           task rates equally. Only infrastructure interruptions trigger
+every instruction branch. Collection stops at the first failed         a restart, using the same scene and method configuration.
+branch and discards that scene. Table 1 of the main paper
+reports the fraction of candidate scenes retained for each             D. Task-only Policy Training and Evaluation
+task.
+                                                                       In the task-only conditions of Table 3 (c2c and c2r),
+    Refinement uses the development scenes and acceptance              both policies receive the original task instruction through-
+criterion in Sec. 3.2 of the main paper. Iteration 0 denotes           out training and evaluation.
+the initial program; each revision counts as one iteration.
+The collection rates use the final expert on separately sam-
+                                                                       RoboTwin configuration and data. We retain each
+pled candidate scenes.
+                                                                       policy’s RoboTwin embodiment, camera ordering, na-
+C.2. Evaluation Conditions and Scoring                                 tive observation and action interfaces, and training
+                                                                       objective.      We initialize π0.5 from the RoboTwin
+Scene reconstruction and pairing. The test split con-                  cotrained checkpoint at step 29,999 and OpenWAM
+tains 861 instruction branches across eight tasks, each eval-          from OpenWAM-Alpha-Sim-RoboTwin-Full at step
+uated under clear and randomized appearance. We recon-                 118,655. Each model is then trained for 30,000 updates on
+struct and verify the initial object and robot states. Sibling         the 2,520 clear training episodes of RoboInF-4K. Sampling
+branches share the same physical scene and camera config-              balances tasks by their available training-window counts.
+uration; each clear/random pair also shares its instruction            Normalization statistics are recomputed from the training
+and action budget.                                                     split only, using the native quantile normalization for π0.5
+                                                                       and min–max normalization for OpenWAM.
+Appearance randomization. We reuse RoboTwin’s vi-
+sual domain-randomization routines [6] to vary table and               Observation and action representations. π0.5 receives
+wall textures, backgrounds, and the RGB colors of di-                  head and left/right wrist RGB images, each resized and
+rectional and point lights. Textures are sampled from                  padded to 224 × 224, together with the 14D joint-and-
+RoboTwin’s unseen evaluation pool. Each surface has a                  gripper state. It learns joint deltas and absolute gripper tar-
+0.02 probability of using a clean background, and dynamic              gets, padded to the native 32D action space. OpenWAM
+lighting is enabled with probability 0.02. A dedicated ap-             assembles the three views into a 384 × 320 canvas: the
+pearance random stream is independent of scene initializa-             head view occupies the upper 256 × 320 region, and two
+tion. Sibling instruction branches share the initial appear-           128 × 160 wrist views occupy the lower region. Its 20D
+ance specification and seed; dynamic lighting subsequently             dual-arm end-effector representation contains position, 6D
+follows the simulator’s rendering updates.                             rotation encoding, and gripper state, mapped to the native
+                                                                       80D action space. During inference, predicted 6D rota-
+   The paired scenes have identical geometry, object and
+                                                                       tions are converted to the orientation format used by the
+robot configurations, physical properties, and camera cali-
+                                                                       controller. We retain the RoboTwin instruction template for
+bration. Neither condition adds clutter. Both use ray tracing
+                                                                       OpenWAM.
+with 32 samples per pixel, path depth 8, and OIDN denois-
+ing.
+                                                                       Optimization. We update all π0.5 parameters with the ac-
+                                                                       tion flow-matching loss. Its learning rate remains at the
+Execution budgets. Both task-only and Steerable poli-                  minimum after 20K updates. OpenWAM trains its video
+cies replan every 20 actions and run to the task-specific limit        and action denoisers with equally weighted flow-matching
+below. After the last action, the simulator advances 250 pas-          losses and frozen text and visual encoders. Neither policy
+sive physics steps before final scoring.                               uses geometric cropping or rotation; OpenWAM also dis-
+                                                                       ables mirroring. Table 9 gives the optimizer and color aug-
+   Actions    Tasks                                                    mentation settings.
+       400    Place bottle, Orient fan, Select switch, Trans-
+              port via divider                                         Inference and full-test evaluation. For each model, we
+       600    Press buttons in order                                   use the final 30K checkpoint and training-split normaliza-
+       700    Shake bottle, Open laptop                                tion in both appearance conditions (Appendix C). π0.5 pre-
+     1,000    Sort blocks in order                                     dicts 50 actions in 10 sampling steps. OpenWAM predicts
+
+
+                                                                  21
+Table 9. Task-only post-training settings. Both models use eight        servation. For each interval, it generates atomic motion,
+GPUs, global batch 8, seed 0, eight data workers, and 30,000 op-        pointing, gripper-trace, and hybrid commands that preserve
+timizer updates.                                                        the relevant branch requirements. The candidate set also
+                                                                        includes the original task instruction and the subtask in-
+Setting                  π0.5               OpenWAM                     struction. Offline generation uses thinking disabled and a
+Action horizon           50                 32                          12,000-token output limit.
+Window start stride      2                  1
+Video stride             –                  4                           Grounding and validation. Qwen selects the entity and
+Peak learning rate       10−5               10−4                        frame for each spatial reference; the annotation program in-
+Warmup updates           1,000              1,500                       serts the measured coordinates. For example, a command to
+Cosine decay endpoint    20,000             30,000                      approach the left edge of the laptop can identify the laptop
+Minimum learning rate    10−6               10−6                        by its visible-box center. References may use observations
+AdamW β1 , β2            0.9, 0.95          0.9, 0.95                   through the endpoint of the subtask. A trace contains two to
+AdamW ϵ                  10−8               10−8                        five chronological points from one gripper, and each com-
+Weight decay             10−10              0.01                        mand contains at most five coordinate pairs. We check in-
+Gradient norm clip       1.0                1.0                         terval coverage, reference validity, coordinate bounds, and
+EMA decay                0.99               –                           prompt length, repair or reject invalid annotations, and re-
+Color jitter             Enabled            Disabled                    view a sample for semantic accuracy.
+Checkpoint interval      2,000              2,000
+                                                                        E.2. Policy Training
+                                                                        Text conditioning. For each training window, we sample
+32 actions in 10 synchronous denoising steps with guidance              a command uniformly from the individual candidates for
+scale 1; approximate denoiser caching and video decoding                the subtask containing its first frame. The command re-
+are disabled. Each policy executes the first 20 actions before          places the task prompt; the action horizon follows the usual
+replanning with the original instruction.                               window construction even when the window crosses a sub-
+                                                                        task boundary. Both policies use the observations, action
+E. Steerable IR Annotation, Training, and                               targets, trainable parameters, and objectives described in
+   Evaluation                                                           Appendix D. For π0.5 , the command and state are tokenized
+                                                                        together.
+Following Steerable Policies [7], we relabel demonstrations                Training and inference share a model-specific coordi-
+with language commands for training and generate com-                   nate renderer. For π0.5 , the 320 × 240 head image is re-
+mands online during evaluation. Qwen3.8-Flash provides                  sized to 224 × 168 and padded vertically by 28 pixels on
+both the offline annotations and online commands. Fig-                  each side. Thus, head-grid coordinates become x′ = x
+ure 16 illustrates the procedure for π0.5 ; OpenWAM uses                and y ′ = round(3y/4 + 255/8) on the policy’s 0–255 can-
+the same annotation and steering procedure.                             vas grid. For OpenWAM, the head view occupies the upper
+                                                                        256×320 region of the 384×320 three-view canvas, giving
+E.1. Offline Command Annotation
+                                                                        x′ = x and y ′ = round(2y/3) on its 0–255 grid. Coordi-
+Geometric evidence. For each of the 2,520 training                      nates enter the policy as text tokens; the RGB inputs contain
+demonstrations, we extract gripper aperture, the midpoint               no overlays. Both policies use the augmentation settings in
+between each gripper’s fingertips, object poses, and visi-              Appendix D.
+ble object boxes from the simulator IR. Camera calibration
+maps each gripper midpoint into the head image; an oc-                  Training schedule. We train both Steerable policies for
+cluded midpoint remains valid if its projection lies within             50K updates on the clear training split, compared with 30K
+the image. Object points are the centers of valid visible               updates for the task-only policies. Each uses its task-only
+boxes. We express both kinds of point on a 0–255 grid with              RoboTwin initialization and training-split normalization.
+the origin at the upper left and mask invalid or out-of-view            Steerable π0.5 retains the task-balanced window sampling
+points.                                                                 and optimizer schedule throughout training (Table 10).
+
+Semantic segmentation and candidate generation.
+                                                                        E.3. Online Steering and Evaluation
+Given the instruction, branch specification, and textual                High-level controller. Every 20 actions, starting at step
+record of motion, aperture, object poses, and projected                 0, Qwen receives the original instruction, the current head
+points, Qwen divides the demonstration into contiguous                  RGB image, and the episode history of head images and
+subtask intervals [bk , ek ) covering every action-bearing ob-          commands. It returns a semantic subtask, atomic motion,
+
+
+                                                                   22
+ A Offline annotation and training
+
+       Demonstrations                    Qwen annotation                    Command sampling                   π0.5 post-training
+      2,520 train episodes                semantic segments                one candidate per window           RGB + state + command
+     geometry + instruction             + command candidates                uniform over the full list      flow matching; 50K updates
+
+ Candidates: task, subtask, atomic motion, pointing, gripper trace, and hybrid.
+
+ B Online evaluation                                                                           861 episodes per condition: clear / random
+
+    Online observations                    Qwen steering                      Textual condition                    π0.5 policy
+   task + current head RGB              generate a command                  map image coordinates             three RGB views + state
+       + episode history               + localize when needed                to the policy canvas              predict 50; execute 20
+
+                                                    Execute, then observe and replan
+
+
+Figure 16. Steerable π0.5 training and evaluation. Offline, measured demonstration geometry supports semantic segmentation and
+diverse command annotation. A sampled command conditions the native action-learning objective. Online, Qwen generates commands
+from the original task, current head image, and episode history; optional localization supplies image coordinates. The trained policy
+executes 20 actions before receiving a new command.
+
+
+Table 10. Training settings for Steerable π0.5 . Normalization uses        turns structured coordinates with a 256-token limit. A nor-
+only the training split.                                                   mally completed generation with reasoning but no final text
+                                                                           is retried at most once.
+Setting                  Value                                                 The policy receives the command, RGB observations,
+Initialization           RoboTwin-pretrained π0.5                          and proprioceptive state. It executes the first 20 predicted
+Training data            2,520 episodes; task-balanced window              actions, or the remaining budget if shorter, before Qwen is-
+                         sampling                                          sues the next command.
+Training budget          50,000 optimizer updates
+Hardware / batch         8 A100 GPUs; global batch 8
+Seed / workers           0/8                                               Test protocol. We evaluate each final 50K checkpoint on
+Observations             Head and two wrist RGB views; 14D                 all 861 test episodes under each appearance condition us-
+                         joint state                                       ing Appendix C. In Table 3 of the main paper, both mod-
+Action representation    Joint deltas and absolute gripper tar-            els achieve lower average joint success with online steering
+                         gets; 14D padded to 32D
+                                                                           than with the original task instruction under both clear and
+Horizon / start stride   50 / 2
+                                                                           randomized appearance.
+Optimizer                AdamW; β = (0.9, 0.95); ϵ = 10−8
+Weight decay / clip      10−10 / gradient norm 1.0
+Learning rate            1K warmup to 10−5 ; cosine decay to               F. Implementation Details of Inference-only
+                         10−6 at 20K; constant thereafter                      Agents
+EMA / prompt limit       0.99 / 200 tokens including state
+                                                                           We evaluate GPT-6 Astra and Qwen3.8-Flash on all 861
+                                                                           test_clear episodes (Table 4 of the main paper). Each
+pointing command, or hybrid command on the final out-                      model selects skills through the same interface and uses the
+put line. The controller operates without parameter updates.               same fixed RGB-D executor, without parameter updates.
+Gripper-trace commands are used only during training.
+                                                                           F.1. Agent Interface
+Localization and execution. For a spatial reference, a                     At each decision stage, the model receives the task instruc-
+second Qwen call locates the target in the current head im-                tion, current RGB observations, robot state, and action his-
+age. The system maps the result to the head grid and then                  tory. It chooses a skill, specifies parameters such as the
+to the policy canvas. If the locator returns null coordinates,             active arm, and identifies targets in the camera images. A
+the command retains its verbal descriptions without coordi-                bottle placement, for example, can require separate image
+nates. Command generation enables thinking with a 4,096-                   points for the cap, the adjacent tabletop, and the destination
+token output limit; localization disables thinking and re-                 surface.
+
+
+                                                                      23
+F.2. RGB-D Skill Execution                                               Skill execution and feedback. The motion planner
+Geometric grounding. The executor reads the depth at                     uses the resulting targets and skill parameters to ex-
+the selected pixel (u, v) in its reference view. Given                   ecute motion segments and gripper operations.        The
+camera-axis depth d and intrinsic matrix K, the target in                model then receives updated images and action his-
+                                                                         tory and can select another skill or stop. Both agents
+camera coordinates is
+                                                                         use the task and instruction checks in Appendix B;
+                   pcam = dK −1 [u, v, 1]T ,                 (7)         the reported JR and TR weight the eight tasks equally.
+Camera extrinsics transform this point into the robot execu-
+tion frame.
+
+
+
+G. Additional Policy Evaluations
+We extend the policy evaluation to LingBot-VA [32], a video-action world model, and GR00T-N1.7 [42], a vision-language-
+action model. Table 11 reports zero-shot transfer and post-training results under clear and randomized appearance.
+Table 11. Additional policy evaluation. Cells report JR/TR (%); averages weight tasks equally. Each evaluation covers 861 episodes. The
+c2c and c2r columns use the final 30K checkpoints trained on clear demonstrations; GR00T uses global batch 64.
+                                            test_clear                                               test_random
+                            Zero-shot transfer                c2c                     Zero-shot transfer               c2r
+Task                     LingBot-VA      GR00T      LingBot-VA          GR00T      LingBot-VA      GR00T      LingBot-VA      GR00T
+Place bottle               0.0/1.9       0.0/0.0     99.0/99.0      26.9/26.9        0.0/0.0       0.0/0.0    98.1/98.1      25.0/25.0
+Shake bottle               0.0/42.3      0.0/0.0      0.0/100.0      0.0/29.8        0.0/37.5       0.0/0.0     2.9/98.1      0.0/33.7
+Orient fan                 1.0/1.0       0.0/0.0     16.3/16.3       0.0/0.0         1.0/1.0       0.0/0.0    20.2/20.2        0.0/0.0
+Select switch               0.0/0.0      0.0/0.0       3.9/92.2      0.0/44.1         2.9/6.9      0.0/11.8     0.0/54.9      0.0/22.5
+Transport via divider       0.0/0.0      0.0/0.0     63.2/100.0     14.0/38.6         0.0/0.0       0.0/0.0   54.4/100.0     41.2/61.4
+Open laptop                6.8/8.5       0.9/3.4     64.1/70.1       7.7/8.5         6.0/8.5       0.9/3.4    38.5/49.6        1.7/2.6
+Sort blocks in order       0.0/0.0       0.0/0.0     34.3/67.6       0.9/1.9         0.0/0.0       0.0/0.0    15.7/73.1        0.0/0.0
+Press buttons in order      0.0/0.0      0.0/0.0      56.5/77.8      0.0/13.9         0.0/0.0       0.0/0.0    15.7/35.2      0.0/11.1
+Average                    1.0/6.7       0.1/0.4     42.2/77.9          6.2/20.5     1.2/6.7       0.1/1.9     30.7/66.1      8.5/19.5
+
+
+                                                                         ing rate, and weight decay 0.1. Its transformer learns joint
+                                                                         video/action flow matching from pre-encoded latents and
+Data and initialization. For post-training, both                         text features. GR00T uses a global batch of 64 windows of
+models use the same 2,520 clear demonstra-                               40 actions, peak learning rate 10−4 , 1,500 warmup steps,
+tions, original task instructions, and head and                          cosine decay, and weight decay 10−5 . It updates projec-
+wrist RGB views.                LingBot-VA starts from                   tion, attention, and action modules with the vision-language
+Robbyant/lingbot-va-posttrain-robotwin,                                  backbone frozen. We evaluate the final 30K checkpoints.
+and GR00T starts from nvidia/GR00T-N1.7-3B
+through its custom-embodiment interface. Normalization                   Post-trained policy inference. LingBot-VA preserves
+statistics are computed from the RoboInF training split.                 temporal history and KV cache, generating 16 actions
+Zero-shot transfer uses the public checkpoints and their                 initially and 32 thereafter. Real images arrive every
+official normalization statistics without RoboInF updates.               four executed actions while cached actions are consumed.
+LingBot-VA retains its RoboTwin interface; GR00T uses                    Video/action denoising uses 25/50 steps with guidance
+its pretrained XDOF embodiment through a heuristic                       scales 5/1. Its adapter outputs absolute end-effector poses
+XDOF-to-Aloha adapter.                                                   and gripper commands. GR00T receives current images and
+                                                                         14D joint-and-gripper state, predicts 40 actions with four
+Post-training. Both runs use eight A100-80GB GPUs,                       denoising steps, and executes 20 before replanning. Rel-
+BF16, AdamW, and 30K updates. LingBot-VA uses a                          ative arm targets and absolute gripper targets are decoded
+global batch of eight complete episodes, learning rate                   into absolute joint-and-gripper commands.
+10−5 with ten warmup steps followed by constant learn-
+
+                                                                   24
+Evaluation protocol. We use the same test split and               Results. The post-trained policies achieve higher aver-
+paired appearance conditions as the main paper, evaluating        age scores than their zero-shot transfer configurations un-
+861 episodes per condition. We report JR/TR with equal            der both appearance conditions, but a substantial gap be-
+weight assigned to each of the eight tasks.                       tween task and joint success remains. Under clear appear-
+                                                                  ance, LingBot-VA reaches 77.9% TR and 42.2% JR, while
+                                                                  GR00T reaches 20.5% TR and 6.2% JR. This gap per-
+                                                                  sists under randomized appearance. For Sort blocks in or-
+                                                                  der, LingBot-VA achieves JR/TR of 34.3/67.6% under clear
+                                                                  appearance and 15.7/73.1% under randomized appearance:
+                                                                  the order check identifies successful final arrangements that
+                                                                  violate the requested sequence. These results reinforce the
+                                                                  main finding that task success alone misses violations of ex-
+                                                                  ecution requirements.
+
+
+
+
+                                                             25
+

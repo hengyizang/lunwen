@@ -1,0 +1,5 @@
+run_id,stage,archive_member,archive_header_offset,compressed_bytes,uncompressed_bytes,crc32_hex,local_file,sha256,width,height,range_request
+run_66e2d40aea,induct,image/induct/run_66e2d40aea.jpg,135,277857,278018,c07d1c4a,sample_cycle/induct.jpg,dca076152d39cec2b62497738f82dcb03274a17ce07c07a68931dd24f3b3b8e9,1224,1024,bytes=135-282200
+run_66e2d40aea,mid,image/primary_pedestal_mid/run_66e2d40aea.jpg,20967093078,45664,45835,dd189c58,sample_cycle/mid.jpg,a8b12f0cd7064cf91289ef3ca86e59c4874cda36f455f1b5537bcf3efe1388af,521,273,bytes=20967093078-20967145000
+run_66e2d40aea,post,image/primary_pedestal_post/run_66e2d40aea.jpg,27045812933,46058,46222,d9a33de2,sample_cycle/post.jpg,ac8f3ed9abe7d260444e147bd783b3382977321b84cc10618bae5584e0844985,521,273,bytes=27045812933-27045865000
+run_66e2d40aea,pre,image/primary_pedestal_pre/run_66e2d40aea.jpg,33572082333,45559,45726,6e01c7c6,sample_cycle/pre.jpg,51d18480ceee931f6558addc9b401a0baac995c131f9adba1d8cf09a06b862f5,521,273,bytes=33572082333-33572134000

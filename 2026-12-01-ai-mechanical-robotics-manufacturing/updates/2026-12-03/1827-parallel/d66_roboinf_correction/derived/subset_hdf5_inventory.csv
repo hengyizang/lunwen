@@ -1,0 +1,35 @@
+path,shape,dtype
+action/left_arm_joint_states,"[130, 6]",float32
+action/left_ee_joint_states,"[130, 1]",float32
+action/left_ee_poses,"[130, 7]",float32
+action/right_arm_joint_states,"[130, 6]",float32
+action/right_ee_joint_states,"[130, 1]",float32
+action/right_ee_poses,"[130, 7]",float32
+calibration/front_camera/extrinsic_cv,"[131, 4, 4]",float64
+calibration/front_camera/image_size,[2],int64
+calibration/front_camera/intrinsic_cv,"[131, 3, 3]",float64
+calibration/head_camera/extrinsic_cv,"[131, 4, 4]",float64
+calibration/head_camera/image_size,[2],int64
+calibration/head_camera/intrinsic_cv,"[131, 3, 3]",float64
+calibration/left_camera/extrinsic_cv,"[131, 4, 4]",float64
+calibration/left_camera/image_size,[2],int64
+calibration/left_camera/intrinsic_cv,"[131, 3, 3]",float64
+calibration/right_camera/extrinsic_cv,"[131, 4, 4]",float64
+calibration/right_camera/image_size,[2],int64
+calibration/right_camera/intrinsic_cv,"[131, 3, 3]",float64
+instructions,[],object
+keypoints/confidence,"[131, 10]",float32
+keypoints/positions,"[131, 10, 3]",float32
+keypoints/valid_mask,"[131, 10]",bool
+state/left_arm_joint_states,"[130, 6]",float32
+state/left_ee_joint_states,"[130, 1]",float32
+state/left_ee_poses,"[130, 7]",float32
+state/right_arm_joint_states,"[130, 6]",float32
+state/right_ee_joint_states,"[130, 1]",float32
+state/right_ee_poses,"[130, 7]",float32
+time/action_frame_index,[130],int64
+time/frame_index,[131],int64
+time/observation_frame_index,[130],int64
+time/physical_time_valid,[131],bool
+time/sim_step,[131],int64
+time/time_sec,[131],float64

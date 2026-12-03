@@ -1,0 +1,11 @@
+Original dataset files under raw/ are redistributed under CC BY 4.0.
+
+Title: CFD-informed machine learning surrogate dataset for thermo-hydraulic prediction in partially porous wavy channels
+Authors: Prince Kumar; Krishna Murari Pandey
+Publisher: Mendeley Data
+Version: 7
+DOI: https://doi.org/10.17632/5b5n3cg32n.7
+License: https://creativecommons.org/licenses/by/4.0/legalcode
+
+This evidence package contains an unmodified, representative extraction from the official v7 ZIP, plus independent audit outputs. It does not include the full 608,584,992-byte archive.
+

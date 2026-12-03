@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "dataset": {
+    "rows": 4608,
+    "columns": 12,
+    "unique_case_uid": 4608,
+    "geometry_groups": 6,
+    "geometry_configurations_a_Lw_Hp": 18,
+    "operating_combinations_per_geometry": 768,
+    "missing_values": 0,
+    "duplicate_feature_vectors": 0
+  },
+  "random_80_20": {
+    "train": 3686,
+    "test": 922,
+    "all_factor_levels_shared_between_train_and_test": {
+      "geometry_ids": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06"
+      ],
+      "Re_levels": [
+        25,
+        100,
+        250,
+        500
+      ],
+      "Pr_levels": [
+        3,
+        6,
+        20,
+        50
+      ],
+      "Da_levels": [
+        1e-06,
+        1e-05,
+        0.0001,
+        0.001
+      ],
+      "epsi_levels": [
+        0.7,
+        0.75,
+        0.8,
+        0.85
+      ],
+      "Hp_levels": [
+        0.1,
+        0.2,
+        0.3
+      ]
+    },
+    "interpretation": "Interpolation within a deterministic full-factor grid; not unseen-geometry or unseen-Re evidence."
+  },
+  "logo": {
+    "folds": 6,
+    "test_per_fold": 768,
+    "each_case_tested_once": true,
+    "group_unit": "geometry_id = one (a_mm, Lw_mm) pair, including all three Hp_mm levels"
+  },
+  "withheld_re": {
+    "folds": 4,
+    "test_per_fold": 1152,
+    "each_case_tested_once": true,
+    "held_out_levels": [
+      25,
+      100,
+      250,
+      500
+    ]
+  },
+  "metric_verification": {
+    "archived_predictions": "Exact agreement with the published CSV tables.",
+    "fixed_random_RF_rerun": "Recreated with the documented hyperparameters; metric differences are below 1e-3.",
+    "rerun_minus_published": {
+      "Nuavg": {
+        "R2": 0.0,
+        "MAE": 0.0,
+        "RMSE": 0.0
+      },
+      "DelP_Pa": {
+        "R2": 5e-11,
+        "MAE": -1.0312154e-05,
+        "RMSE": -5.248613e-06
+      }
+    }
+  }
+}

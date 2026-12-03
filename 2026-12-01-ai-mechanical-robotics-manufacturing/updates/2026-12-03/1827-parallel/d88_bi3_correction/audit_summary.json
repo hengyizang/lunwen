@@ -1,0 +1,82 @@
+{
+  "zip_inventory": {
+    "entries_including_directories": 1391,
+    "nonempty_files": 1186,
+    "sum_stored_payload_bytes": 41664376762,
+    "extensions": {
+      ".bag": 100,
+      ".csv": 37,
+      ".db3": 85,
+      ".json": 185,
+      ".mp4": 139,
+      ".ndjson": 185,
+      ".npy": 370,
+      ".yaml": 85,
+      "<none>": 205
+    },
+    "json_trials": 185,
+    "survey_csv_files": 37,
+    "video_mp4_files": 139,
+    "ros1_bag_files": 100,
+    "ros2_db3_files": 85
+  },
+  "representative_files": {
+    "um16_survey.csv": {
+      "bytes": 1589,
+      "crc32": "62625afb",
+      "sha256": "df9374e82d8f56acce2fee1e5e6ec5181d7b163e01d403a0235e92b225decdef",
+      "expected_bytes": 1589,
+      "expected_crc32": "62625afb",
+      "verified": true
+    },
+    "um16_cv_metadata.yaml": {
+      "bytes": 1417,
+      "crc32": "841e0312",
+      "sha256": "5227be6b03d15e2b8703766e0c4eda3f63ca2676294aefab58c40ed240f1d1b8",
+      "expected_bytes": 1417,
+      "expected_crc32": "841e0312",
+      "verified": true
+    },
+    "um16_cv.json.gz.parts": {
+      "bytes": 18034754,
+      "crc32": "ed6be3b5",
+      "sha256": "771bc66c75bad0d81fcf06f489ec3f52d3a4ea267cd0a856024428237bea32f6",
+      "part_count": 7,
+      "compressed_bytes": 4396431,
+      "expected_bytes": 18034754,
+      "expected_crc32": "ed6be3b5",
+      "verified": true
+    }
+  },
+  "um16_cv": {
+    "records": 9065,
+    "time_start_seconds": 0.0,
+    "time_end_seconds": 181.3657078742981,
+    "mean_record_interval_seconds": 0.020009455855505086,
+    "record_keys": [
+      "robot_state",
+      "agent_states",
+      "predictions",
+      "robot_prediction",
+      "robot_goal",
+      "turning",
+      "time",
+      "logits"
+    ]
+  },
+  "um16_survey": {
+    "rows": 10,
+    "participants": [
+      "0",
+      "1"
+    ],
+    "algorithms": {
+      "CV": 2,
+      "CoHAN": 2,
+      "Blind": 2,
+      "Static": 2,
+      "HST": 2
+    }
+  },
+  "all_representatives_verified": true
+}

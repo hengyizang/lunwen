@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/kqLV9t34SQeKqHGpIV8QxqdqCiA</id>
+  <title>arXiv Query: search_query=&amp;id_list=2609.18776&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T10:36:22Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2609.18776" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2609.18776v1</id>
+    <title>TRACER: Adaptive Multi-Robot Social Navigation via Joint Human-Response Prediction and Interaction-Aware Replanning</title>
+    <updated>2026-09-16T14:59:12Z</updated>
+    <link href="https://arxiv.org/abs/2609.18776v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.18776v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multi-robot navigation in human-shared spaces is inherently interactive: coordinated robot motions influence how nearby entities respond, while those responses provide valuable information for subsequent robot decisions. However, existing methods typically address action-conditioned prediction, multi-robot planning, or online adaptation separately, and therefore lack a unified mechanism for modeling joint robot-entity interactions and adapting future decisions from executed interaction outcomes. To address this gap, we propose TRACER, a bi-directional receding-horizon framework that closes the loop between prediction and adaptation. TRACER evaluates candidate (i.e., alternative feasible future motion plans for the robot team) trajectories using a per-entity probabilistic response model that separates individual-robot effects from non-additive pairwise interactions; after executing the selected trajectory prefix, it updates persistent identity-bound beliefs over latent response modes using the synchronized observed responses. These updated beliefs then guide subsequent candidate evaluation under probabilistic safety and response-aware cost criteria. Experiments show that (i) TRACER more accurately captures non-additive multi-robot interaction effects than a capacity-matched additive predictor, (ii) persistent identity-consistent evidence improves response prediction and downstream replanning, and (iii) the complete TRACER framework improves collision-free completion over an independent-robot baseline on the SocialGym2 multi-robot social-navigation benchmark.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-16T14:59:12Z</published>
+    <arxiv:comment>9 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Lan Hu</name>
+    </author>
+    <author>
+      <name>Minghui Liwang</name>
+    </author>
+    <author>
+      <name>Wenbo Zhu</name>
+    </author>
+    <author>
+      <name>Xinlei Yi</name>
+    </author>
+    <author>
+      <name>Wei Gong</name>
+    </author>
+    <author>
+      <name>Yiguang Hong</name>
+    </author>
+    <author>
+      <name>Seyyedali Hosseinalipour</name>
+    </author>
+  </entry>
+</feed>

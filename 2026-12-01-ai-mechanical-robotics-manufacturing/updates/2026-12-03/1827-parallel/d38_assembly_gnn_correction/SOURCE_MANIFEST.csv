@@ -1,0 +1,6 @@
+item,source_url,version,published_or_modified,unit_or_size,license,local_file,notes
+Mendeley Data record,https://data.mendeley.com/datasets/cfjzswfv8j/1,v1,2026-11-17,2389 synthetic configurations,record says MIT,official_archive_files/mendeley_files_api.json,Dataset DOI 10.17632/cfjzswfv8j.1; page states code MIT and results CC BY 4.0
+Official ZIP,https://data.mendeley.com/public-files/datasets/cfjzswfv8j/files/9325aeb9-c61f-4af8-b349-51ddf0de830a/file_downloaded,v1,2026-11-17T02:43:15.053Z,82546277 bytes,code MIT; results CC BY 4.0,derived/archive_inventory.csv,Downloaded and verified but omitted from compact delivery; SHA-256 ae9b4573093994d36ceafb7ff1fbee28bca6e14aae774242adb7c355c762727c
+Author README,official ZIP,v1,2026-11-17,26556 bytes,MIT documentation plus stated result license,official_archive_files/AUTHOR_README.md,Maps methods equations tables and reproduction commands
+Full experiment config,official ZIP,v1,2026-11-17,2389 configurations; 96/128/32 simulation runs,MIT,official_archive_files/full_experiment.yaml,Seed 2026; family split seed 77
+Archived result tables,official ZIP,v1,2026-11-17,49232 configuration-method metric rows,CC BY 4.0,derived/representative_metrics_subset.csv,144-row deterministic subset; original metrics remain in official ZIP

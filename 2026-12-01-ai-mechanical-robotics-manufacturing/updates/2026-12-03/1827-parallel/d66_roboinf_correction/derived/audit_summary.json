@@ -1,0 +1,106 @@
+{
+  "benchmark_4k_case_total_train_val_clear_test": 4242,
+  "created_at": "2026-11-23T06:58:12.000Z",
+  "dataset": "JGuo666/RoboInF-4K",
+  "fixed_revision": "1893df2369cd9316f4ef56928252ae309d90471d",
+  "last_modified": "2026-11-23T10:56:52.000Z",
+  "manifest_stats": {
+    "train": {
+      "duration_sec_sum": 38173.87381316163,
+      "episodes": 2520,
+      "physical_time_valid_false": 0,
+      "sample_times": 711493,
+      "synchronized_rgb_images_4_views": 2845972,
+      "task_success_false": 0,
+      "transitions": 708973,
+      "unique_task_scene_pairs": 336
+    },
+    "val": {
+      "duration_sec_sum": 13106.076622505207,
+      "episodes": 861,
+      "physical_time_valid_false": 0,
+      "sample_times": 244288,
+      "synchronized_rgb_images_4_views": 977152,
+      "task_success_false": 0,
+      "transitions": 243427,
+      "unique_task_scene_pairs": 115
+    }
+  },
+  "public_labeled_demonstrations": 3381,
+  "representative_subset": {
+    "annotation_actor_count": 1,
+    "annotation_field_names": [
+      "arm",
+      "bbox",
+      "contact_point",
+      "control_condition",
+      "pose",
+      "scalar"
+    ],
+    "annotation_point_id_count": 10,
+    "control_spec": {
+      "contact_region": "left",
+      "target_angle_deg": 45
+    },
+    "episode_uid": "open_laptop/val/episode_0000441",
+    "frame_count": 131,
+    "hdf5_dataset_count": 34,
+    "hdf5_instruction_matches_header": true,
+    "hdf5_time_length_matches_header": true,
+    "hdf5_transition_length_matches_header": true,
+    "instruction": "Open the laptop to 45 degrees by contacting the left region of the lid.",
+    "scene_id": 49,
+    "source_shard": "data/open_laptop/val-000.tar",
+    "source_shard_official_sha256_match_at_extraction": true,
+    "source_shard_retained_in_compact_package": false,
+    "source_shard_sha256": "cab9a9b3728861159f3b47a61cdb6d86f9191936d5a0bae14f6fab85957de29d",
+    "transition_count": 130
+  },
+  "scene_overlap": [
+    {
+      "examples": "[]",
+      "left": "train",
+      "right": "val",
+      "shared_task_scene_pairs": 0
+    },
+    {
+      "examples": "[]",
+      "left": "train",
+      "right": "test",
+      "shared_task_scene_pairs": 0
+    },
+    {
+      "examples": "[]",
+      "left": "val",
+      "right": "test",
+      "shared_task_scene_pairs": 0
+    }
+  ],
+  "test_release": {
+    "branch_count_distribution_across_scenes": {
+      "6": 54,
+      "8": 39,
+      "9": 13,
+      "12": 9
+    },
+    "cases": 861,
+    "clear_and_random_share_case_table": true,
+    "reason": "The release has one test case table. Each test scene row carries the alternate appearance specification used for test_random.",
+    "scene_rows_with_random_appearance_spec": 115,
+    "scene_table_exactly_covers_case_scenes": true,
+    "scene_table_rows": 115,
+    "unique_case_ids": 861,
+    "unique_task_scene_pairs": 115
+  },
+  "used_storage_bytes": 54462456794,
+  "validation_alignment": {
+    "case_rows": 861,
+    "exact_multiset_match_on_task_scene_instruction": true,
+    "manifest_rows": 861,
+    "only_in_cases": 0,
+    "only_in_manifest": 0
+  },
+  "withheld_test_fields_confirmed_absent": {
+    "test_cases": true
+  }
+}

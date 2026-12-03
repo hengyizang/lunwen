@@ -1,0 +1,86 @@
+# ######################################################################################
+# FULL SYNTHETIC CAMPAIGN reported in the manuscript (Sections 4.2 and 5.1; Supplementary S6, Table S4).
+# generation -> Phase 1 (dataset), model -> Phase 2 step 2c (GNN), evaluation -> Phases 3 and 4,
+# scenarios I/T/S, benchmarks and statistics (Sections 4.6-4.8).
+# ######################################################################################
+seed: 2026
+torch_threads: 1
+paths:
+  dataset: data/full_dataset.pkl.gz
+  results_dir: results_full
+
+generation:
+  workers: 8
+  n_families: 300              # base configurations (Section 5.1)
+  family_size: 8
+  lines_min: 1
+  lines_max: 4
+  stations_min: 3
+  stations_max: 6
+  models_min: 2
+  models_max: 5
+  orders_min: 30
+  orders_max: 120
+  skills_max: 3
+  tools_max: 2
+  buffer_max: 4
+  rho_min: 0.65
+  rho_max: 0.97
+  pool_rho_min: 0.75
+  pool_rho_max: 1.20
+  due_min: 1.6
+  due_max: 4.0
+  absenteeism_max: 0.08
+  disruption_max: 0.08
+  rework_max: 0.10
+  setup_major_max: 0.8
+  calendar_uptimes: [1.0, 0.67, 0.33]
+  calendar_period: 24.0
+  transfer_time_max: 0.15
+  transfer_cross_line_factor: 2.5
+  cross_line_penalty_max: 0.15
+  topologies: [dedicated, partial, full]
+  n_train_replications: 96     # training runs (random stream 0)
+  n_holdout_replications: 128  # evaluation runs (random stream 1)
+  n_budget_replications: 32    # simulation benchmarks and extra runs (random stream 2)
+
+model:
+  seed: 2026
+  hidden_dim: 96
+  n_layers: 3
+  dropout: 0.05
+  learning_rate: 0.002
+  weight_decay: 0.0001
+  batch_size: 8
+  max_epochs: 150
+  patience: 20
+  scheduler_patience: 4
+  q90_weight: 1.0
+  cvar_weight: 0.5
+
+evaluation:
+  split_seed: 77
+  splits:                    # test scenarios (Section 4.2): T = unseen topology 'full', S = train <= 2 lines, test >= 3
+    structural_ood_topology: full
+    train_max_lines: 2
+    test_min_lines: 3
+  simulation_budgets: [4, 8, 16, 32]   # benchmark 'simulation with small budgets' (Section 4.8)
+  ablations: [no_resource, with_sequence, no_prior]   # variants of Table 3 (Section 5.3)
+  disabled_relations: [sequence_next, sequence_prev]   # links between consecutive orders: off (variant of Table 3 only)
+  ensemble_size: 3           # GNN model = average of three networks (Section 4.5)
+  deferral_rate: 0.20        # step 3b: share of test configurations sent to extra simulation (the hardest fifth)
+  deferral_mode: rate        # rate: the hardest share of test configurations is sent to simulation | threshold
+  target_coverage: 0.90      # target coverage C of the quote (Section 3.3)
+  conformal_seed: 9127
+  conformal_min_group: 25
+  conformal_method: auto     # step 3a rule: auto (chosen by leave-one-out) | pooled | pooled_nominal | exact | stabilised | none
+  density_ratio_clip: 20.0
+  fallback_control_variate: false
+  ood_percentile: 0.95
+  ess_min: 25
+  fallback_budget: 16        # step 3b: extra runs for each configuration sent to simulation
+  screening_top_k: 2
+  screening_budget: 16
+  bootstrap_seed: 4242
+  bootstrap_replications: 5000
+  model_seeds: [2026, 2027, 2028, 2029, 2030]

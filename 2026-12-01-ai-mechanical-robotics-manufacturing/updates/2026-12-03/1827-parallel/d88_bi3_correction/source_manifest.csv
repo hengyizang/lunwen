@@ -1,0 +1,4 @@
+artifact,official_url,official_size_bytes,official_checksum,license,local_coverage
+Bi3.zip,https://zenodo.org/api/records/24715011/files/Bi3.zip/content,41664649988,md5:a1eb255293f26f390fe336ec20f42030,CC BY-SA 4.0,"central directory plus three byte-range-extracted representative files; full ZIP not mirrored"
+Bi3_README.pdf,https://zenodo.org/api/records/24715011/files/Bi3_README.pdf/content,368779,md5:d02b51b059216de0a9452646fcb1659c,CC BY-SA 4.0,complete official file
+paper_v1.pdf,https://arxiv.org/pdf/2605.06863v1,,arXiv source version v1,,complete public paper

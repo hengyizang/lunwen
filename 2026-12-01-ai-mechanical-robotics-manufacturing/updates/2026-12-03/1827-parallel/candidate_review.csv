@@ -1,0 +1,8 @@
+candidate,domain,decision,reason,official_source
+Wavy-channel CFD surrogate v7,机械,accepted as D108/P95,公开v7含固定预测/划分和可复算AI实验；日期分离且留一Re负结果保留,https://data.mendeley.com/datasets/5b5n3cg32n/7
+ARMBench Stow + FOREST,机器人,accepted as D109/P96,真实仓储周期+可核对世界模型实验；GT post-mask捷径与随机split风险明确,https://huggingface.co/datasets/amazon/armbench-stow-success-prediction
+SUSU-IMMF,机电一体化,accepted as D110/P97,固定DOI/CC BY/21文件清单与真实自编码器实验齐全；状态编号映射风险保留,https://zenodo.org/records/23046466
+Mixed-model assembly GNN,智能制造,correct D38 only,已有条目；本轮完整ZIP与49232指标行实核形成实质升级,https://data.mendeley.com/datasets/cfjzswfv8j/1
+RoboInF-4K,机器人,correct D66/P65 only,已有同日条目；新增完整HDF5代表episode并纠正checker边界,https://huggingface.co/datasets/JGuo666/RoboInF-4K
+Bi3,机器人,correct D88/P80 only,已有条目；本轮抽取真实试验并证明participant-pair split隔离,https://zenodo.org/records/24715011
+RPX,机器人,deferred,论文仍under review且arXiv未公开；不满足可核对公开研究门槛,https://huggingface.co/datasets/robotics-proceedings/rpx

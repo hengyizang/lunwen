@@ -612,3 +612,28 @@ RoboInF-4K v1.0.0 于 2026-11-23 发布。原始设计的 4,242 个 clear 案例
 ### D75 · Robo-SWE: An Executable Issue-Resolution Dataset Mined from Robot Software Repositories
 
 236项统一执行；当前固定版每任务18次、共4248次完整周期评估。七种设置平均解决率43.9%–56.5%；论文主要五设置的3540次实验另行表述。 103个ROS、63个模拟/物理、32个算法、38个机器人学习任务；五个仓库占133/236。48项带unfair/minor_issues/questionable自动标记，尚未人工双人核验。测试通过不等于真实机器人行为正确。 [本轮证据](../updates/2026-12-03/0952-parallel/robo_swe/)
+
+
+## P95 · 波纹通道 RF：内插近满分不等于工况外推
+
+4,608个CFD case形成完整离散因子网格。随机80/20同时共享六个几何组和全部Re/Pr/Da/孔隙率/厚度水平，两个目标R²达到0.999143与0.999991；六折LOGO按波幅/波长组留出后仍有0.978920与0.997534。真正完全留出Re水平时，折均值R²却降到-0.409153与-2.907005，说明随机森林在未见Re上的外推比常数基线更差。论文PDF仍是Journal Pre-proof，2026-12只作卷期月；数据v1、DOI注册和v7日期分别记录。
+
+2026-09-16（Crossref DOI首次注册） · [论文](https://doi.org/10.1016/j.aitf.2026.100051) · [v7数据](https://doi.org/10.17632/5b5n3cg32n.7) · [证据包](../updates/2026-12-03/1827-parallel/wavy_channel_v7/)
+
+
+## P96 · FOREST：真实仓储世界模型，但输入含事后代理
+
+FOREST在ARMBench成功stow上把pre-stow布局、物体属性和动作意图映射为post-stow instance masks。Direct/Sweep随机80/20测试分别为6,558/5,350，FOREST-J新物体N-IoU为0.7021/0.6422；DLO下游MAE为0.0184/0.0280。四步rollout的N-IoU从0.6992降至0.3871，但第四步只有16条链，不能据此下强结论。
+
+关键部署边界是论文在训练和测试都使用从真实post-stow图中提取的canonical新物体mask。作者把它解释为额外接触面相机的proof-of-concept代理；现有induct图并不能直接提供该视角。随机事件拆分也没有证明bin/session隔离。数据本身2025年已发布，2026-10建立官方HF仓、11月才在项目新闻宣布迁移；三者没有混作论文日期。
+
+2026-02-12 · [论文](https://arxiv.org/abs/2602.13347v1) · [官方数据](https://huggingface.co/datasets/amazon/armbench-stow-success-prediction) · [证据包](../updates/2026-12-03/1827-parallel/armbench_stow_forest/)
+
+
+## P97 · SUSU-IMMF：窗口级99.48%与跨健康电机误报37.01%
+
+三个物理特征引导的卷积/循环自编码器只用健康参考电机训练。每个工况按时间60/20/20分为训练、验证和阈值标定，并在边界前删除三个重叠窗；其他电机条件独立测试，十次运行准确率99.48±0.09%。六个留一频率/负载实验为96.95±0.06%–99.99±0.01%。然而交换健康参考电机后，另一健康电机的误报率达到37.01%，显示设备身份/结构差异是实质域偏移。
+
+窗口数不是独立电机重复，每类故障基本对应单一实体配置。论文M1–M5与当前Zenodo M1–M7编号不一致；转子、轴承和修改健康机可按语义映射，但论文定子M3无法仅凭发布页唯一对应当前M5/M6/M7，精确原始文件复现仍需作者交叉表。
+
+2026-11-19 · [论文](https://doi.org/10.3390/machines14111381) · [数据](https://doi.org/10.5281/zenodo.23046466) · [证据包](../updates/2026-12-03/1827-parallel/susu_immf/)

@@ -1,0 +1,7 @@
+split,site,experiment_first,experiment_last,experiments,trials_if_five_conditions,participant_pair_disjoint_from_other_splits
+train,UM,um1,um13,13,65,yes
+train,LAAS,laas1,laas14,14,70,yes
+val,UM,um14,um15,2,10,yes
+val,LAAS,laas15,laas17,3,15,yes
+test,UM,um16,um17,2,10,yes
+test,LAAS,laas18,laas20,3,15,yes

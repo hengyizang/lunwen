@@ -1,0 +1,4 @@
+split,methods,systems,metric_rows,maximum_absolute_summary_difference
+interpolation,26,476,12376,1.7763568394002505e-15
+structural_ood,26,336,8736,2.6645352591003757e-15
+size_ood,26,1120,29120,8.881784197001252e-16

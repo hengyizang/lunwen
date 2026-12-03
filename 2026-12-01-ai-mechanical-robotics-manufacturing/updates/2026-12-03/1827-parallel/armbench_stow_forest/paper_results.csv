@@ -1,0 +1,19 @@
+evaluation,mode,metric,baseline_or_model,value,count_or_split,source
+direct,Direct Insert,N-IoU,Copy-Paste,0.2846,test=6558,Table 1
+direct,Direct Insert,N-IoU,Copy-Paste+Gravity,0.3632,test=6558,Table 1
+direct,Direct Insert,N-IoU,FOREST-DI,0.7017,test=6558,Table 1
+direct,Direct Insert,N-IoU,FOREST-J,0.7021,test=6558,Table 1
+direct,Sweep Insert,N-IoU,Copy-Paste,0.1214,test=5350,Table 1
+direct,Sweep Insert,N-IoU,Copy-Paste+Gravity,0.2167,test=5350,Table 1
+direct,Sweep Insert,N-IoU,FOREST-SI,0.6166,test=5350,Table 1
+direct,Sweep Insert,N-IoU,FOREST-J,0.6422,test=5350,Table 1
+downstream,Direct Insert,DLO MAE,GT post mask,0.0168,test=6558,Table 2
+downstream,Direct Insert,DLO MAE,Copy-Paste+Gravity,0.0225,test=6558,Table 2
+downstream,Direct Insert,DLO MAE,FOREST,0.0184,test=6558,Table 2
+downstream,Sweep Insert,DLO MAE,GT post mask,0.0255,test=5350,Table 2
+downstream,Sweep Insert,DLO MAE,Copy-Paste+Gravity,0.0353,test=5350,Table 2
+downstream,Sweep Insert,DLO MAE,FOREST,0.0280,test=5350,Table 2
+rollout,Step 1,N-IoU,FOREST-J rollout,0.6992,n=1581,Table 4
+rollout,Step 2,N-IoU,FOREST-J rollout,0.6211,n=1581,Table 4
+rollout,Step 3,N-IoU,FOREST-J rollout,0.4980,n=189,Table 4
+rollout,Step 4,N-IoU,FOREST-J rollout,0.3871,n=16,Table 4

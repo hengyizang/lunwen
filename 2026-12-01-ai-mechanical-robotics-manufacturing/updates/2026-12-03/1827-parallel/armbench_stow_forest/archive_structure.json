@@ -1,0 +1,29 @@
+{
+  "dataset": "amazon/armbench-stow-success-prediction",
+  "official_huggingface_revision": "0178eca0fb9b44b66f4a04a0a5fd8e1fad389f6a",
+  "hub_created_at_utc": "2026-10-28T16:00:03Z",
+  "hub_last_modified_at_utc": "2026-10-28T16:47:33Z",
+  "original_release_news_date": "2025-08",
+  "official_huggingface_announcement_date": "2026-11",
+  "archive_path": "archive/success_prediction.zip",
+  "archive_bytes": 40166726870,
+  "archive_gib": 37.408,
+  "central_directory_offset": 40130941989,
+  "central_directory_bytes": 35784783,
+  "central_directory_entries": 290615,
+  "jpeg_files": 290608,
+  "directory_entries": 6,
+  "parquet_files": 1,
+  "stow_cycles": 72652,
+  "images_per_cycle": 4,
+  "top_level_fields": 236,
+  "physical_leaf_columns": 240,
+  "official_split": null,
+  "license": "CC BY 4.0",
+  "source_s3_multipart_etag": "050900df7ed32ddff192a71cf2d4bbc5-767",
+  "notes": [
+    "Counts are measured from the official ZIP64 central directory and Parquet metadata, not inferred from rounded marketing figures.",
+    "The release has no official train/test split and no official SHA-256 sidecar.",
+    "The multipart ETag is not a reproducible MD5 checksum."
+  ]
+}

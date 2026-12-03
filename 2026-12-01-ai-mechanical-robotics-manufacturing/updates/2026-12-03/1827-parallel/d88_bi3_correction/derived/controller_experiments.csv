@@ -1,0 +1,6 @@
+id,archive_condition,method,ai_or_model_role,rate_hz,real_robot_evaluation_evidence
+NP,blind,No prediction,MPPI ignores humans,50,"real closed-loop trial; robot motion metrics and participant RoSAS/NASA-TLX"
+ST,static,Static obstacles,MPPI treats humans as static obstacles,50,"real closed-loop trial; robot motion metrics and participant RoSAS/NASA-TLX"
+CV,cv,Constant-velocity prediction,kinematic human-motion prediction inside MPPI,50,"real closed-loop trial; robot motion metrics and participant RoSAS/NASA-TLX"
+HST,hst,Human Scene Transformer,transformer checkpoint trained on ETH/UCY ZARA1; most likely of 20 modes used inside MPPI,20,"real closed-loop trial; robot motion metrics and participant RoSAS/NASA-TLX"
+CoHAN,cohan,CoHAN joint planner,joint human-robot trajectory planner,8,"real closed-loop trial; robot motion metrics and participant RoSAS/NASA-TLX"

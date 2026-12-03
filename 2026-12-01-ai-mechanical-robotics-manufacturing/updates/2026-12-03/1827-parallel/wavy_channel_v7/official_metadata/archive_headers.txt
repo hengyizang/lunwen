@@ -1,0 +1,35 @@
+HTTP/1.1 200 OK
+date: Thu, 03 Dec 2026 10:36:34 GMT
+
+HTTP/2 302 
+date: Thu, 03 Dec 2026 10:36:36 GMT
+content-type: text/plain; charset=utf-8
+content-length: 134
+location: https://prod-dcd-datasets-public-files-eu-west-1.s3.eu-west-1.amazonaws.com/a9610b24-7bfc-4d3e-806b-c16dfeb58e2c
+server: envoy
+vary: Accept
+x-powered-by: Express
+cf-cache-status: DYNAMIC
+set-cookie: mdata.sid1=s%3AyVBM-6t9d7ez6bQ1KfHYusIvsG8Lz1h8.6NHSr%2B6sPbu1bblpLAlH%2F7dCmZbvTZyiR21bDJJ3yBg; Path=/; HttpOnly; Secure
+set-cookie: __cf_bm=0jTSYVVSaYKMCoLXxGDQNn_kN7MTUjIlHJDY59mG9bA-1796294194.8484366-1.0.1.1-_tPsPp0E0gtnkutus9bS8hlirAS8a6RZD3xo_Gg5CE2h7N66_EPsrNwg_gP9bfRMqSe6NA3zEk8U3M1nyO22qeOTbxHS6cciQ1CmPbwYJFjnoH0hkjuwhaG5Nnqusx1h; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=mendeley.com; Expires=Thu, 03 Dec 2026 11:06:36 GMT
+cf-ray: a641ee5dcea9e541-SYD
+x-envoy-upstream-service-time: 1388
+
+HTTP/1.1 200 OK
+date: Thu, 03 Dec 2026 10:36:43 GMT
+
+HTTP/2 200 
+x-amz-id-2: hEu79U3J099eh85FVUFeyweJWfxS2ZnIWwT7+BaUNqCr3/tORng2NeuBF3x+D2BxUZLYtmOk0fo88I3DTbOlEm7CiTFH3Mfv
+x-amz-request-id: SMPB9JF6X8SDHXZ3
+server: envoy
+date: Thu, 03 Dec 2026 10:36:45 GMT
+last-modified: Fri, 06 Nov 2026 17:16:43 GMT
+etag: "95dca1eb9c635e9bf34e0fca2d6328c4-30"
+x-amz-server-side-encryption: AES256
+content-disposition: attachment; filename="ML-CFD-Wavy-Channel-Surrogate.zip"
+x-amz-version-id: m_YZSvZrQY2TmkKWU1..9lDab_EFMlXT
+accept-ranges: bytes
+content-length: 608584992
+content-type: application/x-zip-compressed
+x-envoy-upstream-service-time: 964
+

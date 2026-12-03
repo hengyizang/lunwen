@@ -1,0 +1,861 @@
+{"case_id":"0077ea5d05c268ea3a122a66","task":"press_buttons","scene_id":49,"instruction":"Using the left arm, press the middle, right, and left buttons in that order."}
+{"case_id":"0104c420225d1d729c67a601","task":"place_fan","scene_id":49,"instruction":"Use the right arm to place the fan facing front on the pad."}
+{"case_id":"0153511da9008b8f907a2dfa","task":"place_fan","scene_id":56,"instruction":"Use the right arm to place the fan facing back right on the pad."}
+{"case_id":"01b739e1f983bb0443c46295","task":"press_buttons","scene_id":49,"instruction":"Using the left arm, press the left, middle, and right buttons in that order."}
+{"case_id":"01e6f27d04d64442cfe7e62d","task":"turn_switch","scene_id":85,"instruction":"Turn on the left switch using the left arm."}
+{"case_id":"0225ee82838960b63abe8681","task":"shake_bottle","scene_id":46,"instruction":"Use the right arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"02ebe316fabb63a31bdf3031","task":"place_bottle","scene_id":183,"instruction":"Move bottle_left to goal_left using the left arm."}
+{"case_id":"03092d26da7dcfa8f4e9e101","task":"place_bottle","scene_id":199,"instruction":"Move bottle_right to goal_left using the right arm."}
+{"case_id":"034f9abf29520b9f4cebf712","task":"shake_bottle","scene_id":50,"instruction":"Use the left arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"0390f5aa23f937dfec59903f","task":"turn_switch","scene_id":81,"instruction":"Turn on the left switch using the left arm."}
+{"case_id":"03b4d02ba5fc09bfa7c7930a","task":"place_fan","scene_id":51,"instruction":"Use the left arm to place the fan facing front left on the pad."}
+{"case_id":"03d24fd017b3130bb7375f75","task":"place_fan","scene_id":56,"instruction":"Use the right arm to place the fan facing front left on the pad."}
+{"case_id":"042ad63325380c5f577ff1e6","task":"stack_blocks","scene_id":75,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"046792702eee87428af3f63a","task":"place_bottle","scene_id":185,"instruction":"Move bottle_left to goal_left using the right arm."}
+{"case_id":"047217b96b9b2a570de5dd96","task":"shake_bottle","scene_id":46,"instruction":"Use the left arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"04aba759337e656dfd3f4622","task":"shake_bottle","scene_id":49,"instruction":"Use the left arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"04ae334d14b5c1d3f114f846","task":"place_via_divider","scene_id":201,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"0617cecb7c79ff023671871c","task":"turn_switch","scene_id":83,"instruction":"Turn on the left switch using the left arm."}
+{"case_id":"06697c4320e775239bc25522","task":"place_bottle","scene_id":199,"instruction":"Move bottle_right to goal_right using the right arm."}
+{"case_id":"069d4ceee01308dc5cd99841","task":"place_fan","scene_id":55,"instruction":"Use the right arm to place the fan facing left on the pad."}
+{"case_id":"06e7cd6b7b07436356957999","task":"shake_bottle","scene_id":47,"instruction":"Use the left arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"07a484cc4db88950e7d4ec46","task":"place_fan","scene_id":48,"instruction":"Use the right arm to place the fan facing left on the pad."}
+{"case_id":"080aceaa6b191cff66317dcf","task":"open_laptop","scene_id":54,"instruction":"Open the laptop to 90 degrees by contacting the right region of the lid."}
+{"case_id":"087c1835ffb2bd4adbf74d97","task":"place_bottle","scene_id":185,"instruction":"Move bottle_left to goal_right using the right arm."}
+{"case_id":"08c147671518405189bcc820","task":"open_laptop","scene_id":50,"instruction":"Open the laptop to 90 degrees by contacting the left region of the lid."}
+{"case_id":"08f32f73af2bf38d88f2c3be","task":"place_fan","scene_id":42,"instruction":"Use the left arm to place the fan facing back right on the pad."}
+{"case_id":"08fada4eb4b599e38a370d30","task":"turn_switch","scene_id":75,"instruction":"Turn on the left switch using the right arm."}
+{"case_id":"096bf13104aa97d86136e13a","task":"press_buttons","scene_id":38,"instruction":"Using the right arm, press the right, middle, and left buttons in that order."}
+{"case_id":"0982505be97ebf3d7eadb780","task":"turn_switch","scene_id":73,"instruction":"Turn on the middle switch using the right arm."}
+{"case_id":"098b3f37adf199a60d965f6d","task":"stack_blocks","scene_id":76,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"0ac84198dfee632811c914c8","task":"open_laptop","scene_id":49,"instruction":"Open the laptop to 135 degrees by contacting the left region of the lid."}
+{"case_id":"0b3bf9c65d72d0bd3707166f","task":"shake_bottle","scene_id":55,"instruction":"Use the right arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"0b7f53ad2a490846bd8f5a43","task":"place_fan","scene_id":51,"instruction":"Use the left arm to place the fan facing front right on the pad."}
+{"case_id":"0c4deb68290d88856539eab0","task":"place_fan","scene_id":49,"instruction":"Use the right arm to place the fan facing front left on the pad."}
+{"case_id":"0c5335ddbfd83df3deccc8cd","task":"turn_switch","scene_id":67,"instruction":"Turn on the right switch using the right arm."}
+{"case_id":"0c9cd7f3b800ea3f8133d000","task":"shake_bottle","scene_id":46,"instruction":"Use the left arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"0cb68606f5de111f995c06ea","task":"place_via_divider","scene_id":184,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"0cc72c82e5d2f48885a31028","task":"place_bottle","scene_id":209,"instruction":"Move bottle_left to goal_left using the left arm."}
+{"case_id":"0d14320f865f6aff1879b2ac","task":"place_fan","scene_id":43,"instruction":"Use the left arm to place the fan facing front on the pad."}
+{"case_id":"0d337c97420b560c5359e57b","task":"place_bottle","scene_id":206,"instruction":"Move bottle_right to goal_left using the right arm."}
+{"case_id":"0d6ae17b1ea01efbd0a17425","task":"place_fan","scene_id":51,"instruction":"Use the left arm to place the fan facing back on the pad."}
+{"case_id":"0d79a214d37e05567d8eef29","task":"stack_blocks","scene_id":71,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"0dc3411bdf5489a291967c7d","task":"place_bottle","scene_id":185,"instruction":"Move bottle_right to goal_right using the left arm."}
+{"case_id":"0dcc074a24bf4014a459d40c","task":"place_fan","scene_id":56,"instruction":"Use the right arm to place the fan facing front on the pad."}
+{"case_id":"0e5ff4c6fa114955b0cc91e8","task":"press_buttons","scene_id":43,"instruction":"Using the left arm, press the right, middle, and left buttons in that order."}
+{"case_id":"0e73a2145acd6a5e9e2f603c","task":"press_buttons","scene_id":38,"instruction":"Using the left arm, press the right, left, and middle buttons in that order."}
+{"case_id":"0e7c72d6e5cefab5005cbf82","task":"place_bottle","scene_id":213,"instruction":"Move bottle_left to goal_left using the right arm."}
+{"case_id":"0eb021318c808755c95345a3","task":"place_via_divider","scene_id":184,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"0ed2c9ee5f5ca1721345949e","task":"shake_bottle","scene_id":52,"instruction":"Use the left arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"0ed5922178c916308076a22e","task":"place_via_divider","scene_id":158,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"0f97c025cbbc94ed39d2482a","task":"place_fan","scene_id":47,"instruction":"Use the right arm to place the fan facing back right on the pad."}
+{"case_id":"11c3fc94fa996e40917c242d","task":"turn_switch","scene_id":75,"instruction":"Turn on the middle switch using the right arm."}
+{"case_id":"1208b103230ad1dcc45b0782","task":"place_fan","scene_id":46,"instruction":"Use the right arm to place the fan facing back left on the pad."}
+{"case_id":"1225d8c632331612ca344d14","task":"place_bottle","scene_id":203,"instruction":"Move bottle_left to goal_left using the right arm."}
+{"case_id":"134685fea39c590788bb09f5","task":"shake_bottle","scene_id":56,"instruction":"Use the left arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"136bb1f49b3b09efaa2813e7","task":"place_bottle","scene_id":183,"instruction":"Move bottle_left to goal_right using the right arm."}
+{"case_id":"138cd91cfeb4bef506ae90b9","task":"press_buttons","scene_id":43,"instruction":"Using the right arm, press the left, right, and middle buttons in that order."}
+{"case_id":"1394c7be2622e996b044145b","task":"stack_blocks","scene_id":65,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"13acceb46444c5b9464e3061","task":"open_laptop","scene_id":50,"instruction":"Open the laptop to 135 degrees by contacting the left region of the lid."}
+{"case_id":"13b9c24c8007b7d5555218a0","task":"place_bottle","scene_id":183,"instruction":"Move bottle_right to goal_left using the left arm."}
+{"case_id":"14301fab9ddd85fb58493260","task":"open_laptop","scene_id":57,"instruction":"Open the laptop to 90 degrees by contacting the left region of the lid."}
+{"case_id":"1439a75422c53a93b95be959","task":"turn_switch","scene_id":78,"instruction":"Turn on the middle switch using the left arm."}
+{"case_id":"144e30cd53868ff1eea6ff1d","task":"place_fan","scene_id":54,"instruction":"Use the left arm to place the fan facing left on the pad."}
+{"case_id":"1462aca14adc1af450738d66","task":"shake_bottle","scene_id":58,"instruction":"Use the left arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"148816f2d0bf4261130e921d","task":"turn_switch","scene_id":85,"instruction":"Turn on the right switch using the right arm."}
+{"case_id":"14a6ae07a70d457c442a8b50","task":"turn_switch","scene_id":77,"instruction":"Turn on the left switch using the right arm."}
+{"case_id":"1506a6f961573ada98298048","task":"turn_switch","scene_id":74,"instruction":"Turn on the left switch using the left arm."}
+{"case_id":"156b1baa47b761489eeb7de7","task":"shake_bottle","scene_id":56,"instruction":"Use the right arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"1588cd0c62db06edf138c6a9","task":"turn_switch","scene_id":65,"instruction":"Turn on the right switch using the right arm."}
+{"case_id":"16107c21537d9db46c55354b","task":"place_via_divider","scene_id":102,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"161ba8b76e2b1175278ac1e0","task":"stack_blocks","scene_id":60,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"164e1dfb1ac5342fff4129f3","task":"shake_bottle","scene_id":46,"instruction":"Use the right arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"165366fb4642691d55fea3c3","task":"stack_blocks","scene_id":76,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"1677ad088974d5df13045c3e","task":"place_fan","scene_id":50,"instruction":"Use the left arm to place the fan facing back right on the pad."}
+{"case_id":"16c6b6a7d9c6f4bf16bff72f","task":"place_via_divider","scene_id":43,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"17646c88d585c9d71174fa4b","task":"stack_blocks","scene_id":63,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"1870b4a3e7e627c2efd89b50","task":"turn_switch","scene_id":67,"instruction":"Turn on the right switch using the left arm."}
+{"case_id":"19afb094602d5001fc613f8c","task":"place_via_divider","scene_id":50,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"1a9a17f6cf3ea6e3dd2815bf","task":"shake_bottle","scene_id":57,"instruction":"Use the right arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"1b8c5c46632dcc669b9d6521","task":"shake_bottle","scene_id":59,"instruction":"Use the left arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"1be385441fd666c23d0e4c71","task":"place_via_divider","scene_id":165,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"1c31b97934c56b8ee23cd654","task":"shake_bottle","scene_id":60,"instruction":"Use the right arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"1c4321832e144523e4cb2227","task":"shake_bottle","scene_id":46,"instruction":"Use the right arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"1c465e20b452122abe924241","task":"place_fan","scene_id":44,"instruction":"Use the left arm to place the fan facing front right on the pad."}
+{"case_id":"1cc39e07f3ede326d1da7d8c","task":"place_via_divider","scene_id":160,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"1da453072162d568898a9f79","task":"shake_bottle","scene_id":60,"instruction":"Use the left arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"1dd6784770d03f215ee06a25","task":"open_laptop","scene_id":62,"instruction":"Open the laptop to 135 degrees by contacting the center region of the lid."}
+{"case_id":"1df5cb06ed6daf47bd2d2d60","task":"open_laptop","scene_id":52,"instruction":"Open the laptop to 135 degrees by contacting the center region of the lid."}
+{"case_id":"1e285bf3abf7bec583f518ce","task":"press_buttons","scene_id":38,"instruction":"Using the left arm, press the left, middle, and right buttons in that order."}
+{"case_id":"1eb2d01e8861cf587ffb857a","task":"place_fan","scene_id":55,"instruction":"Use the right arm to place the fan facing back on the pad."}
+{"case_id":"1ed911590ae48c55943b0c83","task":"place_via_divider","scene_id":118,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"1f3006e41ce68e449221210f","task":"place_bottle","scene_id":188,"instruction":"Move bottle_right to goal_right using the right arm."}
+{"case_id":"1f37df5bd26124386e0fe45e","task":"press_buttons","scene_id":52,"instruction":"Using the left arm, press the right, left, and middle buttons in that order."}
+{"case_id":"1fba92063a66b972b744e580","task":"place_fan","scene_id":48,"instruction":"Use the right arm to place the fan facing back on the pad."}
+{"case_id":"1fd9a30301b858348373af4a","task":"open_laptop","scene_id":56,"instruction":"Open the laptop to 135 degrees by contacting the center region of the lid."}
+{"case_id":"20357d7a83bb4d2a472ff055","task":"place_bottle","scene_id":189,"instruction":"Move bottle_right to goal_left using the right arm."}
+{"case_id":"204e4bae4d76c1d7bb1557e6","task":"press_buttons","scene_id":42,"instruction":"Using the right arm, press the left, right, and middle buttons in that order."}
+{"case_id":"207804e6806c943812fb7f55","task":"press_buttons","scene_id":49,"instruction":"Using the left arm, press the left, right, and middle buttons in that order."}
+{"case_id":"20de55a53dc11ddf851b3c74","task":"stack_blocks","scene_id":65,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"20f10d84f9fbb671bd654de1","task":"shake_bottle","scene_id":53,"instruction":"Use the right arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"21055b870d207baadd085fe1","task":"place_bottle","scene_id":188,"instruction":"Move bottle_left to goal_left using the right arm."}
+{"case_id":"21cec8e910dd36cb994acd7f","task":"stack_blocks","scene_id":60,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"21f9ed87865ab482102557f2","task":"turn_switch","scene_id":81,"instruction":"Turn on the middle switch using the left arm."}
+{"case_id":"223d8219ab2137463e4e21df","task":"stack_blocks","scene_id":72,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"227056c0909a96d5f31e0696","task":"place_bottle","scene_id":199,"instruction":"Move bottle_right to goal_right using the left arm."}
+{"case_id":"228ead6c834d7d81edadc53c","task":"place_fan","scene_id":57,"instruction":"Use the right arm to place the fan facing left on the pad."}
+{"case_id":"23f285e245962a2e7ce88882","task":"stack_blocks","scene_id":68,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"2447ab90711d61a02042d0ed","task":"place_via_divider","scene_id":49,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"248e7b060fdd8b543e6b4171","task":"place_bottle","scene_id":200,"instruction":"Move bottle_left to goal_left using the left arm."}
+{"case_id":"24c9696f997c96ce19544ae3","task":"turn_switch","scene_id":65,"instruction":"Turn on the middle switch using the right arm."}
+{"case_id":"2581ce2acc1c46c421fa2467","task":"open_laptop","scene_id":50,"instruction":"Open the laptop to 45 degrees by contacting the right region of the lid."}
+{"case_id":"2584f4629ce9d0c4e59a2184","task":"stack_blocks","scene_id":77,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"2591f2652e568722a24b234b","task":"press_buttons","scene_id":49,"instruction":"Using the right arm, press the left, right, and middle buttons in that order."}
+{"case_id":"25ab8f2cef23d4a0920b59cb","task":"place_fan","scene_id":46,"instruction":"Use the right arm to place the fan facing back right on the pad."}
+{"case_id":"25bb2c2d16834532330d1ab4","task":"open_laptop","scene_id":54,"instruction":"Open the laptop to 45 degrees by contacting the left region of the lid."}
+{"case_id":"26187c4249e53e37ee3e49ca","task":"open_laptop","scene_id":53,"instruction":"Open the laptop to 90 degrees by contacting the right region of the lid."}
+{"case_id":"26dd27a6eff95509a4e6aaeb","task":"place_fan","scene_id":42,"instruction":"Use the left arm to place the fan facing front right on the pad."}
+{"case_id":"26f73e2957e80b36d9ccf433","task":"place_bottle","scene_id":199,"instruction":"Move bottle_left to goal_right using the right arm."}
+{"case_id":"27080041410fcbe96801a72a","task":"turn_switch","scene_id":85,"instruction":"Turn on the middle switch using the right arm."}
+{"case_id":"2712e6a4e3431e73434de76a","task":"press_buttons","scene_id":53,"instruction":"Using the left arm, press the left, right, and middle buttons in that order."}
+{"case_id":"2755fc4095fc06dfea2c3a1e","task":"place_via_divider","scene_id":117,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"2857fb8f2bc49365196161e5","task":"open_laptop","scene_id":65,"instruction":"Open the laptop to 90 degrees by contacting the left region of the lid."}
+{"case_id":"286a7ee35cfa4d1ecff91282","task":"place_fan","scene_id":57,"instruction":"Use the right arm to place the fan facing back right on the pad."}
+{"case_id":"29420e6119a58e77f7bb2d5a","task":"turn_switch","scene_id":69,"instruction":"Turn on the left switch using the left arm."}
+{"case_id":"2954deecbf68cd957e1dedfe","task":"place_fan","scene_id":57,"instruction":"Use the right arm to place the fan facing front on the pad."}
+{"case_id":"2956bc552331b8967ea7d626","task":"place_bottle","scene_id":186,"instruction":"Move bottle_left to goal_right using the left arm."}
+{"case_id":"29fa8045339bd5f764d439a2","task":"turn_switch","scene_id":77,"instruction":"Turn on the right switch using the left arm."}
+{"case_id":"2a7f4ad83c26cc757d673cb0","task":"place_bottle","scene_id":203,"instruction":"Move bottle_right to goal_left using the left arm."}
+{"case_id":"2c1e2cc7320863e07cac7346","task":"press_buttons","scene_id":42,"instruction":"Using the right arm, press the right, left, and middle buttons in that order."}
+{"case_id":"2c5cd1a16a10893303a5e37e","task":"shake_bottle","scene_id":45,"instruction":"Use the left arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"2c87e66a4e2e7a1c54a7587c","task":"stack_blocks","scene_id":76,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"2ccd3256e8b02a4cc93e5d03","task":"place_bottle","scene_id":200,"instruction":"Move bottle_right to goal_right using the left arm."}
+{"case_id":"2cf927933b54ca1e72df7160","task":"stack_blocks","scene_id":77,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"2d093d58d54545f0ffb402d6","task":"place_bottle","scene_id":203,"instruction":"Move bottle_right to goal_left using the right arm."}
+{"case_id":"2d269abbb0301104e6107fb0","task":"open_laptop","scene_id":57,"instruction":"Open the laptop to 90 degrees by contacting the center region of the lid."}
+{"case_id":"2dae79dedd48f22cdf83ada7","task":"press_buttons","scene_id":43,"instruction":"Using the left arm, press the left, right, and middle buttons in that order."}
+{"case_id":"2dbd7b928a6db71f6b7db7f8","task":"place_fan","scene_id":56,"instruction":"Use the right arm to place the fan facing front right on the pad."}
+{"case_id":"2dcd66cb720f09e9d348127c","task":"shake_bottle","scene_id":52,"instruction":"Use the right arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"2e0e4ac52d1152c7909f4c94","task":"open_laptop","scene_id":60,"instruction":"Open the laptop to 90 degrees by contacting the center region of the lid."}
+{"case_id":"2e6390e13601d38161e8d996","task":"shake_bottle","scene_id":52,"instruction":"Use the right arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"2e76e112b1161c4acee780ba","task":"open_laptop","scene_id":66,"instruction":"Open the laptop to 90 degrees by contacting the left region of the lid."}
+{"case_id":"2e99399d860310a2c4d0183a","task":"press_buttons","scene_id":39,"instruction":"Using the right arm, press the middle, left, and right buttons in that order."}
+{"case_id":"2eb0c0c0f86610fc63f44623","task":"open_laptop","scene_id":53,"instruction":"Open the laptop to 45 degrees by contacting the center region of the lid."}
+{"case_id":"2ef86ce701c1cf890815f3cd","task":"place_bottle","scene_id":206,"instruction":"Move bottle_right to goal_right using the left arm."}
+{"case_id":"2f6c1eeb99ec9f523a2fa7b5","task":"turn_switch","scene_id":72,"instruction":"Turn on the left switch using the right arm."}
+{"case_id":"2f96f97dd027d4abca45deba","task":"stack_blocks","scene_id":64,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"300508d9706879b58ed76231","task":"place_fan","scene_id":57,"instruction":"Use the right arm to place the fan facing back on the pad."}
+{"case_id":"3041fc87967632c3b399c78d","task":"press_buttons","scene_id":43,"instruction":"Using the right arm, press the right, middle, and left buttons in that order."}
+{"case_id":"30798a381b6fe58b96910a99","task":"press_buttons","scene_id":53,"instruction":"Using the right arm, press the middle, right, and left buttons in that order."}
+{"case_id":"30d2ace339357432dc9053ca","task":"open_laptop","scene_id":52,"instruction":"Open the laptop to 90 degrees by contacting the center region of the lid."}
+{"case_id":"3115645b10768efff6a13fe8","task":"place_via_divider","scene_id":179,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"314cb4510f33d2e599531015","task":"open_laptop","scene_id":53,"instruction":"Open the laptop to 90 degrees by contacting the left region of the lid."}
+{"case_id":"316bdd4008f1daacb2a4d1e1","task":"turn_switch","scene_id":66,"instruction":"Turn on the right switch using the right arm."}
+{"case_id":"31ac605e1a1d3b485f734f7e","task":"shake_bottle","scene_id":55,"instruction":"Use the left arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"31b18197106b9cc59e98def7","task":"press_buttons","scene_id":43,"instruction":"Using the left arm, press the middle, left, and right buttons in that order."}
+{"case_id":"31b50ee38492b54832c43992","task":"open_laptop","scene_id":56,"instruction":"Open the laptop to 45 degrees by contacting the right region of the lid."}
+{"case_id":"31e557f3e923a2a0e36db076","task":"open_laptop","scene_id":60,"instruction":"Open the laptop to 90 degrees by contacting the right region of the lid."}
+{"case_id":"3205ff531a602e05733636c0","task":"turn_switch","scene_id":79,"instruction":"Turn on the right switch using the right arm."}
+{"case_id":"3243223150764315a28fd652","task":"place_bottle","scene_id":183,"instruction":"Move bottle_right to goal_right using the right arm."}
+{"case_id":"324857c64a3b7231e7035ad1","task":"place_bottle","scene_id":199,"instruction":"Move bottle_left to goal_left using the right arm."}
+{"case_id":"32c062e23553efcf5e3f13e9","task":"place_fan","scene_id":48,"instruction":"Use the right arm to place the fan facing front left on the pad."}
+{"case_id":"33037a764c79a9327ef13524","task":"press_buttons","scene_id":39,"instruction":"Using the right arm, press the left, middle, and right buttons in that order."}
+{"case_id":"33106c50bd891696d5e04852","task":"place_fan","scene_id":46,"instruction":"Use the right arm to place the fan facing left on the pad."}
+{"case_id":"33645c76bfbfe954320acd3e","task":"place_bottle","scene_id":213,"instruction":"Move bottle_left to goal_right using the right arm."}
+{"case_id":"34496fe376c1adc3b98b3d80","task":"turn_switch","scene_id":80,"instruction":"Turn on the left switch using the left arm."}
+{"case_id":"34ca9c399499af19ab20261e","task":"press_buttons","scene_id":41,"instruction":"Using the right arm, press the right, left, and middle buttons in that order."}
+{"case_id":"3556a0aa25c6c23713dadc5b","task":"place_via_divider","scene_id":102,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"356dd7fcf7af8bbeed3acdf1","task":"place_bottle","scene_id":209,"instruction":"Move bottle_right to goal_right using the left arm."}
+{"case_id":"3684cc2f55b58aff6057e15d","task":"press_buttons","scene_id":43,"instruction":"Using the right arm, press the right, left, and middle buttons in that order."}
+{"case_id":"3690b41acdf442158fc339d9","task":"place_via_divider","scene_id":191,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"36964b6ff32b931e5d60ca28","task":"press_buttons","scene_id":49,"instruction":"Using the right arm, press the right, middle, and left buttons in that order."}
+{"case_id":"373ab8ecbcca8f1be1b605d0","task":"shake_bottle","scene_id":58,"instruction":"Use the left arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"374dc97e6c8387634f75b8bd","task":"stack_blocks","scene_id":69,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"376f30130a6f5bf90a352440","task":"place_via_divider","scene_id":172,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"377f12a5c568a3dbfc58ce4e","task":"press_buttons","scene_id":38,"instruction":"Using the right arm, press the middle, left, and right buttons in that order."}
+{"case_id":"37a578d4304dab61de5e6420","task":"stack_blocks","scene_id":60,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"37c39e81ecb3e365458fb9ca","task":"turn_switch","scene_id":68,"instruction":"Turn on the left switch using the left arm."}
+{"case_id":"37db37f23569b6027062e458","task":"place_via_divider","scene_id":165,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"37f4b693050e883a2b6b5c25","task":"stack_blocks","scene_id":63,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"3870a812862eadefd9c64b72","task":"place_fan","scene_id":49,"instruction":"Use the right arm to place the fan facing back left on the pad."}
+{"case_id":"38a1e984ca8eccdd40412f32","task":"place_via_divider","scene_id":125,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"38c7646a925c88e244a1d883","task":"stack_blocks","scene_id":75,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"3aea6e8527c56d26c01078d3","task":"place_fan","scene_id":42,"instruction":"Use the left arm to place the fan facing right on the pad."}
+{"case_id":"3b4a8ebc6f9d289a58f15a7f","task":"stack_blocks","scene_id":63,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"3b56039cbfb32b9b03a88e30","task":"shake_bottle","scene_id":52,"instruction":"Use the left arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"3b703e26dbe779e721d6f51e","task":"open_laptop","scene_id":63,"instruction":"Open the laptop to 90 degrees by contacting the left region of the lid."}
+{"case_id":"3c2b3516ca4a8f2a60b39170","task":"place_via_divider","scene_id":125,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"3c2c3f0baef07aad2b9909ba","task":"shake_bottle","scene_id":53,"instruction":"Use the right arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"3c2e24ab82154e3569f6593a","task":"place_fan","scene_id":48,"instruction":"Use the right arm to place the fan facing front on the pad."}
+{"case_id":"3cb753c826153e2c7f7a9d17","task":"stack_blocks","scene_id":76,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"3cd43209068345cbe406b5ee","task":"shake_bottle","scene_id":47,"instruction":"Use the right arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"3ceeea5507237dbb38819832","task":"turn_switch","scene_id":66,"instruction":"Turn on the right switch using the left arm."}
+{"case_id":"3d9ac7ae7c2e20f91e1fe02d","task":"open_laptop","scene_id":65,"instruction":"Open the laptop to 135 degrees by contacting the left region of the lid."}
+{"case_id":"3dbb3b110ed967a09c8241b4","task":"open_laptop","scene_id":66,"instruction":"Open the laptop to 135 degrees by contacting the center region of the lid."}
+{"case_id":"3dea75a0a7502a2fc18e6d34","task":"place_fan","scene_id":56,"instruction":"Use the right arm to place the fan facing back on the pad."}
+{"case_id":"3e03712985f511c2145c962e","task":"place_via_divider","scene_id":179,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"3e2b4350678af6c8bcf70e86","task":"place_via_divider","scene_id":158,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"3e5f1785ebe6a79cc4d25820","task":"place_via_divider","scene_id":200,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"3f06bf75ab7d645eb3ff79ea","task":"press_buttons","scene_id":43,"instruction":"Using the right arm, press the middle, right, and left buttons in that order."}
+{"case_id":"3f1ba9485dc26233f87f22c1","task":"open_laptop","scene_id":58,"instruction":"Open the laptop to 90 degrees by contacting the right region of the lid."}
+{"case_id":"3fd806515d8f2378fd3b252a","task":"press_buttons","scene_id":42,"instruction":"Using the right arm, press the middle, right, and left buttons in that order."}
+{"case_id":"4008e0c17090b319bfa2e1c8","task":"open_laptop","scene_id":54,"instruction":"Open the laptop to 45 degrees by contacting the right region of the lid."}
+{"case_id":"408b5b989fe15722ad3ccf05","task":"press_buttons","scene_id":52,"instruction":"Using the right arm, press the right, middle, and left buttons in that order."}
+{"case_id":"4094104b7332ff39378488d8","task":"place_via_divider","scene_id":118,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"40c41a5ede3efce365d6e98e","task":"open_laptop","scene_id":58,"instruction":"Open the laptop to 45 degrees by contacting the center region of the lid."}
+{"case_id":"40d87dbd24bb1293c5d0f31e","task":"place_via_divider","scene_id":50,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"411d632efee0465d35eaf1a2","task":"turn_switch","scene_id":67,"instruction":"Turn on the middle switch using the right arm."}
+{"case_id":"411fb86c45121ead49a7a1c1","task":"stack_blocks","scene_id":78,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"41236a000102b42224baa454","task":"shake_bottle","scene_id":55,"instruction":"Use the right arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"4174bda06939f97dbd2d8dbb","task":"place_fan","scene_id":43,"instruction":"Use the left arm to place the fan facing front right on the pad."}
+{"case_id":"418fcf9ca6646e7d42789202","task":"turn_switch","scene_id":66,"instruction":"Turn on the left switch using the left arm."}
+{"case_id":"41ab0040e961f32bb186daa4","task":"open_laptop","scene_id":56,"instruction":"Open the laptop to 90 degrees by contacting the center region of the lid."}
+{"case_id":"41ba3aefad5fcb74963c4405","task":"place_fan","scene_id":54,"instruction":"Use the left arm to place the fan facing front on the pad."}
+{"case_id":"41d665298306ff198c1ac06e","task":"turn_switch","scene_id":81,"instruction":"Turn on the right switch using the right arm."}
+{"case_id":"4236000c1759289aa91f1b12","task":"place_fan","scene_id":55,"instruction":"Use the right arm to place the fan facing front left on the pad."}
+{"case_id":"428a63c80baec4ff6b7a82eb","task":"place_via_divider","scene_id":201,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"42f1932c76e863374187819c","task":"open_laptop","scene_id":63,"instruction":"Open the laptop to 90 degrees by contacting the right region of the lid."}
+{"case_id":"4306b17c04ba4962465051cf","task":"place_fan","scene_id":46,"instruction":"Use the right arm to place the fan facing right on the pad."}
+{"case_id":"432b1487530a136a502e9859","task":"place_via_divider","scene_id":191,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"434b43b61286ad2fb2f2ac99","task":"open_laptop","scene_id":58,"instruction":"Open the laptop to 135 degrees by contacting the left region of the lid."}
+{"case_id":"4357f0fe60b2a5971fcf9cbb","task":"place_bottle","scene_id":186,"instruction":"Move bottle_right to goal_left using the left arm."}
+{"case_id":"436f33ebca0c94e92905ce8f","task":"stack_blocks","scene_id":78,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"44f2019f46cfbc26a434d816","task":"turn_switch","scene_id":79,"instruction":"Turn on the left switch using the right arm."}
+{"case_id":"4567176f1c2c7851b8a1d559","task":"turn_switch","scene_id":75,"instruction":"Turn on the middle switch using the left arm."}
+{"case_id":"45759d973651c63c44c9834c","task":"shake_bottle","scene_id":59,"instruction":"Use the right arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"458038c9de272fe9a4aee9e9","task":"open_laptop","scene_id":50,"instruction":"Open the laptop to 45 degrees by contacting the center region of the lid."}
+{"case_id":"45b10d10b25b9a828864a54b","task":"place_via_divider","scene_id":200,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"45d0164de3bb49c7bc168d34","task":"place_via_divider","scene_id":172,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"45e09bda3cd936eed2f5c46f","task":"turn_switch","scene_id":75,"instruction":"Turn on the left switch using the left arm."}
+{"case_id":"464bc24a35dd654dc8de8a94","task":"press_buttons","scene_id":52,"instruction":"Using the left arm, press the middle, left, and right buttons in that order."}
+{"case_id":"469d700aa83c03dbd35151e7","task":"turn_switch","scene_id":65,"instruction":"Turn on the left switch using the right arm."}
+{"case_id":"46d8d9e78acde181fb05e7db","task":"shake_bottle","scene_id":60,"instruction":"Use the right arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"47653ad5a9b62b3603a78f6a","task":"shake_bottle","scene_id":59,"instruction":"Use the right arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"4799da26a2abf6682a1ddbfe","task":"stack_blocks","scene_id":74,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"483820aa1cccc930f5221089","task":"place_fan","scene_id":48,"instruction":"Use the right arm to place the fan facing back left on the pad."}
+{"case_id":"483b7030d2b85d81d71c8495","task":"place_fan","scene_id":48,"instruction":"Use the right arm to place the fan facing back right on the pad."}
+{"case_id":"48cb8056fba14a78139378be","task":"place_fan","scene_id":47,"instruction":"Use the right arm to place the fan facing front left on the pad."}
+{"case_id":"492e71792c5ff4be19558a3a","task":"place_bottle","scene_id":199,"instruction":"Move bottle_left to goal_right using the left arm."}
+{"case_id":"493a642c8652e722ff77b4f0","task":"stack_blocks","scene_id":64,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"496532f13b0cea40860906c2","task":"stack_blocks","scene_id":68,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"49a3311300645196b96d39e5","task":"turn_switch","scene_id":85,"instruction":"Turn on the right switch using the left arm."}
+{"case_id":"4a3134738cbe36bd511adee7","task":"open_laptop","scene_id":53,"instruction":"Open the laptop to 45 degrees by contacting the right region of the lid."}
+{"case_id":"4a42995d93cd88ce2e8d18d3","task":"press_buttons","scene_id":42,"instruction":"Using the left arm, press the middle, left, and right buttons in that order."}
+{"case_id":"4aae31ecd47b50449f8b5bb0","task":"stack_blocks","scene_id":73,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"4b03499468660b0fc13af027","task":"open_laptop","scene_id":60,"instruction":"Open the laptop to 135 degrees by contacting the center region of the lid."}
+{"case_id":"4b856b36cc86ff4628f69557","task":"turn_switch","scene_id":78,"instruction":"Turn on the middle switch using the right arm."}
+{"case_id":"4b8694c0928de5bcc4fa997e","task":"stack_blocks","scene_id":64,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"4bbba942ba30468cebe5d864","task":"turn_switch","scene_id":66,"instruction":"Turn on the middle switch using the left arm."}
+{"case_id":"4c312f7354c5c5f3e4bd8b2b","task":"shake_bottle","scene_id":56,"instruction":"Use the right arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"4c63e6e1f063982649116210","task":"place_via_divider","scene_id":157,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"4c776111a422051a5e10580d","task":"stack_blocks","scene_id":76,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"4ced2e736cfc8cf01369439c","task":"open_laptop","scene_id":65,"instruction":"Open the laptop to 90 degrees by contacting the center region of the lid."}
+{"case_id":"4d1c4ddafebda94559f3ef5f","task":"turn_switch","scene_id":85,"instruction":"Turn on the left switch using the right arm."}
+{"case_id":"4d8086fbd8cae819d0e752c8","task":"press_buttons","scene_id":41,"instruction":"Using the left arm, press the right, middle, and left buttons in that order."}
+{"case_id":"4da7d8d24e7fef1bf7cf414a","task":"open_laptop","scene_id":52,"instruction":"Open the laptop to 90 degrees by contacting the left region of the lid."}
+{"case_id":"4e380dfedc87cfd963bb927e","task":"press_buttons","scene_id":38,"instruction":"Using the left arm, press the middle, right, and left buttons in that order."}
+{"case_id":"4eb452909d590f7d96397948","task":"stack_blocks","scene_id":64,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"4f6092d1b7a698c1e7b82700","task":"stack_blocks","scene_id":70,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"50056e3b6487ed398f5c57dd","task":"press_buttons","scene_id":49,"instruction":"Using the left arm, press the right, left, and middle buttons in that order."}
+{"case_id":"50547059aeb96b5a669321d6","task":"place_fan","scene_id":49,"instruction":"Use the right arm to place the fan facing back right on the pad."}
+{"case_id":"5079742e34bc23fd298607b4","task":"press_buttons","scene_id":52,"instruction":"Using the right arm, press the right, left, and middle buttons in that order."}
+{"case_id":"5095e1a7e9ea5fc8072a9964","task":"place_via_divider","scene_id":184,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"509d99675b928dc916fc892a","task":"shake_bottle","scene_id":49,"instruction":"Use the right arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"50a8e43e35e358cd1c89bfbc","task":"shake_bottle","scene_id":49,"instruction":"Use the right arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"50db57fe12feffab17f0c884","task":"place_bottle","scene_id":185,"instruction":"Move bottle_right to goal_left using the right arm."}
+{"case_id":"50ebe0a7f17f00678732e247","task":"stack_blocks","scene_id":78,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"52415fbdb1a6e8c9f6df13f6","task":"place_via_divider","scene_id":191,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"52cd26c8a24ba7808158e1a0","task":"press_buttons","scene_id":38,"instruction":"Using the right arm, press the left, middle, and right buttons in that order."}
+{"case_id":"534b6a2c45cae3873cbbf9ce","task":"open_laptop","scene_id":56,"instruction":"Open the laptop to 45 degrees by contacting the left region of the lid."}
+{"case_id":"53db233030e6d41a3196aebc","task":"place_bottle","scene_id":189,"instruction":"Move bottle_right to goal_left using the left arm."}
+{"case_id":"540bbb33835704deca7da23a","task":"shake_bottle","scene_id":46,"instruction":"Use the left arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"541e4ddbecf5b6e53241342d","task":"open_laptop","scene_id":53,"instruction":"Open the laptop to 45 degrees by contacting the left region of the lid."}
+{"case_id":"5430f23923ed376a1a40bb02","task":"place_fan","scene_id":47,"instruction":"Use the right arm to place the fan facing left on the pad."}
+{"case_id":"548d5caa9cff8e6fb1908df6","task":"turn_switch","scene_id":65,"instruction":"Turn on the right switch using the left arm."}
+{"case_id":"554fc1bb2a83beb58b640102","task":"press_buttons","scene_id":42,"instruction":"Using the left arm, press the left, middle, and right buttons in that order."}
+{"case_id":"55f15c619ebd8b80ac444271","task":"shake_bottle","scene_id":45,"instruction":"Use the right arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"5704aebd5d97ca93e874f786","task":"press_buttons","scene_id":39,"instruction":"Using the left arm, press the middle, right, and left buttons in that order."}
+{"case_id":"57b1b1fc9ef524cb102f30b7","task":"shake_bottle","scene_id":52,"instruction":"Use the left arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"5854e50d9a40d3f746a40a7f","task":"turn_switch","scene_id":80,"instruction":"Turn on the middle switch using the right arm."}
+{"case_id":"58af413b5f161addee30d1ea","task":"place_bottle","scene_id":210,"instruction":"Move bottle_right to goal_right using the right arm."}
+{"case_id":"59340be6c64ec302d7ff65a3","task":"press_buttons","scene_id":48,"instruction":"Using the right arm, press the right, left, and middle buttons in that order."}
+{"case_id":"5937460b8dd9afcb88d4db53","task":"place_via_divider","scene_id":172,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"59b9837e7417e48e0bd48b7f","task":"place_fan","scene_id":50,"instruction":"Use the left arm to place the fan facing front left on the pad."}
+{"case_id":"5a5496a1c7f4481f5ff83b85","task":"turn_switch","scene_id":68,"instruction":"Turn on the middle switch using the left arm."}
+{"case_id":"5a62e3fca23ba22ab37a1dca","task":"stack_blocks","scene_id":79,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"5aa52b7298919be4924c64f9","task":"open_laptop","scene_id":53,"instruction":"Open the laptop to 135 degrees by contacting the center region of the lid."}
+{"case_id":"5ae38f24d1943fc50655ebc4","task":"press_buttons","scene_id":48,"instruction":"Using the left arm, press the middle, left, and right buttons in that order."}
+{"case_id":"5aee3e40391f309cb403511a","task":"turn_switch","scene_id":72,"instruction":"Turn on the left switch using the left arm."}
+{"case_id":"5af5ef46192d5e9602268c9b","task":"shake_bottle","scene_id":53,"instruction":"Use the left arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"5b0b0ee3cfc040291c06cc69","task":"press_buttons","scene_id":52,"instruction":"Using the right arm, press the left, right, and middle buttons in that order."}
+{"case_id":"5b5de95df101e50a237063bd","task":"place_via_divider","scene_id":172,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"5b6aba541f357f117b09c78c","task":"turn_switch","scene_id":65,"instruction":"Turn on the left switch using the left arm."}
+{"case_id":"5bdb250499178bb8286822c0","task":"stack_blocks","scene_id":62,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"5c382b47a8c30bda3e07e7d8","task":"press_buttons","scene_id":41,"instruction":"Using the left arm, press the left, right, and middle buttons in that order."}
+{"case_id":"5c98b18e94e264df50376379","task":"place_fan","scene_id":57,"instruction":"Use the right arm to place the fan facing right on the pad."}
+{"case_id":"5dc451faf3cb99655b3ef932","task":"stack_blocks","scene_id":71,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"5df52cc66e60b354c369a9c4","task":"place_bottle","scene_id":206,"instruction":"Move bottle_left to goal_left using the right arm."}
+{"case_id":"5df6cb1c21631422451af793","task":"open_laptop","scene_id":60,"instruction":"Open the laptop to 45 degrees by contacting the right region of the lid."}
+{"case_id":"5e04b2f8b2da1abd29034ee0","task":"press_buttons","scene_id":49,"instruction":"Using the left arm, press the middle, left, and right buttons in that order."}
+{"case_id":"5e2976e819cfd773a6612283","task":"place_fan","scene_id":51,"instruction":"Use the left arm to place the fan facing back right on the pad."}
+{"case_id":"5e548fe5e2748f6c13454eef","task":"press_buttons","scene_id":39,"instruction":"Using the right arm, press the middle, right, and left buttons in that order."}
+{"case_id":"5eec42e579081feb1d7598b0","task":"press_buttons","scene_id":41,"instruction":"Using the right arm, press the middle, right, and left buttons in that order."}
+{"case_id":"5ef14ed84c5c5f7d5ee5f12f","task":"turn_switch","scene_id":68,"instruction":"Turn on the left switch using the right arm."}
+{"case_id":"5f5ffd2fc7edc4472793b8b5","task":"shake_bottle","scene_id":59,"instruction":"Use the right arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"5fe0c0c24b7e3242cdd44fbe","task":"shake_bottle","scene_id":60,"instruction":"Use the left arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"60332ef66f1b43d62ee8a77a","task":"stack_blocks","scene_id":73,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"6058c0a3821cd11aebf63d1b","task":"press_buttons","scene_id":52,"instruction":"Using the left arm, press the left, middle, and right buttons in that order."}
+{"case_id":"606fb796f8d71179a1670270","task":"shake_bottle","scene_id":45,"instruction":"Use the right arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"60d70d7aa6ccd221ce4b5f10","task":"stack_blocks","scene_id":77,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"60d7d436f57bd6b9f0653c28","task":"place_bottle","scene_id":200,"instruction":"Move bottle_left to goal_left using the right arm."}
+{"case_id":"61541b2a88d7290b090245bf","task":"press_buttons","scene_id":38,"instruction":"Using the right arm, press the right, left, and middle buttons in that order."}
+{"case_id":"616eb581b6a9f901fc9268fb","task":"turn_switch","scene_id":66,"instruction":"Turn on the middle switch using the right arm."}
+{"case_id":"6175017aacaa30f447732b0e","task":"place_bottle","scene_id":189,"instruction":"Move bottle_right to goal_right using the right arm."}
+{"case_id":"61de7dbf46e32494517c55d0","task":"turn_switch","scene_id":79,"instruction":"Turn on the left switch using the left arm."}
+{"case_id":"621faedf2dbd86e60c79b218","task":"turn_switch","scene_id":77,"instruction":"Turn on the left switch using the left arm."}
+{"case_id":"6278948a1926aa7ba1e9e163","task":"place_bottle","scene_id":205,"instruction":"Move bottle_right to goal_right using the left arm."}
+{"case_id":"62e5d4393aa4c8022370ef09","task":"open_laptop","scene_id":50,"instruction":"Open the laptop to 135 degrees by contacting the center region of the lid."}
+{"case_id":"62f5e06380632d56e391f186","task":"stack_blocks","scene_id":63,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"638a0a94a476764154a2f757","task":"stack_blocks","scene_id":74,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"6398165641be7ddb072da533","task":"place_bottle","scene_id":199,"instruction":"Move bottle_right to goal_left using the left arm."}
+{"case_id":"63bc34990b612cfe13dae878","task":"press_buttons","scene_id":38,"instruction":"Using the left arm, press the right, middle, and left buttons in that order."}
+{"case_id":"63f06bd531bb434a420dc33d","task":"stack_blocks","scene_id":74,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"63fd35d626fe32c14a99b11c","task":"place_fan","scene_id":51,"instruction":"Use the left arm to place the fan facing left on the pad."}
+{"case_id":"6408dd6aa8874b7e7bbf9361","task":"press_buttons","scene_id":48,"instruction":"Using the left arm, press the right, left, and middle buttons in that order."}
+{"case_id":"645b1fc8d9a71d7a80750001","task":"shake_bottle","scene_id":49,"instruction":"Use the left arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"657cde19fac3deb0329bcdfe","task":"shake_bottle","scene_id":55,"instruction":"Use the right arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"65e9f0d8c5f61409cf3d6c7c","task":"place_fan","scene_id":43,"instruction":"Use the left arm to place the fan facing right on the pad."}
+{"case_id":"66080b95caa56b60bcde02cf","task":"place_bottle","scene_id":189,"instruction":"Move bottle_right to goal_right using the left arm."}
+{"case_id":"665e80996ba95c77265447d0","task":"stack_blocks","scene_id":62,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"66c86fd9d37b386da64923e4","task":"place_bottle","scene_id":189,"instruction":"Move bottle_left to goal_left using the left arm."}
+{"case_id":"66da845e6b3bedb036a5122f","task":"shake_bottle","scene_id":56,"instruction":"Use the left arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"677faa9f7e0f23ba9e73a594","task":"place_fan","scene_id":47,"instruction":"Use the right arm to place the fan facing front on the pad."}
+{"case_id":"67b5267cf28200f9b6c7c3b6","task":"place_via_divider","scene_id":201,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"67e3a6c28b96db63027395af","task":"press_buttons","scene_id":49,"instruction":"Using the right arm, press the middle, left, and right buttons in that order."}
+{"case_id":"67ea75906e5efcf4c7e78312","task":"place_bottle","scene_id":205,"instruction":"Move bottle_left to goal_left using the left arm."}
+{"case_id":"682ef8216b0fce7502bddfc7","task":"press_buttons","scene_id":48,"instruction":"Using the right arm, press the middle, right, and left buttons in that order."}
+{"case_id":"683e38437ba5c107ae382874","task":"open_laptop","scene_id":62,"instruction":"Open the laptop to 90 degrees by contacting the center region of the lid."}
+{"case_id":"685f028bbd0c7f049f4af456","task":"open_laptop","scene_id":52,"instruction":"Open the laptop to 45 degrees by contacting the right region of the lid."}
+{"case_id":"6861ea6981b6f1abd0f0594c","task":"place_fan","scene_id":56,"instruction":"Use the right arm to place the fan facing left on the pad."}
+{"case_id":"686d88dfc3634e332048a6a1","task":"place_fan","scene_id":48,"instruction":"Use the right arm to place the fan facing front right on the pad."}
+{"case_id":"68ffeeb0d0934c53ce0a1c0e","task":"shake_bottle","scene_id":55,"instruction":"Use the left arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"690e919f32874a6523e71e0f","task":"stack_blocks","scene_id":77,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"6b34a2cef32515a0b9b6a625","task":"press_buttons","scene_id":41,"instruction":"Using the right arm, press the middle, left, and right buttons in that order."}
+{"case_id":"6b46a02980c50963835cc33b","task":"press_buttons","scene_id":48,"instruction":"Using the right arm, press the left, right, and middle buttons in that order."}
+{"case_id":"6bb48b76e9cdb2c10d2ee235","task":"open_laptop","scene_id":60,"instruction":"Open the laptop to 135 degrees by contacting the left region of the lid."}
+{"case_id":"6c039c3dd6a2aa1a56d8b1be","task":"turn_switch","scene_id":79,"instruction":"Turn on the middle switch using the left arm."}
+{"case_id":"6cdc1bcd324aa43b1a00bbd0","task":"turn_switch","scene_id":81,"instruction":"Turn on the middle switch using the right arm."}
+{"case_id":"6d907b65cccaa2fab9016dd9","task":"stack_blocks","scene_id":61,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"6d9eacdd519aced10d0870dd","task":"place_via_divider","scene_id":184,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"6dcad0629e77fe822ba89f6b","task":"turn_switch","scene_id":73,"instruction":"Turn on the left switch using the left arm."}
+{"case_id":"6dd69d5958582e7cb240c73e","task":"turn_switch","scene_id":73,"instruction":"Turn on the right switch using the left arm."}
+{"case_id":"6ddb463883d964ef93f537ce","task":"shake_bottle","scene_id":49,"instruction":"Use the right arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"6de51306afcb6f2eb029c93e","task":"open_laptop","scene_id":66,"instruction":"Open the laptop to 45 degrees by contacting the left region of the lid."}
+{"case_id":"6e0c50c9ff83338e0d816946","task":"open_laptop","scene_id":66,"instruction":"Open the laptop to 45 degrees by contacting the center region of the lid."}
+{"case_id":"6e27917b6372ccc1b2c75525","task":"stack_blocks","scene_id":63,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"6eccca8b3a60edce29547e9f","task":"place_fan","scene_id":55,"instruction":"Use the right arm to place the fan facing back left on the pad."}
+{"case_id":"6eee45996300eefc55d31e37","task":"stack_blocks","scene_id":74,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"6efaad9635b7af668e74a74e","task":"place_via_divider","scene_id":179,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"6f8f3b042ff62a5e60c2527b","task":"place_fan","scene_id":43,"instruction":"Use the left arm to place the fan facing left on the pad."}
+{"case_id":"6fe1bc73e85426a79c794cb4","task":"shake_bottle","scene_id":45,"instruction":"Use the right arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"7054d6d116135c7808d324b9","task":"shake_bottle","scene_id":49,"instruction":"Use the left arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"707864f47eef2e835d877a9a","task":"place_via_divider","scene_id":158,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"70795c51be077c3b4f9fbff9","task":"stack_blocks","scene_id":61,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"70ae954e3b42007d363d564b","task":"place_via_divider","scene_id":184,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"70ba73ce2bd0b200604bf7ac","task":"place_bottle","scene_id":205,"instruction":"Move bottle_left to goal_right using the right arm."}
+{"case_id":"70ed39cd135d12ce85a30083","task":"shake_bottle","scene_id":60,"instruction":"Use the right arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"70f59551e44d584fd3f6b5f2","task":"place_fan","scene_id":56,"instruction":"Use the right arm to place the fan facing right on the pad."}
+{"case_id":"712aada54e2c8cdbcb855a2c","task":"place_bottle","scene_id":189,"instruction":"Move bottle_left to goal_right using the left arm."}
+{"case_id":"714e43d26f3a23c4dc17aa61","task":"place_via_divider","scene_id":172,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"7158c3cdec3ae4fcdd75ff88","task":"stack_blocks","scene_id":69,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"7176cc3176b4d5bb71b2b6e1","task":"press_buttons","scene_id":42,"instruction":"Using the right arm, press the middle, left, and right buttons in that order."}
+{"case_id":"718ed67a7dfa71d848625e66","task":"press_buttons","scene_id":43,"instruction":"Using the right arm, press the left, middle, and right buttons in that order."}
+{"case_id":"7199455ed7c0c1455b665a0d","task":"turn_switch","scene_id":74,"instruction":"Turn on the middle switch using the right arm."}
+{"case_id":"719fc87df0bb57b3c8a022ba","task":"place_via_divider","scene_id":117,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"71ee3421d18571c09e6bccb3","task":"turn_switch","scene_id":72,"instruction":"Turn on the middle switch using the left arm."}
+{"case_id":"724d1448a1ae845490e0b4b7","task":"turn_switch","scene_id":69,"instruction":"Turn on the right switch using the left arm."}
+{"case_id":"72b6d3a5370079d6a18d3cf7","task":"place_bottle","scene_id":188,"instruction":"Move bottle_right to goal_left using the left arm."}
+{"case_id":"72f7b1a80bc721518ed73c20","task":"stack_blocks","scene_id":62,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"73730f660593027b12db17d9","task":"place_bottle","scene_id":206,"instruction":"Move bottle_right to goal_right using the right arm."}
+{"case_id":"739a82fed494f39f1b44763f","task":"stack_blocks","scene_id":79,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"73b4403f3544a4b232e94e0d","task":"place_bottle","scene_id":200,"instruction":"Move bottle_right to goal_right using the right arm."}
+{"case_id":"73eeb5e1bfab431627f4dbd9","task":"place_via_divider","scene_id":160,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"74059ff91dccb8dc46ede96c","task":"open_laptop","scene_id":54,"instruction":"Open the laptop to 135 degrees by contacting the center region of the lid."}
+{"case_id":"742fbba332c90939af2c69bb","task":"press_buttons","scene_id":48,"instruction":"Using the left arm, press the right, middle, and left buttons in that order."}
+{"case_id":"744603ef808178b57c3799f2","task":"open_laptop","scene_id":49,"instruction":"Open the laptop to 45 degrees by contacting the right region of the lid."}
+{"case_id":"746a23b9fe28dd5c7748fa90","task":"place_via_divider","scene_id":177,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"7499c388dcf9f175de528f83","task":"place_bottle","scene_id":188,"instruction":"Move bottle_right to goal_left using the right arm."}
+{"case_id":"74e5e712a541bfb5f9826276","task":"place_via_divider","scene_id":191,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"74e6e1cafca04e9a79c24d1f","task":"place_bottle","scene_id":213,"instruction":"Move bottle_left to goal_left using the left arm."}
+{"case_id":"752e3d7e029a0bc385a7697f","task":"open_laptop","scene_id":54,"instruction":"Open the laptop to 135 degrees by contacting the left region of the lid."}
+{"case_id":"762808b176169b31721a7f91","task":"open_laptop","scene_id":60,"instruction":"Open the laptop to 135 degrees by contacting the right region of the lid."}
+{"case_id":"764963223deb52915b27d346","task":"place_bottle","scene_id":210,"instruction":"Move bottle_right to goal_right using the left arm."}
+{"case_id":"770892838a737ed24b9ea6ce","task":"place_bottle","scene_id":186,"instruction":"Move bottle_left to goal_left using the right arm."}
+{"case_id":"7717d8c3f3810a4ea587c635","task":"press_buttons","scene_id":42,"instruction":"Using the left arm, press the right, middle, and left buttons in that order."}
+{"case_id":"7780e2a2962d19774f082159","task":"press_buttons","scene_id":52,"instruction":"Using the right arm, press the middle, right, and left buttons in that order."}
+{"case_id":"7785eccaad9908d505ce8f59","task":"press_buttons","scene_id":53,"instruction":"Using the right arm, press the right, middle, and left buttons in that order."}
+{"case_id":"77957d19863357b7a01c9968","task":"press_buttons","scene_id":42,"instruction":"Using the right arm, press the right, middle, and left buttons in that order."}
+{"case_id":"77a161dbbbb479ec2abe12b1","task":"stack_blocks","scene_id":79,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"77b1497e485c367f2e12fbe6","task":"place_fan","scene_id":46,"instruction":"Use the right arm to place the fan facing front left on the pad."}
+{"case_id":"77c46a69138949e80aff2929","task":"press_buttons","scene_id":39,"instruction":"Using the left arm, press the left, middle, and right buttons in that order."}
+{"case_id":"77e4be87bfb5432c7c080101","task":"shake_bottle","scene_id":47,"instruction":"Use the left arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"77f38d312c79dd51888a40f9","task":"stack_blocks","scene_id":79,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"78b64a200efe898497c585eb","task":"place_bottle","scene_id":188,"instruction":"Move bottle_left to goal_left using the left arm."}
+{"case_id":"78f60afe4671d03bc38b9b03","task":"open_laptop","scene_id":65,"instruction":"Open the laptop to 45 degrees by contacting the center region of the lid."}
+{"case_id":"793e48a2811ab941b3ba46b4","task":"press_buttons","scene_id":49,"instruction":"Using the right arm, press the left, middle, and right buttons in that order."}
+{"case_id":"79bc2f238d2f6f51345fb949","task":"press_buttons","scene_id":48,"instruction":"Using the left arm, press the left, middle, and right buttons in that order."}
+{"case_id":"79bd1b9353ee7cb5abd31e90","task":"place_bottle","scene_id":183,"instruction":"Move bottle_right to goal_right using the left arm."}
+{"case_id":"79e7af691d259caa10117a8e","task":"open_laptop","scene_id":54,"instruction":"Open the laptop to 90 degrees by contacting the left region of the lid."}
+{"case_id":"79fe61508b95a349e4126a4a","task":"press_buttons","scene_id":38,"instruction":"Using the left arm, press the left, right, and middle buttons in that order."}
+{"case_id":"7b351ba4caef804c344aa5e5","task":"place_fan","scene_id":49,"instruction":"Use the right arm to place the fan facing front right on the pad."}
+{"case_id":"7bb75892e97be8fc45eef83a","task":"place_bottle","scene_id":213,"instruction":"Move bottle_right to goal_left using the right arm."}
+{"case_id":"7bed2f0aa3ba3e849b7f67b2","task":"turn_switch","scene_id":67,"instruction":"Turn on the middle switch using the left arm."}
+{"case_id":"7c0958b9618f6d0ec6ed9fcf","task":"place_fan","scene_id":50,"instruction":"Use the left arm to place the fan facing back left on the pad."}
+{"case_id":"7c23b8bda6c38e17c4e925f8","task":"place_fan","scene_id":47,"instruction":"Use the right arm to place the fan facing back left on the pad."}
+{"case_id":"7c95df5c350a96a0ee87f89c","task":"place_fan","scene_id":46,"instruction":"Use the right arm to place the fan facing back on the pad."}
+{"case_id":"7cb6543a153aa6b281b43b8d","task":"turn_switch","scene_id":85,"instruction":"Turn on the middle switch using the left arm."}
+{"case_id":"7ccaa9c1054ed77ce0fcc40d","task":"open_laptop","scene_id":57,"instruction":"Open the laptop to 45 degrees by contacting the center region of the lid."}
+{"case_id":"7d8dd591d3b3d764bac1465a","task":"place_bottle","scene_id":183,"instruction":"Move bottle_left to goal_left using the right arm."}
+{"case_id":"7dba5507ede0187f1aa9286e","task":"stack_blocks","scene_id":74,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"7ddd0c2e2f53a3320ab95cf4","task":"press_buttons","scene_id":42,"instruction":"Using the left arm, press the middle, right, and left buttons in that order."}
+{"case_id":"7ea5b8c50a7876beb4b2a139","task":"place_bottle","scene_id":185,"instruction":"Move bottle_right to goal_left using the left arm."}
+{"case_id":"7f1472711379488a6ef79885","task":"place_bottle","scene_id":200,"instruction":"Move bottle_left to goal_right using the right arm."}
+{"case_id":"7f19f4e8f3fc5c6557f2036d","task":"place_fan","scene_id":55,"instruction":"Use the right arm to place the fan facing right on the pad."}
+{"case_id":"7fd0aa1a4935c3145dac4656","task":"shake_bottle","scene_id":50,"instruction":"Use the left arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"7fd5d916495d5ad8f45b946b","task":"turn_switch","scene_id":73,"instruction":"Turn on the middle switch using the left arm."}
+{"case_id":"7fd9456a6dabb08438639224","task":"place_fan","scene_id":46,"instruction":"Use the right arm to place the fan facing front on the pad."}
+{"case_id":"806c6b6462f1be6fc771957b","task":"place_fan","scene_id":50,"instruction":"Use the left arm to place the fan facing left on the pad."}
+{"case_id":"80ba432c01bcc14aa2366ce4","task":"open_laptop","scene_id":58,"instruction":"Open the laptop to 135 degrees by contacting the center region of the lid."}
+{"case_id":"80c4ded9b82d6550902bb0e4","task":"press_buttons","scene_id":52,"instruction":"Using the left arm, press the left, right, and middle buttons in that order."}
+{"case_id":"80fca9a12c230cd5e0d90655","task":"open_laptop","scene_id":52,"instruction":"Open the laptop to 90 degrees by contacting the right region of the lid."}
+{"case_id":"81a4d9e331a885ed5453bbc5","task":"place_via_divider","scene_id":200,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"81aff6e843b813e9f6658360","task":"press_buttons","scene_id":39,"instruction":"Using the right arm, press the right, middle, and left buttons in that order."}
+{"case_id":"82151dd7bf7d001ac9901d93","task":"stack_blocks","scene_id":79,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"82760c8dd9024ba00cc3f5ce","task":"place_fan","scene_id":49,"instruction":"Use the right arm to place the fan facing back on the pad."}
+{"case_id":"8287d6b57260fd34f166ae87","task":"place_fan","scene_id":57,"instruction":"Use the right arm to place the fan facing front left on the pad."}
+{"case_id":"82ab2071b0282bf2f07184ec","task":"shake_bottle","scene_id":55,"instruction":"Use the left arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"82bf794fb4e8710219bb3b69","task":"stack_blocks","scene_id":70,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"8385148865e78c0b6b7807b7","task":"place_bottle","scene_id":205,"instruction":"Move bottle_right to goal_right using the right arm."}
+{"case_id":"83a3a1501df5c83f757ea03f","task":"shake_bottle","scene_id":58,"instruction":"Use the right arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"843db075e295f2c02dca5e44","task":"place_via_divider","scene_id":177,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"8482088e8999c2d6fc09fa5c","task":"turn_switch","scene_id":74,"instruction":"Turn on the right switch using the right arm."}
+{"case_id":"84979fd3a20eba590d601584","task":"shake_bottle","scene_id":49,"instruction":"Use the right arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"84e89f70a40645674ac8f751","task":"place_via_divider","scene_id":49,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"85268a05dd3a6dd1264d82d5","task":"stack_blocks","scene_id":72,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"85283cba1cd07941acc91b72","task":"shake_bottle","scene_id":58,"instruction":"Use the left arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"856acd451efc9af1b2a05e6a","task":"place_bottle","scene_id":200,"instruction":"Move bottle_right to goal_left using the right arm."}
+{"case_id":"85931cd2a3d86a97c7a9b205","task":"place_bottle","scene_id":210,"instruction":"Move bottle_left to goal_left using the right arm."}
+{"case_id":"85cd5f0ab482b664abb0e8ce","task":"stack_blocks","scene_id":69,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"860be19f66638cc0dd43bdbb","task":"place_via_divider","scene_id":185,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"8632f10e16f68fdb757238b9","task":"press_buttons","scene_id":41,"instruction":"Using the right arm, press the left, right, and middle buttons in that order."}
+{"case_id":"86502b08ad8ad90e8c2d1f83","task":"stack_blocks","scene_id":68,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"870354297c1e4dc646b7d801","task":"press_buttons","scene_id":43,"instruction":"Using the left arm, press the left, middle, and right buttons in that order."}
+{"case_id":"871597871bf57db346d041be","task":"place_fan","scene_id":44,"instruction":"Use the left arm to place the fan facing front left on the pad."}
+{"case_id":"874bddc92633c4a7d505b1c3","task":"place_via_divider","scene_id":102,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"878e30a58ef5b6eeee72e8dc","task":"stack_blocks","scene_id":78,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"885801f0e3056460d7b71f86","task":"open_laptop","scene_id":57,"instruction":"Open the laptop to 135 degrees by contacting the left region of the lid."}
+{"case_id":"88be06b02c6848db4e2d03bb","task":"place_via_divider","scene_id":158,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"88c58ec97d8500ca461a59ec","task":"open_laptop","scene_id":50,"instruction":"Open the laptop to 135 degrees by contacting the right region of the lid."}
+{"case_id":"8936a4efb0b7d4d3480fc6fc","task":"turn_switch","scene_id":80,"instruction":"Turn on the right switch using the left arm."}
+{"case_id":"8939c59bf946e89eff7fec43","task":"place_bottle","scene_id":186,"instruction":"Move bottle_right to goal_right using the right arm."}
+{"case_id":"899cd8b1e33ac9e9c5498cb2","task":"place_bottle","scene_id":206,"instruction":"Move bottle_left to goal_right using the left arm."}
+{"case_id":"89c29e374d650d42830e6043","task":"turn_switch","scene_id":78,"instruction":"Turn on the left switch using the left arm."}
+{"case_id":"8a09c1db540643af88365b53","task":"place_fan","scene_id":43,"instruction":"Use the left arm to place the fan facing back on the pad."}
+{"case_id":"8a365bb05b14930bf34a33dd","task":"open_laptop","scene_id":53,"instruction":"Open the laptop to 135 degrees by contacting the left region of the lid."}
+{"case_id":"8a7ffcbf5e263a3798493131","task":"place_fan","scene_id":50,"instruction":"Use the left arm to place the fan facing front right on the pad."}
+{"case_id":"8ad06405a342c48ad4102b1c","task":"stack_blocks","scene_id":65,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"8b2a4015e5dbc024fae37e37","task":"open_laptop","scene_id":62,"instruction":"Open the laptop to 45 degrees by contacting the center region of the lid."}
+{"case_id":"8b5b29986c2941e9a42597e6","task":"open_laptop","scene_id":49,"instruction":"Open the laptop to 90 degrees by contacting the left region of the lid."}
+{"case_id":"8bad2301b034406c08166866","task":"place_via_divider","scene_id":200,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"8bbf7911f92b6c13f35fd337","task":"place_bottle","scene_id":189,"instruction":"Move bottle_left to goal_right using the right arm."}
+{"case_id":"8bf94dc573c858c56295d5c6","task":"place_fan","scene_id":44,"instruction":"Use the left arm to place the fan facing back right on the pad."}
+{"case_id":"8c5931bce6712f20d0750f2d","task":"place_bottle","scene_id":206,"instruction":"Move bottle_left to goal_right using the right arm."}
+{"case_id":"8c7395ab35e64fd46e9e2db3","task":"place_fan","scene_id":55,"instruction":"Use the right arm to place the fan facing front right on the pad."}
+{"case_id":"8c9bf4c676f9baa9a8de9aa5","task":"turn_switch","scene_id":66,"instruction":"Turn on the left switch using the right arm."}
+{"case_id":"8cbb51d8fd759454a75019f6","task":"press_buttons","scene_id":49,"instruction":"Using the left arm, press the right, middle, and left buttons in that order."}
+{"case_id":"8dc6635c8863950e52632389","task":"place_fan","scene_id":46,"instruction":"Use the right arm to place the fan facing front right on the pad."}
+{"case_id":"8de5d0f6a4afb6640d0a94ee","task":"press_buttons","scene_id":38,"instruction":"Using the right arm, press the middle, right, and left buttons in that order."}
+{"case_id":"8df1648f5115f4a4e0801dbd","task":"place_via_divider","scene_id":118,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"8e2fbc2b7151a092403eb451","task":"place_via_divider","scene_id":165,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"8e4230746f4da75e36e752fa","task":"open_laptop","scene_id":57,"instruction":"Open the laptop to 135 degrees by contacting the right region of the lid."}
+{"case_id":"8e9593c4662d57026493c1cb","task":"place_fan","scene_id":47,"instruction":"Use the right arm to place the fan facing right on the pad."}
+{"case_id":"8fac2bdc66c166b3ede1a8b0","task":"place_fan","scene_id":43,"instruction":"Use the left arm to place the fan facing front left on the pad."}
+{"case_id":"9050e5f36565ed598da7b8c3","task":"stack_blocks","scene_id":71,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"90584e46a7bdc64b41ec154a","task":"place_bottle","scene_id":203,"instruction":"Move bottle_left to goal_left using the left arm."}
+{"case_id":"90cc386af7e7810172042550","task":"shake_bottle","scene_id":53,"instruction":"Use the left arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"91633996a792e5a46c695ebf","task":"open_laptop","scene_id":49,"instruction":"Open the laptop to 90 degrees by contacting the center region of the lid."}
+{"case_id":"91c7442170bcd51e8803b428","task":"press_buttons","scene_id":38,"instruction":"Using the left arm, press the middle, left, and right buttons in that order."}
+{"case_id":"91e31ab0b1cb0c9ec1eb3c8c","task":"open_laptop","scene_id":57,"instruction":"Open the laptop to 45 degrees by contacting the right region of the lid."}
+{"case_id":"923622590edd5d56a0a32fb0","task":"open_laptop","scene_id":58,"instruction":"Open the laptop to 45 degrees by contacting the left region of the lid."}
+{"case_id":"925a31775de48e5545a76e1e","task":"place_bottle","scene_id":210,"instruction":"Move bottle_right to goal_left using the left arm."}
+{"case_id":"92a12246dafcdff7c15d5196","task":"place_via_divider","scene_id":43,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"92af9fb174e48243f908a6b5","task":"stack_blocks","scene_id":69,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"92ebc8ab5f19c3d0f0b16e48","task":"place_via_divider","scene_id":200,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"931db41f386e0a6b4f7287f2","task":"place_bottle","scene_id":203,"instruction":"Move bottle_right to goal_right using the right arm."}
+{"case_id":"934cc0a822cc1d5641060a64","task":"place_bottle","scene_id":210,"instruction":"Move bottle_right to goal_left using the right arm."}
+{"case_id":"93b0e9df601662a84abc3f09","task":"shake_bottle","scene_id":53,"instruction":"Use the left arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"93ba73673f280b9468852e17","task":"open_laptop","scene_id":60,"instruction":"Open the laptop to 90 degrees by contacting the left region of the lid."}
+{"case_id":"93e0014c6bb58af518ecff52","task":"turn_switch","scene_id":68,"instruction":"Turn on the middle switch using the right arm."}
+{"case_id":"9467b09d12afd89c473ca9ae","task":"turn_switch","scene_id":77,"instruction":"Turn on the middle switch using the left arm."}
+{"case_id":"94897b52a49d6473f1721bd9","task":"open_laptop","scene_id":56,"instruction":"Open the laptop to 135 degrees by contacting the right region of the lid."}
+{"case_id":"9498419b34193965248e27af","task":"press_buttons","scene_id":41,"instruction":"Using the right arm, press the left, middle, and right buttons in that order."}
+{"case_id":"94d50cbaa4cc507a784aea5d","task":"place_bottle","scene_id":186,"instruction":"Move bottle_left to goal_left using the left arm."}
+{"case_id":"94f424ef4b56e69efb0b301c","task":"open_laptop","scene_id":56,"instruction":"Open the laptop to 90 degrees by contacting the left region of the lid."}
+{"case_id":"956e098371f042152bf1a710","task":"open_laptop","scene_id":66,"instruction":"Open the laptop to 135 degrees by contacting the left region of the lid."}
+{"case_id":"95e992c5e1f447d99c86c601","task":"shake_bottle","scene_id":57,"instruction":"Use the right arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"9640b84b79cdde3be70e463c","task":"turn_switch","scene_id":77,"instruction":"Turn on the right switch using the right arm."}
+{"case_id":"96bb337804185d44bc5bdd0f","task":"place_bottle","scene_id":188,"instruction":"Move bottle_right to goal_right using the left arm."}
+{"case_id":"97501847d682c7a91895557c","task":"open_laptop","scene_id":53,"instruction":"Open the laptop to 135 degrees by contacting the right region of the lid."}
+{"case_id":"97c222a9385a1dfb6ce5b019","task":"open_laptop","scene_id":66,"instruction":"Open the laptop to 45 degrees by contacting the right region of the lid."}
+{"case_id":"982f15da5dfc90261bd31b7f","task":"turn_switch","scene_id":75,"instruction":"Turn on the right switch using the right arm."}
+{"case_id":"98348a2f0dca28139b60178c","task":"stack_blocks","scene_id":65,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"9868aba9680d33693b619a66","task":"place_bottle","scene_id":205,"instruction":"Move bottle_right to goal_left using the right arm."}
+{"case_id":"988ba68a203c5eb512d4a70f","task":"turn_switch","scene_id":73,"instruction":"Turn on the right switch using the right arm."}
+{"case_id":"9894e98b0eacfa2dd8aeeb79","task":"shake_bottle","scene_id":57,"instruction":"Use the left arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"98ec3b9f508dbfe8eeb914e4","task":"press_buttons","scene_id":41,"instruction":"Using the left arm, press the middle, left, and right buttons in that order."}
+{"case_id":"9904d7121eaf21734bab9397","task":"place_via_divider","scene_id":49,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"99ac8f5713d6a43a2872a8df","task":"place_bottle","scene_id":183,"instruction":"Move bottle_right to goal_left using the right arm."}
+{"case_id":"99b89aa35686dccb96b84fd6","task":"press_buttons","scene_id":39,"instruction":"Using the left arm, press the right, left, and middle buttons in that order."}
+{"case_id":"99c6dafc483b4f34d67116d3","task":"place_bottle","scene_id":183,"instruction":"Move bottle_left to goal_right using the left arm."}
+{"case_id":"99ea0e087f6aa3b909478db3","task":"turn_switch","scene_id":80,"instruction":"Turn on the middle switch using the left arm."}
+{"case_id":"9a1e848ce6470e2874dbba61","task":"turn_switch","scene_id":83,"instruction":"Turn on the middle switch using the left arm."}
+{"case_id":"9a4643bebdc0c6d1c67c38dd","task":"place_bottle","scene_id":210,"instruction":"Move bottle_left to goal_left using the left arm."}
+{"case_id":"9a59decd21b8b9359b32a8ff","task":"place_via_divider","scene_id":158,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"9a668ba62863d9dd1e391af5","task":"shake_bottle","scene_id":47,"instruction":"Use the left arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"9a7862012b20dd5b95d3f843","task":"open_laptop","scene_id":65,"instruction":"Open the laptop to 90 degrees by contacting the right region of the lid."}
+{"case_id":"9b8696c3c7301a7397afa155","task":"place_fan","scene_id":51,"instruction":"Use the left arm to place the fan facing back left on the pad."}
+{"case_id":"9d57c8ce22245847c60d372a","task":"shake_bottle","scene_id":57,"instruction":"Use the left arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"9d7f2199d65086424d75c681","task":"turn_switch","scene_id":71,"instruction":"Turn on the right switch using the right arm."}
+{"case_id":"9d894a34a8ed42f7ff2b5486","task":"place_via_divider","scene_id":102,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"9df34561fce6c425cd73a110","task":"stack_blocks","scene_id":62,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"9df8523d8cc31df396268e77","task":"place_bottle","scene_id":213,"instruction":"Move bottle_right to goal_right using the left arm."}
+{"case_id":"9f36453ed2fbd95f6e8984fe","task":"shake_bottle","scene_id":50,"instruction":"Use the right arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"9f432160681dce7c5cb4c6af","task":"shake_bottle","scene_id":53,"instruction":"Use the left arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"9f5625e29e3b3dc8c63a5fa5","task":"press_buttons","scene_id":42,"instruction":"Using the left arm, press the right, left, and middle buttons in that order."}
+{"case_id":"9f5bf1bd9236a87bf8ed6be3","task":"open_laptop","scene_id":66,"instruction":"Open the laptop to 135 degrees by contacting the right region of the lid."}
+{"case_id":"9f76cff83beb3b055319668d","task":"stack_blocks","scene_id":61,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"9fba6f2cf2520c1edcc8af5c","task":"turn_switch","scene_id":78,"instruction":"Turn on the right switch using the left arm."}
+{"case_id":"9fcabef9e84e5e9711d80013","task":"place_via_divider","scene_id":125,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"a014f3660ad95b41507488cb","task":"stack_blocks","scene_id":75,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"a032f3afedebaa6509ee2b31","task":"place_via_divider","scene_id":117,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"a0a4918c21e97e5971287e7a","task":"place_fan","scene_id":57,"instruction":"Use the right arm to place the fan facing front right on the pad."}
+{"case_id":"a2330b50a40d3c13b456d953","task":"turn_switch","scene_id":69,"instruction":"Turn on the middle switch using the right arm."}
+{"case_id":"a25c17f7ff2d8659b77d830e","task":"place_via_divider","scene_id":43,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"a2aa4af4e0df3b71859d14eb","task":"press_buttons","scene_id":43,"instruction":"Using the right arm, press the middle, left, and right buttons in that order."}
+{"case_id":"a2d68559a7cf2cd6b912ba8f","task":"open_laptop","scene_id":50,"instruction":"Open the laptop to 90 degrees by contacting the center region of the lid."}
+{"case_id":"a4131b441c450daf6adf5e92","task":"place_via_divider","scene_id":43,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"a422012a9ab73ba425602cf3","task":"stack_blocks","scene_id":72,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"a4a36960b03f56d4bddb2f91","task":"open_laptop","scene_id":52,"instruction":"Open the laptop to 135 degrees by contacting the right region of the lid."}
+{"case_id":"a4b23cb2f13278a392130ba3","task":"place_via_divider","scene_id":157,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"a4d5faae7b75c09cc5cc455f","task":"place_bottle","scene_id":188,"instruction":"Move bottle_left to goal_right using the right arm."}
+{"case_id":"a53274f0c9eaff6be1560d1a","task":"open_laptop","scene_id":52,"instruction":"Open the laptop to 45 degrees by contacting the left region of the lid."}
+{"case_id":"a5a1a7772c269a8e1ec8b7e3","task":"press_buttons","scene_id":53,"instruction":"Using the left arm, press the right, left, and middle buttons in that order."}
+{"case_id":"a66787c801134adb4c0fc271","task":"press_buttons","scene_id":53,"instruction":"Using the left arm, press the middle, left, and right buttons in that order."}
+{"case_id":"a681e323811e6c130750c605","task":"shake_bottle","scene_id":56,"instruction":"Use the right arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"a70bfb78d1f2a958611127ba","task":"turn_switch","scene_id":74,"instruction":"Turn on the right switch using the left arm."}
+{"case_id":"a73840652f3179c6f35d8c4e","task":"shake_bottle","scene_id":47,"instruction":"Use the left arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"a7af2f5a1ff60954b1e850cd","task":"open_laptop","scene_id":58,"instruction":"Open the laptop to 90 degrees by contacting the left region of the lid."}
+{"case_id":"a8187a7d92fee084a1c13ad6","task":"place_fan","scene_id":44,"instruction":"Use the left arm to place the fan facing back on the pad."}
+{"case_id":"a8558f391a69f46f0dbb4ea0","task":"shake_bottle","scene_id":52,"instruction":"Use the right arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"a866a0323daf51f426283034","task":"shake_bottle","scene_id":52,"instruction":"Use the left arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"a9489018f7a225b8bd73c2ec","task":"open_laptop","scene_id":62,"instruction":"Open the laptop to 135 degrees by contacting the right region of the lid."}
+{"case_id":"a9aa98512115a63b8af5d45a","task":"shake_bottle","scene_id":50,"instruction":"Use the right arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"aa6db4f9577036c8d3450431","task":"place_via_divider","scene_id":125,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"aa7eea2b3b2761312712608f","task":"press_buttons","scene_id":53,"instruction":"Using the right arm, press the left, middle, and right buttons in that order."}
+{"case_id":"aabe2fdc2db63b16719b5540","task":"press_buttons","scene_id":39,"instruction":"Using the right arm, press the right, left, and middle buttons in that order."}
+{"case_id":"aae3c6953bc56debe46937b3","task":"open_laptop","scene_id":63,"instruction":"Open the laptop to 45 degrees by contacting the right region of the lid."}
+{"case_id":"ab568806e7b39afae85784a6","task":"turn_switch","scene_id":78,"instruction":"Turn on the right switch using the right arm."}
+{"case_id":"abb49c0114bf99212055301c","task":"place_via_divider","scene_id":157,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"abde0ea3674a90afe9486ac9","task":"stack_blocks","scene_id":71,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"ac8adaa46b147bb7c6370e80","task":"place_bottle","scene_id":186,"instruction":"Move bottle_right to goal_left using the right arm."}
+{"case_id":"aca308e38354d07a7fae18ae","task":"place_fan","scene_id":43,"instruction":"Use the left arm to place the fan facing back left on the pad."}
+{"case_id":"acd179d2a5a02a315edc4561","task":"press_buttons","scene_id":48,"instruction":"Using the right arm, press the right, middle, and left buttons in that order."}
+{"case_id":"ae1387009ab1968650455575","task":"stack_blocks","scene_id":73,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"ae55bbd8ef3f79c65fb06a2c","task":"press_buttons","scene_id":53,"instruction":"Using the right arm, press the left, right, and middle buttons in that order."}
+{"case_id":"ae8838257dd701f91e0b0019","task":"open_laptop","scene_id":54,"instruction":"Open the laptop to 135 degrees by contacting the right region of the lid."}
+{"case_id":"af2086837f361703f5c1eca8","task":"place_bottle","scene_id":203,"instruction":"Move bottle_right to goal_right using the left arm."}
+{"case_id":"af5e37fb6ede127dd5ba3b2d","task":"stack_blocks","scene_id":78,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"afd6752c71fbff59e83acdfc","task":"place_fan","scene_id":57,"instruction":"Use the right arm to place the fan facing back left on the pad."}
+{"case_id":"afe3d26791e6c03344cf3bff","task":"stack_blocks","scene_id":68,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"aff8d3ae2f90d435ed6a779b","task":"place_bottle","scene_id":209,"instruction":"Move bottle_left to goal_left using the right arm."}
+{"case_id":"b00bccb24812790a57523ffd","task":"place_bottle","scene_id":213,"instruction":"Move bottle_right to goal_left using the left arm."}
+{"case_id":"b021d5168a923a79bd260f82","task":"shake_bottle","scene_id":59,"instruction":"Use the left arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"b0833ba9c85751ba9dac012a","task":"place_via_divider","scene_id":185,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"b0908646953d77b2a620c027","task":"shake_bottle","scene_id":56,"instruction":"Use the right arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"b0a901c566dcf4bde98b0c3e","task":"open_laptop","scene_id":56,"instruction":"Open the laptop to 45 degrees by contacting the center region of the lid."}
+{"case_id":"b104c68d5ff9c0aeee261411","task":"shake_bottle","scene_id":57,"instruction":"Use the left arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"b107f13ef3b30f8dc87fb450","task":"open_laptop","scene_id":62,"instruction":"Open the laptop to 45 degrees by contacting the left region of the lid."}
+{"case_id":"b143e5d28b2fb887bb1b6413","task":"stack_blocks","scene_id":64,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"b1a005ab63ed1ed2066caf59","task":"stack_blocks","scene_id":69,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"b1cab36067dffaa3c54fc218","task":"place_bottle","scene_id":206,"instruction":"Move bottle_left to goal_left using the left arm."}
+{"case_id":"b1e6066d48f6f29fb887ed96","task":"stack_blocks","scene_id":62,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"b273759fc9817aae2c5c5bfc","task":"place_bottle","scene_id":185,"instruction":"Move bottle_left to goal_left using the left arm."}
+{"case_id":"b3b2d2c27c0b85d64123bee5","task":"place_via_divider","scene_id":50,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"b3e0c3706e6186d496e0d96b","task":"shake_bottle","scene_id":56,"instruction":"Use the left arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"b3e6de6af91284e7e45553d8","task":"press_buttons","scene_id":53,"instruction":"Using the left arm, press the left, middle, and right buttons in that order."}
+{"case_id":"b3ebf2c9535ae09978570137","task":"turn_switch","scene_id":83,"instruction":"Turn on the right switch using the right arm."}
+{"case_id":"b40f020a4979bb9f97cd985f","task":"press_buttons","scene_id":49,"instruction":"Using the right arm, press the right, left, and middle buttons in that order."}
+{"case_id":"b47e35d45ea94481058027a0","task":"press_buttons","scene_id":39,"instruction":"Using the left arm, press the middle, left, and right buttons in that order."}
+{"case_id":"b4b3dc4784af15b49d2750aa","task":"place_via_divider","scene_id":118,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"b4cca3f343a51d5ce12ff743","task":"turn_switch","scene_id":69,"instruction":"Turn on the middle switch using the left arm."}
+{"case_id":"b5227768836d23e960975c9b","task":"press_buttons","scene_id":43,"instruction":"Using the left arm, press the middle, right, and left buttons in that order."}
+{"case_id":"b53f7289927347946cfbc4ab","task":"place_via_divider","scene_id":191,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"b541e9739b5bd4a76b69fee0","task":"stack_blocks","scene_id":62,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"b56d1d46e1fe69db186674f8","task":"place_via_divider","scene_id":185,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"b57d0fa584b3d3e896906f35","task":"turn_switch","scene_id":69,"instruction":"Turn on the right switch using the right arm."}
+{"case_id":"b58cc709bb3221b0bd290af3","task":"place_via_divider","scene_id":177,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"b5b5fd08e0fb6a561d64dbf7","task":"open_laptop","scene_id":65,"instruction":"Open the laptop to 135 degrees by contacting the center region of the lid."}
+{"case_id":"b5f7f583332e9991b16fe30d","task":"turn_switch","scene_id":81,"instruction":"Turn on the right switch using the left arm."}
+{"case_id":"b5fa21f648b4c8f36ec42030","task":"turn_switch","scene_id":83,"instruction":"Turn on the left switch using the right arm."}
+{"case_id":"b657b55151a0dfe146207979","task":"shake_bottle","scene_id":58,"instruction":"Use the right arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"b6c1b11ac3ae548cc7d0d901","task":"open_laptop","scene_id":66,"instruction":"Open the laptop to 90 degrees by contacting the right region of the lid."}
+{"case_id":"b70d280afe899087982e3e95","task":"place_via_divider","scene_id":172,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"b7350d750dcd081cbfa0614d","task":"shake_bottle","scene_id":59,"instruction":"Use the right arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"b7e5aea01f019037ff0192a0","task":"press_buttons","scene_id":48,"instruction":"Using the right arm, press the middle, left, and right buttons in that order."}
+{"case_id":"b7eed276af52ae6492879921","task":"shake_bottle","scene_id":47,"instruction":"Use the right arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"b811dafee11d12829e47cba3","task":"open_laptop","scene_id":58,"instruction":"Open the laptop to 45 degrees by contacting the right region of the lid."}
+{"case_id":"b86425a3dfd84f75d05bbc20","task":"place_bottle","scene_id":189,"instruction":"Move bottle_left to goal_left using the right arm."}
+{"case_id":"b88d31775ac212a3a082ca25","task":"turn_switch","scene_id":68,"instruction":"Turn on the right switch using the right arm."}
+{"case_id":"b8e1d38f16e9d0c20bc5c13e","task":"place_via_divider","scene_id":118,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"b96fb3c3237e87c0df13acfb","task":"place_fan","scene_id":48,"instruction":"Use the right arm to place the fan facing right on the pad."}
+{"case_id":"b9a2bd265318bb227da33bfb","task":"press_buttons","scene_id":43,"instruction":"Using the left arm, press the right, left, and middle buttons in that order."}
+{"case_id":"ba07eb93aeec1ff210974d53","task":"place_bottle","scene_id":186,"instruction":"Move bottle_left to goal_right using the right arm."}
+{"case_id":"ba311d2f03c4e7ef562012da","task":"place_via_divider","scene_id":102,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"baeb3cf11327ca7241b698ed","task":"open_laptop","scene_id":58,"instruction":"Open the laptop to 90 degrees by contacting the center region of the lid."}
+{"case_id":"bb1433277d5b0d580ffd65df","task":"place_via_divider","scene_id":43,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"bb75a3a6006784acea89d4a9","task":"press_buttons","scene_id":41,"instruction":"Using the right arm, press the right, middle, and left buttons in that order."}
+{"case_id":"bb8454467071b3a9fa5a13ea","task":"turn_switch","scene_id":83,"instruction":"Turn on the middle switch using the right arm."}
+{"case_id":"bb9499f3c6b62578536de293","task":"place_via_divider","scene_id":117,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"bbb2ae205c0915cf974452cb","task":"open_laptop","scene_id":56,"instruction":"Open the laptop to 135 degrees by contacting the left region of the lid."}
+{"case_id":"bbbc8c9edc4b6e798879e27c","task":"open_laptop","scene_id":63,"instruction":"Open the laptop to 45 degrees by contacting the center region of the lid."}
+{"case_id":"bbe0feac0f0729278a75bf5b","task":"shake_bottle","scene_id":46,"instruction":"Use the left arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"bbf8ffc423c7a82d6c0cf5ab","task":"place_bottle","scene_id":186,"instruction":"Move bottle_right to goal_right using the left arm."}
+{"case_id":"bbfbd3767634407339980c1f","task":"stack_blocks","scene_id":70,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"bc30f1788dd80b0dd7b87500","task":"place_bottle","scene_id":203,"instruction":"Move bottle_left to goal_right using the right arm."}
+{"case_id":"bcb09007d171be6eee0acfbb","task":"place_via_divider","scene_id":165,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"bd2b6a143a0e91779c766c3d","task":"turn_switch","scene_id":75,"instruction":"Turn on the right switch using the left arm."}
+{"case_id":"be86f833014dc9fbae8d7c75","task":"place_fan","scene_id":55,"instruction":"Use the right arm to place the fan facing front on the pad."}
+{"case_id":"be8aeb9a4b363bb8f4c0ca3f","task":"place_via_divider","scene_id":185,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"bf2961dcb139cda3a2481441","task":"shake_bottle","scene_id":57,"instruction":"Use the left arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"bf409e0ce18bd47f22610f79","task":"stack_blocks","scene_id":70,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"bf6b232a6b73c783b72c678f","task":"stack_blocks","scene_id":63,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"bf7e2c32227b20316431da02","task":"press_buttons","scene_id":53,"instruction":"Using the right arm, press the right, left, and middle buttons in that order."}
+{"case_id":"bfac3018e1a6192894076947","task":"place_via_divider","scene_id":185,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"bfbc54aa1f11ad75a352e3d5","task":"open_laptop","scene_id":49,"instruction":"Open the laptop to 135 degrees by contacting the center region of the lid."}
+{"case_id":"c065359ddca130f3c8ede1fc","task":"open_laptop","scene_id":54,"instruction":"Open the laptop to 45 degrees by contacting the center region of the lid."}
+{"case_id":"c08bf4ed4fd88d45d229030f","task":"press_buttons","scene_id":41,"instruction":"Using the left arm, press the right, left, and middle buttons in that order."}
+{"case_id":"c142be17cc9d22a93b52c3da","task":"open_laptop","scene_id":49,"instruction":"Open the laptop to 135 degrees by contacting the right region of the lid."}
+{"case_id":"c18856d608bd6afc0b6f9bed","task":"turn_switch","scene_id":79,"instruction":"Turn on the middle switch using the right arm."}
+{"case_id":"c1d5834ca9eb4b0539092311","task":"open_laptop","scene_id":62,"instruction":"Open the laptop to 135 degrees by contacting the left region of the lid."}
+{"case_id":"c20ed354044dda8eac88b83b","task":"turn_switch","scene_id":77,"instruction":"Turn on the middle switch using the right arm."}
+{"case_id":"c23fc4658f15a1b8a124bb57","task":"shake_bottle","scene_id":52,"instruction":"Use the right arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"c27907735d3f458a2c49c8a7","task":"place_fan","scene_id":47,"instruction":"Use the right arm to place the fan facing front right on the pad."}
+{"case_id":"c290e47e12ef60a7ee97678f","task":"open_laptop","scene_id":57,"instruction":"Open the laptop to 90 degrees by contacting the right region of the lid."}
+{"case_id":"c304e1674fbc077e25747e5e","task":"place_fan","scene_id":50,"instruction":"Use the left arm to place the fan facing right on the pad."}
+{"case_id":"c320abae446420cc537054ca","task":"place_via_divider","scene_id":118,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"c350add9fccec1a1fad7032c","task":"place_fan","scene_id":42,"instruction":"Use the left arm to place the fan facing front left on the pad."}
+{"case_id":"c379f5884209e16bd20cc165","task":"turn_switch","scene_id":67,"instruction":"Turn on the left switch using the left arm."}
+{"case_id":"c3b6567b06c4205f7f921916","task":"open_laptop","scene_id":57,"instruction":"Open the laptop to 45 degrees by contacting the left region of the lid."}
+{"case_id":"c3e852bc9afa4d85aa109cb3","task":"place_via_divider","scene_id":191,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"c3f99cb9f1cdc5ebc583b602","task":"press_buttons","scene_id":52,"instruction":"Using the right arm, press the left, middle, and right buttons in that order."}
+{"case_id":"c434a88520391f212c7b5bce","task":"shake_bottle","scene_id":55,"instruction":"Use the left arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"c43b4e5f5fc17c0c35528a3b","task":"turn_switch","scene_id":71,"instruction":"Turn on the left switch using the right arm."}
+{"case_id":"c4453920ddd47bd4b07c54ee","task":"place_via_divider","scene_id":49,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"c4f98e8f08467150c85f58e9","task":"stack_blocks","scene_id":68,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"c5038050f56a67aa611ff4d4","task":"place_fan","scene_id":51,"instruction":"Use the left arm to place the fan facing right on the pad."}
+{"case_id":"c51591783ed9575390acbfb7","task":"place_bottle","scene_id":188,"instruction":"Move bottle_left to goal_right using the left arm."}
+{"case_id":"c5301002f87ed5e7cc61ba95","task":"stack_blocks","scene_id":72,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"c5955ed225235c90ab3a210d","task":"place_bottle","scene_id":209,"instruction":"Move bottle_left to goal_right using the right arm."}
+{"case_id":"c5a8fd0151d48a3d00cd83cb","task":"stack_blocks","scene_id":74,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"c5ebba0caad81d4a6cb001a0","task":"place_via_divider","scene_id":184,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"c63751807628928fd45d9cfb","task":"turn_switch","scene_id":68,"instruction":"Turn on the right switch using the left arm."}
+{"case_id":"c66365f93d1c0310fc2f90f1","task":"stack_blocks","scene_id":73,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"c6a28b82a92d491ca9162d97","task":"shake_bottle","scene_id":50,"instruction":"Use the right arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"c6c3ab241bf9e81a731adfce","task":"stack_blocks","scene_id":65,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"c7d38478dcc540493c490f3a","task":"press_buttons","scene_id":49,"instruction":"Using the right arm, press the middle, right, and left buttons in that order."}
+{"case_id":"c7df43cae090718f67e4559c","task":"open_laptop","scene_id":65,"instruction":"Open the laptop to 135 degrees by contacting the right region of the lid."}
+{"case_id":"c7e0986d7bdbf315cc9d5145","task":"place_fan","scene_id":54,"instruction":"Use the left arm to place the fan facing back right on the pad."}
+{"case_id":"c87d45975f2fa338a24dcc20","task":"place_bottle","scene_id":213,"instruction":"Move bottle_right to goal_right using the right arm."}
+{"case_id":"c8827b68bcbe82d13c744bcf","task":"open_laptop","scene_id":58,"instruction":"Open the laptop to 135 degrees by contacting the right region of the lid."}
+{"case_id":"c8b160db7ba6e66865bbf186","task":"shake_bottle","scene_id":58,"instruction":"Use the right arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"c9c3df1b8b2fbf8feb3f47ad","task":"press_buttons","scene_id":53,"instruction":"Using the left arm, press the middle, right, and left buttons in that order."}
+{"case_id":"c9d9adfbcb96b1112e93c6ad","task":"place_fan","scene_id":42,"instruction":"Use the left arm to place the fan facing back on the pad."}
+{"case_id":"c9e1aa2aa4a7ed9f7f166341","task":"open_laptop","scene_id":65,"instruction":"Open the laptop to 45 degrees by contacting the left region of the lid."}
+{"case_id":"ca12cc1fa783380d6f3b9625","task":"place_via_divider","scene_id":185,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"cabf65652e1d5ea9e11e2399","task":"open_laptop","scene_id":54,"instruction":"Open the laptop to 90 degrees by contacting the center region of the lid."}
+{"case_id":"cb2bfa099e938ce682f0aeaa","task":"turn_switch","scene_id":74,"instruction":"Turn on the left switch using the right arm."}
+{"case_id":"cb6e38731ac8dfa1222b8e6e","task":"press_buttons","scene_id":41,"instruction":"Using the left arm, press the left, middle, and right buttons in that order."}
+{"case_id":"cbbb66b31a5140df824f479b","task":"place_fan","scene_id":54,"instruction":"Use the left arm to place the fan facing back left on the pad."}
+{"case_id":"cc00ad686dfd5a658186825a","task":"place_via_divider","scene_id":125,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"cc2276a0eee05106a25135db","task":"open_laptop","scene_id":63,"instruction":"Open the laptop to 90 degrees by contacting the center region of the lid."}
+{"case_id":"ccf7e6bf46ae5d3e8cf9a2b7","task":"turn_switch","scene_id":72,"instruction":"Turn on the middle switch using the right arm."}
+{"case_id":"ccf9bd7eea4eb3b39ea4955b","task":"place_bottle","scene_id":205,"instruction":"Move bottle_left to goal_left using the right arm."}
+{"case_id":"cd4169f4cc08788aba55ed71","task":"place_fan","scene_id":44,"instruction":"Use the left arm to place the fan facing back left on the pad."}
+{"case_id":"cda93b8a51669be4e17bc876","task":"place_fan","scene_id":55,"instruction":"Use the right arm to place the fan facing back right on the pad."}
+{"case_id":"ce1c8127a4a5c086a6d7359b","task":"place_via_divider","scene_id":160,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"ce651206b740e1a273c2c321","task":"place_via_divider","scene_id":177,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"cf5499d15c8bfccabbca9885","task":"shake_bottle","scene_id":45,"instruction":"Use the left arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"cf7f64cde14ec51f27917d18","task":"place_via_divider","scene_id":50,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"cfbd96a44094942b89f3bc69","task":"press_buttons","scene_id":42,"instruction":"Using the left arm, press the left, right, and middle buttons in that order."}
+{"case_id":"d048da5da5930e394d710fb1","task":"place_via_divider","scene_id":157,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"d0c75e384dd7b822edb17cb2","task":"place_bottle","scene_id":205,"instruction":"Move bottle_right to goal_left using the left arm."}
+{"case_id":"d12d3225222f63f651351837","task":"open_laptop","scene_id":66,"instruction":"Open the laptop to 90 degrees by contacting the center region of the lid."}
+{"case_id":"d14134c8d940795699865ae6","task":"place_via_divider","scene_id":165,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"d184096a1255620f1277a464","task":"open_laptop","scene_id":65,"instruction":"Open the laptop to 45 degrees by contacting the right region of the lid."}
+{"case_id":"d1f39710eb15fce4d0b16a9c","task":"open_laptop","scene_id":60,"instruction":"Open the laptop to 45 degrees by contacting the center region of the lid."}
+{"case_id":"d1f9384abe8cbc21b7ea9cc6","task":"stack_blocks","scene_id":70,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"d20899a0254f3e686e871b27","task":"shake_bottle","scene_id":53,"instruction":"Use the right arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"d2378e76753d53cc3f630862","task":"place_via_divider","scene_id":160,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"d2761d9144cbe3db57e26aea","task":"place_fan","scene_id":54,"instruction":"Use the left arm to place the fan facing right on the pad."}
+{"case_id":"d338cf817107f14e6ea4b74f","task":"stack_blocks","scene_id":64,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"d33904defc32e9357c03d778","task":"shake_bottle","scene_id":57,"instruction":"Use the right arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"d3c7ea470ce58af6f6a3533b","task":"shake_bottle","scene_id":57,"instruction":"Use the right arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"d4de3ea227dfc84c0a8771db","task":"shake_bottle","scene_id":58,"instruction":"Use the left arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"d51ebbc3411e54dda5870085","task":"open_laptop","scene_id":63,"instruction":"Open the laptop to 135 degrees by contacting the center region of the lid."}
+{"case_id":"d54ce0b46d6421daf936ba85","task":"stack_blocks","scene_id":75,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"d55e6fa59cc7ae38f5813008","task":"stack_blocks","scene_id":73,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"d5cc85255d7bed28d67d56fb","task":"place_bottle","scene_id":185,"instruction":"Move bottle_right to goal_right using the right arm."}
+{"case_id":"d643c28222a84ca1dbd33a47","task":"place_via_divider","scene_id":160,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"d70fc5e881082db47e34b5a2","task":"place_via_divider","scene_id":160,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"d715f8447c1f7eedd3f96a19","task":"turn_switch","scene_id":72,"instruction":"Turn on the right switch using the right arm."}
+{"case_id":"d763476fe179d52b4d53e1a8","task":"open_laptop","scene_id":63,"instruction":"Open the laptop to 45 degrees by contacting the left region of the lid."}
+{"case_id":"d77102b31fc35e64ea112fed","task":"press_buttons","scene_id":41,"instruction":"Using the left arm, press the middle, right, and left buttons in that order."}
+{"case_id":"d7e81c075bc2a922cd05d0ca","task":"stack_blocks","scene_id":73,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"d83dbacef9eccdb878c3af79","task":"press_buttons","scene_id":48,"instruction":"Using the left arm, press the middle, right, and left buttons in that order."}
+{"case_id":"d865c3b0625ab0c1b453eb71","task":"shake_bottle","scene_id":46,"instruction":"Use the right arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"d884025ea3ebaf4ceebbba81","task":"shake_bottle","scene_id":60,"instruction":"Use the left arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"d8d5dd0d96fe48344b0bfa2c","task":"press_buttons","scene_id":48,"instruction":"Using the right arm, press the left, middle, and right buttons in that order."}
+{"case_id":"d8ddd4ae5dba917ff0f8a438","task":"shake_bottle","scene_id":55,"instruction":"Use the right arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"d9071b01783e5a717a4dd75e","task":"shake_bottle","scene_id":47,"instruction":"Use the right arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"d996acbaff6a9ca29398482e","task":"turn_switch","scene_id":81,"instruction":"Turn on the left switch using the right arm."}
+{"case_id":"d9c9d874838cb34a6169a711","task":"place_bottle","scene_id":203,"instruction":"Move bottle_left to goal_right using the left arm."}
+{"case_id":"da3b86ddd8c7240568a8a8b0","task":"stack_blocks","scene_id":65,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"da451dd75b3a52d5ab80eb05","task":"turn_switch","scene_id":80,"instruction":"Turn on the right switch using the right arm."}
+{"case_id":"da75da9a770b358e06a9469c","task":"place_via_divider","scene_id":179,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"da82ceb3928795bdab0335ee","task":"stack_blocks","scene_id":76,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"da9e0bbf99cc27577b84e441","task":"press_buttons","scene_id":53,"instruction":"Using the left arm, press the right, middle, and left buttons in that order."}
+{"case_id":"db0182ad1a0d9e32a7145e7b","task":"stack_blocks","scene_id":71,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"db15f5023c5c4c567fd53f62","task":"open_laptop","scene_id":49,"instruction":"Open the laptop to 90 degrees by contacting the right region of the lid."}
+{"case_id":"db1a555170930943c806aacd","task":"turn_switch","scene_id":73,"instruction":"Turn on the left switch using the right arm."}
+{"case_id":"db3cca17ce0bdf7e5c610111","task":"turn_switch","scene_id":83,"instruction":"Turn on the right switch using the left arm."}
+{"case_id":"db948b1fa7cca5b4ccf01db3","task":"stack_blocks","scene_id":70,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"dc13e82603924ab91d76fe08","task":"open_laptop","scene_id":49,"instruction":"Open the laptop to 45 degrees by contacting the center region of the lid."}
+{"case_id":"dc151346c6e6338c3d5ebba0","task":"press_buttons","scene_id":52,"instruction":"Using the left arm, press the middle, right, and left buttons in that order."}
+{"case_id":"dc28334dac56f7561e7cf080","task":"place_fan","scene_id":49,"instruction":"Use the right arm to place the fan facing right on the pad."}
+{"case_id":"dcf9bbcd49df3320b75621db","task":"stack_blocks","scene_id":72,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"dd0eba241ade69800a78272b","task":"turn_switch","scene_id":71,"instruction":"Turn on the middle switch using the right arm."}
+{"case_id":"dd46df7c2c12c15c1e2ca8ae","task":"turn_switch","scene_id":74,"instruction":"Turn on the middle switch using the left arm."}
+{"case_id":"ddcf8fa45270f54856020bbc","task":"shake_bottle","scene_id":45,"instruction":"Use the left arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"ddd684e7a4b8f3ccfca6ce4d","task":"shake_bottle","scene_id":45,"instruction":"Use the right arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"de322c8e5c76673c68e981f8","task":"press_buttons","scene_id":39,"instruction":"Using the left arm, press the left, right, and middle buttons in that order."}
+{"case_id":"de32ef2827202c40dca3517d","task":"place_bottle","scene_id":209,"instruction":"Move bottle_left to goal_right using the left arm."}
+{"case_id":"dea492e980d6eb79a4d520e8","task":"place_via_divider","scene_id":102,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"dec00adfd36bd0b29b683c03","task":"place_via_divider","scene_id":157,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"df26e305289d1ca3a62ec948","task":"shake_bottle","scene_id":58,"instruction":"Use the right arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"dfcb30f29217eefa2ec434be","task":"stack_blocks","scene_id":79,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"e0d24dc644920298775e317f","task":"press_buttons","scene_id":38,"instruction":"Using the right arm, press the left, right, and middle buttons in that order."}
+{"case_id":"e0ee4f2fa3afe2873c22a1c1","task":"stack_blocks","scene_id":77,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"e14739cecce6bd40c35b514b","task":"place_fan","scene_id":54,"instruction":"Use the left arm to place the fan facing back on the pad."}
+{"case_id":"e1ce7dc26c2bc50a0785293b","task":"open_laptop","scene_id":53,"instruction":"Open the laptop to 90 degrees by contacting the center region of the lid."}
+{"case_id":"e24b68bebb95602d9a033584","task":"stack_blocks","scene_id":77,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"e2692348384799057be27846","task":"open_laptop","scene_id":52,"instruction":"Open the laptop to 135 degrees by contacting the left region of the lid."}
+{"case_id":"e28924744c6634dc7daf1b79","task":"place_bottle","scene_id":200,"instruction":"Move bottle_right to goal_left using the left arm."}
+{"case_id":"e427159ea73388d49b076e8d","task":"shake_bottle","scene_id":50,"instruction":"Use the left arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"e46588bd328ec3e697deb010","task":"turn_switch","scene_id":67,"instruction":"Turn on the left switch using the right arm."}
+{"case_id":"e4a51a539435e9abbc6cc1b6","task":"shake_bottle","scene_id":47,"instruction":"Use the right arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"e4b2612ff7930f7a20c17126","task":"turn_switch","scene_id":79,"instruction":"Turn on the right switch using the left arm."}
+{"case_id":"e5513110f57f573bfa18f792","task":"place_bottle","scene_id":210,"instruction":"Move bottle_left to goal_right using the right arm."}
+{"case_id":"e555988bb0ff9e50624803fa","task":"stack_blocks","scene_id":69,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"e57c51a982b5a520b720c976","task":"open_laptop","scene_id":57,"instruction":"Open the laptop to 135 degrees by contacting the center region of the lid."}
+{"case_id":"e582c14cee6095fd71d3b03e","task":"place_fan","scene_id":42,"instruction":"Use the left arm to place the fan facing left on the pad."}
+{"case_id":"e61d1d78b69154ddcdac1c73","task":"stack_blocks","scene_id":61,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"e6211218af6ae2c1c9298b3a","task":"shake_bottle","scene_id":45,"instruction":"Use the left arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"e656b5e279f0dca6122b07f6","task":"place_via_divider","scene_id":49,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"e65ae301172a6c9a656ddc93","task":"shake_bottle","scene_id":53,"instruction":"Use the right arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"e69ca51c4afde29f2a18f7cd","task":"stack_blocks","scene_id":78,"instruction":"Sort the blocks in this order: blue, then green, then red."}
+{"case_id":"e6d19514d9059013e2d02990","task":"stack_blocks","scene_id":72,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"e6f7cd0398a532527c2717d0","task":"shake_bottle","scene_id":50,"instruction":"Use the left arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"e7bccaa32e1a923daa0b62d7","task":"place_fan","scene_id":44,"instruction":"Use the left arm to place the fan facing left on the pad."}
+{"case_id":"e7e57b1e797afff1d9d5a3c4","task":"open_laptop","scene_id":63,"instruction":"Open the laptop to 135 degrees by contacting the right region of the lid."}
+{"case_id":"e85c68fa821467d6ba1a5a7b","task":"place_bottle","scene_id":206,"instruction":"Move bottle_right to goal_left using the left arm."}
+{"case_id":"e86103584caf56891fe007ea","task":"place_bottle","scene_id":210,"instruction":"Move bottle_left to goal_right using the left arm."}
+{"case_id":"e8d78d592dfd6afe736e5bfe","task":"place_via_divider","scene_id":50,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"e92078e38a227d9dbead7a45","task":"stack_blocks","scene_id":60,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"e974b7b4ec3f991920ad51d2","task":"place_bottle","scene_id":185,"instruction":"Move bottle_left to goal_right using the left arm."}
+{"case_id":"e97e9f61f6ef420ff7d0459a","task":"place_fan","scene_id":51,"instruction":"Use the left arm to place the fan facing front on the pad."}
+{"case_id":"e9cc545264d639963d7d446b","task":"open_laptop","scene_id":62,"instruction":"Open the laptop to 45 degrees by contacting the right region of the lid."}
+{"case_id":"e9e241818caaa35fe713ac28","task":"press_buttons","scene_id":48,"instruction":"Using the left arm, press the left, right, and middle buttons in that order."}
+{"case_id":"ea1149a096f00bf01acdf906","task":"open_laptop","scene_id":50,"instruction":"Open the laptop to 45 degrees by contacting the left region of the lid."}
+{"case_id":"ea13dc2ef8fca8c3a979ed47","task":"stack_blocks","scene_id":61,"instruction":"Sort the blocks in this order: blue, then red, then green."}
+{"case_id":"ea4391a7090a68a8770a2985","task":"open_laptop","scene_id":62,"instruction":"Open the laptop to 90 degrees by contacting the right region of the lid."}
+{"case_id":"ea6617182da4e014fc5a1bd0","task":"press_buttons","scene_id":52,"instruction":"Using the right arm, press the middle, left, and right buttons in that order."}
+{"case_id":"eb33e502dd05736c3aa52e5f","task":"open_laptop","scene_id":49,"instruction":"Open the laptop to 45 degrees by contacting the left region of the lid."}
+{"case_id":"eb4c95cabb10d6845f125e7c","task":"stack_blocks","scene_id":60,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"eb7d4ac405f7827eb2dabdec","task":"place_via_divider","scene_id":158,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"ec06fb5c5e5bd21e75b8c876","task":"stack_blocks","scene_id":60,"instruction":"Sort the blocks in this order: red, then blue, then green."}
+{"case_id":"ec8d8914db7fd3dbdd7c0a0b","task":"stack_blocks","scene_id":75,"instruction":"Sort the blocks in this order: green, then red, then blue."}
+{"case_id":"ecbb79912f100994b7603ce5","task":"turn_switch","scene_id":69,"instruction":"Turn on the left switch using the right arm."}
+{"case_id":"ecfdb63c66e6253d95503bc0","task":"place_fan","scene_id":50,"instruction":"Use the left arm to place the fan facing front on the pad."}
+{"case_id":"ed1a82a321c510d75a07f2bf","task":"stack_blocks","scene_id":71,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"ed7844fe6ff562eaf89e9f5f","task":"open_laptop","scene_id":60,"instruction":"Open the laptop to 45 degrees by contacting the left region of the lid."}
+{"case_id":"ed7ac6da5be08f6274e795a6","task":"place_fan","scene_id":44,"instruction":"Use the left arm to place the fan facing right on the pad."}
+{"case_id":"ee07bd94c0bf0cce2793dd57","task":"place_fan","scene_id":44,"instruction":"Use the left arm to place the fan facing front on the pad."}
+{"case_id":"ee8e7823fd6ac1e8bf08aa28","task":"press_buttons","scene_id":39,"instruction":"Using the left arm, press the right, middle, and left buttons in that order."}
+{"case_id":"eec462b5444a616e3cc39fed","task":"place_bottle","scene_id":209,"instruction":"Move bottle_right to goal_right using the right arm."}
+{"case_id":"eee693f554332ec871b671a8","task":"place_via_divider","scene_id":165,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"f0666c937a7e2165cc670d5e","task":"place_bottle","scene_id":200,"instruction":"Move bottle_left to goal_right using the left arm."}
+{"case_id":"f06abfec1781ef13b863ca6d","task":"press_buttons","scene_id":42,"instruction":"Using the right arm, press the left, middle, and right buttons in that order."}
+{"case_id":"f10ebd6dfdf193a3ae706912","task":"place_via_divider","scene_id":201,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"f147eefe44551f157d5c972b","task":"open_laptop","scene_id":62,"instruction":"Open the laptop to 90 degrees by contacting the left region of the lid."}
+{"case_id":"f176d78497457f77ad5db3e1","task":"shake_bottle","scene_id":56,"instruction":"Use the left arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"f17e2638b2bea1b722e01a77","task":"place_bottle","scene_id":209,"instruction":"Move bottle_right to goal_left using the left arm."}
+{"case_id":"f2023ed3b5ad7d44df0d0967","task":"place_fan","scene_id":56,"instruction":"Use the right arm to place the fan facing back left on the pad."}
+{"case_id":"f213fc7ecdb7e1bc9db748df","task":"press_buttons","scene_id":52,"instruction":"Using the left arm, press the right, middle, and left buttons in that order."}
+{"case_id":"f267986c34b7e0b017c53a33","task":"stack_blocks","scene_id":61,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"f28fd41f72d3a3207ca00374","task":"place_via_divider","scene_id":179,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"f29b8a0f6290e1c5193ca110","task":"shake_bottle","scene_id":60,"instruction":"Use the right arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"f29fd3f4cd495762789bcf6a","task":"place_fan","scene_id":49,"instruction":"Use the right arm to place the fan facing left on the pad."}
+{"case_id":"f2be71947a639b3356d5ec58","task":"stack_blocks","scene_id":75,"instruction":"Sort the blocks in this order: red, then green, then blue."}
+{"case_id":"f2fc80951377814b7485ee13","task":"open_laptop","scene_id":50,"instruction":"Open the laptop to 90 degrees by contacting the right region of the lid."}
+{"case_id":"f2ff48341099a8cbd260553f","task":"place_via_divider","scene_id":177,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"f3b88527025d0d54c495c05a","task":"turn_switch","scene_id":71,"instruction":"Turn on the left switch using the left arm."}
+{"case_id":"f429c19498aa5f1fdde26ffa","task":"place_via_divider","scene_id":49,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"f47a68dd286d3c2d68acad6f","task":"place_via_divider","scene_id":157,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"f48e0186051c352616bb2aba","task":"stack_blocks","scene_id":68,"instruction":"Sort the blocks in this order: green, then blue, then red."}
+{"case_id":"f48fcca4b9f03895ee95f3d7","task":"place_via_divider","scene_id":200,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"f4e3d7d93a4e153e080b3c68","task":"turn_switch","scene_id":72,"instruction":"Turn on the right switch using the left arm."}
+{"case_id":"f52fe4e6bc532ab7bdb38097","task":"open_laptop","scene_id":63,"instruction":"Open the laptop to 135 degrees by contacting the left region of the lid."}
+{"case_id":"f625aa82e5eb3b9083f4075e","task":"place_via_divider","scene_id":177,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"f668689987526ccbd3a1a038","task":"place_fan","scene_id":50,"instruction":"Use the left arm to place the fan facing back on the pad."}
+{"case_id":"f69f338cb564fa8ff5eb0585","task":"turn_switch","scene_id":78,"instruction":"Turn on the left switch using the right arm."}
+{"case_id":"f6ae16d44a17e060ec923eb1","task":"place_via_divider","scene_id":50,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"f6d043bcd6905173e7d76673","task":"turn_switch","scene_id":80,"instruction":"Turn on the left switch using the right arm."}
+{"case_id":"f7af083c3129d0ed496bbc86","task":"turn_switch","scene_id":65,"instruction":"Turn on the middle switch using the left arm."}
+{"case_id":"f7deef6dacd4df64032c34f3","task":"shake_bottle","scene_id":60,"instruction":"Use the left arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"f7f9a9155262d504c84cf12a","task":"place_bottle","scene_id":213,"instruction":"Move bottle_left to goal_right using the left arm."}
+{"case_id":"f82aada7bbf70a23e5fdca48","task":"place_via_divider","scene_id":201,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the right side of the divider."}
+{"case_id":"f85ad3970a0bb8db8183651c","task":"shake_bottle","scene_id":49,"instruction":"Use the left arm to hold the bottle vertically and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"f8a5dcd2a2c289f469d08d1e","task":"press_buttons","scene_id":53,"instruction":"Using the right arm, press the middle, left, and right buttons in that order."}
+{"case_id":"f96dfa2a5ff80e5eae2bdda4","task":"place_bottle","scene_id":199,"instruction":"Move bottle_left to goal_left using the left arm."}
+{"case_id":"f9a5ef44e94ac9adc4550662","task":"place_fan","scene_id":43,"instruction":"Use the left arm to place the fan facing back right on the pad."}
+{"case_id":"f9fba643808b53879baf5ef5","task":"shake_bottle","scene_id":59,"instruction":"Use the left arm to hold the bottle horizontally and shake it left and right three times."}
+{"case_id":"fa21899187c76e45e99bec79","task":"place_via_divider","scene_id":117,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the right side of the divider."}
+{"case_id":"fa7433e01f147a7edb131dbf","task":"place_fan","scene_id":54,"instruction":"Use the left arm to place the fan facing front right on the pad."}
+{"case_id":"faa8994dd777b3b8fb6345c7","task":"place_via_divider","scene_id":125,"instruction":"Move the beverage bottle to the target zone using the right arm, passing around the left side of the divider."}
+{"case_id":"facd77974d50136320438540","task":"place_bottle","scene_id":205,"instruction":"Move bottle_left to goal_right using the left arm."}
+{"case_id":"fad97c8361709b7b6e9167f6","task":"turn_switch","scene_id":71,"instruction":"Turn on the middle switch using the left arm."}
+{"case_id":"fae6ff6193946a1b1bcba18c","task":"open_laptop","scene_id":52,"instruction":"Open the laptop to 45 degrees by contacting the center region of the lid."}
+{"case_id":"fb77c3f439e7ca3d72396179","task":"place_bottle","scene_id":209,"instruction":"Move bottle_right to goal_left using the right arm."}
+{"case_id":"fb8196cf80dd592d0aea8401","task":"place_fan","scene_id":47,"instruction":"Use the right arm to place the fan facing back on the pad."}
+{"case_id":"fbb3c3ed5f366851d783ae54","task":"press_buttons","scene_id":39,"instruction":"Using the right arm, press the left, right, and middle buttons in that order."}
+{"case_id":"fc1d5fb7f2adfc5d3cc5ea6b","task":"shake_bottle","scene_id":50,"instruction":"Use the right arm to hold the bottle horizontally and shake it with three small wrist rotations around the horizontal grasp axis."}
+{"case_id":"fc532f6cd20a3439d2b81284","task":"place_via_divider","scene_id":43,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}
+{"case_id":"fcb0ab80d609da44d770a62a","task":"turn_switch","scene_id":71,"instruction":"Turn on the right switch using the left arm."}
+{"case_id":"fcfeae26653827146b26223e","task":"place_via_divider","scene_id":117,"instruction":"Move the beverage bottle to the target zone using the right arm, passing directly over the divider."}
+{"case_id":"fd7b9167740f64192318a5fb","task":"place_fan","scene_id":42,"instruction":"Use the left arm to place the fan facing front on the pad."}
+{"case_id":"fd9083d1b61d81952e3200e0","task":"place_fan","scene_id":42,"instruction":"Use the left arm to place the fan facing back left on the pad."}
+{"case_id":"fe2419ef399f32ba2c2d3dcb","task":"open_laptop","scene_id":56,"instruction":"Open the laptop to 90 degrees by contacting the right region of the lid."}
+{"case_id":"ff1fcadfdb473833a1329a0f","task":"shake_bottle","scene_id":59,"instruction":"Use the left arm to hold the bottle vertically and shake it left and right three times."}
+{"case_id":"ff5d337412f13138d5c00413","task":"place_fan","scene_id":54,"instruction":"Use the left arm to place the fan facing front left on the pad."}
+{"case_id":"ff89cce5445872dbdedebbec","task":"place_via_divider","scene_id":201,"instruction":"Move the beverage bottle to the target zone using the left arm, passing directly over the divider."}
+{"case_id":"ffe0a761970f28c3b6a78c2e","task":"place_via_divider","scene_id":179,"instruction":"Move the beverage bottle to the target zone using the left arm, passing around the left side of the divider."}

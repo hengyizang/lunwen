@@ -1,0 +1,10 @@
+record_id,field,old_value,new_value,evidence_url,reason
+D38,access/split/results,"未取得ZIP；泛称10–14次DES与速度比","82546277-byte ZIP/99成员实核；精确三场景划分；GNN与16-run DES pinball90并列",https://data.mendeley.com/datasets/cfjzswfv8j/1,完整原件与49232个配置-方法指标行已重算
+D66,access/limitation,"仅元数据；隐藏checker","新增完整原始HDF5 episode；checker条件公开，隐藏的是测试判断/专家轨迹",https://sjtu-deepvisionlab.github.io/RoboInF/,官方格式与实际评测输入复核
+D88,split/bytes,"约41700000000 bytes；无冻结split且可能参与者跨区","41664649988 bytes；27/5/5 experiments且participant-pair隔离",https://zenodo.org/records/24715011,官方README与ZIP路径明确split
+P80,title/scope,"TRACER: Action-Conditioned Human Response Prediction for Interactive Robot Navigation","TRACER: Adaptive Multi-Robot Social Navigation via Joint Human-Response Prediction and Interaction-Aware Replanning",https://arxiv.org/abs/2609.18776v1,官方arXiv题名；Bi3只是论文的响应预测子实验
+P83,primary_date,"2026-08-25 Sage迁移页First published online","2025-10-21 Crossref published/issued与ECAI 2025 proceedings",https://api.crossref.org/works/10.3233/FAIA251482,迁移上线不得冒充首次发表
+D103,access/evidence,"Zenodo v2完整原件","v2有2对象共27213183 bytes；只完整交付3637607-byte主分析ZIP，network_jobs保留入口",https://zenodo.org/api/records/24485312,修正覆盖声称
+D105,license/access,"full archive仅Copyright","minimal与874043891-byte full archive均CC BY 4.0",https://zenodo.org/api/records/21450701,官方固定记录license.id
+D106,first_release_date/version_release_date,"2026-11-24上海换算","2026-11-23发布方date-only字段",https://data.mendeley.com/datasets/z26spf23z4/1,不得用时区换算覆盖发布方日期
+README,counts,"100 datasets / 94 papers","103 datasets / 97 papers",https://github.com/hengyizang/lunwen,三项新D/P且其余均为原ID修正

@@ -1,0 +1,63 @@
+{
+  "dataset_doi": "10.17632/cfjzswfv8j.1",
+  "dataset_version": 1,
+  "published_date": "2026-11-17",
+  "archive_sha256_expected": "ae9b4573093994d36ceafb7ff1fbee28bca6e14aae774242adb7c355c762727c",
+  "archive_sha256_observed": "ae9b4573093994d36ceafb7ff1fbee28bca6e14aae774242adb7c355c762727c",
+  "zip_crc_test": "pass",
+  "archive_file_count": 99,
+  "split_counts_from_archived_manifests": {
+    "interpolation": {
+      "name": "interpolation",
+      "description": "random family-level split",
+      "n_train": 1433,
+      "n_tune": 240,
+      "n_calibration": 240,
+      "n_test": 476
+    },
+    "structural_ood": {
+      "name": "structural_ood",
+      "description": "test families use unseen sharing topology 'full'",
+      "n_train": 1508,
+      "n_tune": 248,
+      "n_calibration": 253,
+      "n_test": 336
+    },
+    "size_ood": {
+      "name": "size_ood",
+      "description": "train n_lines <= 2, test n_lines >= 3",
+      "n_train": 952,
+      "n_tune": 157,
+      "n_calibration": 160,
+      "n_test": 1120
+    }
+  },
+  "summary_recompute": [
+    {
+      "split": "interpolation",
+      "methods": 26,
+      "systems": 476,
+      "metric_rows": 12376,
+      "maximum_absolute_summary_difference": 1.7763568394002505e-15
+    },
+    {
+      "split": "structural_ood",
+      "methods": 26,
+      "systems": 336,
+      "metric_rows": 8736,
+      "maximum_absolute_summary_difference": 2.6645352591003757e-15
+    },
+    {
+      "split": "size_ood",
+      "methods": 26,
+      "systems": 1120,
+      "metric_rows": 29120,
+      "maximum_absolute_summary_difference": 8.881784197001252e-16
+    }
+  ],
+  "representative_subset": {
+    "unit": "configuration-method metric row",
+    "selection": "minimum base_id in each split, all family configurations, six prespecified methods",
+    "rows": 144
+  }
+}
