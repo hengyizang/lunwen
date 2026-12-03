@@ -1,0 +1,69 @@
+{
+  "direction": "AI × mechatronics / motor condition monitoring",
+  "decision": "include_as_new_paper_with_old_dataset_separately_marked",
+  "paper": {
+    "title": "Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark for Broken-Rotor-Bar Diagnosis",
+    "author": ["Pedro Henrique Oliveira Silva"],
+    "identifier": "arXiv:2611.39203v1",
+    "doi": null,
+    "submitted_utc": "2026-11-29T01:15:42Z",
+    "arxiv_list_date": "2026-12-01",
+    "url": "https://arxiv.org/abs/2611.39203",
+    "code_availability": "available on request",
+    "experiment_status": "some planned components explicitly incomplete"
+  },
+  "source_dataset": {
+    "title": "Experimental database for detecting and diagnosing rotor broken bar in a three-phase induction motor",
+    "doi": "10.21227/fmnm-bn95",
+    "first_public": "2020-09-16",
+    "updated": "2020-09-24",
+    "valid_recordings": 399,
+    "designed_recordings": 400,
+    "sampling_hz": 50000,
+    "samples_per_file": 1001000,
+    "measured_duration_s": 20.02,
+    "page_claimed_duration_s": 18,
+    "fault_states": 5,
+    "load_levels": 8,
+    "load_range_Nm": [0.5, 4.0],
+    "repetitions": 10,
+    "modalities": ["three-phase voltage", "three-phase current", "five vibration channels"],
+    "license": "CC BY under IEEE DataPort Terms of Use; version commonly identified as 3.0 US but not separately shown in dataset metadata",
+    "access": "free IEEE account/login required",
+    "official_url": "https://doi.org/10.21227/fmnm-bn95"
+  },
+  "ai_experiment": {
+    "models": ["1D CNN (~0.2M)", "MOMENT frozen + linear", "MOMENT LoRA + linear", "Qwen3-0.6B + descriptors", "MOMENT-to-Qwen3-0.6B bridge", "MOMENT-LoRA-to-Qwen3-0.6B bridge"],
+    "unit": "recording",
+    "split_before_windowing": true,
+    "automatic_leakage_check": true,
+    "load_interpolation_test_recordings": 200,
+    "load_shift_test_recordings": 99,
+    "in_domain_test_recordings": 79,
+    "metrics": ["window accuracy", "recording accuracy", "macro-F1", "bar-count MAE", "ECE", "AURC", "recording-level McNemar", "5000-resample bootstrap"],
+    "load_interpolation_recording_accuracy": {
+      "CNN": 0.82,
+      "MOMENT_frozen_linear": 0.59,
+      "bridge_frozen_MOMENT": 0.62,
+      "MOMENT_LoRA_linear": 0.79,
+      "bridge_MOMENT_LoRA": 0.82
+    }
+  },
+  "leakage_and_validity": {
+    "window_leakage": "controlled by recording-level split",
+    "foundation_pretraining_contamination": "cannot be ruled out",
+    "external_validity": "single motor and laboratory rig",
+    "incomplete_items": ["leave-one-load-out", "slip-aligned classical MCSA", "bridge-vs-rules", "paraphrase consistency", "10 seeds", "second motor/dataset"]
+  },
+  "redistribution": {
+    "performed": false,
+    "reason": "official source requires login; no publisher-origin raw file was acquired in this run"
+  },
+  "evidence_urls": [
+    "https://arxiv.org/abs/2611.39203",
+    "https://arxiv.org/pdf/2611.39203",
+    "https://doi.org/10.21227/fmnm-bn95",
+    "https://www.mathworks.com/help/predmaint/ug/broken-rotor-fault-detection-in-ac-induction-motors-using-vibration-and-electrical-signals.html",
+    "https://datamanagement.hms.harvard.edu/share-publish/data-repositories/ieee-dataport"
+  ]
+}

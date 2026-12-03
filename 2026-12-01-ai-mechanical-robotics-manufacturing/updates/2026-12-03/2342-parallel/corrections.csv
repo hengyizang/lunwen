@@ -1,0 +1,10 @@
+record_type,record_id,field,old_value,new_value,reason
+dataset,D29,repository_snapshot_date,,2026-12-03,完整Figshare v2归档和590条TXT标签审计发现论文文件名编码映射错误
+dataset,D29,access_zh,完整 ZIP 公开；附纹理与缺陷计数,完整v2 ZIP公开：1100367352 bytes，MD5 761e2a5d3b1430d22d58f8a37cd8b0aa；本批实际下载校验，并保留4.3MB/68文件代表子集,完整Figshare v2归档和590条TXT标签审计发现论文文件名编码映射错误
+dataset,D29,included_directory,updates/2026-12-01/ai-evidence/langfabric,updates/2026-12-01/ai-evidence/langfabric；updates/2026-12-03/2342-parallel/langfabric_correction/,完整Figshare v2归档和590条TXT标签审计发现论文文件名编码映射错误
+dataset,D29,scope_note_zh,"16 种纹理、12 类缺陷；5,794 个正常样本和 590 个缺陷样本，最少见油渍类仅 3 个。",16纹理；5794正常+590缺陷。论文D1–D12映射若直接解码会错545/590，D2还承载两个语义；必须读取TXT语义。连续生产数据无roll/session ID，且纹理与缺陷类别混杂。,完整Figshare v2归档和590条TXT标签审计发现论文文件名编码映射错误
+dataset,D29,ai_model_zh,AA-CLIP 跨数据集异常检测,UniNet、ProLearn跨纹理；AA-CLIP跨数据集,完整Figshare v2归档和590条TXT标签审计发现论文文件名编码映射错误
+dataset,D29,tested_protocol_or_result_zh,在 LangFabric 训练，再在外部 AITEX 和 VisA 评估图像级 AUROC，分别为 94.50% 与 87.51%。,T1–T8↔T9–T16：UniNet F1 0.5622/0.5203，ProLearn 0.8853/0.9122；LangFabric训练后AITEX/VisA AUROC 94.50/87.51。,完整Figshare v2归档和590条TXT标签审计发现论文文件名编码映射错误
+dataset,D29,evidence_type_zh,作者评测；外部测试,Scientific Data全文+Figshare v2+完整ZIP/MD5+590条TXT实测审计+代表子集,完整Figshare v2归档和590条TXT标签审计发现论文文件名编码映射错误
+paper,P23,method_zh,用 LangFabric 训练 AA-CLIP，在 AITEX 与 VisA 上外部测试织物异常检测。,UniNet与ProLearn在T1–T8和T9–T16之间双向跨纹理留出；AA-CLIP在LangFabric训练后，于AITEX与VisA外部测试。完整v2归档另经TXT逐条审计。,完整Figshare v2归档和590条TXT标签审计发现论文文件名编码映射错误
+paper,P23,limitation_zh,图文配对数与缺陷样本数差异大，罕见缺陷的类级性能需独立核查。,论文给出的D1–D12文件名映射与TXT语义系统性冲突，按其解码会错545/590；应以TXT为准。无织物卷/拍摄session标识，难以排除连续采集近邻；纹理—缺陷支持不对称且类别极不平衡。,完整Figshare v2归档和590条TXT标签审计发现论文文件名编码映射错误

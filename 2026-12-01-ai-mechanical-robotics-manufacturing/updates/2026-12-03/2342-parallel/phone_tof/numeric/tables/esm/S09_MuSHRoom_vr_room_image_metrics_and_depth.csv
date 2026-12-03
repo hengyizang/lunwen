@@ -1,0 +1,11 @@
+Quantity,"Colour loss, eval_short mean","Colour loss, eval_short SD","Ungated, eval_short mean","Ungated, eval_short SD",Δ eval_short mean,Δ eval_short SD,"Colour loss, eval_long_within mean","Colour loss, eval_long_within SD","Ungated, eval_long_within mean","Ungated, eval_long_within SD",Δ eval_long_within mean,Δ eval_long_within SD
+PSNR (dB),25.094,0.056,25.136,0.057,+0.042,0.042,26.584,0.052,26.506,0.103,-0.078,0.076
+ccPSNR (dB),27.395,0.052,27.633,0.056,+0.238,0.040,28.405,0.067,28.438,0.098,+0.034,0.063
+SSIM,0.9019,0.0010,0.9045,0.0006,+0.0026,0.0008,0.9107,0.0007,0.9110,0.0021,+0.0004,0.0021
+LPIPS,0.1793,0.0006,0.1771,0.0003,-0.0022,0.0005,0.1701,0.0004,0.1717,0.0003,+0.0016,0.0001
+"MAE vs Kinect, all valid (mm)",57.365,0.819,18.482,0.185,-38.883,0.884,76.184,1.371,17.433,0.135,-58.751,1.285
+"MAE vs Faro, all valid (mm)",51.676,1.117,23.714,0.376,-27.962,1.304,73.514,1.346,28.007,0.118,-45.507,1.262
+"MAE vs Kinect, common support (mm)",52.868,1.318,17.265,0.177,-35.603,1.404,72.608,1.535,16.710,0.148,-55.898,1.409
+"MAE vs Faro, common support (mm)",46.379,1.319,18.871,0.135,-27.508,1.366,65.692,1.513,19.395,0.136,-46.297,1.437
+"Abs. rel. vs Kinect, all valid",0.0392,0.0007,0.0131,0.0001,-0.0261,0.0008,0.0630,0.0006,0.0149,0.0001,-0.0482,0.0005
+"Abs. rel. vs Faro, all valid",0.0363,0.0009,0.0175,0.0004,-0.0188,0.0011,0.0628,0.0004,0.0246,0.0001,-0.0382,0.0003

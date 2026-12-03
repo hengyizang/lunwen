@@ -1,0 +1,53 @@
+{
+  "id": "R1-1_s001",
+  "task": "R1-1",
+  "difficulty": "easy",
+  "answer": "[\"B\", \"A\"]",
+  "steps": [
+    {
+      "step": 1,
+      "name": "image 1, 2",
+      "prompt": "The cups are labeled A, B from the left. Arrange the cups in order of how much water they can hold, from the most to the least. Reply with JSON only: {\"ranking\": [\"<letter>\", \"<letter>\"]}",
+      "images": [
+        "R1-1_s001_side.png",
+        "R1-1_s001_oblique.png"
+      ]
+    },
+    {
+      "step": 2,
+      "name": "outer shape",
+      "prompt": "State from the simulator (MuJoCo):\n[outer shape]\nouter_height: A: 14.6 cm, B: 16.02 cm\nouter_rim_diameter: A: 7.87 cm, B: 9.63 cm\nouter_bottom_diameter: A: 7.87 cm, B: 6.96 cm\nThe cups are labeled A, B from the left. Arrange the cups in order of how much water they can hold, from the most to the least. Reply with JSON only: {\"ranking\": [\"<letter>\", \"<letter>\"]}",
+      "images": [
+        "R1-1_s001_side.png",
+        "R1-1_s001_oblique.png"
+      ]
+    },
+    {
+      "step": 3,
+      "name": "inner shape",
+      "prompt": "State from the simulator (MuJoCo):\n[outer shape]\nouter_height: A: 14.6 cm, B: 16.02 cm\nouter_rim_diameter: A: 7.87 cm, B: 9.63 cm\nouter_bottom_diameter: A: 7.87 cm, B: 6.96 cm\n[inner shape]\ninner_depth: A: 13.93 cm, B: 15.49 cm\ninner_rim_diameter: A: 7.21 cm, B: 8.65 cm\nThe cups are labeled A, B from the left. Arrange the cups in order of how much water they can hold, from the most to the least. Reply with JSON only: {\"ranking\": [\"<letter>\", \"<letter>\"]}",
+      "images": [
+        "R1-1_s001_side.png",
+        "R1-1_s001_oblique.png"
+      ]
+    },
+    {
+      "step": 4,
+      "name": "wall structure",
+      "prompt": "State from the simulator (MuJoCo):\n[outer shape]\nouter_height: A: 14.6 cm, B: 16.02 cm\nouter_rim_diameter: A: 7.87 cm, B: 9.63 cm\nouter_bottom_diameter: A: 7.87 cm, B: 6.96 cm\n[inner shape]\ninner_depth: A: 13.93 cm, B: 15.49 cm\ninner_rim_diameter: A: 7.21 cm, B: 8.65 cm\n[wall structure]\ninner_floor_height: A: 0.66 cm, B: 0.53 cm\nwall_thickness: A: 0.33 cm, B: 0.49 cm\nbase_thickness: A: 0.66 cm, B: 0.53 cm\nThe cups are labeled A, B from the left. Arrange the cups in order of how much water they can hold, from the most to the least. Reply with JSON only: {\"ranking\": [\"<letter>\", \"<letter>\"]}",
+      "images": [
+        "R1-1_s001_side.png",
+        "R1-1_s001_oblique.png"
+      ]
+    },
+    {
+      "step": 5,
+      "name": "physical properties",
+      "prompt": "State from the simulator (MuJoCo):\n[outer shape]\nouter_height: A: 14.6 cm, B: 16.02 cm\nouter_rim_diameter: A: 7.87 cm, B: 9.63 cm\nouter_bottom_diameter: A: 7.87 cm, B: 6.96 cm\n[inner shape]\ninner_depth: A: 13.93 cm, B: 15.49 cm\ninner_rim_diameter: A: 7.21 cm, B: 8.65 cm\n[wall structure]\ninner_floor_height: A: 0.66 cm, B: 0.53 cm\nwall_thickness: A: 0.33 cm, B: 0.49 cm\nbase_thickness: A: 0.66 cm, B: 0.53 cm\n[physical properties]\nposition: A: [-0.0706, 0, 0] m, B: [0.0619, 0, 0] m\ncup_mass: A: 326.6 g, B: 471.8 g\ncup_density: A: 2300.0 kg/m^3, B: 2300.0 kg/m^3\nshell_volume: A: 142.0 mL, B: 205.1 mL\nprincipal_inertia: A: [0.0009224, 0.0009224, 0.0004168] kg*m^2, B: [0.001489, 0.001489, 0.0006972] kg*m^2\nThe cups are labeled A, B from the left. Arrange the cups in order of how much water they can hold, from the most to the least. Reply with JSON only: {\"ranking\": [\"<letter>\", \"<letter>\"]}",
+      "images": [
+        "R1-1_s001_side.png",
+        "R1-1_s001_oblique.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+candidate,direction,decision,reason,public_evidence
+Neso-18K / Neso,机器人,include,"12-01首次公开且此前仅因一手材料不足暂缓；现已核到arXiv全文、固定数据/权重revision、实际Parquet和跨模拟器/真机实验。须把12-03标作数据卡文档修订而非内容首发。",https://arxiv.org/abs/2612.02557v1

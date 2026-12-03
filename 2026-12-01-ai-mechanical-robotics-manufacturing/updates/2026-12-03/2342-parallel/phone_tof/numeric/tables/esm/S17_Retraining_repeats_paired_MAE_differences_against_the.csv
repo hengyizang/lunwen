@@ -1,0 +1,7 @@
+First arm - second arm,Population,First training mean,First training SD,All trainings mean,All trainings SD,"Seeds 43, 44, 45 (all trainings) seed 43","Seeds 43, 44, 45 (all trainings) seed 44","Seeds 43, 44, 45 (all trainings) seed 45"
+Ungated - colour loss,Primary,-13.165,3.361,-13.615,2.914,-13.764,-10.630,-16.453
+Ungated - colour loss,All valid ToF,-106.823,6.941,-107.413,4.138,-111.063,-102.918,-108.259
+Gated - colour loss,Primary,-11.214,3.321,-5.143,6.171,-11.057,+1.255,-5.627
+Gated - colour loss,All valid ToF,+21.258,6.813,+21.430,1.381,+20.302,+21.017,+22.970
+Gated - ungated,Primary,+1.952,4.159,+8.472,5.021,+2.706,+11.885,+10.825
+Gated - ungated,All valid ToF,+128.081,7.442,+128.843,4.251,+131.366,+123.935,+131.229

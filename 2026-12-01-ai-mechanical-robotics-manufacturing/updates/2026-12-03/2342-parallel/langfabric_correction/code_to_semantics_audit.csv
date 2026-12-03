@@ -1,0 +1,14 @@
+filename_code,text_label,count,descriptor_claim,match_descriptor_claim,notes
+D1,loose weft,15,oil stain,false,all D1 text labels are loose weft
+D2,dirty,45,dirty,true,D2 is overloaded
+D2,bad edge,99,dirty,false,D2 is overloaded across textures T7 and T12
+D3,scratch,75,warp direction,false,
+D4,knot yarn,64,loose weft,false,
+D5,broken warp,30,knot yarn,false,
+D6,wrong draw,24,bad edge,false,
+D7,oil stain,3,repair mark,false,
+D8,line,63,backfold,false,paper calls this semantic category cut
+D9,backfold,60,broken warp,false,
+D10,repair mark,42,scratch,false,
+D11,warp direction defect,10,wrong draw,false,
+D12,dirty,60,cut,false,D12 duplicates the dirty semantic label

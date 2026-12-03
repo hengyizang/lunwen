@@ -1,0 +1,1964 @@
+{
+  "scan13m:colour:43:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "0205aac77fbd801a5f1514ebe271e78edc1f407df370c3eaadd1fcd932277f4c"
+    ],
+    "initialization_provenance_sha256": [
+      "ab85a75e817a3cd0cb857c8118df9908588170b06b017d198de18fde1c220d18"
+    ],
+    "scene": "scan13m",
+    "arm": "colour",
+    "seed": 43,
+    "gate": "",
+    "version": "scan13m-v7"
+  },
+  "scan13m:colour:43:rep1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "8a2ac8c3d37e56981a3fb0a116fbf8446476f6a0c96ceab5d99cb15bcca29a3b"
+    ],
+    "scene": "scan13m",
+    "arm": "colour",
+    "seed": 43,
+    "gate": "",
+    "version": "colour_repeat_h100_v1"
+  },
+  "scan13m:colour:44:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "81b6d9a5af5de1a9b8879a9208d2d25286aee998f13acb801f64fd9da1957d7b"
+    ],
+    "initialization_provenance_sha256": [
+      "f4e5cd89b303e395cbfc628c4620bdcda9c0dd2cb1cbb04b0dbed89d64c60b6a"
+    ],
+    "scene": "scan13m",
+    "arm": "colour",
+    "seed": 44,
+    "gate": "",
+    "version": "scan13m-v7"
+  },
+  "scan13m:colour:44:rep1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "56fa111702f23019211bfa33971c34757841346014428f84c6b9a16a3d50edf1"
+    ],
+    "scene": "scan13m",
+    "arm": "colour",
+    "seed": 44,
+    "gate": "",
+    "version": "colour_repeat_h100_v1"
+  },
+  "scan13m:colour:45:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "fd70e60df8660668c557f66ae65ad426b84fcf85ebf7ca1f934a2fc9b34b3593"
+    ],
+    "initialization_provenance_sha256": [
+      "b313c8c9afc3e014cae9dcba367a0fd50314bb0e9e5c7902d5a77165a8f48cd8"
+    ],
+    "scene": "scan13m",
+    "arm": "colour",
+    "seed": 45,
+    "gate": "",
+    "version": "scan13m-v7"
+  },
+  "scan13m:colour:45:rep1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "5be4a1dff00da056efb3a13776530d49f4c0249ce302e1d1b020828f6a3f71d1"
+    ],
+    "scene": "scan13m",
+    "arm": "colour",
+    "seed": 45,
+    "gate": "",
+    "version": "colour_repeat_h100_v1"
+  },
+  "scan13m:g0.0125:43:lg1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "acb85cb6486b5ff6d882e1c806aa3e2db64fe54bd100411a69e51f808fa1e154"
+    ],
+    "initialization_provenance_sha256": [
+      "aa74b50fe9d787292a90dcfd48197b03dad669199c51325f6a4a3a86a70e3fc8"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.0125",
+    "seed": 43,
+    "gate": "0.0125",
+    "version": "lowgate-v1"
+  },
+  "scan13m:g0.0125:43:lg2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "3f006daf895b3c0c111d8a5eda81550e4bfe31177f6ab4376738cca7c3534afc"
+    ],
+    "initialization_provenance_sha256": [
+      "9775cf789597431490badad3f3fd67bd0898dfa53364ba1f043d7eaf2cbd4c20"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.0125",
+    "seed": 43,
+    "gate": "0.0125",
+    "version": "lowgate-v1"
+  },
+  "scan13m:g0.0125:44:lg1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "5cf846f910fd34349cddb032b7d3a4fc3ddf731029feaac21ace3b39ea578611"
+    ],
+    "initialization_provenance_sha256": [
+      "dce1c68cc251610d774a02938d323eebeced3649cff7a888c1ffe8d9ca7eb2b6"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.0125",
+    "seed": 44,
+    "gate": "0.0125",
+    "version": "lowgate-v1"
+  },
+  "scan13m:g0.0125:44:lg2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "49e537c120265a519b5db741e13fd6a51ef3342d825782c9e629e8db97c5e95d"
+    ],
+    "initialization_provenance_sha256": [
+      "a284be87915d51ad9b89de1fe7b6339f5e9428dbaae38b0f8ad32383c13f612d"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.0125",
+    "seed": 44,
+    "gate": "0.0125",
+    "version": "lowgate-v1"
+  },
+  "scan13m:g0.0125:45:lg1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "937c91a5db9352ab8e17475701893e8a7684fe0c17d8011aab7fcd9521981483"
+    ],
+    "initialization_provenance_sha256": [
+      "7167de49cf26753ba106ba3976dec701623c93a0c2e6ca2dd9a19492d49b518f"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.0125",
+    "seed": 45,
+    "gate": "0.0125",
+    "version": "lowgate-v1"
+  },
+  "scan13m:g0.0125:45:lg2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "37e99f1274442534ae47dfc3ab5aa2d0c17894f4884fbb1bf0da7052ececc388"
+    ],
+    "initialization_provenance_sha256": [
+      "4436a99a1bd5d465590d249fa308e5db96b8b07f32b4f6a306c49874b5548048"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.0125",
+    "seed": 45,
+    "gate": "0.0125",
+    "version": "lowgate-v1"
+  },
+  "scan13m:g0.025:43:lg1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "b1cb9650c9e220b8eeb703f62f2312e0731f0f490d7054ec1e3cc64331d5776d"
+    ],
+    "initialization_provenance_sha256": [
+      "aa74b50fe9d787292a90dcfd48197b03dad669199c51325f6a4a3a86a70e3fc8"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.025",
+    "seed": 43,
+    "gate": "0.025",
+    "version": "lowgate-v1"
+  },
+  "scan13m:g0.025:43:lg2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "c29226a3adedc52cc2137147ab49466460b042dea4441b345e3410f6a8e26db3"
+    ],
+    "initialization_provenance_sha256": [
+      "9775cf789597431490badad3f3fd67bd0898dfa53364ba1f043d7eaf2cbd4c20"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.025",
+    "seed": 43,
+    "gate": "0.025",
+    "version": "lowgate-v1"
+  },
+  "scan13m:g0.025:44:lg1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "2b13489fdad983b531e97872eb18499b0ec8eb368f7f0f603749752981d25cfb"
+    ],
+    "initialization_provenance_sha256": [
+      "dce1c68cc251610d774a02938d323eebeced3649cff7a888c1ffe8d9ca7eb2b6"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.025",
+    "seed": 44,
+    "gate": "0.025",
+    "version": "lowgate-v1"
+  },
+  "scan13m:g0.025:44:lg2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "25b15da65df8b95825b48726c38dd2e63d75bf40991e6f0ec043625e509aed41"
+    ],
+    "initialization_provenance_sha256": [
+      "a284be87915d51ad9b89de1fe7b6339f5e9428dbaae38b0f8ad32383c13f612d"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.025",
+    "seed": 44,
+    "gate": "0.025",
+    "version": "lowgate-v1"
+  },
+  "scan13m:g0.025:45:lg1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "9c8cc05b6b590ca3c69fe748a0f79c5a5b86538f3dd469dd96fca45a385b656f"
+    ],
+    "initialization_provenance_sha256": [
+      "7167de49cf26753ba106ba3976dec701623c93a0c2e6ca2dd9a19492d49b518f"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.025",
+    "seed": 45,
+    "gate": "0.025",
+    "version": "lowgate-v1"
+  },
+  "scan13m:g0.025:45:lg2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "8e4018315523e4c61df5b33d0582b7269779b959c181f98476f354c94aba3d98"
+    ],
+    "initialization_provenance_sha256": [
+      "7167de49cf26753ba106ba3976dec701623c93a0c2e6ca2dd9a19492d49b518f"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.025",
+    "seed": 45,
+    "gate": "0.025",
+    "version": "lowgate-v1"
+  },
+  "scan13m:g0.05:43:v2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "f719d064ff01955721f356e776b528b97e67aa74713382003547f487c282042a"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.05",
+    "seed": 43,
+    "gate": "0.05",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.05:43:rep2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "d102c38c3a8a47a6961995699366ac87e9e6faba4eec7ab68d0309adde7b9642"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.05",
+    "seed": 43,
+    "gate": "0.05",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.05:44:v2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "ed8b4a8b5084a9307db72072ab669bb943cb3a65dc818c4c2c794104aa5c81de"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.05",
+    "seed": 44,
+    "gate": "0.05",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.05:44:rep2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "c5932bbc569a38b0e0701f2fe236335b37d605b820f8794418fe4e867b319eb2"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.05",
+    "seed": 44,
+    "gate": "0.05",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.05:45:v2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "dd95c3a26faf1551a55c157bc16254aac7ea1890bda2ff90d72f2ddea100e208"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.05",
+    "seed": 45,
+    "gate": "0.05",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.05:45:rep2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "819f879807318d31889dfcad5ba24202e614feb16b6b262767070064fb78eeb8"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.05",
+    "seed": 45,
+    "gate": "0.05",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.10:43:v2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "f4a2b10493a3da9c5f97577095d8b718f1f2eb3e5ee8a459adbe3e8e43b00267"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.10",
+    "seed": 43,
+    "gate": "0.10",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.10:43:rep3": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "3529877cfc4cabf9ce601b2b53ac3e981b3f6a79ea56b6eb13a23a52dff5ff82"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.10",
+    "seed": 43,
+    "gate": "0.10",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.10:44:v2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "8999ddb8688faf00c9aa615492c6647a9c0cbf1c818aa505f6f35a223d57d703"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.10",
+    "seed": 44,
+    "gate": "0.10",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.10:44:rep3": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "43e02c4f988f9b9d96ff4c82fd425f935f7b46d06eb5ac1ffb3bb12d41c9fc73"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.10",
+    "seed": 44,
+    "gate": "0.10",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.10:45:v2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "4f335b7c8831cf69ba985990e534385329069528396e14b4234c586334d353b2"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.10",
+    "seed": 45,
+    "gate": "0.10",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.10:45:rep3": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "0ebcd601025983dd40898213d423e1c7b3e5e19b5483b36616d13dc66d4be130"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.10",
+    "seed": 45,
+    "gate": "0.10",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.15:43:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "0891cd728d9106121746028d65b8d4d7610bb21306569ff787705daa66b4ba32"
+    ],
+    "initialization_provenance_sha256": [
+      "ab85a75e817a3cd0cb857c8118df9908588170b06b017d198de18fde1c220d18"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.15",
+    "seed": 43,
+    "gate": "0.15",
+    "version": "scan13m-v7"
+  },
+  "scan13m:g0.15:43:rep3": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "9b018a597ffa970731604eea7275e7ad1ed30c430ee8b28b61593bc1264b5464"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.15",
+    "seed": 43,
+    "gate": "0.15",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.15:43:rep4": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "ff106f4582d0c15c70b2b854ce008859bff09eba46667e745d4982fcefce8aea"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.15",
+    "seed": 43,
+    "gate": "0.15",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.15:44:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "2e3d20f282687c106cb4a84f17602cead94669478aab618a9241a68452d25925"
+    ],
+    "initialization_provenance_sha256": [
+      "f4e5cd89b303e395cbfc628c4620bdcda9c0dd2cb1cbb04b0dbed89d64c60b6a"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.15",
+    "seed": 44,
+    "gate": "0.15",
+    "version": "scan13m-v7"
+  },
+  "scan13m:g0.15:44:rep3": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "dca07c94277bd2a7399ff13438d0cd12f8634838fd4e6761db3e0c57dabab6cf"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.15",
+    "seed": 44,
+    "gate": "0.15",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.15:44:rep4": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "639cd31c3155c1e4f3b75138dad2d090749879651490a791478107b8632409e2"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.15",
+    "seed": 44,
+    "gate": "0.15",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.15:45:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "80431ce16ce9e6adc3b86421e0e9ea68e2985f7433f1a42325e9c191c5c5dca4"
+    ],
+    "initialization_provenance_sha256": [
+      "b313c8c9afc3e014cae9dcba367a0fd50314bb0e9e5c7902d5a77165a8f48cd8"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.15",
+    "seed": 45,
+    "gate": "0.15",
+    "version": "scan13m-v7"
+  },
+  "scan13m:g0.15:45:rep3": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "05c9a512b31dc41ca6aaeee107d2fd11023e78e2210592e5edcb0b2237d921a3"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.15",
+    "seed": 45,
+    "gate": "0.15",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.15:45:rep4": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "ccee2add7b594dc025a6d8fcc65edb8a4849b18f9d778c5e829191f1ee4b270b"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.15",
+    "seed": 45,
+    "gate": "0.15",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.15fe:43:fe1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "48389cb45a79425bb768564aed349d32943aedffe637dce7db6960c8666fa3ff"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.15fe",
+    "seed": 43,
+    "gate": "0.15",
+    "version": "gate_finite_empty_h100_v1"
+  },
+  "scan13m:g0.15fe:44:fe1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "da500f5ab205a9f67a7d405b3fdaccf6689142962a5c8f9038c36dfc175bf032"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.15fe",
+    "seed": 44,
+    "gate": "0.15",
+    "version": "gate_finite_empty_h100_v1"
+  },
+  "scan13m:g0.15fe:45:fe1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "22844389db338d5ce8d4ecc9eb71eab21e3dbe0d93d0e35a255b04e5f8221a3f"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.15fe",
+    "seed": 45,
+    "gate": "0.15",
+    "version": "gate_finite_empty_h100_v1"
+  },
+  "scan13m:g0.20:43:first": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "95cbb40a4c0dd3293a2fd9dbd039b868508fc8e75981f6d4c5f42b739e7534a0"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.20",
+    "seed": 43,
+    "gate": "0.20",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.20:43:rep2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "dc50b00214ef470546345380f6aa2a0e9cde542b698d73b313640fedf8a84942"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.20",
+    "seed": 43,
+    "gate": "0.20",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.20:44:first": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "0326869bd7a92f14574f5fbd45a9050731a887297b51f791d9dfa6b370587711"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.20",
+    "seed": 44,
+    "gate": "0.20",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.20:44:rep1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "53835c23b695e6b3e74f455472722126d8a26700fca6f42de75939fc6da612eb"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.20",
+    "seed": 44,
+    "gate": "0.20",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.20:44:rep2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "e9367f273bfc19b49e4147aaaacd3fedd24ffc5de083791d236434daa87f6b31"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.20",
+    "seed": 44,
+    "gate": "0.20",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.20:45:first": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "7f51e7e9df14cb837a98579c662ba7a57f5a40d37ef10b3d94854d1f49b52ee8"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.20",
+    "seed": 45,
+    "gate": "0.20",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.20:45:rep1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "45e08dec6463199236c7e120be28c9e6beb8b5d149252f971a86a51e7a90f791"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.20",
+    "seed": 45,
+    "gate": "0.20",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:g0.20:45:rep2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "6dfa4d98382d0913d3b0b4d3c213e2a61754ffe60a855d5fe50383e7703df365"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.20",
+    "seed": 45,
+    "gate": "0.20",
+    "version": "gate-matrix-v2"
+  },
+  "scan13m:rnd:43:rnd1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "55e4a7b15dc1b3f0ef6e89975b14a792e3bced27368d6a4728ad0c0a2d2484a8"
+    ],
+    "scene": "scan13m",
+    "arm": "rnd",
+    "seed": 43,
+    "gate": "",
+    "version": "random_mask_h100_v1"
+  },
+  "scan13m:rnd:43:rnd1rep2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "33a228ad5615a34c008f9f52ec000d5b9677c203b7d4c98746807103edad91a4"
+    ],
+    "scene": "scan13m",
+    "arm": "rnd",
+    "seed": 43,
+    "gate": "",
+    "version": "random_mask_h100_v1"
+  },
+  "scan13m:rnd:44:rnd1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "27da20767445a676dccd92a0c57081fd9f19ccf991fdc313bd6f7c1053ce34d5"
+    ],
+    "scene": "scan13m",
+    "arm": "rnd",
+    "seed": 44,
+    "gate": "",
+    "version": "random_mask_h100_v1"
+  },
+  "scan13m:rnd:44:rnd1rep2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "dd24f25af61dcc9aa3167318ccab25a9e2e352f8e9ac5f74ec62d3ec382a878f"
+    ],
+    "scene": "scan13m",
+    "arm": "rnd",
+    "seed": 44,
+    "gate": "",
+    "version": "random_mask_h100_v1"
+  },
+  "scan13m:rnd:45:rnd1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "864caa5d1d290944c46e2ed158abc852faac17cf92b2c562ce9a2eee536e794b"
+    ],
+    "scene": "scan13m",
+    "arm": "rnd",
+    "seed": 45,
+    "gate": "",
+    "version": "random_mask_h100_v1"
+  },
+  "scan13m:rnd:45:rnd1rep2": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "3463f144b457623f82e38e8963a8d111cba8bfbb01b8c754e5af82b2caa1af1c"
+    ],
+    "scene": "scan13m",
+    "arm": "rnd",
+    "seed": 45,
+    "gate": "",
+    "version": "random_mask_h100_v1"
+  },
+  "scan13m:ungated:43:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "2927bb382643f0e6b9e156959098edb562150ff08bad932f8c07d94f15298eb0"
+    ],
+    "initialization_provenance_sha256": [
+      "715e1164724dec255f0a518a5faeea8aac87a8bfd75abdf37dc07c9a329e2317"
+    ],
+    "scene": "scan13m",
+    "arm": "ungated",
+    "seed": 43,
+    "gate": "",
+    "version": "component-v6"
+  },
+  "scan13m:ungated:43:rep1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "245d6037c185efc4e6869d91b799ee9d2d58364db3c7e3ba1a9cc59a9a852558"
+    ],
+    "scene": "scan13m",
+    "arm": "ungated",
+    "seed": 43,
+    "gate": "",
+    "version": "ungated_repeat_h100_v1"
+  },
+  "scan13m:ungated:44:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "2a28a3941595b9a4b03353d845969894fdb2e4c5dd94286025ac01adf57c492d"
+    ],
+    "initialization_provenance_sha256": [
+      "aa90e3fc35335f085cc628521a2a58d2591371a5543b54aeae51d293c2715095"
+    ],
+    "scene": "scan13m",
+    "arm": "ungated",
+    "seed": 44,
+    "gate": "",
+    "version": "component-v6"
+  },
+  "scan13m:ungated:44:rep1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "d93d1fec769f973ddaefabc0457a460694703ce811b45f4b19cd399403305aeb"
+    ],
+    "scene": "scan13m",
+    "arm": "ungated",
+    "seed": 44,
+    "gate": "",
+    "version": "ungated_repeat_h100_v1"
+  },
+  "scan13m:ungated:45:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "b705f4671a1717a7dc1e213304ace75e2307c35aeff858092ea54112251624ed"
+    ],
+    "initialization_provenance_sha256": [
+      "441aed560afd895b9714a54cfe93216a67f2c09fa44a78496fd60dc459adb238"
+    ],
+    "scene": "scan13m",
+    "arm": "ungated",
+    "seed": 45,
+    "gate": "",
+    "version": "component-v6"
+  },
+  "scan13m:ungated:45:rep1": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "4237b067e366397613fef052e5fda910fce2443fc63c8b3ac65e6f574780fd82"
+    ],
+    "scene": "scan13m",
+    "arm": "ungated",
+    "seed": 45,
+    "gate": "",
+    "version": "ungated_repeat_h100_v1"
+  },
+  "scan13m:affine:43:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "b8aea9aa9a35de3bad69ce8ebff0abeeef8d167bcdca59cabe5fa62e308a087d"
+    ],
+    "initialization_provenance_sha256": [
+      "715e1164724dec255f0a518a5faeea8aac87a8bfd75abdf37dc07c9a329e2317"
+    ],
+    "scene": "scan13m",
+    "arm": "affine",
+    "seed": 43,
+    "gate": "0.15",
+    "version": "component-v6"
+  },
+  "scan13m:affine:44:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "0eb2a933bdf93368b7692b90c263a7d4fc1c011db29ab9e7f239a3b501107154"
+    ],
+    "initialization_provenance_sha256": [
+      "aa90e3fc35335f085cc628521a2a58d2591371a5543b54aeae51d293c2715095"
+    ],
+    "scene": "scan13m",
+    "arm": "affine",
+    "seed": 44,
+    "gate": "0.15",
+    "version": "component-v6"
+  },
+  "scan13m:affine:45:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "65309d4e3823cf0edbd21aa565035ef0efa2919cb8f64a34ca4650ee76ea0458"
+    ],
+    "initialization_provenance_sha256": [
+      "441aed560afd895b9714a54cfe93216a67f2c09fa44a78496fd60dc459adb238"
+    ],
+    "scene": "scan13m",
+    "arm": "affine",
+    "seed": 45,
+    "gate": "0.15",
+    "version": "component-v6"
+  },
+  "scan13m:g0.05:43:first-a40": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "c31d7dafcad9aa72b1ef8d29db59713e4bba9aa6e18ea2f8ae92e32d36c460e0"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.05",
+    "seed": 43,
+    "gate": "0.05",
+    "version": "gate-matrix-v1"
+  },
+  "scan13m:g0.05:44:first-a40": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "a5076d69363522000600a234502db98c6eea0c0e23f00f43bc8cf52a544056d8"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.05",
+    "seed": 44,
+    "gate": "0.05",
+    "version": "gate-matrix-v1"
+  },
+  "scan13m:g0.05:45:first-a40": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "f98a3a7d662c06d1206573d0315ed126cdd410f1e3d28c627f365b62bd66ad0f"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.05",
+    "seed": 45,
+    "gate": "0.05",
+    "version": "gate-matrix-v1"
+  },
+  "scan13m:g0.10:43:first-a40": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "411c3f04a3dcc76dc1917dad94db480c53c167af8690ea95512c5b0c5739875e"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.10",
+    "seed": 43,
+    "gate": "0.10",
+    "version": "gate-matrix-v1"
+  },
+  "scan13m:g0.10:44:first-a40": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "79ae47e51fef8632c811860d4661e3837074d87eba6e59c79cbec1d8010d8862"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.10",
+    "seed": 44,
+    "gate": "0.10",
+    "version": "gate-matrix-v1"
+  },
+  "scan13m:g0.10:45:first-a40": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "3c3af1a0048bad26d0b08978631fa15d2a7f811e012fe1266aa46859018a7a4f"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.10",
+    "seed": 45,
+    "gate": "0.10",
+    "version": "gate-matrix-v1"
+  },
+  "scan13m:g0.20:43:first-a40": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "30edd814f43d7102b57b61f291886a0fb16817b10e0975efb2a0a3a5ad6a16ca"
+    ],
+    "scene": "scan13m",
+    "arm": "g0.20",
+    "seed": 43,
+    "gate": "0.20",
+    "version": "gate-matrix-v1"
+  },
+  "scan13m:raw_support:49:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "2a6186d9f26bda1e1750272c0c878bfe3b174cab4fb227872296ee87c2336184"
+    ],
+    "initialization_provenance_sha256": [
+      "715e1164724dec255f0a518a5faeea8aac87a8bfd75abdf37dc07c9a329e2317"
+    ],
+    "training_plan_sha256": "0983bc436bb175b1d2bcfbc30a7c2fd8b9a4afee53d8d4d3536f6121611b0630",
+    "initial_state_sha256": "817b3f1e67f71662313c1dfae7bc0c112459aa2d1cabd182c5d10988f8b6a9e4",
+    "scene": "scan13m",
+    "arm": "raw_support",
+    "seed": 49,
+    "gate": "0.05 scene units",
+    "version": "support-rule-v1"
+  },
+  "scan13m:corrected_support:49:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "c887b10344f9270ee117cfc5ece08859ff4830c7a8618420b61b1095d468e392"
+    ],
+    "initialization_provenance_sha256": [
+      "715e1164724dec255f0a518a5faeea8aac87a8bfd75abdf37dc07c9a329e2317"
+    ],
+    "training_plan_sha256": "0983bc436bb175b1d2bcfbc30a7c2fd8b9a4afee53d8d4d3536f6121611b0630",
+    "initial_state_sha256": "817b3f1e67f71662313c1dfae7bc0c112459aa2d1cabd182c5d10988f8b6a9e4",
+    "scene": "scan13m",
+    "arm": "corrected_support",
+    "seed": 49,
+    "gate": "0.05 scene units",
+    "version": "support-rule-v1"
+  },
+  "scan13m:raw_support:50:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "3594105e35a00052254bec2b40fb2fdf83e6b8f3a3f91a271c7450ae7f4af97b"
+    ],
+    "initialization_provenance_sha256": [
+      "715e1164724dec255f0a518a5faeea8aac87a8bfd75abdf37dc07c9a329e2317"
+    ],
+    "training_plan_sha256": "0983bc436bb175b1d2bcfbc30a7c2fd8b9a4afee53d8d4d3536f6121611b0630",
+    "initial_state_sha256": "4e0b81482f4120cbfa613196c782aa54375d668c4167a6862d78b656087fdfba",
+    "scene": "scan13m",
+    "arm": "raw_support",
+    "seed": 50,
+    "gate": "0.05 scene units",
+    "version": "support-rule-v1"
+  },
+  "scan13m:corrected_support:50:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "f0bf94e12395cd5e157ec67b3fcdf4235cf4517b789e8109fa6768606cac1843"
+    ],
+    "initialization_provenance_sha256": [
+      "715e1164724dec255f0a518a5faeea8aac87a8bfd75abdf37dc07c9a329e2317"
+    ],
+    "training_plan_sha256": "0983bc436bb175b1d2bcfbc30a7c2fd8b9a4afee53d8d4d3536f6121611b0630",
+    "initial_state_sha256": "4e0b81482f4120cbfa613196c782aa54375d668c4167a6862d78b656087fdfba",
+    "scene": "scan13m",
+    "arm": "corrected_support",
+    "seed": 50,
+    "gate": "0.05 scene units",
+    "version": "support-rule-v1"
+  },
+  "scan13m:raw_support:51:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "387f9a3e89019f75194cab9ef1f3f76115b2aacb59bfb85130792c638121ac3b"
+    ],
+    "initialization_provenance_sha256": [
+      "715e1164724dec255f0a518a5faeea8aac87a8bfd75abdf37dc07c9a329e2317"
+    ],
+    "training_plan_sha256": "0983bc436bb175b1d2bcfbc30a7c2fd8b9a4afee53d8d4d3536f6121611b0630",
+    "initial_state_sha256": "bcf4a7050a9433aa9747a63712c33ae46d0060baf24f1866bb62ee9f9eb8c706",
+    "scene": "scan13m",
+    "arm": "raw_support",
+    "seed": 51,
+    "gate": "0.05 scene units",
+    "version": "support-rule-v1"
+  },
+  "scan13m:corrected_support:51:main": {
+    "dataset_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+    "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+    "split_sha256": "564d718acdbef26d51e86acd62ea71de8d4f3af7b5b2674019f2c64988f29e6b",
+    "evaluation_config_sha256": [
+      "b146bf925cbd262f916468e575f232738b02e9c184284f7183d2e0d136ff2785"
+    ],
+    "initialization_provenance_sha256": [
+      "715e1164724dec255f0a518a5faeea8aac87a8bfd75abdf37dc07c9a329e2317"
+    ],
+    "training_plan_sha256": "0983bc436bb175b1d2bcfbc30a7c2fd8b9a4afee53d8d4d3536f6121611b0630",
+    "initial_state_sha256": "bcf4a7050a9433aa9747a63712c33ae46d0060baf24f1866bb62ee9f9eb8c706",
+    "scene": "scan13m",
+    "arm": "corrected_support",
+    "seed": 51,
+    "gate": "0.05 scene units",
+    "version": "support-rule-v1"
+  },
+  "vr_room:colour:43:main": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "11e1d836d53f676071653910e201c21356ff389e35be597f44b317cc5aee2c15"
+    ],
+    "initialization_provenance_sha256": [
+      "910fb2120b0c36614b54eaf4abae18584256cd08f53add12a928376404eb2e2e"
+    ],
+    "scene": "vr_room",
+    "arm": "colour",
+    "seed": 43,
+    "gate": "",
+    "version": "mushroom-v1b"
+  },
+  "vr_room:ungated:43:main": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "d030821903036f5421a183c3b85b69202855668210808a4e3d4e5c300878cdbc"
+    ],
+    "initialization_provenance_sha256": [
+      "910fb2120b0c36614b54eaf4abae18584256cd08f53add12a928376404eb2e2e"
+    ],
+    "scene": "vr_room",
+    "arm": "ungated",
+    "seed": 43,
+    "gate": "",
+    "version": "mushroom-v1b"
+  },
+  "vr_room:colour:44:main": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "6c9227c205c241e67aff3240740301a2a66fe895457c8dc83b9ee23d9bb761c7"
+    ],
+    "initialization_provenance_sha256": [
+      "910fb2120b0c36614b54eaf4abae18584256cd08f53add12a928376404eb2e2e"
+    ],
+    "scene": "vr_room",
+    "arm": "colour",
+    "seed": 44,
+    "gate": "",
+    "version": "mushroom-v1b"
+  },
+  "vr_room:ungated:44:main": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "2bf897f40464848e98cf22f016c8cfc0af3be9a766127b9822a801602cd18f24"
+    ],
+    "initialization_provenance_sha256": [
+      "910fb2120b0c36614b54eaf4abae18584256cd08f53add12a928376404eb2e2e"
+    ],
+    "scene": "vr_room",
+    "arm": "ungated",
+    "seed": 44,
+    "gate": "",
+    "version": "mushroom-v1b"
+  },
+  "vr_room:colour:45:main": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "010373c57765d669b6e036d57e1ba25ee8253836971224b22476b76ebbee99fb"
+    ],
+    "initialization_provenance_sha256": [
+      "910fb2120b0c36614b54eaf4abae18584256cd08f53add12a928376404eb2e2e"
+    ],
+    "scene": "vr_room",
+    "arm": "colour",
+    "seed": 45,
+    "gate": "",
+    "version": "mushroom-v1b"
+  },
+  "vr_room:ungated:45:main": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "554fc96a99b5486c4bd4e84085d6f26d0236aafca6635f922f5c524f8bf2737e"
+    ],
+    "initialization_provenance_sha256": [
+      "910fb2120b0c36614b54eaf4abae18584256cd08f53add12a928376404eb2e2e"
+    ],
+    "scene": "vr_room",
+    "arm": "ungated",
+    "seed": 45,
+    "gate": "",
+    "version": "mushroom-v1b"
+  },
+  "honka:colour:43:main": {
+    "manifest_sha256": "672cc7eabc6de4df0eba6912f6e44a18fd1d00a0d643614afe78698404d75eeb",
+    "transforms_sha256": "7146f98c179d649e1d7bdebad66f580f8bca8e820544b379d7d17c5a12eec44d",
+    "split_sha256": "0be6efe5e2cb4c270d5727ddb730d91793bc6c532467427e7617eff1edf97517",
+    "source_downloads": {
+      "honka_kinect.tar.gz": "d53b6c3e7d40e8695145b0e5591fcad1c1ec4dd2a3b6bc032e3e3a0e5b8f0ccc",
+      "honka_mesh_pd.tar.gz": "1d638de0d0ea458ba1c0b4c23e0c32ea729b06ae98a1af6ae43419dc86432dd6",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "49f2e88fc3bf67f52b4149ae1c5da1174247bc95da25c0601137e549fa98f4ad"
+    ],
+    "initialization_provenance_sha256": [
+      "340603af3e6341382b3340ea5282f6d8feec6a2a54e56ac0d543d2d2b50941ec"
+    ],
+    "scene": "honka",
+    "arm": "colour",
+    "seed": 43,
+    "gate": "",
+    "version": "mushroom-honka-v1"
+  },
+  "honka:ungated:43:main": {
+    "manifest_sha256": "672cc7eabc6de4df0eba6912f6e44a18fd1d00a0d643614afe78698404d75eeb",
+    "transforms_sha256": "7146f98c179d649e1d7bdebad66f580f8bca8e820544b379d7d17c5a12eec44d",
+    "split_sha256": "0be6efe5e2cb4c270d5727ddb730d91793bc6c532467427e7617eff1edf97517",
+    "source_downloads": {
+      "honka_kinect.tar.gz": "d53b6c3e7d40e8695145b0e5591fcad1c1ec4dd2a3b6bc032e3e3a0e5b8f0ccc",
+      "honka_mesh_pd.tar.gz": "1d638de0d0ea458ba1c0b4c23e0c32ea729b06ae98a1af6ae43419dc86432dd6",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "d1fcaa9289180909dfa0248e749d196f49651d53db7d73b88313c51d1467be49"
+    ],
+    "initialization_provenance_sha256": [
+      "340603af3e6341382b3340ea5282f6d8feec6a2a54e56ac0d543d2d2b50941ec"
+    ],
+    "scene": "honka",
+    "arm": "ungated",
+    "seed": 43,
+    "gate": "",
+    "version": "mushroom-honka-v1"
+  },
+  "honka:colour:44:main": {
+    "manifest_sha256": "672cc7eabc6de4df0eba6912f6e44a18fd1d00a0d643614afe78698404d75eeb",
+    "transforms_sha256": "7146f98c179d649e1d7bdebad66f580f8bca8e820544b379d7d17c5a12eec44d",
+    "split_sha256": "0be6efe5e2cb4c270d5727ddb730d91793bc6c532467427e7617eff1edf97517",
+    "source_downloads": {
+      "honka_kinect.tar.gz": "d53b6c3e7d40e8695145b0e5591fcad1c1ec4dd2a3b6bc032e3e3a0e5b8f0ccc",
+      "honka_mesh_pd.tar.gz": "1d638de0d0ea458ba1c0b4c23e0c32ea729b06ae98a1af6ae43419dc86432dd6",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "a1aa765b72ea370f259df9822442fc2b6622161c5c50b54d63fb154dd6110d56"
+    ],
+    "initialization_provenance_sha256": [
+      "340603af3e6341382b3340ea5282f6d8feec6a2a54e56ac0d543d2d2b50941ec"
+    ],
+    "scene": "honka",
+    "arm": "colour",
+    "seed": 44,
+    "gate": "",
+    "version": "mushroom-honka-v1"
+  },
+  "honka:ungated:44:main": {
+    "manifest_sha256": "672cc7eabc6de4df0eba6912f6e44a18fd1d00a0d643614afe78698404d75eeb",
+    "transforms_sha256": "7146f98c179d649e1d7bdebad66f580f8bca8e820544b379d7d17c5a12eec44d",
+    "split_sha256": "0be6efe5e2cb4c270d5727ddb730d91793bc6c532467427e7617eff1edf97517",
+    "source_downloads": {
+      "honka_kinect.tar.gz": "d53b6c3e7d40e8695145b0e5591fcad1c1ec4dd2a3b6bc032e3e3a0e5b8f0ccc",
+      "honka_mesh_pd.tar.gz": "1d638de0d0ea458ba1c0b4c23e0c32ea729b06ae98a1af6ae43419dc86432dd6",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "56e99c145ce50edafc8412bdd1b738d83319ece308f9db51ca474155e4e242c2"
+    ],
+    "initialization_provenance_sha256": [
+      "340603af3e6341382b3340ea5282f6d8feec6a2a54e56ac0d543d2d2b50941ec"
+    ],
+    "scene": "honka",
+    "arm": "ungated",
+    "seed": 44,
+    "gate": "",
+    "version": "mushroom-honka-v1"
+  },
+  "honka:colour:45:main": {
+    "manifest_sha256": "672cc7eabc6de4df0eba6912f6e44a18fd1d00a0d643614afe78698404d75eeb",
+    "transforms_sha256": "7146f98c179d649e1d7bdebad66f580f8bca8e820544b379d7d17c5a12eec44d",
+    "split_sha256": "0be6efe5e2cb4c270d5727ddb730d91793bc6c532467427e7617eff1edf97517",
+    "source_downloads": {
+      "honka_kinect.tar.gz": "d53b6c3e7d40e8695145b0e5591fcad1c1ec4dd2a3b6bc032e3e3a0e5b8f0ccc",
+      "honka_mesh_pd.tar.gz": "1d638de0d0ea458ba1c0b4c23e0c32ea729b06ae98a1af6ae43419dc86432dd6",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "45e95bc2d2fd18fb8c634b070c7f4b85bea9236f483254eee16ddd35a3e1015c"
+    ],
+    "initialization_provenance_sha256": [
+      "340603af3e6341382b3340ea5282f6d8feec6a2a54e56ac0d543d2d2b50941ec"
+    ],
+    "scene": "honka",
+    "arm": "colour",
+    "seed": 45,
+    "gate": "",
+    "version": "mushroom-honka-v1"
+  },
+  "honka:ungated:45:main": {
+    "manifest_sha256": "672cc7eabc6de4df0eba6912f6e44a18fd1d00a0d643614afe78698404d75eeb",
+    "transforms_sha256": "7146f98c179d649e1d7bdebad66f580f8bca8e820544b379d7d17c5a12eec44d",
+    "split_sha256": "0be6efe5e2cb4c270d5727ddb730d91793bc6c532467427e7617eff1edf97517",
+    "source_downloads": {
+      "honka_kinect.tar.gz": "d53b6c3e7d40e8695145b0e5591fcad1c1ec4dd2a3b6bc032e3e3a0e5b8f0ccc",
+      "honka_mesh_pd.tar.gz": "1d638de0d0ea458ba1c0b4c23e0c32ea729b06ae98a1af6ae43419dc86432dd6",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "6057bb0211bef7464d6fe4f42fab88f126d729186069844b5ee02217be90c0c6"
+    ],
+    "initialization_provenance_sha256": [
+      "340603af3e6341382b3340ea5282f6d8feec6a2a54e56ac0d543d2d2b50941ec"
+    ],
+    "scene": "honka",
+    "arm": "ungated",
+    "seed": 45,
+    "gate": "",
+    "version": "mushroom-honka-v1"
+  },
+  "vr_room:near-0.5%:43:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "6c564bf2fd83dd36b9986e414ea7dc9c31c97696707270c8089928c90b15c10b"
+    ],
+    "initialization_provenance_sha256": [
+      "b3f1b1f185170d9d1a8e38e573975bd6cfa2ce2a007cb06a9800c17f62ad07fe"
+    ],
+    "confidence_manifest_sha256": "c94905ae7a23cc270e844ff7a490600ce37369b7fa9919a43221d0bd28779917",
+    "scene": "vr_room",
+    "arm": "near-0.5%",
+    "seed": 43,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:near-0.5%:44:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "2068d7087f6524f8c703d634924bf4d7c3093e40cbefcab65e3405d0dd1d5ad7"
+    ],
+    "initialization_provenance_sha256": [
+      "95ed6669ab817dadc8d5362951f1eaee598c6207cb729042c969c84113fc74bc"
+    ],
+    "confidence_manifest_sha256": "c94905ae7a23cc270e844ff7a490600ce37369b7fa9919a43221d0bd28779917",
+    "scene": "vr_room",
+    "arm": "near-0.5%",
+    "seed": 44,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:near-0.5%:45:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "7ea9dc437612f100fc8b69aea1e9c0a8539e0c0cbeba43ab792f010ae9e64e12"
+    ],
+    "initialization_provenance_sha256": [
+      "cbd0ddd940333183996499cf0202155d94c427e3438e00ff8a460ff2de56ddd8"
+    ],
+    "confidence_manifest_sha256": "c94905ae7a23cc270e844ff7a490600ce37369b7fa9919a43221d0bd28779917",
+    "scene": "vr_room",
+    "arm": "near-0.5%",
+    "seed": 45,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:near-1.5%:43:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "adf6cf686604df9baaedcc7bc45e016b293fbf615bbbd4022d0b9f174852cb49"
+    ],
+    "initialization_provenance_sha256": [
+      "efc99f3f823f770076210e89076846b5b67dbdfdb29466807111079f55306635"
+    ],
+    "confidence_manifest_sha256": "c94905ae7a23cc270e844ff7a490600ce37369b7fa9919a43221d0bd28779917",
+    "scene": "vr_room",
+    "arm": "near-1.5%",
+    "seed": 43,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:near-1.5%:44:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "c0f505575259939409b8e6971ec6ae61d187f66a85a84538904669c9fdf89d2a"
+    ],
+    "initialization_provenance_sha256": [
+      "b3f1b1f185170d9d1a8e38e573975bd6cfa2ce2a007cb06a9800c17f62ad07fe"
+    ],
+    "confidence_manifest_sha256": "c94905ae7a23cc270e844ff7a490600ce37369b7fa9919a43221d0bd28779917",
+    "scene": "vr_room",
+    "arm": "near-1.5%",
+    "seed": 44,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:near-1.5%:45:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "ba509d52e8a9af602efc0eaaa254ce5d94b80e817b5cf5301af642a3d79c031c"
+    ],
+    "initialization_provenance_sha256": [
+      "efc99f3f823f770076210e89076846b5b67dbdfdb29466807111079f55306635"
+    ],
+    "confidence_manifest_sha256": "c94905ae7a23cc270e844ff7a490600ce37369b7fa9919a43221d0bd28779917",
+    "scene": "vr_room",
+    "arm": "near-1.5%",
+    "seed": 45,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:near-5.0%:43:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "3cc3350dcf3f481320109f23f2c845340c188c69fa737d30b7863287c0c8c7e2"
+    ],
+    "initialization_provenance_sha256": [
+      "cbd0ddd940333183996499cf0202155d94c427e3438e00ff8a460ff2de56ddd8"
+    ],
+    "confidence_manifest_sha256": "c94905ae7a23cc270e844ff7a490600ce37369b7fa9919a43221d0bd28779917",
+    "scene": "vr_room",
+    "arm": "near-5.0%",
+    "seed": 43,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:near-5.0%:44:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "043e0f486fd7602a66e251f30258352a9384b8a0cf40a157a21e9365355ae60a"
+    ],
+    "initialization_provenance_sha256": [
+      "28e6d2f083aff3d61d4f3bf05a2bf52105804babce648ee71d9eb6a85d7fb963"
+    ],
+    "confidence_manifest_sha256": "c94905ae7a23cc270e844ff7a490600ce37369b7fa9919a43221d0bd28779917",
+    "scene": "vr_room",
+    "arm": "near-5.0%",
+    "seed": 44,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:near-5.0%:45:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "a46b5859beb07ba792c1b5b3d111f6262bcec4023ffacec823d01227ecc53ee9"
+    ],
+    "initialization_provenance_sha256": [
+      "95ed6669ab817dadc8d5362951f1eaee598c6207cb729042c969c84113fc74bc"
+    ],
+    "confidence_manifest_sha256": "c94905ae7a23cc270e844ff7a490600ce37369b7fa9919a43221d0bd28779917",
+    "scene": "vr_room",
+    "arm": "near-5.0%",
+    "seed": 45,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:nearframe-0.5%:43:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "dec7b13f50364a2b54cdb2128da1dfa3d4ffaa0fafb311939daa1d72e7923bf0"
+    ],
+    "initialization_provenance_sha256": [
+      "7435220652ae3ee7da5c9d3d107ccb3c6ca3e7b7f79ee8d2c74ee55401ce3bf7"
+    ],
+    "confidence_manifest_sha256": "3775b2527d641d68b890c95fea2cf270b82bcca37753e15db3fbdc6526bdf69d",
+    "scene": "vr_room",
+    "arm": "nearframe-0.5%",
+    "seed": 43,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:nearframe-0.5%:44:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "6787332ae7116540b0a935fb31e1fde98f006a367261f37eb7254e2c011b603a"
+    ],
+    "initialization_provenance_sha256": [
+      "c43cfab3ae475c280309e1e45d1835e35c62a64b157e4e06d0514def14fd715c"
+    ],
+    "confidence_manifest_sha256": "3775b2527d641d68b890c95fea2cf270b82bcca37753e15db3fbdc6526bdf69d",
+    "scene": "vr_room",
+    "arm": "nearframe-0.5%",
+    "seed": 44,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:nearframe-0.5%:45:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "9bfe07cacfd6d8b678910d333e88a6c5fdbb66c55dbda70bed8eda2c67ee5841"
+    ],
+    "initialization_provenance_sha256": [
+      "1b8a93d20f74930786c49da75c069987a5e66781b80564e7bdc73cb3f7b05a5e"
+    ],
+    "confidence_manifest_sha256": "3775b2527d641d68b890c95fea2cf270b82bcca37753e15db3fbdc6526bdf69d",
+    "scene": "vr_room",
+    "arm": "nearframe-0.5%",
+    "seed": 45,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:nearframe-1.5%:43:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "7a6279ab959b3a5e19a21c18d23a1e377f48b8b48a934d1786c81dbaf6e64094"
+    ],
+    "initialization_provenance_sha256": [
+      "1b8a93d20f74930786c49da75c069987a5e66781b80564e7bdc73cb3f7b05a5e"
+    ],
+    "confidence_manifest_sha256": "3775b2527d641d68b890c95fea2cf270b82bcca37753e15db3fbdc6526bdf69d",
+    "scene": "vr_room",
+    "arm": "nearframe-1.5%",
+    "seed": 43,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:nearframe-1.5%:44:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "9e013a2dd6b3f902dcc72f537a21fcc417e2ddc99232b3d95fbd22c0fadfd9eb"
+    ],
+    "initialization_provenance_sha256": [
+      "7435220652ae3ee7da5c9d3d107ccb3c6ca3e7b7f79ee8d2c74ee55401ce3bf7"
+    ],
+    "confidence_manifest_sha256": "3775b2527d641d68b890c95fea2cf270b82bcca37753e15db3fbdc6526bdf69d",
+    "scene": "vr_room",
+    "arm": "nearframe-1.5%",
+    "seed": 44,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:nearframe-1.5%:45:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "97aa3d3681585decad9511687731ad1a4b9a79bdad9b9c9dc933150ca0ecf6d3"
+    ],
+    "initialization_provenance_sha256": [
+      "7435220652ae3ee7da5c9d3d107ccb3c6ca3e7b7f79ee8d2c74ee55401ce3bf7"
+    ],
+    "confidence_manifest_sha256": "3775b2527d641d68b890c95fea2cf270b82bcca37753e15db3fbdc6526bdf69d",
+    "scene": "vr_room",
+    "arm": "nearframe-1.5%",
+    "seed": 45,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:nearframe-5.0%:43:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "389bda6cb1120cec9ca34e09a592b06713315afcc5ca503cb1921b7448c442d3"
+    ],
+    "initialization_provenance_sha256": [
+      "fa796af38c9cbc6f8c7c73a39a29f2e8d1c713a848cdb3f102c03bc865f2f17a"
+    ],
+    "confidence_manifest_sha256": "3775b2527d641d68b890c95fea2cf270b82bcca37753e15db3fbdc6526bdf69d",
+    "scene": "vr_room",
+    "arm": "nearframe-5.0%",
+    "seed": 43,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:nearframe-5.0%:44:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "8faa0ac21d9015f2970530f5eb8d7b7153ec744a3ff9911317db22698db4ccc2"
+    ],
+    "initialization_provenance_sha256": [
+      "fa796af38c9cbc6f8c7c73a39a29f2e8d1c713a848cdb3f102c03bc865f2f17a"
+    ],
+    "confidence_manifest_sha256": "3775b2527d641d68b890c95fea2cf270b82bcca37753e15db3fbdc6526bdf69d",
+    "scene": "vr_room",
+    "arm": "nearframe-5.0%",
+    "seed": 44,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:nearframe-5.0%:45:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "511bcf654a3419f76757d1182eb800e3bf6c82063a319683a6296a686bf46483"
+    ],
+    "initialization_provenance_sha256": [
+      "fa796af38c9cbc6f8c7c73a39a29f2e8d1c713a848cdb3f102c03bc865f2f17a"
+    ],
+    "confidence_manifest_sha256": "3775b2527d641d68b890c95fea2cf270b82bcca37753e15db3fbdc6526bdf69d",
+    "scene": "vr_room",
+    "arm": "nearframe-5.0%",
+    "seed": 45,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:random-0.5%:43:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "9319e2ac69408b4fae701d8637827a91bdd1ce0194823f76fdae064dd13f42de"
+    ],
+    "initialization_provenance_sha256": [
+      "95ed6669ab817dadc8d5362951f1eaee598c6207cb729042c969c84113fc74bc"
+    ],
+    "confidence_manifest_sha256": "eec0387f6a1eb9a4a1a331d606374102b6f60f3d1a109805bcf9dc5b3b76551c",
+    "scene": "vr_room",
+    "arm": "random-0.5%",
+    "seed": 43,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:random-0.5%:44:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "137003299baec67cc4f2dc73bbdf2e6f8985369241a65e112ec13af221d37489"
+    ],
+    "initialization_provenance_sha256": [
+      "23ec0a346453cbc15c78ac830483d740e1e783571badf4be9d8f3ebc38dfef66"
+    ],
+    "confidence_manifest_sha256": "eec0387f6a1eb9a4a1a331d606374102b6f60f3d1a109805bcf9dc5b3b76551c",
+    "scene": "vr_room",
+    "arm": "random-0.5%",
+    "seed": 44,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:random-0.5%:45:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "c8a087fbeada4eb1fde72254def6b86b4fd6b3e22cfe28a7e1f2c50b8749dfe8"
+    ],
+    "initialization_provenance_sha256": [
+      "95ed6669ab817dadc8d5362951f1eaee598c6207cb729042c969c84113fc74bc"
+    ],
+    "confidence_manifest_sha256": "eec0387f6a1eb9a4a1a331d606374102b6f60f3d1a109805bcf9dc5b3b76551c",
+    "scene": "vr_room",
+    "arm": "random-0.5%",
+    "seed": 45,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:random-1.5%:43:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "fc1cb795177d855b8b7d432c9270384f8ab85bc853d719724778f9b8bfe7b48b"
+    ],
+    "initialization_provenance_sha256": [
+      "7435220652ae3ee7da5c9d3d107ccb3c6ca3e7b7f79ee8d2c74ee55401ce3bf7"
+    ],
+    "confidence_manifest_sha256": "eec0387f6a1eb9a4a1a331d606374102b6f60f3d1a109805bcf9dc5b3b76551c",
+    "scene": "vr_room",
+    "arm": "random-1.5%",
+    "seed": 43,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:random-1.5%:44:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "cd115331e32f780a53a5a8c73234e569e944aa6293d0ce2b39732298fd9987ba"
+    ],
+    "initialization_provenance_sha256": [
+      "91a626be878dbe0c658e9d4701ea7b2c5fe9278e68dadc7eb278c8f5dad6cc97"
+    ],
+    "confidence_manifest_sha256": "eec0387f6a1eb9a4a1a331d606374102b6f60f3d1a109805bcf9dc5b3b76551c",
+    "scene": "vr_room",
+    "arm": "random-1.5%",
+    "seed": 44,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:random-1.5%:45:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "7c7f9ced424ea407991f6bc6780b99a7f793f9077675d53366c18100385b4699"
+    ],
+    "initialization_provenance_sha256": [
+      "fa796af38c9cbc6f8c7c73a39a29f2e8d1c713a848cdb3f102c03bc865f2f17a"
+    ],
+    "confidence_manifest_sha256": "eec0387f6a1eb9a4a1a331d606374102b6f60f3d1a109805bcf9dc5b3b76551c",
+    "scene": "vr_room",
+    "arm": "random-1.5%",
+    "seed": 45,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:random-5.0%:43:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "c251d0155d27e8f5dd292da310bf6ceb51a7cf44280f1091bf633d676293d238"
+    ],
+    "initialization_provenance_sha256": [
+      "be5a25a749cf455913c88a8cd33e1ec84064d61dab7a2de1065ff74a69d05859"
+    ],
+    "confidence_manifest_sha256": "eec0387f6a1eb9a4a1a331d606374102b6f60f3d1a109805bcf9dc5b3b76551c",
+    "scene": "vr_room",
+    "arm": "random-5.0%",
+    "seed": 43,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:random-5.0%:44:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "af617b4f8aacc01415452d8036ab99c11d1cdb336a4303cc48c92f43a53e9447"
+    ],
+    "initialization_provenance_sha256": [
+      "1b8a93d20f74930786c49da75c069987a5e66781b80564e7bdc73cb3f7b05a5e"
+    ],
+    "confidence_manifest_sha256": "eec0387f6a1eb9a4a1a331d606374102b6f60f3d1a109805bcf9dc5b3b76551c",
+    "scene": "vr_room",
+    "arm": "random-5.0%",
+    "seed": 44,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  },
+  "vr_room:random-5.0%:45:coverage": {
+    "manifest_sha256": "c952937b261c5fe6aa7e678bad2341a1780a3143755d5e4e6e75ecb2711e843d",
+    "transforms_sha256": "a6a32313f615469eb739fd222f6bd286983ce02c82fb0de74629bebe39355dac",
+    "split_sha256": "07d2af3400cc06144cc25a7431315a47fee28c76fbe90a562ac99bec4c794ea6",
+    "source_downloads": {
+      "vr_room_kinect.tar.gz": "300802606195e38d951d02e6878a65c1019bf11b2282b9adce3266bc01a0c6e6",
+      "vr_room_mesh_pd.tar.gz": "3cf8eb5a6a9260a55b2777a906eae341b8b75fabed27f2c964ac5df99dc27639",
+      "reference_depth.tar.gz": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951"
+    },
+    "evaluation_config_sha256": [
+      "13d00b061d8522791ef9265d4f99b132a871a3c45706f662b6232cd3256823d1"
+    ],
+    "initialization_provenance_sha256": [
+      "7435220652ae3ee7da5c9d3d107ccb3c6ca3e7b7f79ee8d2c74ee55401ce3bf7"
+    ],
+    "confidence_manifest_sha256": "eec0387f6a1eb9a4a1a331d606374102b6f60f3d1a109805bcf9dc5b3b76551c",
+    "scene": "vr_room",
+    "arm": "random-5.0%",
+    "seed": 45,
+    "gate": "synthetic",
+    "version": "mushroom-coverage-v1"
+  }
+}

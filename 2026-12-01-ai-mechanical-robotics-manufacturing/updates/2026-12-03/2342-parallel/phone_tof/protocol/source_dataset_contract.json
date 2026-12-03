@@ -1,0 +1,30 @@
+{
+  "schema": "iga-pixelscan-dataset-contract-v2-safe-symlink",
+  "dataset_name": "scan_depth13m_4k",
+  "edge_loss_upstream_commit": "97588b4290128ce7ba6fdbfaac3020b42b17de4c",
+  "edge_loss_upstream_file_sha256": "1d2ca19aba1471dfec7d8bf28f2bde43d2450597c0a786d90fc1f9a36354baf9",
+  "edge_loss_vendored_sha256": "e7855d9bbbee41f4be4ccf866e00f441494ce2280a63b49258ec5a6b5f0a00df",
+  "manifest_format": "sha256-size-path-with-safe-symlink-v1",
+  "manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+  "transforms_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+  "file_count": 29743,
+  "total_bytes": 12727460112,
+  "frame_count": 3304,
+  "eval_count": 1347,
+  "width": 3840,
+  "height": 2160,
+  "camera_res_scale_factor": 0.25,
+  "effective_width": 960,
+  "effective_height": 540,
+  "cache_images": "cpu",
+  "cache_images_type": "uint8",
+  "max_thread_workers": 4,
+  "depth_unit_scale_factor": 0.001,
+  "smoke_steps": 1000,
+  "full_steps_per_variant": 30000,
+  "seed": 42,
+  "allowed_symlinks": {
+    "depths_2": "depth_2"
+  },
+  "train_count": 1957
+}

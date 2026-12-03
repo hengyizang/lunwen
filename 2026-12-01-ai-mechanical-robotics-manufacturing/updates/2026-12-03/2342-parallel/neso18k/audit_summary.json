@@ -1,0 +1,33 @@
+{
+  "source": {
+    "dataset": "molinx-ai/Neso-18K",
+    "revision": "68c367810eb45a50b61722440dd9f293f9b1e8f2",
+    "file": "data/train-00000-of-00191.parquet",
+    "download_url": "https://huggingface.co/datasets/molinx-ai/Neso-18K/resolve/68c367810eb45a50b61722440dd9f293f9b1e8f2/data/train-00000-of-00191.parquet",
+    "license": "MIT (dataset card)",
+    "bytes": 254390822,
+    "sha256": "dec2c0a27884daff9729ca7e8debea049646a1dff61ac0829a7cd925288b7277",
+    "rows": 96
+  },
+  "representative_raw_subset": {
+    "selection": "first logical trajectory in shard 00000; no resampling or field removal",
+    "id": "sft-000001",
+    "rows": 1,
+    "bytes": 4312456,
+    "sha256": "415670fd4cef110699176bd7b5f26e669163da4f80be6cba2fcf243d3c790623",
+    "image_references": 66,
+    "embedded_image_bytes": 4289172,
+    "message_turns": 70,
+    "terminal_success": true,
+    "roundtrip_equal_to_source_row": true
+  },
+  "derived_index": {
+    "coverage": "all rows in official shard 00000 only",
+    "rows": 96,
+    "bytes": 4371,
+    "sha256": "b3d6353241a5749c5b59599fc5f8db865eb77d5b2abbdb9f11085c1f5e859b63",
+    "all_terminal_success": true,
+    "total_image_references": 4012,
+    "total_embedded_image_bytes": 254020110
+  }
+}

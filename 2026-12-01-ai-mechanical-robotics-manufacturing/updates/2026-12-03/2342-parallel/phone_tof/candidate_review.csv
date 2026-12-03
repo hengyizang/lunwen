@@ -1,0 +1,6 @@
+candidate,status,reason,official_url
+"Phone-and-ToF robot-workspace reconstruction v1.0",include_dataset,"fixed session holdout + public raw data/code/numeric package + explicit licenses; must label same-scene/transductive pose-refinement boundary",https://zenodo.org/records/24755681
+"uNAS WP4/T4.5 Zenodo record",reject,"record claims LCIR/highD/exiD evaluation but fixed archive contains no such adapters/splits/results/data",https://zenodo.org/records/24753337
+"Rotor Fault Diagnosis Using ResNet1D-Transformer Feature Fusion",defer,"strong record-level AI experiment, but no code and source-dataset redistribution licenses not established",https://www.mdpi.com/2075-1702/14/12/1445
+"Bi3 + TRACER",duplicate,"already D88/P79/P80 with corrected split and representative trial",https://zenodo.org/records/24715011
+"RoboLoc-G v3",duplicate_reject,"already reviewed; correction is real but no actual AI benchmark",https://zenodo.org/records/24752871

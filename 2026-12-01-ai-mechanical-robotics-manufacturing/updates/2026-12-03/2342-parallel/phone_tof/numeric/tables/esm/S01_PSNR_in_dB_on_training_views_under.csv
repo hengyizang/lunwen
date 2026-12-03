@@ -1,0 +1,5 @@
+Training arm,"Training views, stored poses mean","Training views, stored poses SD","Training views, learned pose corrections mean","Training views, learned pose corrections SD","Training views, pose corrections + colour grid mean","Training views, pose corrections + colour grid SD",Held-out session mean,Held-out session SD
+Colour loss,17.446,0.010,19.796,0.007,23.040,0.022,14.226,0.021
+Ungated,17.259,0.011,19.371,0.009,22.613,0.012,14.166,0.029
+Gated,17.379,0.012,19.276,0.031,22.382,0.037,14.187,0.017
+Gated + affine,17.368,0.007,19.279,0.027,22.405,0.036,14.179,0.046

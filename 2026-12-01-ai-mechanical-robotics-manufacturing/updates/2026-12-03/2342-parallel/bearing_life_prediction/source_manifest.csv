@@ -1,0 +1,10 @@
+source_type,title,url,facts_used,redistribution_status
+publisher,Cross-View Time-Frequency Evidence for Interpretation-Guided Bearing Life Prediction,https://www.mdpi.com/2075-1702/14/12/1423,"DOI/date/method/datasets/splits/results/repro/CC BY",CC BY article
+publisher_version,Article Version Notes,https://www.mdpi.com/2075-1702/14/12/1423/notes,"2026-12-01 Version of Record upload",metadata only
+author_institutional_data,XJTU-SY Bearing Datasets,https://biaowang.tech/xjtu-sy-bearing-datasets/,"15 bearings/3 conditions/25.6kHz/32768 points/public-use statement",official link only; no standard redistribution license found
+institutional_data,NASA PCoE Data Set Repository,https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/,"FEMTO Bearing official download/citation/acknowledgement and liability terms",official link only; no standard redistribution license found
+institutional_data,CWRU Bearing Data Center,https://engineering.case.edu/bearingdatacenter,"public raw MAT access/12 and 48kHz/test apparatus",official link only; no standard redistribution license found
+official_model,Qwen2-VL-7B-Instruct,https://huggingface.co/Qwen/Qwen2-VL-7B-Instruct,"model identity and Apache-2.0 model card",Apache-2.0
+publisher,Geometry–Evidence Collaborative Selective Adaptation,https://www.mdpi.com/2075-1702/14/12/1441,"early-access state and abstract metrics",metadata only
+publisher,Temporal Degradation Learning,https://www.mdpi.com/2571-5577/9/12/262,"experiment scale/results/Data Availability",metadata only
+repository,ESTOGU v2,https://zenodo.org/records/18222578,"version/date/embargo boundary",metadata only

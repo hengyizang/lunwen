@@ -1,0 +1,55 @@
+publication,item,metrics_or_inputs,script,version
+Article,Table 1,runs/scan13m/report/summary.json,scan13m/evaluate_rgb_depth.py,f558fd7; v4 numerical ledger
+Article,Table 2a,MODELS.csv|tables/trainings.csv,reproduction/verify_tables.py,f558fd7; v4 numerical ledger
+Article,Table 2b,MODELS.csv|runs/scan13m/stage_metrics,scan13m/evaluate_rgb_depth.py,f558fd7; v4 numerical ledger
+Article,Table 3,MODELS.csv|tables/trainings.csv|tables/aggregate_v4.json|tables/permutation_tests.json,gate_matrix/evaluate_threshold_depth.py,f558fd7; v4 numerical ledger
+Article,Table 4a,MODELS.csv|tables/trainings.csv|tables/aggregate_v4.json|tables/permutation_tests.json|runs/scan13m/coverage.json,gate_matrix/evaluate_threshold_depth.py,f558fd7; v4 numerical ledger
+Article,Table 4b,MODELS.csv|tables/trainings.csv|tables/aggregate_v4.json|tables/permutation_tests.json|runs/scan13m/coverage.json,gate_matrix/evaluate_threshold_depth.py,f558fd7; v4 numerical ledger
+Article,Table 4c,runs/scan13m/report/summary.json|tables/aggregate_v4.json,gate_matrix/evaluate_threshold_depth.py,f558fd7; v4 numerical ledger
+Article,Table 5,MODELS.csv|tables/trainings.csv|tables/aggregate_v4.json|tables/permutation_tests.json,gate_matrix/evaluate_threshold_depth.py,f558fd7; v4 numerical ledger
+Article,Table 6a,runs/scan13m/distance_bands.json|tables/aggregate_v4.json,gate_matrix/evaluate_threshold_depth.py,f558fd7; v4 numerical ledger
+Article,Table 6b,runs/scan13m/distance_bands.json|tables/aggregate_v4.json,gate_matrix/evaluate_threshold_depth.py,f558fd7; v4 numerical ledger
+Article,Table 7a,runs/mushroom/vr_room/summary/summary.json,mushroom/vr_room/aggregate_mushroom.py,f558fd7; v4 numerical ledger
+Article,Table 7b,runs/mushroom/vr_room/summary/summary.json,mushroom/vr_room/aggregate_mushroom.py,f558fd7; v4 numerical ledger
+Article,Table 7c,runs/mushroom/honka/summary/summary.json,mushroom/honka/aggregate_mushroom.py,f558fd7; v4 numerical ledger
+Article,Table 7d,runs/mushroom/honka/summary/summary.json,mushroom/honka/aggregate_mushroom.py,f558fd7; v4 numerical ledger
+Article,Table 8,runs/mushroom/coverage/summary.json,mushroom/coverage/evaluate_mushroom.py,f558fd7; v4 numerical ledger
+Article,Table 9a,lengths/laser_rangefinder.csv|lengths/tsdf_lengths.json|lengths/scan13m_tsdf_A_raw.ply|lengths/alignment.json,reproduction/align_tsdf_mesh.py|reproduction/measure_tsdf_lengths.py,f558fd7; v4 numerical ledger
+Article,Table 9b,lengths/laser_rangefinder.csv|lengths/tsdf_lengths.json|lengths/scan13m_tsdf_A_raw.ply|lengths/alignment.json,reproduction/align_tsdf_mesh.py|reproduction/measure_tsdf_lengths.py,f558fd7; v4 numerical ledger
+Article,Table 10,lengths/rendered_widths.json|lengths/laser_rangefinder.csv|lengths/tsdf_lengths.json|lengths/scan13m_tsdf_A_raw.ply|lengths/alignment.json,reproduction/verify_tables.py,f558fd7; v4 numerical ledger
+Article,Figure 1,MODELS.csv|tables/trainings.csv|tables/aggregate_v4.json|tables/permutation_tests.json|figures/reference/Fig1.eps,reproduction/make_aggregate_figures.py,f558fd7; v4
+Article,Figure 2,figures/Fig2/figure_inputs|figures/Fig2/raw|figures/reference/Fig2.png,reproduction/render_figure2.py|reproduction/make_figure2.py,held-out view 1072; seed 44
+Article,Figure 3,MODELS.csv|tables/trainings.csv|tables/aggregate_v4.json|tables/permutation_tests.json|figures/reference/Fig3.eps,reproduction/make_aggregate_figures.py,f558fd7; v4
+Article,Figure 4,MODELS.csv|tables/trainings.csv|tables/aggregate_v4.json|tables/permutation_tests.json|runs/scan13m/coverage.json|figures/reference/Fig4.eps,reproduction/make_aggregate_figures.py,f558fd7; v4
+Online Resource 1,Figure S1,figures/FigS1/support_rule.json|figures/reference/FigS1.png,reproduction/make_support_figure.py,seed 49–51 summary v2
+Online Resource 1,TSDF comparison,runs/scan13m/tsdf_sweep.json,reproduction/verify_tables.py,TSDF sweep v2; source evidence
+Online Resource 1,Training support checkpoint trajectories,trajectories/checkpoint_trajectory.json,scan13m/evaluate_rgb_depth.py,trajectory collection v6
+Online Resource 2,Table S1,tables/esm/S01_PSNR_in_dB_on_training_views_under.csv|runs/scan13m/train_views,scan13m/evaluate_rgb_depth.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S2,tables/esm/S02_Colour_corrected_PSNR_in_dB_on_training.csv|runs/scan13m/train_views,scan13m/evaluate_rgb_depth.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S3,tables/esm/S03_SSIM_on_training_views_under_three_rendering.csv|runs/scan13m/train_views,scan13m/evaluate_rgb_depth.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S4,tables/esm/S04_LPIPS_on_training_views_under_three_rendering.csv|runs/scan13m/train_views,scan13m/evaluate_rgb_depth.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S5,tables/esm/S05_Depth_MAE_against_the_capture_ToF_sensor.csv|runs/scan13m/train_views,scan13m/evaluate_rgb_depth.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S6,tables/esm/S06_Absolute_depth_MAE_against_the_capture_ToF.csv|MODELS.csv|runs/gate_matrix,gate_matrix/evaluate_threshold_depth.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S7,tables/esm/S07_Per_seed_paired_gated_minus_colour_MAE.csv|MODELS.csv|runs/gate_matrix,gate_matrix/evaluate_threshold_depth.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S8,tables/esm/S08_Retrained_gate_models_in_their_first_assignment.csv|MODELS.csv|runs/gate_matrix,gate_matrix/evaluate_threshold_depth.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S9,tables/esm/S09_MuSHRoom_vr_room_image_metrics_and_depth.csv|runs/mushroom/vr_room/summary/summary.json,mushroom/vr_room/aggregate_mushroom.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S10,tables/esm/S10_MuSHRoom_vr_room_per_seed_paired_differences.csv|runs/mushroom/vr_room/summary/summary.json,mushroom/vr_room/aggregate_mushroom.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S11,tables/esm/S11_Prospective_raw_minus_corrected_support_comparison.csv|figures/FigS1/support_rule.json,reproduction/verify_tables.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S12,tables/esm/S12_Earlier_assignment_seven_of_the_nine_retrained.csv|MODELS.csv|runs/gate_matrix,gate_matrix/evaluate_threshold_depth.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S13,tables/esm/S13_Earlier_assignment_seven_of_the_nine_retrained.csv|MODELS.csv|runs/gate_matrix,gate_matrix/evaluate_threshold_depth.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S14,tables/esm/S14_Absolute_evaluation_scores_of_the_first_H100.csv|MODELS.csv|runs/gate_matrix,gate_matrix/evaluate_threshold_depth.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S15,tables/esm/S15_Component_contrasts_of_the_first_H100_training.csv|MODELS.csv|runs/gate_matrix,gate_matrix/evaluate_threshold_depth.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S16,tables/esm/S16_Training_gate_evaluation_population_for_the_first.csv|MODELS.csv|runs/gate_matrix,gate_matrix/evaluate_threshold_depth.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S17,tables/esm/S17_Retraining_repeats_paired_MAE_differences_against_the.csv|MODELS.csv|runs/gate_matrix,gate_matrix/evaluate_threshold_depth.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S18,tables/esm/S18_Absolute_depth_MAE_against_the_capture_ToF.csv|MODELS.csv|tables/trainings.csv,reproduction/verify_tables.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S19,tables/esm/S19_Per_seed_paired_MAE_differences_to_colour.csv|MODELS.csv|tables/trainings.csv,reproduction/verify_tables.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S20,tables/esm/S20_Depth_MAE_against_the_capture_ToF_sensor.csv|MODELS.csv|tables/trainings.csv,reproduction/verify_tables.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S21,tables/esm/S21_Exact_stratified_permutation_tests_on_pixel_aggregated.csv|MODELS.csv|tables/trainings.csv|tables/aggregate_v4.json|tables/permutation_tests.json,reproduction/exact_permutation.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S22,tables/esm/S22_Exact_stratified_permutation_tests_on_frame_aggregated.csv|MODELS.csv|tables/trainings.csv|tables/aggregate_v4.json|tables/permutation_tests.json,reproduction/exact_permutation.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S23,tables/esm/S23_Table_3_of_the_main_text_with.csv|MODELS.csv|tables/trainings.csv|tables/aggregate_v4.json|tables/permutation_tests.json,reproduction/exact_permutation.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S24,tables/esm/S24_Tables_4a_and_4b_of_the_main.csv|MODELS.csv|tables/trainings.csv|tables/aggregate_v4.json|tables/permutation_tests.json,reproduction/exact_permutation.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S25,tables/esm/S25_Error_by_distance_from_the_sensor_in.csv|runs/scan13m/distance_bands.json|tables/aggregate_v4.json,gate_matrix/evaluate_threshold_depth.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S26,tables/esm/S26_Error_by_distance_from_the_sensor_for.csv|runs/scan13m/distance_bands.json|tables/aggregate_v4.json,gate_matrix/evaluate_threshold_depth.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S27,tables/esm/S27_Bias_median_absolute_error_and_shares_of.csv|runs/scan13m/distance_bands.json|tables/aggregate_v4.json,gate_matrix/evaluate_threshold_depth.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S28,tables/esm/S28_Width_of_the_room_as_in_Table.csv|lengths/rendered_widths.json,reproduction/align_tsdf_mesh.py|reproduction/measure_tsdf_lengths.py,f558fd7; ESM 2026-12-02
+Online Resource 2,Table S29,tables/esm/S29_Number_of_points_in_the_regions_of.csv|lengths/point_counts.json,reproduction/align_tsdf_mesh.py|reproduction/measure_tsdf_lengths.py,f558fd7; ESM 2026-12-02

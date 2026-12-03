@@ -1,0 +1,20 @@
+{
+  "source_manifest_sha256": "bdd81bec73809e05f944cecbc542960cb37e95172ed2286bc151eec0f36629f2",
+  "pose_file_changes": {
+    "transforms.json": {
+      "frozen_sha256": "ab644e727af61c28411319390604d76e1489234817e00c389cd6d5e3d47ed742",
+      "released_sha256": "df97360875bcd3397fcf125b6ceb8438f6acef0c4711dee921b3fc8a89154d81",
+      "removed_field": "capture_meta.rig.path"
+    },
+    "transforms_arcore_raw.json": {
+      "frozen_sha256": "916fef54d554e65a7d003c9d459cc52d8c6a5cf3f40dad3734da3d30654a20b2",
+      "released_sha256": "be63fcf56dc6b3d31be93b24874447a7e5b797b68ee4f6a28ae0384abba6750d",
+      "removed_field": "capture_meta.rig.path"
+    },
+    "transforms_premask.json": {
+      "frozen_sha256": "5574e0066a0a172d50a0c7ddbf33ca59b4e72968134df17d5eafc4e7ba41dd5f",
+      "released_sha256": "65160de5a5f69ae46c390d23a8d72202524a1f2b90be76b8f0e17851e7069ea8",
+      "removed_field": "capture_meta.rig.path"
+    }
+  }
+}

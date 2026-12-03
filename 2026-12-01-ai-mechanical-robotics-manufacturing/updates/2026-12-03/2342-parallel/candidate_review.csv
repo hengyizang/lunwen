@@ -1,0 +1,15 @@
+candidate,direction,status,reason,official_url
+Cross-View Time-Frequency Evidence,机械,include_paper,"实体轴承/记录文件级评估和逐轴承结果可核；旧数据许可不外推",https://doi.org/10.3390/machines14121423
+Broken-rotor-bar load generalization,机电一体化,include_dataset_paper,"recording先划分再切窗；旧数据与新论文日期分列",https://arxiv.org/abs/2611.39203v1
+APRO,机器人,include_dataset_paper,"公开原始parquet、MIT、六模型R1/R2；明确evaluation-only与无hidden split",https://arxiv.org/abs/2612.03204v1
+Neso-18K,机器人,include_dataset_paper,"固定数据/权重revision、代表轨迹和多域实验；只含成功train轨迹",https://arxiv.org/abs/2612.02557v1
+Phone-and-ToF robot workspace,机器人,include_dataset_manuscript,"原始数据/代码/数值包和许可完整；同场景transductive边界显式保留",https://zenodo.org/records/24755681
+LangFabric,智能制造,substantive_correction,"完整v2审计证明D1-D12映射会错545/590，更新D29/P23",https://doi.org/10.1038/s41597-026-08651-9
+DexUnison,机器人,defer,"项目页明确Data Coming soon与Code Coming soon",https://dex-unison.github.io/
+PAMM,机器人,defer,"数据仓库标注12-15才公开，当前不可访问",https://arxiv.org/
+LiRA-Bench,机器人,defer,"未找到可核验的公开数据与许可证",https://arxiv.org/
+RoboSimReady,机器人,defer,"当前仅部分工件，无法覆盖论文所述完整基准",https://arxiv.org/
+uNAS Zenodo 24753337,智能制造,reject,"记录声称LCIR/highD/exiD与STM32实验，但固定包无适配器、划分、结果或测量",https://zenodo.org/records/24753337
+Rotor fault Machines 1425,机械,defer,"record级实验扎实但无代码，MaFaulDa/CWRU再分发许可未核清",https://doi.org/10.3390/machines14121445
+Bi3+TRACER,机器人,duplicate,"已作为D88/P79/P80并完成拆分纠错",https://zenodo.org/records/24715011
+RoboLoc-G v3,机器人,duplicate_reject,"此前已复核且没有实际AI基准",https://zenodo.org/records/24752871

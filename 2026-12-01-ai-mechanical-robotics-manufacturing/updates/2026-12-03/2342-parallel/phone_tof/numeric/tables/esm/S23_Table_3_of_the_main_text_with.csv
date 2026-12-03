@@ -1,0 +1,7 @@
+First arm - second arm,Primary ΔMAE mean,Primary ΔMAE SD,p,All valid ToF ΔMAE mean,All valid ToF ΔMAE SD,p
+Ungated - colour loss,-70.1,5.9,0.0093,-105.6,5.5,0.0093
+Random mask - colour loss,-72.7,13.3,0.0093,-102.2,6.4,0.0093
+Gated - colour loss,-44.4,9.8,0.001,+18.5,1.5,0.001
+Gated - ungated,+25.7,4.0,0.001,+124.1,5.3,0.001
+Random mask - ungated,-2.6,7.3,0.481,+3.4,5.9,0.176
+Gated - random mask,+28.3,3.6,0.001,+120.7,4.9,0.001

@@ -1,0 +1,5 @@
+Training arm,"Primary MAE, training views mean","Primary MAE, training views SD","Primary MAE, held-out mean","Primary MAE, held-out SD","All valid ToF MAE, training views mean","All valid ToF MAE, training views SD","All valid ToF MAE, held-out mean","All valid ToF MAE, held-out SD"
+Colour loss,258.272,8.278,131.251,4.410,321.696,1.523,366.887,6.584
+Ungated,68.915,1.693,118.085,1.743,139.568,1.778,260.064,3.142
+Gated,60.730,2.723,120.037,5.870,286.747,0.743,388.144,4.456
+Gated + affine,95.931,2.038,136.373,6.573,289.716,1.626,389.153,3.584

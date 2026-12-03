@@ -1,0 +1,12 @@
+candidate,direction,status,first_public_or_issue_date,data_status,license_status,main_reason,evidence
+RoboEscape,robotics,deduplicate,2026-12-01,public,verified,"already delivered as existing dataset/paper",https://huggingface.co/datasets/FudanCVL/RoboEscape
+HUMANO,robotics,deduplicate,2026-11-30,public,Apache-2.0,"already D25/P19 with pinned revision",https://huggingface.co/datasets/Symbiosis-Robotics/HUMANO
+Bi3,robotics,deduplicate,"landing 2026-12-01; technical metadata 2026-12-02",public,CC-BY-SA-4.0,"already D88/P79 with date correction",https://zenodo.org/records/24715011
+Milling-entry force/vibration,manufacturing,deduplicate,2026-12-02,public,"CC-BY-4.0 data; MIT author code","already delivered in 1227-parallel",https://data.mendeley.com/datasets/y93db8mvhm/1
+22MnB5 hardness,mechanical,deduplicate,2026-12-02,public,CC-BY-4.0,"already delivered; augmentation leakage risk recorded",https://data.mendeley.com/datasets/76gyw5fkrt/1
+PAMM / How Should Robots Act?,robotics,defer,2026-12-01,"scheduled before 2026-12-15",not yet verifiable,"raw data and checkpoints not public now",https://hcplab-sysu.github.io/PAMM/
+LiRA-Bench,robotics,defer,2026-12-01,"no verifiable public raw dataset",not verifiable,"paper has experiments but no accessible versioned data release",https://arxiv.org/abs/2612.02179
+RoboSimReady,robotics,defer,2026-12-01,"partial agent-runs visible; full coverage unknown",not verifiable,"cannot verify complete scale/license/version",https://huggingface.co/datasets/RoboSimReady/agent-runs
+LocoMan (121-task humanoid),robotics,defer,2026-12-01,not public,not verifiable,"code and dataset not yet public",https://arxiv.org/abs/2612.01678
+Persistent Belief Filtering,mechatronics,defer,2026-12-01,"code coming soon; no raw data",not verifiable,"official project says Code Coming Soon",https://seokju-lee.github.io/pbf/
+Rec-PdM,manufacturing,date_trap,"online no later than 2026-09-15; issue 2026-12",public benchmark sources separate,unknown repro-package license,"December is issue date not first-public date",https://doi.org/10.1016/j.jmsy.2026.08.012

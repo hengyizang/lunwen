@@ -1,0 +1,5 @@
+Seed,Primary ΔMAE,All valid ToF ΔMAE,ΔccPSNR,Image guardrail
+49,-5.582,+6.764,+0.007,passed
+50,-3.858,-0.271,-0.041,passed
+51,+0.113,+6.851,+0.022,passed
+Mean ± sample SD,-3.109 ± 2.921,+4.448 ± 4.087,-0.004 ± 0.033,3/3 passed

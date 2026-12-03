@@ -759,3 +759,40 @@ MaFaulDa常规准确率99.34±0.05%，但只比Only-CNN高0.12pp；记录级五�
 1,507个会话比较五个实时多模态服务；目标定位各100会话命中率为3%–81%，说话人感知在130段同源录制的原始/降噪回放上评估，全双工任务报告及时回复与首音频延迟。数据含198真实环境、659采集场地和650模型生成会话，不能全称机器人实录；公开benchmark无封存split，商业API会漂移，语境约束0–3重评分judge仍待核验。
 
 2026-11-30 · [arXiv v1](https://arxiv.org/abs/2611.40424v1) · [固定数据修订](https://huggingface.co/datasets/AgiBot-PhysiOmniDuplex-Bench/PhysiOmniDuplex-Bench/tree/fd7b058c771c852b0493cd1af450b426ae48d774) · [证据包](../updates/2026-12-03/2232-parallel/physiomniduplex_bench/)
+
+
+## P118 · 跨视图轴承寿命：实体轴承留出优于随机窗，但仍缺字节级复现
+
+冻结Qwen2-VL读取STFT/CWT/GASF，三路CNN残差与数值特征经TCN回归RUL。XJTU-SY按15个轴承轮换留出，RMSE 0.082±0.004；PHM官方6 learning/11 test角色不变，full-run RMSE 0.091±0.004；CWRU按161个记录文件评测，准确率94.4%、macro-F1 0.953。三套旧数据没有明确标准再分发许可，本批只归档CC BY论文的26条逐轴承结果。代码、权重、固定split/prediction manifest和完整prompt未公开。
+
+2026-12-01 · [论文](https://doi.org/10.3390/machines14121423) · [证据包](../updates/2026-12-03/2342-parallel/bearing_life_prediction/)
+
+## P119 · 跨负载断条诊断：先分recording再切窗，低负载仍失败
+
+399个有效recording来自2020旧IEEE DataPort数据。跨负载插值时CNN与MOMENT-LoRA bridge均为0.82 recording accuracy，冻结bridge为0.62；高负载训练到0.5/1.0 N·m测试时所有方法只有0.22–0.40。统计以recording为单位做McNemar和bootstrap，避免重叠窗伪重复；但只有一台电机、代码仅可索取，MOMENT预训练污染无法排除。
+
+2026-11-29 · [arXiv v1](https://arxiv.org/abs/2611.39203v1) · [旧数据DOI](https://doi.org/10.21227/fmnm-bn95) · [证据包](../updates/2026-12-03/2342-parallel/broken_rotor_bar/)
+
+## P120 · APRO：公开480项物理推理评测，但没有隐藏测试集
+
+六个VLM在三个模拟器的11项任务上评测。R1全模型平均从图像49.2%升至oracle evidence 63.1%；R3中Argon十轮内跷跷板96%，Sol推箱100%，却普遍难以主动生成信息性动作。所有config只有公开train split，答案与scene也公开；同一item的多步证据必须按配对条件处理。工具操作每任务10项且纯仿真，未来模型还可能受公开答案污染。
+
+2026-12-02 · [arXiv v1](https://arxiv.org/abs/2612.03204v1) · [数据固定修订](https://huggingface.co/datasets/Kyunnilee/APRO/tree/61aec21c9abb289e7da04ad11a7d67c245b57462) · [证据包](../updates/2026-12-03/2342-parallel/apro/)
+
+## P121 · Neso：18K成功轨迹能蒸馏机器人能力，但不是独立测试集
+
+Neso-27B在LIBERO-Spatial为70.6%，由18,249条成功轨迹蒸馏并继续RL的Neso-4B为71.6%；LIBERO-Enhance固定75 episodes的三级成功率为64/64/36%，RoboDojo general pick-up为60%，OpenArm真机为12/40。数据只有train且只收成功轨迹，随机逐轨迹拆分会泄漏同scene/task/initial-state近邻；训练域、OOD、跨模拟器和真机结果必须分开。真机基线分母不等且无置信区间。
+
+2026-12-01 · [arXiv v1](https://arxiv.org/abs/2612.02557v1) · [固定数据修订](https://huggingface.co/datasets/molinx-ai/Neso-18K/tree/68c367810eb45a50b61722440dd9f293f9b1e8f2) · [证据包](../updates/2026-12-03/2342-parallel/neso18k/)
+
+## D29/P23 · LangFabric实质纠错：不要按D1–D12文件名映射训练
+
+完整Figshare v2归档的590个缺陷TXT逐条审计显示，若按论文给出的D1–D12映射解码，545/590会与文本语义冲突，且D2承载两个语义。核心索引已改为要求以TXT标签为准，并补上跨纹理UniNet/ProLearn结果、完整包MD5、连续生产无roll/session ID及纹理—缺陷混杂风险。
+
+2026-12-03复核 · [论文](https://doi.org/10.1038/s41597-026-08651-9) · [Figshare v2](https://doi.org/10.6084/m9.figshare.31878400.v2) · [纠错包](../updates/2026-12-03/2342-parallel/langfabric_correction/)
+
+## P122 · Phone+ToF工作空间重建：数值包可复算，但几何评估是transductive
+
+固定session留出比较colour-only、ungated、random-mask和幅值门控Splatfacto-depth。primary support/all-valid ToF MAE显示ungated为118.1±4.0/260.2±2.9 mm，而gate 0.15为126.6±2.0/389.0±3.9 mm，不能声称幅值门控普遍改善几何。训练与评估是同一工作空间和同一设备链，3304帧联合位姿精化还含held-out loop/ICP边；无checkpoints，本批2732项校验只证明数值包内部一致。
+
+2026-12-02 · [Zenodo v1.0](https://doi.org/10.5281/zenodo.24755681) · [证据包](../updates/2026-12-03/2342-parallel/phone_tof/)

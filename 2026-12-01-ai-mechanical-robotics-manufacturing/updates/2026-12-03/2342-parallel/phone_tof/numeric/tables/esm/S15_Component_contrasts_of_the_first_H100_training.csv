@@ -1,0 +1,5 @@
+First arm - second arm,Primary ΔMAE mean,Primary ΔMAE SD,All valid ToF ΔMAE mean,All valid ToF ΔMAE SD,ΔccPSNR mean,ΔccPSNR SD
+Ungated - colour loss,-13.165,3.361,-106.823,6.941,+0.028,0.028
+Gated - colour loss,-11.214,3.321,+21.258,6.813,-0.025,0.024
+Gated - ungated,+1.952,4.159,+128.081,7.442,-0.053,0.017
+Gated + affine - gated,+16.336,12.252,+1.008,6.068,-0.006,0.013

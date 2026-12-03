@@ -1,0 +1,25 @@
+{
+  "source": "https://huggingface.co/datasets/Kyunnilee/APRO",
+  "fixed_revision": "61aec21c9abb289e7da04ad11a7d67c245b57462",
+  "license": "MIT",
+  "file": "data/R1-1.parquet",
+  "file_bytes": 17287374,
+  "file_sha256": "9e467a748ea79f3943c74e81ca3f4df9513aa5cce943474840f3db1e3e6f2184",
+  "rows": 50,
+  "unique_ids": 50,
+  "task": "R1-1 Cup capacity",
+  "difficulty_counts": {
+    "easy": 1,
+    "hard": 19,
+    "medium": 19,
+    "very hard": 11
+  },
+  "step_count_counts": {
+    "5": 50
+  },
+  "image_count_counts": {
+    "2": 50
+  },
+  "representative_item": "R1-1_s001",
+  "redistribution_scope": "complete R1-1 task parquet (50 of APRO's 480 evaluation items) plus one extracted item"
+}
