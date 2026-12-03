@@ -1,0 +1,5 @@
+source_id,title,url,doi,date_or_version,bytes,sha256,license,local_coverage,notes
+S1,MDPI article,https://www.mdpi.com/2075-1702/14/11/1375,10.3390/machines14111375,2026-11-18,,,CC BY 4.0,README/SOURCES/proposed record,出版方全文；2026-11-19更新PDF/XML但不改初始公开日
+S2,MDPI File S1 code and results package,https://mdpi-res.com/d_attachment/machines/machines-14-01375/article_deploy/machines-14-01375-s001.zip,10.3390/machines14111375,ZIP member times 2026-11-07,8092579,8b7266c3ea8efa866d11d0150474608ba59a242cc316dd16569828cde8a152e7,CC BY 4.0,完整CSV+全部11个代码/分析/绘图脚本+三个作者结果文本,未重复保留pickle和图像；全包43 entries、10707493 bytes解压尺寸可由出版方URL获取
+S3,AI4I 2020 Predictive Maintenance Dataset,https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset,10.24432/C5HS5C,2020-08-29,513889,1d05d66d8c7a5e5210a8917e9278194a79923693dc03e04a14b3bcdd5a55d674,CC BY 4.0,official/data/predictive_maintenance.csv,保留的是出版方补充包副本；其仅删除UCI列名单位，数值与行序不变；10000行14列
+S4,Independent audit outputs,local:audit_ai4i.py,,2026-12-03,,,Package audit code license not asserted,derived/*,只读CSV和JSON文本；不加载pickle；重建划分/交集并重拟LR

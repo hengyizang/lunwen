@@ -1,0 +1,127 @@
+{
+  "active_learning_split": {
+    "direct_tir_tuv_matches": 1,
+    "interpretation": "The published workbook's active-learning test sheet is not composition-disjoint. Every test composition occurs in train; 15/15 rows reproduce a train row's labels after epsilon percent-to-fraction conversion, with TIR/TUV swapped in 14/15 rows. Do not use these two sheets as a leakage-free benchmark without a corrected manifest from the authors.",
+    "swapped_tir_tuv_matches": 14,
+    "test_rows": 15,
+    "test_rows_matching_a_train_row_after_documented_column_transform": 15,
+    "test_rows_with_exact_train_composition": 15,
+    "train_rows": 163,
+    "train_unique_compositions": 154
+  },
+  "design_space_split": {
+    "exact_composition_overlap": 0,
+    "test_grade_counts": {
+      "A": 20,
+      "B": 6,
+      "D": 9
+    },
+    "test_rows": 35,
+    "train_grade_counts": {
+      "A": 132,
+      "B": 36,
+      "C": 46,
+      "D": 72
+    },
+    "train_rows": 286
+  },
+  "paper_experiment": {
+    "original_paper_doi": "10.1038/s41565-024-01635-z",
+    "protocol_doi": "10.1038/s41596-026-01449-4",
+    "reported_active_learning_loops": 14,
+    "reported_champion_ann_mre": "about 17%",
+    "reported_cross_validation": "fivefold on real plus augmented training points",
+    "reported_robot_fabricated_active_learning_samples": 135,
+    "reported_svm_suggested_a_grade_success": ">94%",
+    "svm_robot_fabricated_library": 286
+  },
+  "record": {
+    "doi": "10.5281/zenodo.20807885",
+    "explicit_version": null,
+    "license": "CC BY 4.0",
+    "metadata_publication_date": "2026-11-16",
+    "record_created": "2026-06-23T16:17:49.223561+00:00",
+    "record_updated": "2026-11-24T16:41:17.313366+00:00",
+    "resource_type": "publication"
+  },
+  "reproducibility_boundary": {
+    "note": "The 2026 protocol states that model-training data and Python code are archived at this DOI, but the fixed record currently exposes only Dataset.xlsx. A repository URL is metadata, not a versioned code file in the record.",
+    "zenodo_contains_code": false,
+    "zenodo_file_count": 1
+  },
+  "workbook": {
+    "bytes": 50180,
+    "crc32": "03221e70",
+    "md5": "01e6668f7076129fe7bf13ab79482267",
+    "sha256": "12d0114b983d4e524d30845124e9231b25e004e1eda863bc90e95c2bec010890",
+    "sheets": [
+      {
+        "columns": 6,
+        "complete_composition_rows": 286,
+        "composition_fields": 4,
+        "data_rows": 286,
+        "duplicate_composition_rows": 0,
+        "incomplete_composition_rows": 0,
+        "max_composition_repeat": 1,
+        "sheet": "Design_Space_Train",
+        "unique_compositions": 286
+      },
+      {
+        "columns": 6,
+        "complete_composition_rows": 35,
+        "composition_fields": 4,
+        "data_rows": 35,
+        "duplicate_composition_rows": 0,
+        "incomplete_composition_rows": 0,
+        "max_composition_repeat": 1,
+        "sheet": "Design_Space_Test",
+        "unique_compositions": 35
+      },
+      {
+        "columns": 14,
+        "complete_composition_rows": 163,
+        "composition_fields": 4,
+        "data_rows": 163,
+        "duplicate_composition_rows": 9,
+        "incomplete_composition_rows": 0,
+        "max_composition_repeat": 2,
+        "sheet": "Active_Learning_Train",
+        "unique_compositions": 154
+      },
+      {
+        "columns": 14,
+        "complete_composition_rows": 15,
+        "composition_fields": 4,
+        "data_rows": 15,
+        "duplicate_composition_rows": 0,
+        "incomplete_composition_rows": 0,
+        "max_composition_repeat": 1,
+        "sheet": "Active_Learning_Test",
+        "unique_compositions": 15
+      },
+      {
+        "columns": 7,
+        "complete_composition_rows": 90,
+        "composition_fields": 5,
+        "data_rows": 90,
+        "duplicate_composition_rows": 0,
+        "incomplete_composition_rows": 0,
+        "max_composition_repeat": 1,
+        "sheet": "DS_Model_Expansion",
+        "unique_compositions": 90
+      },
+      {
+        "columns": 15,
+        "complete_composition_rows": 43,
+        "composition_fields": 5,
+        "data_rows": 48,
+        "duplicate_composition_rows": 0,
+        "incomplete_composition_rows": 5,
+        "max_composition_repeat": 1,
+        "sheet": "AL_Model_Expansion",
+        "unique_compositions": 43
+      }
+    ],
+    "total_data_rows_across_sheets": 637
+  }
+}

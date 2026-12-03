@@ -1,0 +1,6 @@
+candidate,direction,status,reason,official_or_publisher_url
+Time-Domain Fourier and Hilbert-Huang Features for Induction-Motor Diagnosis,机电一体化,defer,Zenodo v1/v3只有代码结果和派生缓存而无原始MAT波形；online 2026-10-15而2027-02-01仅是未来卷期,https://doi.org/10.1016/j.eswa.2026.134732
+Leakage-Free UDA for Inverter-Driven PMSM Drives,机电一体化,defer,27条自建记录有严格record-level协议但出版方称原始数据因项目限制仅可向作者申请,https://doi.org/10.3390/machines14080902
+Quantum-Enhanced Machine Learning for Industrial Wafer Failure Detection,智能制造,defer,协议/测试平衡与SMOTE描述难以对齐且无代码或冻结split manifest,https://doi.org/10.1371/journal.pone.0361400
+Anomaly detection on multivariate time series using normalizing flows,智能制造,defer,只找到数据页而未找到可核对公开全文与完整AI评估,https://doi.org/10.17632/hfjpr65wjm.1
+RoboProcessBench,机器人,no_new_increment,核心数据2026-05发布且论文6月首发；近期仅命名/文档/元数据/会议状态更新，不重复计数,https://arxiv.org/abs/2606.13040

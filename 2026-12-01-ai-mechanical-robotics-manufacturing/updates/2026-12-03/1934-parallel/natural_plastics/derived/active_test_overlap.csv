@@ -1,0 +1,16 @@
+test_sample_id,exact_composition_in_train,train_rows_same_composition,transformed_label_match,matching_train_sample_ids,match_modes
+1,True,1,True,136,tir_tuv_swapped
+2,True,1,True,137,tir_tuv_swapped
+3,True,2,True,138,tir_tuv_swapped
+4,True,1,True,142,direct
+5,True,1,True,140,tir_tuv_swapped
+6,True,2,True,141,tir_tuv_swapped
+7,True,1,True,163,tir_tuv_swapped
+8,True,1,True,143,tir_tuv_swapped
+9,True,1,True,145,tir_tuv_swapped
+10,True,1,True,146,tir_tuv_swapped
+11,True,1,True,147,tir_tuv_swapped
+12,True,1,True,148,tir_tuv_swapped
+13,True,1,True,149,tir_tuv_swapped
+14,True,2,True,152,tir_tuv_swapped
+15,True,2,True,158,tir_tuv_swapped

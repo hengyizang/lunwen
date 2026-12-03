@@ -1,0 +1,76 @@
+{
+  "DB1": {
+    "common_test_origins": 3569,
+    "horizons": {
+      "1": {
+        "physical_horizon_seconds": 0.05,
+        "test_windows": 3600,
+        "train_windows": 16671,
+        "validation_windows": 3600
+      },
+      "32": {
+        "physical_horizon_seconds": 1.6,
+        "test_windows": 3569,
+        "train_windows": 16640,
+        "validation_windows": 3569
+      },
+      "8": {
+        "physical_horizon_seconds": 0.4,
+        "test_windows": 3593,
+        "train_windows": 16664,
+        "validation_windows": 3593
+      }
+    },
+    "point_split": {
+      "test": 3600,
+      "train": 16799,
+      "validation": 3600
+    },
+    "timeline_points": 23999
+  },
+  "DB2": {
+    "common_test_origins": 117,
+    "horizons": {
+      "1": {
+        "physical_horizon_seconds": 600.0,
+        "test_windows": 148,
+        "train_windows": 560,
+        "validation_windows": 148
+      },
+      "32": {
+        "physical_horizon_seconds": 19200.0,
+        "test_windows": 117,
+        "train_windows": 529,
+        "validation_windows": 117
+      },
+      "8": {
+        "physical_horizon_seconds": 4800.0,
+        "test_windows": 141,
+        "train_windows": 553,
+        "validation_windows": 141
+      }
+    },
+    "point_split": {
+      "test": 148,
+      "train": 688,
+      "validation": 148
+    },
+    "timeline_points": 984
+  },
+  "checks": {
+    "DB1": {
+      "1": true,
+      "32": true,
+      "8": true,
+      "common": true
+    },
+    "DB2": {
+      "1": true,
+      "32": true,
+      "8": true,
+      "common": true
+    }
+  },
+  "lookback_steps": 128,
+  "status": "PASS"
+}

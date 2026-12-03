@@ -1,0 +1,43 @@
+{
+  "dataset": "ICRA 2026 LRC Arena Dataset",
+  "doi": "10.5281/zenodo.23002951",
+  "depositor_publication_date": "2026-09-27",
+  "zenodo_record_created": "2026-10-13T20:00:40.410122+00:00",
+  "version_index": 1,
+  "explicit_version_string": null,
+  "license": "cc-by-4.0",
+  "platform_file_total_bytes": 5169464756,
+  "archives": {
+    "lrc2.zip": {
+      "archive_bytes": 2578911346,
+      "platform_checksum": "md5:a27f16682be1173ad3afe907019b4c36",
+      "members": 3,
+      "sum_uncompressed_member_bytes": 14701342974
+    },
+    "lrc1.zip": {
+      "archive_bytes": 2353042433,
+      "platform_checksum": "md5:0a2720e4c7ff5a48facec5c294a55093",
+      "members": 3,
+      "sum_uncompressed_member_bytes": 13440676094
+    },
+    "poindcloudofLRC2026arena.zip": {
+      "archive_bytes": 237510977,
+      "platform_checksum": "md5:4ed60a76aa119ceaba79e1f00ddf0072",
+      "members": 3,
+      "sum_uncompressed_member_bytes": 262971982
+    }
+  },
+  "lrc1_messages": 1083238,
+  "lrc2_messages": 1184864,
+  "lrc1_duration_seconds": 392.259675564,
+  "lrc2_duration_seconds": 428.960430045,
+  "continuous_ground_truth_trajectory": false,
+  "representative_subset": {
+    "source_member": "day3_lanes123.pcd",
+    "source_points": 6087452,
+    "retained_points": 100,
+    "record_bytes_per_point": 16,
+    "path": "raw/representative/day3_lanes123_first100.pcd",
+    "sha256": "1f27266a808c26beee3ab5bd8288b64833ba60337f5132b2a9888547da71753d"
+  }
+}

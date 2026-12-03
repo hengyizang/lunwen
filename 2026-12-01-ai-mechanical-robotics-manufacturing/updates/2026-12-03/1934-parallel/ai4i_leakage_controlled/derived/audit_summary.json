@@ -1,0 +1,77 @@
+{
+  "dataset_rows": 10000,
+  "dataset_columns": 14,
+  "csv_bytes": 513889,
+  "csv_sha256": "1d05d66d8c7a5e5210a8917e9278194a79923693dc03e04a14b3bcdd5a55d674",
+  "process_temperature_lag1_correlation": 0.9985495645440857,
+  "air_temperature_lag1_correlation": 0.9994169352540025,
+  "split_audit": [
+    {
+      "protocol": "chrono",
+      "train_windows": 6993,
+      "validation_windows": 1488,
+      "test_windows": 1489,
+      "train_validation_shared_records": 0,
+      "train_test_shared_records": 0,
+      "validation_test_shared_records": 0,
+      "test_windows_sharing_any_record_with_train": 0,
+      "test_target_first": 8511,
+      "test_target_last": 9999
+    },
+    {
+      "protocol": "random",
+      "train_windows": 6993,
+      "validation_windows": 1498,
+      "test_windows": 1499,
+      "train_validation_shared_records": 8383,
+      "train_test_shared_records": 8380,
+      "validation_test_shared_records": 6993,
+      "test_windows_sharing_any_record_with_train": 1499,
+      "test_target_first": 12,
+      "test_target_last": 9997
+    }
+  ],
+  "independent_linear_window_reproduction": {
+    "random": {
+      "mae_K": 0.602423433188216,
+      "rmse_K": 0.7385649189566456,
+      "r2": 0.7444860770044718
+    },
+    "chronological_purged": {
+      "mae_K": 0.4264145255763894,
+      "rmse_K": 0.520965736708601,
+      "r2": 0.5295839901097864
+    }
+  },
+  "comparison_to_publisher_lr": {
+    "random": {
+      "mae_K": 0.602423433188216,
+      "rmse_K": 0.7385649189566456,
+      "r2": 0.7444860770044719,
+      "absolute_delta": {
+        "mae_K": 0.0,
+        "rmse_K": 0.0,
+        "r2": 1.1102230246251565e-16
+      }
+    },
+    "chronological_purged": {
+      "mae_K": 0.4264145255763902,
+      "rmse_K": 0.5209657367086017,
+      "r2": 0.5295839901097852,
+      "absolute_delta": {
+        "mae_K": 7.771561172376096e-16,
+        "rmse_K": 6.661338147750939e-16,
+        "r2": 1.2212453270876722e-15
+      }
+    }
+  },
+  "paper_summary_file_sha256": "f9d1740dfe92ce08e4a8da490f27fd78b7b3ed671ae80367ba2644a044e0e2bd",
+  "paper_result_sections": [
+    "ar_chrono",
+    "ar_random",
+    "exo_chrono",
+    "exo_random",
+    "sens_T",
+    "sens_h"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "field_semantics_audit": "All preview weighted-result pairs sum to 1 within 1e-6; in this fixed payload they behave as normalized weighted shares, not unnormalized vote sums.",
+  "instruction_votes_in_preview": 494,
+  "models_in_preview": {
+    "Cosmos 3 Nano": 1,
+    "Cosmos 3 Super": 1,
+    "Dreamina Seedance 2.5": 1,
+    "FLUX 3 Video": 1,
+    "Gemini Omni 1.1 Flash": 1,
+    "Grok Imagine Video 1.5": 1,
+    "HappyHorse 1.0": 1,
+    "HiDream O1 Video": 1,
+    "Kling VIDEO 4.0": 1,
+    "LingBot-Video": 1,
+    "MiniMax H3": 1,
+    "MiniMax H3 Max": 1,
+    "Vidu Q4": 1,
+    "Wan 3.0": 13
+  },
+  "physics_votes_in_preview": 374,
+  "privacy": "Individual demographics, timestamps and userScore values were processed in memory but intentionally excluded from the redistributed subset.",
+  "source_content_canonical_sha256": "4036ae79dda28ed3590128aae2bfcd5e4fb01838117549aa7d66693dc6c98e16",
+  "source_payload_bytes": 201840,
+  "source_payload_sha256": "74d92c7f9699b36ab8f68e2c40d5c05f4a274981f655998369f08f7c6765605e",
+  "source_rows_returned": 13,
+  "source_truncated": true,
+  "source_url": "https://datasets-server.huggingface.co/first-rows?dataset=Rapidata%2Fimage-to-video-robot-manipulation-human-feedback-benchmark&config=default&split=train",
+  "weighted_pair_sum_failures_at_1e-6": 0
+}

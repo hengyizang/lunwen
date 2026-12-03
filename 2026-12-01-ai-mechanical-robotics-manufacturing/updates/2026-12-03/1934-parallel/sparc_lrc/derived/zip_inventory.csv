@@ -1,0 +1,10 @@
+archive,path,method,crc32,compressed_bytes,uncompressed_bytes,local_header_offset
+lrc2.zip,lrc2/,0,00000000,0,0,0
+lrc2.zip,lrc2/lrc2_0.db3,8,b608d14a,2578910164,14701338624,67
+lrc2.zip,lrc2/metadata.yaml,8,a29ecb30,592,4350,2578910352
+lrc1.zip,lrc1/,0,00000000,0,0,0
+lrc1.zip,lrc1/lrc1_0.db3,8,4d3cdad6,2353041252,13440671744,67
+lrc1.zip,lrc1/metadata.yaml,8,dfcbe9a8,591,4350,2353041440
+poindcloudofLRC2026arena.zip,day3_lanes123.pcd,8,ec60043b,88220245,97399418,0
+poindcloudofLRC2026arena.zip,day3_lanes456.pcd,8,245e9ead,86059579,95892762,88220340
+poindcloudofLRC2026arena.zip,day1_6lanes.pcd,8,d53ab800,63230565,69679802,174280014

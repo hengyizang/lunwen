@@ -1,0 +1,7 @@
+dataset_id,field,old_value,new_value,evidence
+D90,paper_id,P82,P82|P98,新论文直接使用AI4I 2020的全部10000行
+D90,relationship_zh,2020旧合成数据新配2026-12-01 RAFS-FL论文；不是新数据或真实多设备实验,2020旧合成数据分别配2026-12-01 RAFS-FL分类论文与2026-11-18温度预测论文；不是新数据或真实多设备实验,MDPI全文第3.1节和UCI官方页
+D90,ai_model_zh,RAFS-FL MLP、FedAvg、FedAdam、OortLike及五项消融,RAFS-FL MLP/FedAvg/FedAdam/OortLike及五项消融；LSTM、GRU、CNN-LSTM、CNN-LSTM-Att与持久性/LR/RF/MLP,MDPI全文第3.4节
+D90,tested_protocol_or_result_zh,RAFS-FL测试Macro-F1 0.634、fault F1 0.311、recall 0.544、ROC-AUC 0.886；单次运行、无显著性，固定实现未公开。,"RAFS-FL测试Macro-F1 0.634、fault F1 0.311、recall 0.544、ROC-AUC 0.886。温度软测中CNN-LSTM-Att的R²从随机窗口0.899±0.006降至顺序purge 0.305±0.089；顺序10步LR为MAE 0.426 K、R² 0.530；自回归设定中1–30记录跨度无深度模型超过持久性。",MDPI全文摘要/结果与出版方summary.txt
+D90,evidence_type_zh,UCI完整小型原件、开放论文全文、独立标签/相邻行/固定RF烟测审计,UCI完整小型原件、开放论文全文、出版方代码与结果；独立标签/相邻行/RF及温度窗口交集与LR复现审计,File S1与本包audit_ai4i.py
+D90,ai_evidence_url,https://doi.org/10.37965/jdmd.2026.1716,https://doi.org/10.37965/jdmd.2026.1716 | https://doi.org/10.3390/machines14111375,两篇实验论文DOI

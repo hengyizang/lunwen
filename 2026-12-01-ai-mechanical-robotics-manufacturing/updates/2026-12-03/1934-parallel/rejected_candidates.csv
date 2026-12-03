@@ -1,0 +1,3 @@
+candidate,public_url,decision,reason
+Quantum-Enhanced Machine Learning for Industrial Wafer Failure Detection,https://doi.org/10.1371/journal.pone.0361400,暂缓,"SECOM旧数据配2026新论文；公开全文的模型/样本/训测协议数字互相难以对齐，未公开代码或split manifest，且测试集类别平衡与“SMOTE仅用于训练”的描述不相容，不足以成为主清单高信任增量。"
+Anomaly detection on multivariate time series using normalizing flows,https://doi.org/10.17632/hfjpr65wjm.1,暂缓,"Mendeley v1于2026-11-16公开且为CC BY 4.0，但未找到可公开核对的论文全文/手稿与完整AI评测协议；仅凭数据页描述不能满足主清单实验证据门槛。"

@@ -1,0 +1,7 @@
+dataset,protocol,horizon_steps,physical_horizon,observed_lowest_method,mae,unit,temporal_95pct_ci,interpretation
+DB1,primary chronological 0Nm_Normal,1,0.05 s,LSTM,0.0202,g,0.0197-0.0208,"observed lowest; supervised intervals overlap"
+DB1,primary chronological 0Nm_Normal,8,0.40 s,TimeMixer,0.0283,g,0.0275-0.0291,"observed lowest; supervised intervals overlap"
+DB1,primary chronological 0Nm_Normal,32,1.60 s,iTransformer,0.0290,g,0.0283-0.0298,"observed lowest; supervised intervals overlap"
+DB2,primary chronological 2nd_test Bearing 1,1,10 min,persistence,0.00788,dataset acceleration unit,0.00556-0.01056,"simple/statistical/zero-shot leading intervals overlap"
+DB2,primary chronological 2nd_test Bearing 1,8,1.33 h,persistence,0.01491,dataset acceleration unit,0.01030-0.01948,"simple/statistical/zero-shot leading intervals overlap"
+DB2,primary chronological 2nd_test Bearing 1,32,5.33 h,drift,0.02948,dataset acceleration unit,0.01642-0.04675,"simple/statistical/zero-shot leading intervals overlap"

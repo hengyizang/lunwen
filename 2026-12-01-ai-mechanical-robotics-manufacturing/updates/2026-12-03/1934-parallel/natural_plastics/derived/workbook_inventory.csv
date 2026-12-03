@@ -1,0 +1,7 @@
+sheet,data_rows,complete_composition_rows,incomplete_composition_rows,columns,composition_fields,unique_compositions,duplicate_composition_rows,max_composition_repeat
+Design_Space_Train,286,286,0,6,4,286,0,1
+Design_Space_Test,35,35,0,6,4,35,0,1
+Active_Learning_Train,163,163,0,14,4,154,9,2
+Active_Learning_Test,15,15,0,14,4,15,0,1
+DS_Model_Expansion,90,90,0,7,5,90,0,1
+AL_Model_Expansion,48,43,5,15,5,43,0,1

@@ -1,0 +1,5 @@
+model,task,correct,total,derived_fraction,qualification
+Bayesian_GMM,binary,25,25,1.0,"thresholded mean class probability across 100 repeated splits; not per-run accuracy"
+Bayesian_GMM,three_class,25,25,1.0,"thresholded mean class probability across 100 repeated splits; posterior dispersion is large for damaged classes"
+logistic_regression,binary,22,25,0.88,"derived from publisher Table 1 mean probabilities"
+softmax_regression,three_class,20,25,0.80,"derived from publisher Table 1 mean probabilities"

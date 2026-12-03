@@ -1,0 +1,5 @@
+record_id,field,old_value,new_value,evidence,reason
+D88,version_release_date,2026-12-01,2026-12-02,https://zenodo.org/records/24715011,Landing page Published与technical metadata Created分列
+D110,version_release_date,2026-09-29,2026-10-08,https://zenodo.org/records/23046466,Depositor publication_date与固定记录created分列
+D90,paper_id,P82,P82|P98,https://doi.org/10.3390/machines14111375,新论文直接使用AI4I 2020全部10000行
+D90,relationship_zh,2020旧合成数据只绑定RAFS-FL分类论文,2020旧合成数据分别绑定RAFS-FL分类与温度预测论文,https://doi.org/10.3390/machines14111375,论文日期不覆盖数据发布日期

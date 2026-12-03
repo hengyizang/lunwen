@@ -1,0 +1,6 @@
+record_id,field_group,official_evidence_url,decision
+D38,"version,scale,license,reproduction",https://data.mendeley.com/datasets/cfjzswfv8j/1,"retain current core wording"
+D66,"case/demo count,test boundary,license",https://huggingface.co/datasets/JGuo666/RoboInF-4K,"retain corrected 4242 cases/3381 labeled demonstrations wording"
+D108/P95,"first data date,case count,paper issue date",https://www.sciencedirect.com/science/article/pii/S305058522600025X,"retain; December is issue month, not inferred first-public date"
+D109/P96,"dataset scale,paper title/arXiv date",https://arxiv.org/abs/2602.13347v1,"retain current separation of old data/new paper/HF revision"
+P97,"title,DOI,publisher date,reported metrics",https://www.mdpi.com/2075-1702/14/11/1381,"retain 2026-11-19 and current limitations"
