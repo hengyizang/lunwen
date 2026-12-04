@@ -1,0 +1,151 @@
+                                               Behavioural biometric teleoperation dataset
+This document is the manifest for the dataset. It ships beside the dump and is the only companion file: page 1 describes the recordings and the
+task suite, page 2 lists every column of the frame, every channel and the checksums.
+
+
+8                                    5                                    8                                320                                  2 898 881
+operators in the cohort              days per operator                    tasks per operator and day       recordings, 40 per task              telemetry frames
+
+50 Hz                                16.4 h                               151 s                            84                                   2.37 GB
+sampling, 20 ms steps                active teleoperation                 median recording                 columns per frame                    SQL dump size
+
+40                                   1–63 days                            2–64 days                        4–79 days                            Stretch 3
+visits, one operator on one          between consecutive study            D2 to D4, training to test       D1 to D5 of one operator             Hello Robot, one unit
+day                                  days
+
+Signal groups. The dump records 46 robot columns and 20 gamepad columns per frame. Models are fitted on actuator 43 (41 of those robot
+columns plus two command-tracking residuals), controller 20 (the gamepad), both 63. Five recorded robot columns are unused (odometry pose
+and constant wheel positions). Page 2 lists every channel by name, with the sets it feeds.
+
+                                                             66 recorded; 63 modelled
+
+
+                                                      46                                                     20                           8            7                3
+                                                   robot                                                   gamepad                       host         state             id
+
+
+                                                                            81 per-frame fields
+
+
+
+The eight recorded tasks. Every operator performed all eight on each of five days, in the order T1 to T8 with one exception: T3 of P008 on day 5
+was recorded last. Every task ends by driving back to the home waypoint. T1–T4 are the structured block: the path is prescribed. T5–T8 are the
+random block: the operator chooses the order and the route. The workspace is a 68 cm × 60 cm desk with a cube zone at each corner, an empty
+centre zone, and four floor waypoints.
+
+
+
+
+T1 Primitive block                             T2 Point navigation                          T3 Arm hover                                T4 Camera look
+Each actuator driven to both limits in         Two laps of the four waypoints, pausing      Hover over zones A, B and C without         Aim the head camera at one cube from
+turn.                                          at each.                                     contact, from waypoints P1, P2 and          each waypoint.
+                                                                                            P4.
+
+
+
+
+T5 Stack cubes                                 T6 Flip cubes                                T7 Rotate cubes                             T8 Free exploration
+Move two chosen cubes to the centre            Invert every cube in place, then drive       Move every cube one zone around the         Unconstrained, about five minutes.
+zone.                                          back to the home waypoint.                   desk.
+
+
+Per task and per day. The suite is fully balanced: every operator recorded every task on every day, so each task has the same number of
+recordings and each day the same number. The random block runs longer and varies more between operators than the structured block, and
+day 1 runs longest of all because operators were still learning the controls.
+
+                        STRUCTURED BLOCK                             RANDOM BLOCK
+                                                                                                                  PER DAY
+                              rec.   med. s       h        frames         rec.   med. s      h    frames
+                                                                                                                            D1    D2      D3    D4    D5
+                        T1     40        148    2.0         353 k    T5     40      108    1.6     284 k
+                                                                                                                  hours     4.6   3.2     3.0   2.8   2.7
+                        T2     40        156    2.0         344 k    T6     40      188    2.4     431 k
+                                                                                                                  rec.      64     64      64    64    64
+                        T3     40        122    1.5         261 k    T7     40      214    2.7     488 k
+                                                                                                                  oper.       8     8       8     8     8
+                        T4     40        116    1.5         264 k    T8     40      234    2.6     474 k
+
+
+
+
+Robot-side telemetry from a Hello Robot Stretch 3 under gamepad teleoperation.                                                       doi.org/10.5281/zenodo.20789999 1/2
+                                                                  The manifest in full
+                                   Every column of the frame, every channel, and the checksums that identify the dump.
+
+Provenance what this file describes, and when it was written
+title            Biometric Behavioural Study evaluations
+input            behavioural_authentication_dataset.sql
+sql_size         2 374 853 082 bytes (2.37 GB)
+sql_sha256       9e59436222b49c1746090425fcc477305366c6fe5b252927d390fa9f5fda03ed
+generated_at     2026-10-03T06:16:39Z
+
+Contents what the dump holds
+
+operators                    8                              the eight task keys, 40 recordings each
+recordings                320                               1_primitive_block           5_stack_cubes
+telemetry frames   2 898 881                                2_point_nav                 6_flip_cubes
+recording days   1, 2, 3, 4, 5                              3_arm_hover                 7_move_all_cubes
+tasks                        8                              4_camera_look               8_free_explore
+operator codes in the dump P001–P005, P008, P010, P011
+The sessions table holds one row per recording; a visit is one operator on one day. Two frames of one recording fall outside its start and end time and are dropped
+by the loader. Each operator’s timestamps are shifted back by a private whole number of days: order, time of day and intervals within one operator are kept, calendar
+dates are not. Account creation and edit times are empty.
+
+
+Channel groups named sets a model can be fitted on
+actuator 43 channels (41 of 46 recorded robot + 2 residuals) controller 20 channels (gamepad) both 63 channels            actuator_dynamic 35 channels
+
+
+Every channel grouped by subsystem, with the sets each one feeds
+A actuator   C controller   D actuator_dynamic   – recorded, never modelled
+
+
+
+
+Drive wheels                                               IMU base                                               Odometry / commanded velocity
+left_wheel_pos –                                           imu_gyro_x AD                                          odom_x –
+left_wheel_vel AD                                          imu_gyro_y AD                                          odom_y –
+left_wheel_effort AD                                       imu_gyro_z AD                                          odom_theta –
+right_wheel_pos –                                          imu_accel_x AD                                         odom_x_vel AD
+right_wheel_vel AD                                         imu_accel_y AD                                         odom_theta_vel AD
+right_wheel_effort AD                                      imu_accel_z AD                                         cmd_vel_x AD
+                                                                                                                  cmd_vel_theta AD
+
+Gamepad (ROS Joy)                                          Head
+Gamepad axes                                               head_pan_pos A                                         IMU wrist
+gamepad_axis_0 C                                           head_pan_vel AD                                        imu_wrist_accel_x AD
+gamepad_axis_1 C                                           head_pan_effort AD                                     imu_wrist_accel_y AD
+gamepad_axis_2 C                                           head_tilt_pos A                                        imu_wrist_accel_z AD
+gamepad_axis_3 C                                           head_tilt_vel AD
+gamepad_axis_4 C                                           head_tilt_effort AD
+gamepad_axis_5 C                                                                                                  Lift / arm
+Gamepad buttons                                                                                                   lift_pos A
+gamepad_button_0 C
+                                                           Wrist / gripper                                        lift_vel AD
+gamepad_button_1 C                                         wrist_yaw_pos A                                        lift_effort AD
+gamepad_button_2 C                                         wrist_yaw_vel AD                                       arm_pos A
+gamepad_button_3 C                                         wrist_yaw_effort AD                                    arm_vel AD
+gamepad_button_4 C                                         wrist_pitch_pos A                                      arm_effort AD
+gamepad_button_5 C                                         wrist_pitch_vel AD
+gamepad_button_6 C                                         wrist_pitch_effort AD
+                                                           wrist_roll_pos A                                       Power / host / sampling (usually ignore
+gamepad_button_7 C
+                                                           wrist_roll_vel AD                                      for ID)
+gamepad_button_8 C
+gamepad_button_9 C                                         wrist_roll_effort AD                                   battery_voltage –
+gamepad_button_10 C                                        gripper_pos A                                          battery_current –
+gamepad_button_11 C                                        gripper_vel AD                                         host_cpu_percent –
+gamepad_button_12 C                                        gripper_effort AD                                      host_mem_used_mb –
+gamepad_button_13 C                                                                                               host_mem_avail_mb –
+                                                                                                                  host_disk_free_gb –
+                                                           derived residuals                                      host_disk_total_gb –
+                                                           residual_vel_x AD                                      poll_rate –
+                                                           = cmd_vel_x - odom_x_vel
+                                                           residual_vel_theta AD
+                                                           = cmd_vel_theta - odom_theta_vel
+
+
+
+
+Robot-side telemetry from a Hello Robot Stretch 3 under gamepad teleoperation.                                               doi.org/10.5281/zenodo.20789999 2/2
+

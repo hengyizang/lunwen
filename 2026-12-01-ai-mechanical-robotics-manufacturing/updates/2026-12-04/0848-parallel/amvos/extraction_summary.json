@@ -1,0 +1,36 @@
+{
+  "source": "https://doi.org/10.7910/DVN/5GSQTS",
+  "source_version": "1.0",
+  "source_file": "AMVOS.zip",
+  "source_bytes": 31684071,
+  "source_md5": "8576fc6b89f8921642fc9ef007af1ee2",
+  "source_sha256": "a41462f55e9195adaab106d104ef19339129c4fe6d18fa51ce7244f83908212f",
+  "license": "CC0-1.0",
+  "subsetting_rule": "lexicographically/numerically first complete segment for every process and split; all 10 original JPG frames and 10 original PNG masks retained",
+  "selected_segments": {
+    "LHWDED": {
+      "train": "0",
+      "test": "0"
+    },
+    "PAW": {
+      "train": "0",
+      "test": "0"
+    },
+    "TIG": {
+      "train": "0",
+      "test": "0"
+    },
+    "irPOLYMER": {
+      "train": "0",
+      "test": "0"
+    },
+    "visPOLYMER": {
+      "train": "0",
+      "test": "0"
+    }
+  },
+  "selected_files": 200,
+  "selected_bytes": 3142926,
+  "archive_entries": 4031,
+  "payload_files_without_macos_metadata": 1800
+}

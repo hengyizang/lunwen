@@ -1,0 +1,39 @@
+
+================ Ho A
+1. 198 ca x 25 = 4950 vi tri; co nhan 4950 (100.0%), khong co vet (che) 0 (0.0%), trong do pad z=100: 63 (1.3%); footprint 1495 (30.2% tong, 30.2% diem co nhan); vi tri trong bong thanh 2308; so ca co it nhat 1 vi tri thieu: 0
+2. Max(APE) moi diem 15.0% tai DA_199 x=4.00 nhan 44.12 du doan 50.73 sai so 6.61 mm, footprint=False; Max(APE) tren footprint 8.7% tai DA_199 x=15.50 nhan 46.38 sai so 4.05 mm; sai so mm lon nhat footprint 6.93 tai DA_139 x=15.50 nhan 98.00; sai so mm lon nhat moi diem 8.89
+3. h0.5 vs h0.25: 198 ca, 1495 diem footprint chung; |dz| TB theo diem 2.01 mm, TB theo ca 1.98, trung vi ca 1.74, p90 ca 3.72; lech co dau TB +0.36 mm, ti le ca h0.25 cao hon 61%; t_bridge lech TB -4.0% (|.| TB 4.1%); c_top<=20: 49 ca |dz| 1.87, c_top>20: 149 ca |dz| 2.01
+5-6. San nua o va rho cua ensemble (25,25):
+   20 ca cu: 20 ca, 144 diem; san TB 0.92 mm [0.59, 1.30], trung vi 0.25, p90 2.75, RMS 1.79; ensemble MAE 0.83; rho 0.90 [0.65, 1.23], can tren 1 phia 95% 1.17, P(rho<=1) 0.77, P(rho<=1.1) 0.90, P(rho<=1.25) 0.98; hieu -0.09 [-0.34, +0.18]
+   ca moi: 20 ca, 150 diem; san TB 0.91 mm [0.61, 1.23], trung vi 0.25, p90 3.62, RMS 1.66; ensemble MAE 0.60; rho 0.65 [0.49, 0.83], can tren 1 phia 95% 0.80, P(rho<=1) 1.00, P(rho<=1.1) 1.00, P(rho<=1.25) 1.00; hieu -0.32 [-0.54, -0.12]
+   tat ca: 40 ca, 294 diem; san TB 0.92 mm [0.69, 1.16], trung vi 0.25, p90 3.00, RMS 1.72; ensemble MAE 0.71; rho 0.78 [0.62, 0.97], can tren 1 phia 95% 0.94, P(rho<=1) 0.99, P(rho<=1.1) 1.00, P(rho<=1.25) 1.00; hieu -0.21 [-0.38, -0.03]
+   Dich nguyen o (0.25 mm, bac thang vanh giu nguyen) tren 20 ca, 144 diem chung: nguyen o TB 0.28 mm (trung vi 0.25, p90 0.38) so voi nua o TB 0.92 mm (trung vi 0.25, p90 2.75); ti so nguyen/nua 0.30 [0.21, 0.46]
+   theo ca (nua o | nguyen o): 000:1.02|0.21, 002:0.05|0.25, 020:1.35|0.26, 021:0.11|0.38, 039:0.04|0.27, 040:1.00|0.45, 058:0.98|0.30, 060:1.97|0.29, 077:1.05|0.33, 080:0.15|0.25, 096:0.82|0.25, 100:0.28|0.28, 116:0.14|0.25, 120:1.83|0.28, 135:0.23|0.25, 140:0.80|0.11, 154:0.88|0.25, 160:0.93|0.23, 173:3.50|0.28, 180:1.29|0.37
+4. Do nhay tron cua ensemble voi c_top-0.125 mm: |dz| TB 0.156 mm tren footprint, 0.147 mm tren diem san (p90 0.215, max 0.301); voi 0.25 mm: 0.293 mm
+7. h0.25 vs h0.125:
+   DA_020 (D 18.0, c_top 28.5, s 37.0): 9 diem, |dz| TB 1.19 mm, co dau -1.07, max 2.87; san nua o cua ca 1.35; t_bridge 3.035 -> 3.022 (-0.41%)
+   DA_040 (D 24.0, c_top 18.0, s 38.5): 5 diem, |dz| TB 1.10 mm, co dau -1.10, max 2.75; san nua o cua ca 1.00; t_bridge 2.760 -> 2.735 (-0.91%)
+   DA_058 (D 17.5, c_top 20.0, s 42.5): 7 diem, |dz| TB 0.79 mm, co dau -0.34, max 2.00; san nua o cua ca 0.98; t_bridge 3.360 -> 3.347 (-0.37%)
+   DA_060 (D 20.5, c_top 15.5, s 44.0): 7 diem, |dz| TB 1.28 mm, co dau -1.27, max 4.44; san nua o cua ca 1.97; t_bridge 3.410 -> 3.410 (+0.00%)
+   DA_100 (D 20.5, c_top 22.5, s 55.5): 9 diem, |dz| TB 0.07 mm, co dau -0.04, max 0.12; san nua o cua ca 0.28; t_bridge 4.145 -> 4.155 (+0.24%)
+   DA_154 (D 22.0, c_top 18.5, s 42.5): 7 diem, |dz| TB 0.23 mm, co dau -0.05, max 0.38; san nua o cua ca 0.88; t_bridge 3.260 -> 3.245 (-0.46%)
+8. Do nhay vat lieu (so voi HA_ cung hinh hoc; |dz| TB tren footprint chung, t_bridge):
+   Gc x2: 000: 0.06 mm (max 0.26, san ca 1.02), t_b x1.396; 021: 0.06 mm (max 0.12, san ca 0.11), t_b x1.407; 100: 0.00 mm (max 0.00, san ca 0.28), t_b x1.407; 140: 0.04 mm (max 0.12, san ca 0.80), t_b x1.408; 180: 0.01 mm (max 0.12, san ca 1.29), t_b x1.404
+   l = 1.0 mm: 000: 0.65 mm (max 0.88, san ca 1.02), t_b x0.837; 021: 0.04 mm (max 0.12, san ca 0.11), t_b x0.804; 100: 0.02 mm (max 0.12, san ca 0.28), t_b x0.819; 140: 0.20 mm (max 0.37, san ca 0.80), t_b x0.805; 180: 1.49 mm (max 3.50, san ca 1.29), t_b x0.861
+   nu = 0.20: 000: 0.10 mm (max 0.26, san ca 1.02), t_b x0.942; 021: 0.25 mm (max 0.25, san ca 0.11), t_b x0.947; 100: 0.03 mm (max 0.12, san ca 0.28), t_b x0.946; 140: 0.23 mm (max 0.37, san ca 0.80), t_b x0.946; 180: 0.16 mm (max 0.38, san ca 1.29), t_b x0.942
+
+================ Ho B
+1. 175 ca x 25 = 4375 vi tri; co nhan 2968 (67.8%), khong co vet (che) 1407 (32.2%), trong do pad z=100: 47 (1.1%); footprint 1134 (25.9% tong, 38.2% diem co nhan); vi tri trong bong thanh 2054; so ca co it nhat 1 vi tri thieu: 157
+2. Max(APE) moi diem 369.3% tai DB_062 x=88.33 nhan 4.00 du doan 18.77 sai so 14.77 mm, footprint=False; Max(APE) tren footprint 83.6% tai DB_062 x=84.50 nhan 11.38 sai so 9.51 mm; sai so mm lon nhat footprint 9.51 tai DB_062 x=84.50 nhan 11.38; sai so mm lon nhat moi diem 14.77
+3. h0.5 vs h0.25: 146 ca, 933 diem footprint chung; |dz| TB theo diem 1.36 mm, TB theo ca 1.33, trung vi ca 1.20, p90 ca 2.43; lech co dau TB -0.02 mm, ti le ca h0.25 cao hon 47%; t_bridge lech TB +1.7% (|.| TB 3.0%); c_top<=20: 31 ca |dz| 1.32, c_top>20: 115 ca |dz| 1.33
+5-6. San nua o va rho cua ensemble (25,25):
+   20 ca cu: 20 ca, 126 diem; san TB 0.78 mm [0.54, 1.09], trung vi 0.37, p90 1.81, RMS 1.45; ensemble MAE 0.81; rho 1.04 [0.73, 1.43], can tren 1 phia 95% 1.38, P(rho<=1) 0.38, P(rho<=1.1) 0.60, P(rho<=1.25) 0.86; hieu +0.03 [-0.27, +0.27]
+   ca moi: 20 ca, 127 diem; san TB 0.83 mm [0.57, 1.12], trung vi 0.50, p90 2.05, RMS 1.27; ensemble MAE 0.77; rho 0.92 [0.72, 1.25], can tren 1 phia 95% 1.18, P(rho<=1) 0.71, P(rho<=1.1) 0.89, P(rho<=1.25) 0.98; hieu -0.06 [-0.29, +0.16]
+   tat ca: 40 ca, 253 diem; san TB 0.81 mm [0.62, 1.01], trung vi 0.49, p90 2.00, RMS 1.36; ensemble MAE 0.79; rho 0.98 [0.79, 1.21], can tren 1 phia 95% 1.17, P(rho<=1) 0.57, P(rho<=1.1) 0.86, P(rho<=1.25) 0.99; hieu -0.02 [-0.20, +0.14]
+   Dich nguyen o (0.25 mm, bac thang vanh giu nguyen) tren 20 ca, 126 diem chung: nguyen o TB 0.25 mm (trung vi 0.25, p90 0.26) so voi nua o TB 0.78 mm (trung vi 0.37, p90 1.81); ti so nguyen/nua 0.32 [0.23, 0.46]
+   theo ca (nua o | nguyen o): 000:0.70|0.23, 001:4.07|0.44, 014:0.13|0.25, 015:2.44|0.27, 028:0.37|0.24, 029:0.90|0.25, 042:0.60|0.25, 044:1.11|0.25, 056:0.67|0.25, 058:0.07|0.25, 070:0.05|0.25, 072:1.64|0.21, 084:0.51|0.25, 086:0.14|0.23, 098:0.27|0.21, 100:1.73|0.25, 112:0.72|0.27, 114:0.77|0.21, 127:0.84|0.31, 130:0.25|0.23
+4. Do nhay tron cua ensemble voi c_top-0.125 mm: |dz| TB 0.134 mm tren footprint, 0.130 mm tren diem san (p90 0.154, max 0.281); voi 0.25 mm: 0.261 mm
+7. h0.25 vs h0.125:
+   DB_001 (D 23.5, c_top 19.0, s 30.5, dz 13.0): 2 diem, |dz| TB 2.07 mm, co dau +2.07, max 4.12; san nua o cua ca 4.07; t_bridge 2.170 -> 2.180 (+0.46%)
+   DB_029 (D 20.0, c_top 24.0, s 36.0, dz 15.0): 5 diem, |dz| TB 0.40 mm, co dau +0.23, max 0.57; san nua o cua ca 0.90; t_bridge 3.122 -> 3.110 (-0.40%)
+   DB_098 (D 19.5, c_top 35.0, s 47.5, dz 6.0): 7 diem, |dz| TB 0.12 mm, co dau -0.12, max 0.24; san nua o cua ca 0.27; t_bridge 3.720 -> 3.742 (+0.60%)

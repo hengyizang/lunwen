@@ -1,0 +1,13 @@
+candidate,domain,decision,reason
+AMVOS + SAM2-LoRA,智能制造,include D169/P163,正式论文+CC0 v1原始数据+实际分割实验；同build风险明示
+Robot40 v2,机器人,include D170/P164,开放全文+CC BY v2完整数据；v2无内容变化与随机行边界明示
+Noise-aware crack surrogate,机械,include D171/P165,完整nested GroupKFold实验工件；明确research artifact且v2+v3联合
+PerSiVal,机械,include D172/P166,正式论文+MIT DaRUS；顺序训练式伪CV作为主限制
+OpenNeoData/N0-Foundation,机器人,include D173/P167,重要固定大规模数据与实际NeoForce实验；gate、split和权重许可缺口明示
+RAM,机器人,include D174/P168,30B样本、形态隔离和10-seed实验；高FPR/合成标签边界明示
+Stretch 3 operator authentication,机器人,include D175/P169,双Zenodo可复现实验工件与真实机器人数据；无论文身份明示
+ALETHEIA,机电一体化,defer,数据固定版本、字节规模和明确许可缺失；具体入口仅GitHub
+MetroAT,机电一体化,exclude,配套论文无实际AI基准且数据页无具体许可
+Prompt-Free Metal Crack,智能制造,exclude,真正序列视频私有、代码不公开、公开SteelCrack无正式许可
+Open-Industry/Open3D-AD,智能制造,defer,15/20类与2400/3200点云冲突，归档门控且许可表述不一致
+Motor fusion fragility,机电一体化,defer,只有8页Zenodo PDF，无代码/结果工件且仅6个实体、identity-class强共线

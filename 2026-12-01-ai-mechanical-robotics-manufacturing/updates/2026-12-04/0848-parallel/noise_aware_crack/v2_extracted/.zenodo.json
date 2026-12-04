@@ -1,0 +1,24 @@
+{
+ "title": "Data and code for: A noise-aware criterion for neural network surrogates of corrosion-induced crack paths in the concrete cover (version 2)",
+ "upload_type": "dataset",
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "creators": [
+  {
+   "name": "Ho, Xuan Ba",
+   "affiliation": "University of Transport and Communications, Hanoi, Vietnam"
+  },
+  {
+   "name": "Nguyen, Tien The",
+   "affiliation": "University of Transport Technology, Hanoi, Vietnam"
+  }
+ ],
+ "keywords": [
+  "phase-field fracture",
+  "corrosion-induced cracking",
+  "neural network surrogate",
+  "perturbation floor",
+  "reinforced concrete"
+ ],
+ "description": "Labels, replicate-pair, whole-cell, mesh-refinement and material-sensitivity solutions, predictions and scripts for the paper. Version 2 corrects the pairing of the replicate solutions and adds 20 replicates per family, the whole-cell control, the h = 0.125 mm refinement, the material sensitivity and the nested cross-validation."
+}

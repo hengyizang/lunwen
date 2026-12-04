@@ -1,0 +1,14 @@
+== Ho A: 294 diem san, 40 ca
+  fold ngoai 0: rho vong trong 0.91 0.87 0.94 0.90 0.96 0.92 (33 ca san) -> tau 1.0, chon (25, 25)
+  fold ngoai 1: rho vong trong 0.83 0.83 0.88 0.87 0.80 0.84 (34 ca san) -> tau 1.0, chon (25, 25)
+  fold ngoai 2: rho vong trong 0.86 0.93 0.96 0.87 0.92 1.05 (32 ca san) -> tau 1.0, chon (25, 25)
+  fold ngoai 3: rho vong trong 0.81 0.81 0.94 0.83 0.82 1.03 (31 ca san) -> tau 1.0, chon (25, 25)
+  fold ngoai 4: rho vong trong 0.84 0.81 0.91 0.81 0.83 0.87 (30 ca san) -> tau 1.0, chon (25, 25)
+  nested: MAE footprint 0.65 mm (khong nested (25,25): 0.65); tren diem san 0.71; rho nested 0.78 [0.62, 0.96], can tren 1 phia 0.93
+== Ho B: 253 diem san, 40 ca
+  fold ngoai 0: rho vong trong 1.33 1.38 1.37 1.16 1.17 1.27 (31 ca san) -> tau 1.2, chon (50, 50, 50)
+  fold ngoai 1: rho vong trong 1.58 1.34 1.64 1.67 1.49 1.53 (29 ca san) -> tau 1.4, chon (50, 50)
+  fold ngoai 2: rho vong trong 1.16 1.18 1.28 1.26 1.07 1.23 (33 ca san) -> tau 1.1, chon (100, 100, 100)
+  fold ngoai 3: rho vong trong 1.08 1.22 1.37 1.25 1.17 1.10 (34 ca san) -> tau 1.1, chon (25, 25)
+  fold ngoai 4: rho vong trong 1.20 1.36 1.33 1.28 1.14 1.15 (33 ca san) -> tau 1.2, chon (100, 100, 100)
+  nested: MAE footprint 1.00 mm (khong nested (25,25): 0.95); tren diem san 0.85; rho nested 1.05 [0.85, 1.31], can tren 1 phia 1.26

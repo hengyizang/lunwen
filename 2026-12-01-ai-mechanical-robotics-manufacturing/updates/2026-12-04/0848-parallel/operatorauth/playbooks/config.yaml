@@ -1,0 +1,606 @@
+# Biometric Behavioural Study evaluations: the study configuration every notebook reads.
+# Editing a value changes the fingerprint of every result block that depends on it, so those
+# blocks are recomputed on the next run and the others are kept.
+
+study:
+  title: Biometric Behavioural Study evaluations
+  input: dataset/behavioural_authentication_dataset.sql
+  record_rate_ms: 20          # one telemetry frame every 20 ms (nominal 50 Hz)
+  window_ms: 2000             # the window every published number is computed on
+  stride_ms: 1000             # 50 % overlap between consecutive windows
+
+seed: 42                      # every seeded library call and every sampled bootstrap
+reject_rate: 0.05             # training-quantile threshold when no validation split exists;
+                              # reject gate of the shared (Lane A) models
+# operating_point acts in falsification.ipynb only; the algorithm notebooks freeze each threshold at the
+# validation EER point.
+operating_point: eer          # per-operator threshold frozen at the validation EER point
+target_far: 0.01              # used only when operating_point is target_far; falsification.ipynb only
+
+stats:
+  bootstrap_exact_max: 10     # percentile bootstrap over operators for the cohort macro: up to this many values
+                              # every distinct resample is enumerated with its multinomial weight (6435 for
+                              # eight operators), so the interval is exact and does not depend on the seed
+  bootstrap_users: 2000       # seeded draws above that size, and for the recording-clustered bootstrap
+  bootstrap_eer: 500          # bootstrap of the pooled EER over both score pools
+  alpha: 0.05
+  permutations: 2000          # recording-level permutation test of the identification claim
+
+# Day protocols. The invariant: the days the operating point is chosen on are never days
+# that are reported on.
+protocols:
+  d1d2_val_d3_test_d4d5:
+    label: Train D1-D2, freeze threshold on D3, report on D4-D5
+    slug: trainD1-D2_valD3_testD4-D5
+    train_days: [1, 2]
+    val_days: [3]
+    test_days: [4, 5]
+    kind: holdout
+  d1d3_val_d4_test_d5:
+    label: Train D1-D3, freeze threshold on D4, report on D5
+    slug: trainD1-D3_valD4_testD5
+    train_days: [1, 2, 3]
+    val_days: [4]
+    test_days: [5]
+    kind: holdout
+  d1d4_cv_test_d5:
+    label: Train D1-D4, threshold from inner GroupKFold over D1-D4, report on D5
+    slug: trainD1-D4cv_testD5
+    train_days: [1, 2, 3, 4]
+    val_days: []
+    test_days: [5]
+    kind: nested_group_cv
+    folds: 5
+primary_protocol: d1d2_val_d3_test_d4d5
+
+# Input groups. A preset is an explicit list of telemetry channels. Every channel is summarised
+# by five statistics per window (see feature_sets.stats5), so a preset with n channels gives
+# 5 n features. Residual channels (commanded minus executed base velocity) are appended when
+# the preset says so.
+presets:
+  # actuator reads 41 of the 46 recorded robot channels: every joint position, velocity and effort,
+  # the base and wrist IMU, the base velocities and commanded velocities, plus the two residuals.
+  # Left out: odom_x, odom_y, odom_theta (odometry frame positions, relative to where the robot
+  # started) and left_wheel_pos, right_wheel_pos (constant in all primary recordings).
+  actuator:
+    residuals: true
+    channels:
+      - odom_x_vel
+      - odom_theta_vel
+      - cmd_vel_x
+      - cmd_vel_theta
+      - imu_gyro_x
+      - imu_gyro_y
+      - imu_gyro_z
+      - imu_accel_x
+      - imu_accel_y
+      - imu_accel_z
+      - imu_wrist_accel_x
+      - imu_wrist_accel_y
+      - imu_wrist_accel_z
+      - lift_pos
+      - lift_vel
+      - lift_effort
+      - arm_pos
+      - arm_vel
+      - arm_effort
+      - head_pan_pos
+      - head_pan_vel
+      - head_pan_effort
+      - head_tilt_pos
+      - head_tilt_vel
+      - head_tilt_effort
+      - wrist_yaw_pos
+      - wrist_yaw_vel
+      - wrist_yaw_effort
+      - wrist_pitch_pos
+      - wrist_pitch_vel
+      - wrist_pitch_effort
+      - wrist_roll_pos
+      - wrist_roll_vel
+      - wrist_roll_effort
+      - gripper_pos
+      - gripper_vel
+      - gripper_effort
+      - left_wheel_vel
+      - left_wheel_effort
+      - right_wheel_vel
+      - right_wheel_effort
+  controller:
+    # the paper and the figures call this group the gamepad
+    residuals: false
+    channels:
+      - gamepad_axis_0
+      - gamepad_axis_1
+      - gamepad_axis_2
+      - gamepad_axis_3
+      - gamepad_axis_4
+      - gamepad_axis_5
+      - gamepad_button_0
+      - gamepad_button_1
+      - gamepad_button_2
+      - gamepad_button_3
+      - gamepad_button_4
+      - gamepad_button_5
+      - gamepad_button_6
+      - gamepad_button_7
+      - gamepad_button_8
+      - gamepad_button_9
+      - gamepad_button_10
+      - gamepad_button_11
+      - gamepad_button_12
+      - gamepad_button_13
+  both:
+    # The union of the two groups above: 41 + 20 channels plus the two residuals, 315 features.
+    residuals: true
+    channels:
+      - odom_x_vel
+      - odom_theta_vel
+      - cmd_vel_x
+      - cmd_vel_theta
+      - imu_gyro_x
+      - imu_gyro_y
+      - imu_gyro_z
+      - imu_accel_x
+      - imu_accel_y
+      - imu_accel_z
+      - imu_wrist_accel_x
+      - imu_wrist_accel_y
+      - imu_wrist_accel_z
+      - lift_pos
+      - lift_vel
+      - lift_effort
+      - arm_pos
+      - arm_vel
+      - arm_effort
+      - head_pan_pos
+      - head_pan_vel
+      - head_pan_effort
+      - head_tilt_pos
+      - head_tilt_vel
+      - head_tilt_effort
+      - wrist_yaw_pos
+      - wrist_yaw_vel
+      - wrist_yaw_effort
+      - wrist_pitch_pos
+      - wrist_pitch_vel
+      - wrist_pitch_effort
+      - wrist_roll_pos
+      - wrist_roll_vel
+      - wrist_roll_effort
+      - gripper_pos
+      - gripper_vel
+      - gripper_effort
+      - left_wheel_vel
+      - left_wheel_effort
+      - right_wheel_vel
+      - right_wheel_effort
+      - gamepad_axis_0
+      - gamepad_axis_1
+      - gamepad_axis_2
+      - gamepad_axis_3
+      - gamepad_axis_4
+      - gamepad_axis_5
+      - gamepad_button_0
+      - gamepad_button_1
+      - gamepad_button_2
+      - gamepad_button_3
+      - gamepad_button_4
+      - gamepad_button_5
+      - gamepad_button_6
+      - gamepad_button_7
+      - gamepad_button_8
+      - gamepad_button_9
+      - gamepad_button_10
+      - gamepad_button_11
+      - gamepad_button_12
+      - gamepad_button_13
+  actuator_dynamic:
+    # Ablation only (see ablation_presets): the actuator group without its eight joint positions,
+    # 33 of the 41 channels plus the two residuals.
+    residuals: true
+    channels:
+      - odom_x_vel
+      - odom_theta_vel
+      - cmd_vel_x
+      - cmd_vel_theta
+      - imu_gyro_x
+      - imu_gyro_y
+      - imu_gyro_z
+      - imu_accel_x
+      - imu_accel_y
+      - imu_accel_z
+      - imu_wrist_accel_x
+      - imu_wrist_accel_y
+      - imu_wrist_accel_z
+      - lift_vel
+      - lift_effort
+      - arm_vel
+      - arm_effort
+      - head_pan_vel
+      - head_pan_effort
+      - head_tilt_vel
+      - head_tilt_effort
+      - wrist_yaw_vel
+      - wrist_yaw_effort
+      - wrist_pitch_vel
+      - wrist_pitch_effort
+      - wrist_roll_vel
+      - wrist_roll_effort
+      - gripper_vel
+      - gripper_effort
+      - left_wheel_vel
+      - left_wheel_effort
+      - right_wheel_vel
+      - right_wheel_effort
+
+# Why each recorded robot channel is, or is not, read.
+channel_basis: >-
+  The dump records 46 robot-side channels per frame. The actuator group reads 41 of them: every
+  joint position, velocity and effort, the base and wrist IMU, and the base and commanded
+  velocities, plus two command-tracking residuals. The three odometry frame positions are relative
+  to where the robot started the recording and the two wheel positions never change. The joint
+  positions carry an operator-linked signal that survives the held-out days, most of it the
+  configuration the operator leaves the head camera and wrist in rather than motion inside the
+  window; the ablation row, the actuator group without its joint positions, reports that contrast.
+channel_notes:
+  odom_x: "excluded: odometry frame position, relative to where the robot started that recording"
+  odom_y: "excluded: as odom_x"
+  odom_theta: "excluded: as odom_x"
+  left_wheel_pos: "excluded: constant in all primary recordings"
+  right_wheel_pos: "excluded: constant in all primary recordings"
+  head_pan_pos: "included: the pose the camera is left in; the strongest cross-day operator signal among the positions"
+  head_tilt_pos: "included: as head_pan_pos"
+  wrist_yaw_pos: "included: varies little inside a recording; separates sessions more than operators, kept for completeness"
+  imu_wrist_accel_x: "included: wrist accelerometer, recorded in every frame"
+  imu_wrist_accel_y: "included: as imu_wrist_accel_x"
+  imu_wrist_accel_z: "included: as imu_wrist_accel_x"
+
+residual_pairs:               # [commanded, executed, name]
+  - [cmd_vel_x, odom_x_vel, residual_vel_x]
+  - [cmd_vel_theta, odom_theta_vel, residual_vel_theta]
+primary_presets: [actuator, controller, both]
+ablation_presets: [actuator_dynamic]      # run on the primary protocol only, reported as an ablation row
+
+# Window representations. stats5 is what every published number uses. The other two exist for
+# the representation test only.
+feature_sets:
+  stats5: [mean, std, min, max, range]
+  spectral5: [spec_centroid, spec_entropy, dom_freq, bandpow_0, bandpow_1]
+  rich18: [mean, std, min, max, rms, mad, skew, kurt, zcr, ptp, d2rms,
+           spec_centroid, spec_entropy, dom_freq, bandpow_0, bandpow_1, bandpow_2, bandpow_3]
+spectral:
+  sample_rate_hz: 50.0
+  bands_hz: [[0.0, 2.0], [2.0, 6.0], [6.0, 12.0], [12.0, 25.0]]
+
+# Feature-window length sweep on the primary protocol. Stride is half the window.
+window_sweep:
+  windows_ms: [1000, 3000, 5000, 10000, 20000, 30000, 60000]
+  stride_ratio: 0.5
+  algorithms: [gaussian_template, ocsvm, lof, random_forest, hist_gbdt]
+
+# Within-day decomposition (one-class algorithms, D1 and D2 only, the holdout is never read).
+within_day:
+  presets: [actuator, controller]
+  tasks_train: [1_primitive_block, 2_point_nav, 3_arm_hover, 4_camera_look]
+  tasks_val: [5_stack_cubes, 6_flip_cubes]
+  tasks_test: [7_move_all_cubes, 8_free_explore]
+  within_recording:           # C1: chronological split inside each D1 recording
+    train_frac: 0.5
+    val_frac: 0.2
+    purge_windows: 2          # windows dropped between segments so no raw sample is shared
+    min_windows: 20
+  skip_rules:                 # an operator is left out of a cell when its data is too thin
+    min_train_windows: 10
+  conditions:
+    C1_within_recording:
+      label: Within recording
+      day_shift: false
+      task_shift: false
+      kind: window
+    C2_within_day_cross_task:
+      label: Within day, cross task
+      day_shift: false
+      task_shift: true
+      train: {days: [1], tasks: tasks_train}
+      val: {days: [1], tasks: tasks_val}
+      test: {days: [1], tasks: tasks_test}
+    C3_cross_day_same_task:
+      label: Cross day, same task
+      day_shift: true
+      task_shift: false
+      train: {days: [1], tasks: tasks_train}
+      val: {days: [1], tasks: tasks_val}
+      test: {days: [2], tasks: tasks_train}
+    C4_cross_day_cross_task:
+      label: Cross day, cross task
+      day_shift: true
+      task_shift: true
+      train: {days: [1], tasks: tasks_train}
+      val: {days: [1], tasks: tasks_val}
+      test: {days: [2], tasks: tasks_test}
+  contrasts:
+    - {id: day_effect, a: C4_cross_day_cross_task, b: C2_within_day_cross_task}
+    - {id: task_effect, a: C4_cross_day_cross_task, b: C3_cross_day_same_task}
+    - {id: total_vs_ceiling, a: C4_cross_day_cross_task, b: C1_within_recording}
+
+# Representation test: two more window representations, actuator only, at the ceiling and the
+# fully shifted operating point. The stats5 cells are the within-day cells.
+representation:
+  preset: actuator
+  feature_sets: [spectral5, rich18]
+  conditions: [C1_within_recording, C4_cross_day_cross_task]
+
+# Two negative controls that must collapse the ceiling toward chance, and one diagnostic
+# (pose_level_removed) that is not expected to.
+controls:
+  preset: actuator
+  conditions: [C1_within_recording, C4_cross_day_cross_task]
+  kinds:
+    train_label_shuffle: operator labels permuted across training recordings only
+    channel_shift: every channel circularly shifted by an independent random offset before windowing
+    pose_level_removed: every channel centred on its own per-recording mean before windowing, so only variation inside the recording remains
+  collapsed_if_within: 0.02   # |EER - 0.5| below this counts as collapsed to chance
+
+# Supplementary day and task splits without a validation split (threshold from the training
+# quantile).
+supplementary_splits:
+  algorithms: [ocsvm, lof]
+  preset: actuator
+  splits:
+    cross_day_d1_d2: {train: {days: [1]}, test: {days: [2]}}
+    cross_day_d2_d1: {train: {days: [2]}, test: {days: [1]}}
+    cross_task_t1_d1d2_to_t78_d3:
+      train: {days: [1, 2], tasks: [1_primitive_block]}
+      test: {days: [3], tasks: [7_move_all_cubes, 8_free_explore]}
+
+# Behavioural drift: fit on one day, threshold on that day's held-out tasks, score every other day.
+# The within-day task lists are reused (train tasks 1-4, threshold on tasks 5-6, report on tasks 7-8),
+# so the diagonal is condition C2 and every off-diagonal cell is C4 for that pair of days. One
+# 5 x 5 macro-EER matrix per detector and operator.
+drift:
+  preset: actuator
+  algorithms: [gaussian_template, hst, isolation_forest, lof, ocsvm, sgd_ocsvm]
+  days: [1, 2, 3, 4, 5]
+
+# Three-cell falsification test of the negative verification result (decision rule fixed before the first run).
+falsification:
+  protocol: d1d2_val_d3_test_d4d5
+  presets: [both, actuator, controller]
+  reference: lof              # the published one-class LOF on stats5 is the reference cell
+  cells: [logreg_ovr_stats5, minirocket_ovr_raw, cnn_ovr_raw]
+  minirocket_kernels: 10000
+  cnn_epochs: 20
+  rule:
+    falsified_if_macro_eer_at_most: 0.15
+    strengthened_if_macro_eer_at_least: 0.30
+    strengthened_requires_ci_low_above: 0.15
+  planned_rule:               # the rule as first planned, before the first run; recorded, not applied
+    falsified_if_macro_eer_at_most: 0.15
+    falsified_requires_ci_high_below: 0.25
+    n_cells: 3
+  note: >-
+    The plan states the rule as "at most 15 % with the CI upper bound below 25 %" (planned_rule) and
+    names three cells; the rule coded here is the one the published test used (no CI-upper clause) and
+    the CNN cell was added as a fourth. Recorded, not silently aligned.
+
+decision_length:
+  block_sizes: [1, 2, 5, 10, 20, 30, 60]
+
+# The algorithms. kind decides the protocol a notebook uses: one_class trains one model per
+# operator (Lane B verification); shared trains one model over all operators (Lane A
+# identification). params are exactly the values passed to the model constructor.
+algorithms:
+  ocsvm:
+    title: One-Class SVM
+    short: OC-SVM
+    kind: one_class
+    family: Kernel boundary
+    summary: RBF one-class SVM on standardised windows; score is the signed distance to the boundary.
+    how_it_works: >-
+      Fits a boundary around the operator's own windows in a space warped by an RBF kernel, then
+      scores a new window by its signed distance to that boundary: positive inside, negative outside. It
+      makes no assumption about the shape of the operator's distribution, which is why it is the usual
+      first choice for one-class problems, but the kernel width is set from the data scale and the
+      boundary tightens as `nu` grows.
+    params: {nu: 0.05, kernel: rbf, gamma: scale}
+  lof:
+    title: Local Outlier Factor
+    short: LOF
+    kind: one_class
+    family: Instance-based density
+    summary: Density-based novelty score against the operator's own training windows.
+    how_it_works: >-
+      Compares how densely a window's neighbourhood is packed against how densely its neighbours'
+      neighbourhoods are packed. A window in a sparse pocket surrounded by dense training data scores low.
+      This catches operators whose windows form several separate clusters, which a single boundary would
+      have to enclose together with the empty space between them.
+    params: {n_neighbors: 20, contamination: 0.05}
+  isolation_forest:
+    title: Isolation Forest
+    short: IsoFrst
+    kind: one_class
+    family: Tree ensemble
+    summary: Random isolation trees; score is the average isolation depth.
+    how_it_works: >-
+      Builds random trees that split on random thresholds and measures how few splits it takes to
+      isolate a window. Anomalies sit apart and fall out of the tree early, so a short average path means
+      unusual. It needs no distance metric, so it is unbothered by the very different units of the
+      telemetry channels.
+    params: {n_estimators: 100, contamination: 0.05, random_state: 42}
+  sgd_ocsvm:
+    title: SGD One-Class SVM
+    short: SGD-OCS
+    kind: one_class
+    family: Kernel boundary (approximate RBF)
+    summary: Nystroem RBF map followed by a linear one-class SVM trained by SGD.
+    how_it_works: >-
+      The same idea as the one-class SVM, but the kernel is approximated once by a Nystroem map and
+      the boundary is then fitted by stochastic gradient descent in that fixed feature space. This trades a
+      little accuracy for a model that trains in linear time and scores with a single dot product, which is
+      what an on-robot deployment would need.
+    params: {nu: 0.05, n_components: 100, random_state: 42}
+  gaussian_template:
+    title: Gaussian template
+    short: G-Tmpl
+    kind: one_class
+    family: Gaussian density
+    summary: Per-operator multivariate Gaussian; score is the negative Mahalanobis distance.
+    how_it_works: >-
+      Summarises the operator as one multivariate Gaussian: a mean window and a covariance that
+      records how the channels vary together. A new window is scored by its Mahalanobis distance to that
+      mean, so directions in which the operator is consistent count for more than directions in which they
+      vary. It is the cheapest model here and the easiest to inspect.
+    params: {regularization: 1.0e-4}
+  hst:
+    title: Half-Space Trees
+    short: HalfSpc
+    kind: one_class
+    family: Tree ensemble (streaming)
+    summary: Streaming half-space trees (river); score is the negative anomaly mass.
+    how_it_works: >-
+      Half-space trees keep a running count of how many training windows fall into each cell of a
+      random binary partition of the space. A window landing in a thinly populated cell is anomalous. The
+      model learns one window at a time and never stores the training set, which is what makes it a
+      streaming detector.
+    params: {n_trees: 10, height: 8, window_size: 100, random_state: 42}
+    requires: river
+  logreg:
+    title: Softmax Logistic
+    short: SoftmaxLR
+    kind: shared
+    family: Linear
+    summary: Multinomial logistic regression on standardised windows.
+    how_it_works: >-
+      Fits one linear boundary per operator against all others and turns the distances into
+      probabilities that sum to one. The result is the simplest possible identity model: a weight for every
+      feature, readable directly. It is the baseline the others have to beat.
+    # tol 1e-8 makes lbfgs converge (about 1300 iterations) instead of stopping at the default 1e-4 after
+    # about 230, where the solution still depends on floating-point details of the machine.
+    params: {C: 1.0, max_iter: 20000, tol: 1.0e-8}
+  knn:
+    title: k-Nearest Neighbours
+    short: kNN
+    kind: shared
+    family: Instance-based
+    summary: Majority vote over the k nearest training windows.
+    how_it_works: >-
+      Stores every training window and identifies a new one by the majority label among its fifteen
+      nearest neighbours. It assumes nothing at all about the shape of the classes, so it is a direct
+      measure of whether operators occupy separable regions of the feature space.
+    params: {n_neighbors: 15}
+  random_forest:
+    title: Random Forest
+    short: RForest
+    kind: shared
+    family: Tree ensemble
+    summary: Bagged decision trees; class probability is the vote share.
+    how_it_works: >-
+      Grows three hundred decision trees on random subsets of the windows and features, and lets them
+      vote. Each tree is weak and overfits; averaging them is not. Trees split on one feature at a time, so
+      the model is insensitive to the channels' different scales and can use sharp thresholds.
+    params: {n_estimators: 300, max_depth: null, random_state: 42}
+  hist_gbdt:
+    title: Histogram GBDT
+    short: HistGBDT
+    kind: shared
+    family: Boosted trees
+    summary: Histogram gradient-boosted trees.
+    how_it_works: >-
+      Boosted trees, but each tree is fitted to the errors of the ones before it rather than to the
+      labels, and the features are bucketed into histograms first so the splits are found quickly.
+    params: {max_iter: 200, learning_rate: 0.1, max_depth: null, random_state: 42}
+  gmm_ubm:
+    title: Per-operator GMM
+    short: GMM
+    kind: shared
+    family: Mixture density
+    summary: One diagonal Gaussian mixture per operator; score is the log-likelihood.
+    how_it_works: >-
+      Describes each operator by a mixture of eight Gaussian blobs instead of one, so an operator who
+      behaves in several distinct modes is modelled as several modes. A window is assigned to whichever
+      operator's mixture makes it most likely.
+    params: {n_components: 8, covariance_type: diag, reg_covar: 1.0e-6, random_state: 42}
+  gaussian_mahalanobis_shared:
+    title: Gaussian Mahalanobis (shared)
+    short: G-Maha(S)
+    kind: shared
+    family: Gaussian density
+    summary: One Gaussian per operator with the empirical covariance; score is the negative squared Mahalanobis distance.
+    how_it_works: >-
+      One Gaussian per operator, all fitted in the same standardised space, and a window goes to the
+      nearest mean under that operator's own covariance. The covariance is the plain empirical estimate,
+      which is accurate when there are many more windows than features and unstable when there are not.
+    params: {regularization: 1.0e-4}
+  gaussian_oas_shared:
+    title: Gaussian OAS (shared)
+    short: G-OAS(S)
+    kind: shared
+    family: Gaussian density (shrunk)
+    summary: As the Mahalanobis model with the OAS shrinkage covariance.
+    how_it_works: >-
+      The same model with a shrunken covariance: the empirical estimate is pulled towards a simple
+      diagonal one by an amount the data chooses. This is the standard remedy when the covariance has more
+      parameters than the data can pin down, and the contrast with the plain version shows whether that
+      instability mattered here.
+    params: {regularization: 1.0e-4}
+  minirocket_multiclass:
+    title: MiniRocket multiclass
+    short: MiniRKT
+    kind: shared
+    family: Convolutional transform
+    summary: MiniRocket convolution features of the window summary vector, ridge classifier head.
+    how_it_works: >-
+      Treats the window's summary vector (the five statistics of every channel) as one series,
+      convolves it with ten thousand small fixed patterns and records, for each, the fraction of
+      positions where it responds. The patterns are not learned, only the linear layer on top is, which
+      is what makes the method fast. It is included because it is the strongest general time-series
+      classifier that does not need a neural network.
+    params: {random_state: 42}
+    requires: aeon
+  prototypical_embedding:
+    title: Prototypical embedding
+    short: Proto
+    kind: shared
+    family: Prototype embedding
+    summary: MiniRocket features, PCA embedding, cosine similarity to per-operator prototypes.
+    how_it_works: >-
+      Takes the same convolution features, compresses them to a few dozen dimensions, and represents
+      each operator by the average position of their windows in that space. A window is identified by the
+      prototype it points most directly at. This is the shape a few-shot system would take if new operators
+      had to be enrolled from a handful of recordings.
+    params: {n_components: 32, random_state: 42}
+    requires: aeon
+
+colours:                      # one colour per algorithm in every figure
+  ocsvm: "#2563EB"
+  lof: "#16A34A"
+  isolation_forest: "#EA580C"
+  sgd_ocsvm: "#7C3AED"
+  gaussian_template: "#DB2777"
+  hst: "#0891B2"
+  minirocket_multiclass: "#CA8A04"
+  gaussian_mahalanobis_shared: "#9333EA"
+  gaussian_oas_shared: "#C026D3"
+  gmm_ubm: "#0D9488"
+  random_forest: "#DC2626"
+  hist_gbdt: "#65A30D"
+  prototypical_embedding: "#E11D48"
+  logreg: "#4F46E5"
+  knn: "#0EA5E9"
+
+# The columns of one data_frames row that are not telemetry. The dataset sheet (manifest.pdf) prints
+# two totals for the same frame (66 telemetry channels, 81 per-frame fields) and these are the
+# difference, so they are declared here rather than inferred: 66 + 8 power/host + 7 state = 81, plus
+# 3 identity columns outside both.
+frame_columns:
+  identity: [id, created_at, session_id]
+  state: [ros_mode, ros_tool, telemetry_source, is_homed, is_runstopped, is_gamepad_dongle, ingest_ros]
+
+# sha256 of scripts/dataset.py at each edit that cannot change the frames it returns (a move, a folder
+# rename, a manifest-only change, an unused column dropped). A loader whose hash is in this list counts
+# as the first entry, the loader the stored blocks were computed with, so such an edit does not
+# invalidate the blocks; any other change to the loader still does.
+loader_history:
+  - {date: "2026-10-02", sha256: "102aeaf32fc1f918b979e16896da0b845ea9bc01f21366ea2bee655d61f58861", note: "the loader the stored blocks were computed with"}
+  - {date: "2026-10-03", sha256: "b2789e62644b94fe58ed5ec633a28808ef318936cd1b98f67955f606fbf58673", note: "constant backend column and the users.name fallback removed; the frames are unchanged"}

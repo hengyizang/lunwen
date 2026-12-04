@@ -1,0 +1,821 @@
+{
+ "generated_at": "2026-10-04T07:09:49Z",
+ "script": "playbooks/master.ipynb",
+ "seed": 42,
+ "description": "Recording-clustered inference for the Lane A above-chance claim, decision-level micro pooling for Lane B, and a validation-preselected primary configuration to replace best-of-N holdout selection.",
+ "lane_a_significance": [
+  {
+   "algo": "random_forest",
+   "preset": "both",
+   "run_key": "random_forest__both__d1d2_val_d3_test_d4d5",
+   "protocol": "d1d2_val_d3_test_d4d5",
+   "n_windows": 18996,
+   "n_recordings": 128,
+   "n_operators": 8,
+   "chance": 0.125,
+   "top1": 0.4015582227837439,
+   "balanced_accuracy": 0.40489148813895076,
+   "chance_ratio": 3.2124657822699514,
+   "cluster_bootstrap": {
+    "unit": "recording",
+    "n_resamples": 2000,
+    "ci_low": 0.3204546583226038,
+    "ci_high": 0.48344351826806403
+   },
+   "window_bootstrap_for_contrast": {
+    "unit": "window (INVALID: adjacent windows overlap by 50%)",
+    "ci_low": 0.39455411665613815,
+    "ci_high": 0.4082438408085913
+   },
+   "permutation_test": {
+    "unit": "recording",
+    "n_permutations": 2000,
+    "null_mean": 0.12555001052853232,
+    "null_p95": 0.17167035165297959,
+    "n_ge_observed": 0,
+    "p_value": 0.0004997501249375312
+   }
+  },
+  {
+   "algo": "random_forest",
+   "preset": "actuator",
+   "run_key": "random_forest__actuator__d1d2_val_d3_test_d4d5",
+   "protocol": "d1d2_val_d3_test_d4d5",
+   "n_windows": 18996,
+   "n_recordings": 128,
+   "n_operators": 8,
+   "chance": 0.125,
+   "top1": 0.3856074963150137,
+   "balanced_accuracy": 0.38748558930410487,
+   "chance_ratio": 3.0848599705201094,
+   "cluster_bootstrap": {
+    "unit": "recording",
+    "n_resamples": 2000,
+    "ci_low": 0.3042099199388099,
+    "ci_high": 0.4698832327598092
+   },
+   "window_bootstrap_for_contrast": {
+    "unit": "window (INVALID: adjacent windows overlap by 50%)",
+    "ci_low": 0.3789995262160455,
+    "ci_high": 0.39263660770688563
+   },
+   "permutation_test": {
+    "unit": "recording",
+    "n_permutations": 2000,
+    "null_mean": 0.1254330385344283,
+    "null_p95": 0.17314171404506212,
+    "n_ge_observed": 0,
+    "p_value": 0.0004997501249375312
+   }
+  },
+  {
+   "algo": "minirocket_multiclass",
+   "preset": "both",
+   "run_key": "minirocket_multiclass__both__d1d2_val_d3_test_d4d5",
+   "protocol": "d1d2_val_d3_test_d4d5",
+   "n_windows": 18996,
+   "n_recordings": 128,
+   "n_operators": 8,
+   "chance": 0.125,
+   "top1": 0.348494419877869,
+   "balanced_accuracy": 0.3541434806865963,
+   "chance_ratio": 2.787955359022952,
+   "cluster_bootstrap": {
+    "unit": "recording",
+    "n_resamples": 2000,
+    "ci_low": 0.2849884675113611,
+    "ci_high": 0.4172864836956787
+   },
+   "window_bootstrap_for_contrast": {
+    "unit": "window (INVALID: adjacent windows overlap by 50%)",
+    "ci_low": 0.3421246578226995,
+    "ci_high": 0.35541824594651505
+   },
+   "permutation_test": {
+    "unit": "recording",
+    "n_permutations": 2000,
+    "null_mean": 0.12484291429774691,
+    "null_p95": 0.1634580964413561,
+    "n_ge_observed": 0,
+    "p_value": 0.0004997501249375312
+   }
+  }
+ ],
+ "lane_b_pooling": {
+  "note": "Score-level pooling applies the median of the per-operator thresholds to scores from different one-class models whose scales are not comparable. Decision-level pooling evaluates each operator at its own frozen threshold and pools the decisions, which is what a deployed system would do.",
+  "n_runs": 24,
+  "mean_abs_delta_far": 0.02020005464809634,
+  "max_abs_delta_far": 0.05472580693679868,
+  "mean_abs_delta_frr": 0.028867919562013056,
+  "max_abs_delta_frr": 0.06664560960202143,
+  "runs": [
+   {
+    "run_key": "gaussian_template__actuator__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.3294678578948952,
+    "score_level_frr": 0.6448199620972836,
+    "decision_level_far": 0.35212676352916406,
+    "decision_level_frr": 0.5890187407875342,
+    "delta_far": 0.022658905634268867,
+    "delta_frr": -0.055801221309749405
+   },
+   {
+    "run_key": "gaussian_template__actuator_dynamic__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.46889570736696445,
+    "score_level_frr": 0.4680459044009265,
+    "decision_level_far": 0.4347531811208375,
+    "decision_level_frr": 0.5011054958938724,
+    "delta_far": -0.03414252624612696,
+    "delta_frr": 0.033059591492945906
+   },
+   {
+    "run_key": "gaussian_template__both__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.3301221309749421,
+    "score_level_frr": 0.6534533586018109,
+    "decision_level_far": 0.34841169569533437,
+    "decision_level_frr": 0.6014424089281954,
+    "delta_far": 0.018289564720392282,
+    "delta_frr": -0.052010949673615414
+   },
+   {
+    "run_key": "gaussian_template__controller__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.44191258310020154,
+    "score_level_frr": 0.5671193935565382,
+    "decision_level_far": 0.453012664320308,
+    "decision_level_frr": 0.5325858075384291,
+    "delta_far": 0.011100081220106472,
+    "delta_frr": -0.034533586018109075
+   },
+   {
+    "run_key": "hst__actuator__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.4868092530758355,
+    "score_level_frr": 0.49189303011160246,
+    "decision_level_far": 0.474220136570105,
+    "decision_level_frr": 0.4973152242577385,
+    "delta_far": -0.012589116505730524,
+    "delta_frr": 0.005422194146136039
+   },
+   {
+    "run_key": "hst__actuator_dynamic__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.46430827542640557,
+    "score_level_frr": 0.5539060854916824,
+    "decision_level_far": 0.47650633216015403,
+    "decision_level_frr": 0.5300589597810065,
+    "delta_far": 0.012198056733748464,
+    "delta_frr": -0.02384712571067593
+   },
+   {
+    "run_key": "hst__both__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.46409770477995366,
+    "score_level_frr": 0.5232154137713203,
+    "decision_level_far": 0.5051589808380712,
+    "decision_level_frr": 0.4891556117077279,
+    "delta_far": 0.041061276058117546,
+    "delta_frr": -0.03405980206359238
+   },
+   {
+    "run_key": "hst__controller__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.4709036488884878,
+    "score_level_frr": 0.5354285112655296,
+    "decision_level_far": 0.4765965767229191,
+    "decision_level_frr": 0.5257422615287429,
+    "delta_far": 0.005692927834431316,
+    "delta_frr": -0.009686249736786667
+   },
+   {
+    "run_key": "isolation_forest__actuator__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.4495307282736215,
+    "score_level_frr": 0.5008949252474205,
+    "decision_level_far": 0.4363700628703787,
+    "decision_level_frr": 0.49978942935354814,
+    "delta_far": -0.013160665403242788,
+    "delta_frr": -0.001105495893872377
+   },
+   {
+    "run_key": "isolation_forest__actuator_dynamic__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.4597358842463075,
+    "score_level_frr": 0.53295430616972,
+    "decision_level_far": 0.46134524561561835,
+    "decision_level_frr": 0.525636976205517,
+    "delta_far": 0.0016093613693108355,
+    "delta_frr": -0.007317329964202979
+   },
+   {
+    "run_key": "isolation_forest__both__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.4614956532202268,
+    "score_level_frr": 0.478048010107391,
+    "decision_level_far": 0.4311960412718467,
+    "decision_level_frr": 0.5029479890503263,
+    "delta_far": -0.0302996119483801,
+    "delta_frr": 0.02489997894293533
+   },
+   {
+    "run_key": "isolation_forest__controller__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.4482372228739885,
+    "score_level_frr": 0.5476942514213519,
+    "decision_level_far": 0.46434587732755767,
+    "decision_level_frr": 0.5296904611497157,
+    "delta_far": 0.016108654453569182,
+    "delta_frr": -0.018003790271636122
+   },
+   {
+    "run_key": "lof__actuator__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.35567638299792437,
+    "score_level_frr": 0.5210570646451884,
+    "decision_level_far": 0.34200433173901273,
+    "decision_level_frr": 0.5541166561381343,
+    "delta_far": -0.013672051258911633,
+    "delta_frr": 0.033059591492945906
+   },
+   {
+    "run_key": "lof__actuator_dynamic__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.477551665012183,
+    "score_level_frr": 0.38497578437565805,
+    "decision_level_far": 0.4228258580753843,
+    "decision_level_frr": 0.4478837650031586,
+    "delta_far": -0.05472580693679868,
+    "delta_frr": 0.06290798062750053
+   },
+   {
+    "run_key": "lof__both__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.3587371777517071,
+    "score_level_frr": 0.5133185933880817,
+    "decision_level_far": 0.34687001774809734,
+    "decision_level_frr": 0.5386923562855338,
+    "delta_far": -0.011867160003609767,
+    "delta_frr": 0.02537376289745208
+   },
+   {
+    "run_key": "lof__controller__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.46243570074902984,
+    "score_level_frr": 0.48089071383449145,
+    "decision_level_far": 0.46006678097644615,
+    "decision_level_frr": 0.479943145925458,
+    "delta_far": -0.0023689197725836886,
+    "delta_frr": -0.0009475679090334421
+   },
+   {
+    "run_key": "ocsvm__actuator__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.3082829467857895,
+    "score_level_frr": 0.580227416298168,
+    "decision_level_far": 0.34647143759588483,
+    "decision_level_frr": 0.5910718045904401,
+    "delta_far": 0.038188490810095344,
+    "delta_frr": 0.010844388292272078
+   },
+   {
+    "run_key": "ocsvm__actuator_dynamic__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.4486809253075836,
+    "score_level_frr": 0.43746051800379027,
+    "decision_level_far": 0.42173540294197276,
+    "decision_level_frr": 0.48368077489997896,
+    "delta_far": -0.02694552236561082,
+    "delta_frr": 0.046220256896188694
+   },
+   {
+    "run_key": "ocsvm__both__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.3241283879312938,
+    "score_level_frr": 0.5662244683091177,
+    "decision_level_far": 0.3470129049724754,
+    "decision_level_frr": 0.567540534849442,
+    "delta_far": 0.022884517041181607,
+    "delta_frr": 0.0013160665403243454
+   },
+   {
+    "run_key": "ocsvm__controller__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.4498992269049123,
+    "score_level_frr": 0.5063171193935565,
+    "decision_level_far": 0.45399783413049366,
+    "decision_level_frr": 0.5349020846493999,
+    "delta_far": 0.004098607225581363,
+    "delta_frr": 0.02858496525584342
+   },
+   {
+    "run_key": "sgd_ocsvm__actuator__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.34226754504707757,
+    "score_level_frr": 0.5380080016845652,
+    "decision_level_far": 0.35686460307433143,
+    "decision_level_frr": 0.5611707727942725,
+    "delta_far": 0.014597058027253862,
+    "delta_frr": 0.023162771109707325
+   },
+   {
+    "run_key": "sgd_ocsvm__actuator_dynamic__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.3976927473453058,
+    "score_level_frr": 0.547431038113287,
+    "decision_level_far": 0.4305568089522606,
+    "decision_level_frr": 0.48078542851126554,
+    "delta_far": 0.03286406160695482,
+    "delta_frr": -0.06664560960202143
+   },
+   {
+    "run_key": "sgd_ocsvm__both__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.326151370213278,
+    "score_level_frr": 0.5879132448936618,
+    "decision_level_far": 0.3651971843696417,
+    "decision_level_frr": 0.5416403453358601,
+    "delta_far": 0.03904581415636371,
+    "delta_frr": -0.04627289955780167
+   },
+   {
+    "run_key": "sgd_ocsvm__controller__trainD1-D2_valD3_testD4-D5",
+    "score_level_far": 0.4571112715458894,
+    "score_level_frr": 0.5830701200252685,
+    "decision_level_far": 0.4524787173239479,
+    "decision_level_frr": 0.5353232259423036,
+    "delta_far": -0.004632554221941476,
+    "delta_frr": -0.04774689408296484
+   }
+  ]
+ },
+ "preselected_primary": {
+  "selection_rule": "lowest D3 validation macro EER; holdout read once",
+  "n_candidates": 24,
+  "selected": {
+   "run_key": "gaussian_template__actuator__trainD1-D2_valD3_testD4-D5",
+   "algo": "gaussian_template",
+   "preset": "actuator",
+   "val_macro_eer": 0.41222882141527256,
+   "holdout_macro_eer": 0.44545529832165726,
+   "holdout_macro_ci": [
+    0.34853509480840783,
+    0.5464153217267484
+   ],
+   "holdout_pooled_eer": 0.4737275516650122,
+   "decision_level": {
+    "far": 0.35212676352916406,
+    "frr": 0.5890187407875342,
+    "n_users": 8,
+    "n_impostor_windows": 132972,
+    "n_genuine_windows": 18996
+   }
+  },
+  "best_on_holdout_for_contrast": {
+   "run_key": "lof__both__trainD1-D2_valD3_testD4-D5",
+   "holdout_macro_eer": 0.4063373165805989
+  },
+  "optimism_pp": 3.9117981741058347,
+  "candidates": [
+   {
+    "run_key": "gaussian_template__actuator__trainD1-D2_valD3_testD4-D5",
+    "algo": "gaussian_template",
+    "preset": "actuator",
+    "val_macro_eer": 0.41222882141527256,
+    "holdout_macro_eer": 0.44545529832165726,
+    "holdout_macro_ci": [
+     0.34853509480840783,
+     0.5464153217267484
+    ],
+    "holdout_pooled_eer": 0.4737275516650122,
+    "decision_level": {
+     "far": 0.35212676352916406,
+     "frr": 0.5890187407875342,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "gaussian_template__both__trainD1-D2_valD3_testD4-D5",
+    "algo": "gaussian_template",
+    "preset": "both",
+    "val_macro_eer": 0.41517082825987145,
+    "holdout_macro_eer": 0.4501398054785167,
+    "holdout_macro_ci": [
+     0.3521432496815736,
+     0.5521534007596853
+    ],
+    "holdout_pooled_eer": 0.473618506151671,
+    "decision_level": {
+     "far": 0.34841169569533437,
+     "frr": 0.6014424089281954,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "lof__actuator__trainD1-D2_valD3_testD4-D5",
+    "algo": "lof",
+    "preset": "actuator",
+    "val_macro_eer": 0.4186459409555413,
+    "holdout_macro_eer": 0.4079619048743266,
+    "holdout_macro_ci": [
+     0.3292207160214494,
+     0.4848907185001114
+    ],
+    "holdout_pooled_eer": 0.43988208043798693,
+    "decision_level": {
+     "far": 0.34200433173901273,
+     "frr": 0.5541166561381343,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "lof__both__trainD1-D2_valD3_testD4-D5",
+    "algo": "lof",
+    "preset": "both",
+    "val_macro_eer": 0.4197574556468776,
+    "holdout_macro_eer": 0.4063373165805989,
+    "holdout_macro_ci": [
+     0.3290885434370827,
+     0.4846419033988257
+    ],
+    "holdout_pooled_eer": 0.44146136028637606,
+    "decision_level": {
+     "far": 0.34687001774809734,
+     "frr": 0.5386923562855338,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "sgd_ocsvm__both__trainD1-D2_valD3_testD4-D5",
+    "algo": "sgd_ocsvm",
+    "preset": "both",
+    "val_macro_eer": 0.43300438153339194,
+    "holdout_macro_eer": 0.42826101035357217,
+    "holdout_macro_ci": [
+     0.32532480651564116,
+     0.5338041740811035
+    ],
+    "holdout_pooled_eer": 0.4439882080437987,
+    "decision_level": {
+     "far": 0.3651971843696417,
+     "frr": 0.5416403453358601,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "ocsvm__actuator__trainD1-D2_valD3_testD4-D5",
+    "algo": "ocsvm",
+    "preset": "actuator",
+    "val_macro_eer": 0.43971141260643093,
+    "holdout_macro_eer": 0.42933779678838024,
+    "holdout_macro_ci": [
+     0.3226507304584901,
+     0.5425248420384701
+    ],
+    "holdout_pooled_eer": 0.4291016153776735,
+    "decision_level": {
+     "far": 0.34647143759588483,
+     "frr": 0.5910718045904401,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "ocsvm__both__trainD1-D2_valD3_testD4-D5",
+    "algo": "ocsvm",
+    "preset": "both",
+    "val_macro_eer": 0.44161822485913593,
+    "holdout_macro_eer": 0.4218019158635977,
+    "holdout_macro_ci": [
+     0.32352597087879675,
+     0.5237557753764841
+    ],
+    "holdout_pooled_eer": 0.4375056402851728,
+    "decision_level": {
+     "far": 0.3470129049724754,
+     "frr": 0.567540534849442,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "sgd_ocsvm__actuator__trainD1-D2_valD3_testD4-D5",
+    "algo": "sgd_ocsvm",
+    "preset": "actuator",
+    "val_macro_eer": 0.44372320085733513,
+    "holdout_macro_eer": 0.4206134563697802,
+    "holdout_macro_ci": [
+     0.32229897733874896,
+     0.5215021508587505
+    ],
+    "holdout_pooled_eer": 0.44050251180699695,
+    "decision_level": {
+     "far": 0.35686460307433143,
+     "frr": 0.5611707727942725,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "lof__actuator_dynamic__trainD1-D2_valD3_testD4-D5",
+    "algo": "lof",
+    "preset": "actuator_dynamic",
+    "val_macro_eer": 0.44628107569411085,
+    "holdout_macro_eer": 0.431881130236082,
+    "holdout_macro_ci": [
+     0.39721557440617516,
+     0.46407572376417205
+    ],
+    "holdout_pooled_eer": 0.43113211803988805,
+    "decision_level": {
+     "far": 0.4228258580753843,
+     "frr": 0.4478837650031586,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "isolation_forest__actuator__trainD1-D2_valD3_testD4-D5",
+    "algo": "isolation_forest",
+    "preset": "actuator",
+    "val_macro_eer": 0.4542755192988175,
+    "holdout_macro_eer": 0.4675032845235707,
+    "holdout_macro_ci": [
+     0.41904472709901486,
+     0.522278310707071
+    ],
+    "holdout_pooled_eer": 0.47520530638029057,
+    "decision_level": {
+     "far": 0.4363700628703787,
+     "frr": 0.49978942935354814,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "ocsvm__actuator_dynamic__trainD1-D2_valD3_testD4-D5",
+    "algo": "ocsvm",
+    "preset": "actuator_dynamic",
+    "val_macro_eer": 0.4547201347341979,
+    "holdout_macro_eer": 0.4471038452435898,
+    "holdout_macro_ci": [
+     0.3948956346663193,
+     0.49731096134560543
+    ],
+    "holdout_pooled_eer": 0.44372499473573385,
+    "decision_level": {
+     "far": 0.42173540294197276,
+     "frr": 0.48368077489997896,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "isolation_forest__both__trainD1-D2_valD3_testD4-D5",
+    "algo": "isolation_forest",
+    "preset": "both",
+    "val_macro_eer": 0.45660908624488855,
+    "holdout_macro_eer": 0.4671740998031602,
+    "holdout_macro_ci": [
+     0.4154629521969398,
+     0.5273075568688059
+    ],
+    "holdout_pooled_eer": 0.46873401919201035,
+    "decision_level": {
+     "far": 0.4311960412718467,
+     "frr": 0.5029479890503263,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "sgd_ocsvm__actuator_dynamic__trainD1-D2_valD3_testD4-D5",
+    "algo": "sgd_ocsvm",
+    "preset": "actuator_dynamic",
+    "val_macro_eer": 0.459520250078286,
+    "holdout_macro_eer": 0.45291936111747977,
+    "holdout_macro_ci": [
+     0.3991927026736715,
+     0.5073690901118617
+    ],
+    "holdout_pooled_eer": 0.4669930511686671,
+    "decision_level": {
+     "far": 0.4305568089522606,
+     "frr": 0.48078542851126554,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "lof__controller__trainD1-D2_valD3_testD4-D5",
+    "algo": "lof",
+    "preset": "controller",
+    "val_macro_eer": 0.463299488789674,
+    "holdout_macro_eer": 0.4685219777017522,
+    "holdout_macro_ci": [
+     0.44809134180887333,
+     0.4882002806530504
+    ],
+    "holdout_pooled_eer": 0.4710878982041332,
+    "decision_level": {
+     "far": 0.46006678097644615,
+     "frr": 0.479943145925458,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "gaussian_template__actuator_dynamic__trainD1-D2_valD3_testD4-D5",
+    "algo": "gaussian_template",
+    "preset": "actuator_dynamic",
+    "val_macro_eer": 0.4634360074870574,
+    "holdout_macro_eer": 0.4622552254395839,
+    "holdout_macro_ci": [
+     0.4193470799956787,
+     0.5209649514637336
+    ],
+    "holdout_pooled_eer": 0.46836176037060434,
+    "decision_level": {
+     "far": 0.4347531811208375,
+     "frr": 0.5011054958938724,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "isolation_forest__actuator_dynamic__trainD1-D2_valD3_testD4-D5",
+    "algo": "isolation_forest",
+    "preset": "actuator_dynamic",
+    "val_macro_eer": 0.4717626783429338,
+    "holdout_macro_eer": 0.49332852445638337,
+    "holdout_macro_ci": [
+     0.4475618996298903,
+     0.5436746658290137
+    ],
+    "holdout_pooled_eer": 0.4958412297325753,
+    "decision_level": {
+     "far": 0.46134524561561835,
+     "frr": 0.525636976205517,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "hst__actuator_dynamic__trainD1-D2_valD3_testD4-D5",
+    "algo": "hst",
+    "preset": "actuator_dynamic",
+    "val_macro_eer": 0.4793866844906638,
+    "holdout_macro_eer": 0.5060798973057274,
+    "holdout_macro_ci": [
+     0.4797011571719851,
+     0.527562497975562
+    ],
+    "holdout_pooled_eer": 0.5098028156303582,
+    "decision_level": {
+     "far": 0.47650633216015403,
+     "frr": 0.5300589597810065,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "hst__actuator__trainD1-D2_valD3_testD4-D5",
+    "algo": "hst",
+    "preset": "actuator",
+    "val_macro_eer": 0.48006622541138444,
+    "holdout_macro_eer": 0.4893631525328008,
+    "holdout_macro_ci": [
+     0.4518023925589999,
+     0.5170278867191982
+    ],
+    "holdout_pooled_eer": 0.4894714676774058,
+    "decision_level": {
+     "far": 0.474220136570105,
+     "frr": 0.4973152242577385,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "gaussian_template__controller__trainD1-D2_valD3_testD4-D5",
+    "algo": "gaussian_template",
+    "preset": "controller",
+    "val_macro_eer": 0.4899240608724003,
+    "holdout_macro_eer": 0.4890629171289575,
+    "holdout_macro_ci": [
+     0.4557919253638115,
+     0.522402017047095
+    ],
+    "holdout_pooled_eer": 0.5049521703817346,
+    "decision_level": {
+     "far": 0.453012664320308,
+     "frr": 0.5325858075384291,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "isolation_forest__controller__trainD1-D2_valD3_testD4-D5",
+    "algo": "isolation_forest",
+    "preset": "controller",
+    "val_macro_eer": 0.4913915652952964,
+    "holdout_macro_eer": 0.4964674730972459,
+    "holdout_macro_ci": [
+     0.45935930413306847,
+     0.5348394349520218
+    ],
+    "holdout_pooled_eer": 0.4973152242577385,
+    "decision_level": {
+     "far": 0.46434587732755767,
+     "frr": 0.5296904611497157,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "sgd_ocsvm__controller__trainD1-D2_valD3_testD4-D5",
+    "algo": "sgd_ocsvm",
+    "preset": "controller",
+    "val_macro_eer": 0.4921661251817988,
+    "holdout_macro_eer": 0.49170415146211316,
+    "holdout_macro_ci": [
+     0.45984729246320283,
+     0.5268150026915073
+    ],
+    "holdout_pooled_eer": 0.5181692386367055,
+    "decision_level": {
+     "far": 0.4524787173239479,
+     "frr": 0.5353232259423036,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "ocsvm__controller__trainD1-D2_valD3_testD4-D5",
+    "algo": "ocsvm",
+    "preset": "controller",
+    "val_macro_eer": 0.49722317783093634,
+    "holdout_macro_eer": 0.4919265359743761,
+    "holdout_macro_ci": [
+     0.46023441036469936,
+     0.5247494545474682
+    ],
+    "holdout_pooled_eer": 0.479270071894835,
+    "decision_level": {
+     "far": 0.45399783413049366,
+     "frr": 0.5349020846493999,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "hst__both__trainD1-D2_valD3_testD4-D5",
+    "algo": "hst",
+    "preset": "both",
+    "val_macro_eer": 0.4981033164889785,
+    "holdout_macro_eer": 0.50052479368001,
+    "holdout_macro_ci": [
+     0.4652995605178214,
+     0.5310177299564414
+    ],
+    "holdout_pooled_eer": 0.4961307643714466,
+    "decision_level": {
+     "far": 0.5051589808380712,
+     "frr": 0.4891556117077279,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   },
+   {
+    "run_key": "hst__controller__trainD1-D2_valD3_testD4-D5",
+    "algo": "hst",
+    "preset": "controller",
+    "val_macro_eer": 0.4996205514520879,
+    "holdout_macro_eer": 0.500565526878951,
+    "holdout_macro_ci": [
+     0.4677218735169334,
+     0.5317300821061406
+    ],
+    "holdout_pooled_eer": 0.5051627410281865,
+    "decision_level": {
+     "far": 0.4765965767229191,
+     "frr": 0.5257422615287429,
+     "n_users": 8,
+     "n_impostor_windows": 132972,
+     "n_genuine_windows": 18996
+    }
+   }
+  ]
+ },
+ "caveats": [
+  "The permutation test destroys the operator-identity association at recording level; it establishes that top-1 exceeds chance, not that the signal is neuromotor in origin. The metadata-only control in cohort_telemetry_stats.json shows that recording-level metadata (logging rate, duration, frame count) carry operator information; it does not measure how much of the top-1 is acquisition.",
+  "The window-level interval is reported only to show how much narrower an invalid interval would be; it must not be cited.",
+  "Pre-selection uses the D3 validation split, which is also where operating thresholds are frozen, so it consumes no holdout information."
+ ]
+}

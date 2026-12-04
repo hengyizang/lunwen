@@ -1,0 +1,60 @@
+{
+  "source": "https://doi.org/10.17632/5xkxwbc6wr.2",
+  "dataset_version": 2,
+  "license": "CC-BY-4.0",
+  "variant": "Robot40 100k official pre-split files",
+  "schema": [
+    "joint1",
+    "joint2",
+    "joint3",
+    "joint4",
+    "joint5",
+    "joint6",
+    "isCollision"
+  ],
+  "units": {
+    "joint1..joint6": "radians",
+    "isCollision": "binary FCL label"
+  },
+  "files": {
+    "train": {
+      "path": "official_100k/train_data.csv",
+      "bytes": 3812000,
+      "rows": 70000,
+      "unique_rows": 70000,
+      "label_counts": {
+        "0": 36155,
+        "1": 33845
+      },
+      "sha256": "8716ac204fa10995338735c4b4a0d6a3b08813d8a5eb7622da58948936d08437"
+    },
+    "val": {
+      "path": "official_100k/val_data.csv",
+      "bytes": 544316,
+      "rows": 10000,
+      "unique_rows": 10000,
+      "label_counts": {
+        "0": 5165,
+        "1": 4835
+      },
+      "sha256": "a197cd14aa32fbbf9fb726ec73ba7f4da94ffed733f8d2c84c2c75252c0641a0"
+    },
+    "test": {
+      "path": "official_100k/test_data.csv",
+      "bytes": 1088982,
+      "rows": 20000,
+      "unique_rows": 20000,
+      "label_counts": {
+        "0": 10330,
+        "1": 9670
+      },
+      "sha256": "fc6efc2b90ea0442d0865997fe8ab6ae76ec878179d2b6885d2d9ee4a1ddede7"
+    }
+  },
+  "exact_row_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "caveat": "row-iid split from one FCL simulator/CAD model; exact overlap=0 does not provide robot-, geometry-, or boundary-region-disjoint evaluation"
+}
