@@ -1,0 +1,9 @@
+track,embodiment,metric,model_or_scope,value,unit,experiment_unit,note
+open,all,pairwise comparisons,all models,5699,comparisons,matched A/B physical comparison,paper snapshot collected through 2026-10-28
+open,all,sites,all models,124,sites,physical evaluation site,paper snapshot
+fine-tune,SO-101,average success rate,GR00T N1.7,82.4,percent,25 trials per model-task across five tasks,paper Table 2
+fine-tune,SO-101,average success rate,pi0.5,77.6,percent,25 trials per model-task across five tasks,paper Table 2
+fine-tune,all,cross-embodiment rank concordance,five VLA policies,0.24,Kendall W,four embodiment task suites,weak agreement
+fine-tune,Unitree G1,full task success,all five VLA policies,0,percent,25 slots per model-task across five tasks,partial progress still ranged 13.3 to 23.2 percent
+open,all,mean pair-order agreement target,active matchmaking,90,percent,400-500 comparisons,paper resampling experiment
+open,all,mean pair-order agreement target,uniform sampling,90,percent,about 1000 comparisons,paper resampling experiment

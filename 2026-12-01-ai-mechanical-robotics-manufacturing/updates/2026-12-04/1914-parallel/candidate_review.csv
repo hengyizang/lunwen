@@ -1,0 +1,14 @@
+candidate,direction,decision,reason,official_evidence
+RoboColosseum-25K,机器人,include,"2026-12-03首次公开并在12-04核验；真实机器人AI评测、原始轨迹、许可、规模和质量检查完整；论文快照与当前发布严格分开",https://huggingface.co/datasets/RoboColosseum/RoboColosseum-25K
+PRISM,机器人/智能制造,defer,"官方ModelScope commit b5bf9f…仅360 PKL+1320 AVI且PKL去重后334条，远少于论文5000+机器人轨迹/25+任务；样本AVI为640×480@30Hz且PKL无深度/F-T/触觉/paired-human，当前公开物不足复现实验",https://modelscope.cn/datasets/Turboyuuuu/PRISM
+AIRoA MoMa 5k,机器人,defer,"5,025.1小时公开集仅train/success-only且禁止数据、衍生数据和衍生模型再分发；论文checkpoint实际用独立内部15,952小时集，只有recipe-level复现",https://huggingface.co/datasets/airoa-org/airoa-moma-5k
+ROBO-SWE,机器人,defer,"当前数据卡4,248次cycle与论文3,540 attempts/3,529 trajectories不一致；236任务中公平审查仍未完成且组件许可混合，需单独组件级交付",https://huggingface.co/datasets/vharatian/Robo-SWE
+EmbodiVerse,机器人,defer,"v1.0.0为100任务而当前main撤回两项只剩98；数据许可仅标other且无LICENSE，不能以论文许可代替数据许可",https://huggingface.co/datasets/MirroS-Lab/EmbodiVerse
+PersonaRobotBench,机器人,defer,"论文称数据will be released，项目页没有统一数据许可",https://matraix-ai.github.io/PersonaRobotBench-website/
+HubEgo-100K,机器人,exclude,"原始数据和许可充分，但当前论文明确后续版本才会增加benchmark；没有在该数据上的可核对AI模型实验",https://huggingface.co/datasets/HubLabs/HubEgo-100K
+CarGaze,机械/机器人,exclude,"官方记录仍标paper和segmentation repository coming soon，无法核对完整AI实验与复现",https://zenodo.org/records/24309595
+Cantilever PI-GNN virtual sensing,机械,defer-next,"论文/数据/代码许可与系统级OOD划分完整，长度外推PI-GNN APE 9.502%优于纯数据11.173%；13GB主体待下一批固定Zenodo文件清单与MIT代表代码",https://doi.org/10.1088/3049-4761/aec0a1
+EV traction current fault dataset,机电一体化,defer-next,"382个仿真场景与CC BY数据完整，独立RF/MLP基线已完成；固定268/114中82个test工况组合在train出现，下一批应交付分组重划分基线",https://doi.org/10.17632/vhb4xptmhw.1
+LayerWatch,智能制造,defer,"正式论文明确评测目标检测器且数据CC BY-NC，但IEEE数值表当前不可核；内部valid按时间会话与train高度混合，需先核到可引用指标并固定外部OOD结果",https://doi.org/10.7910/DVN/AWWBAZ
+PGDA-Net,机械,defer-next,"Paderborn按recording划分较干净，但CWRU源域重叠窗按segment随机拆分且为transductive UDA；需单独把两套协议拆开记录",https://doi.org/10.3390/app162110802
+FSM-Net,机械,defer-next,"AI实验与9GB复现包完整，但CWRU/Paderborn/MIT-BIH混合许可且record级分组不明确；不宜重分发聚合包",https://doi.org/10.1007/s11760-026-05562-5

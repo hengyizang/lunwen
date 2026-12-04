@@ -1231,3 +1231,13 @@ source 440条按record id模4做四折，原352条target曾参与配置比较。
 Bench更新到固定revision `bc0dc38…`。307 clips中有33组同步双视角，且DROID还存在同源长视频切段，因此clip数不是完全独立interaction数。RoboTracker-Warp相对原CoWTracker的表面增益为2.1 AJ，但额外Kubric训练本身已把控制提升到64.8；加入15M后的66.0对应约1.2 AJ净增。20个真实布局每方法只执行一次，17/20没有重复或置信区间。
 
 [论文v2](https://arxiv.org/abs/2611.35306v2) · [修正证据](../updates/2026-12-04/1631-parallel/robotrack/)
+
+## 2026-12-04 19:14 上海增量
+
+### P204/D216 · RoboColosseum-25K：论文快照与当日原始发布必须分开
+
+论文在四种实体机器人上比较五个VLA和三个API智能体。Open-track有5,699个同场景A/B配对、124个站点；Fine-tune为20任务提供每任务100条示范，每个模型—任务25个trial slots。SO-101平均成功率以GR00T N1.7的82.4%领先，pi0.5为77.6%；四种embodiment排名一致性只有Kendall W=0.24，且G1五任务所有模型完整成功率均为0，但平均进度仍分布在13.3%–23.2%。
+
+12月3日才首次公开的25K原始包已经扩到26,472 trials：23,996 Open-track和2,476 Fine-tune，记录延伸到12月1日。它不是论文5699配对的同一冻结快照，新增行不能自动继承论文排名。官方卡还明确Open-track的策略action space/control rate不同，Fine-tune各用官方recipe；分数是单评审主观判断，重复场景、站点和评审会形成相关性。公开结果适合失败挖掘，但未来模型若看过这些标签，就不能再把它当隐藏test。
+
+论文2026-11-02、数据首次公开2026-12-03 · [论文](https://arxiv.org/abs/2611.02497v1) · [固定数据](https://huggingface.co/datasets/RoboColosseum/RoboColosseum-25K/tree/92ce78c1e34068547a8a7759736671081373316b) · [证据包](../updates/2026-12-04/1914-parallel/robocolosseum25k/)

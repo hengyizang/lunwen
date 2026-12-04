@@ -1,0 +1,35 @@
+{
+  "source_revision": "92ce78c1e34068547a8a7759736671081373316b",
+  "source_file": "open-track/so101/meta/robocolosseum/episodes.parquet",
+  "source_file_bytes": 632672,
+  "source_file_sha256": "24bccfa5fb45f449111bdd7f423f04e063d4c99666613560234f9229dd26d307",
+  "rows": 2554,
+  "columns": 32,
+  "policy_count": 12,
+  "model_kind_counts": {
+    "vla": 1303,
+    "llm": 1251
+  },
+  "result_counts": {
+    "tie": 927,
+    "loss": 840,
+    "win": 787
+  },
+  "success_counts": {
+    "False": 2410,
+    "True": 144
+  },
+  "success_rate": 0.056382145653876274,
+  "median_partial_success": 0.1,
+  "comparison_ids": 1330,
+  "complete_pairs": 1224,
+  "missing_opponent_rows": 106,
+  "scene_labels": 92,
+  "evaluator_ids": 23,
+  "frame_rows": 1868522,
+  "created_at_min": "2026-10-06T09:01:41.616925+00:00",
+  "created_at_max": "2026-12-01T10:02:38.149869+00:00",
+  "representative_rows": 120,
+  "representative_selection": "per policy, five lowest and five highest episode_index rows",
+  "privacy_minimization": "removed free-text instruction/note/scene and run/evaluator identifiers"
+}

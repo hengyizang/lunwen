@@ -1,0 +1,43 @@
+{
+  "id": "RoboColosseum/RoboColosseum-25K",
+  "sha": "92ce78c1e34068547a8a7759736671081373316b",
+  "lastModified": "2026-12-03T14:49:40.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "task_categories:robotics",
+    "license:apache-2.0",
+    "size_categories:10M<n<100M",
+    "format:parquet",
+    "modality:tabular",
+    "modality:timeseries",
+    "modality:video",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "library:lerobot",
+    "arxiv:2611.02497",
+    "region:us",
+    "LeRobot",
+    "robotics",
+    "robocolosseum",
+    "policy-evaluation",
+    "real-world",
+    "franka",
+    "yam",
+    "so101",
+    "unitree-g1"
+  ],
+  "downloads": 80,
+  "likes": 7,
+  "usedStorage": 275791788994,
+  "cardData": {
+    "license": "apache-2.0",
+    "size_categories": [
+      "10K<n<100K"
+    ],
+    "arxiv": null
+  }
+}
