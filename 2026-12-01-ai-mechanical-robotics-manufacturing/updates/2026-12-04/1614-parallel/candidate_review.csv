@@ -1,0 +1,14 @@
+candidate,domain,decision,reason,source
+Multi-material inverse design,机械,accepted D206/P195,论文与开放CSV/脚本闭合，但公开工件暴露6839/6759与8000、脚本1000行与论文协议的实质差异,https://doi.org/10.1038/s41467-026-79592-5 | https://doi.org/10.5281/zenodo.22125381
+RoboWild,机器人,accepted D207/P196,固定数据/报告/许可齐全；按239独立setup计数并保留单次运行限制,https://huggingface.co/datasets/xlangai/RoboWild
+DexSuite,机器人,accepted D208/P197,4700成功episode与3×50新seed复评可核；成功选择偏差和资产许可分层保留,https://dexsuite.readthedocs.io/en/latest/data/index.html
+Gearbox v1 + CGSA/Machines,机电一体化,accepted D209/P198 and update P88,只绑定论文实际使用v1，不将v2替换；两种泄漏边界分别记录,https://data.mendeley.com/datasets/p92gj2732w/1 | https://doi.org/10.3390/machines14091060
+Hardware-encoded multimodal sensing,机电一体化,accepted D210/P199,小型raw完整保存；日期隔离、device跨fold与两个独立条件测试均可核,https://doi.org/10.5281/zenodo.22972999 | https://doi.org/10.1126/sciadv.aek1093
+MFGNet closed-loop laser inspection,智能制造,accepted P200 linked to existing D53,旧数据配新论文；未来会议期次不当发布日期，重复转角不当独立mesh,https://arxiv.org/abs/2611.40080
+UPATRAS rotating machinery,机电一体化,defer,数据开放但本轮未从公开全文还原精确learning/inspection文件清单与主数值表；不以ROC概述降门槛,https://data.mendeley.com/datasets/42v3s74gf9/1 | https://doi.org/10.1016/j.ymssp.2025.113204
+APC/SPC semiconductor v2,智能制造,defer,2025论文只验证v1；v2新增物理变量与元数据，成绩不能迁移，需新复验,https://zenodo.org/records/23442538 | https://doi.org/10.3233/FAIA251482
+Generative high-fidelity microstructures,机械,defer,25组EBSD/拉伸原始数据未完整公开，代码许可不明确,https://doi.org/10.1038/s41467-026-78118-3
+LocoMan / DexUnison,机器人,defer,实验强但数据/代码当前未实际发布或coming soon,https://arxiv.org/abs/2612.01678v2 | https://arxiv.org/abs/2612.03165v1
+SAGE-LabBench / HuGEM / Crashtral,机器人/机械,defer,演示或训练语料/权重尚未公开，不能把will release当当前入口,https://arxiv.org/abs/2612.01851 | https://arxiv.org/abs/2612.05026 | https://arxiv.org/abs/2612.04257
+VirtualRoboBench,机器人,defer,数据存在但许可字段缺失且同名数据易混淆,https://arxiv.org/abs/2611.41460
+2026-12-04 manufacturing papers,智能制造,exclude/defer,DenseNet/XGBoost论文明确无权共享数据；人工复眼数据仅可索取；PCB-EDL-9350未定位实际版本/许可,https://doi.org/10.1007/s10845-026-03030-y | https://doi.org/10.1038/s41378-026-01472-1 | https://doi.org/10.1007/s42452-026-09983-2

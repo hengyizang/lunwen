@@ -1,0 +1,207 @@
+{
+    "codebase_version": "v3.0",
+    "robot_type": null,
+    "total_episodes": 51,
+    "total_frames": 2536,
+    "total_tasks": 1,
+    "chunks_size": 1000,
+    "data_files_size_in_mb": 100,
+    "video_files_size_in_mb": 200,
+    "fps": 20,
+    "splits": {
+        "train": "0:51"
+    },
+    "data_path": "data/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
+    "video_path": "videos/{video_key}/chunk-{chunk_index:03d}/file-{file_index:03d}.mp4",
+    "features": {
+        "obs.state.gripper.qpos": {
+            "dtype": "float32",
+            "shape": [
+                6
+            ]
+        },
+        "obs.state.gripper.qtorque": {
+            "dtype": "float32",
+            "shape": [
+                6
+            ]
+        },
+        "obs.state.gripper.qvel": {
+            "dtype": "float32",
+            "shape": [
+                6
+            ]
+        },
+        "obs.state.gripper.tcp_pos": {
+            "dtype": "float32",
+            "shape": [
+                3
+            ]
+        },
+        "obs.state.gripper.tcp_quat": {
+            "dtype": "float32",
+            "shape": [
+                4
+            ]
+        },
+        "reward": {
+            "dtype": "float32",
+            "shape": [
+                1
+            ]
+        },
+        "truncated": {
+            "dtype": "bool",
+            "shape": [
+                1
+            ]
+        },
+        "success": {
+            "dtype": "bool",
+            "shape": [
+                1
+            ]
+        },
+        "failure": {
+            "dtype": "bool",
+            "shape": [
+                1
+            ]
+        },
+        "action": {
+            "dtype": "float32",
+            "shape": [
+                8
+            ]
+        },
+        "obs.state.manipulator.eef_pos": {
+            "dtype": "float32",
+            "shape": [
+                1,
+                3
+            ]
+        },
+        "obs.state.manipulator.eef_quat": {
+            "dtype": "float32",
+            "shape": [
+                1,
+                4
+            ]
+        },
+        "obs.state.manipulator.qpos": {
+            "dtype": "float32",
+            "shape": [
+                7
+            ]
+        },
+        "obs.state.manipulator.qtorque": {
+            "dtype": "float32",
+            "shape": [
+                7
+            ]
+        },
+        "obs.state.manipulator.qvel": {
+            "dtype": "float32",
+            "shape": [
+                7
+            ]
+        },
+        "obs.state.other.action": {
+            "dtype": "float32",
+            "shape": [
+                8
+            ]
+        },
+        "obs.state.other.last_action": {
+            "dtype": "float32",
+            "shape": [
+                8
+            ]
+        },
+        "obs.state.other.target_pos": {
+            "dtype": "float32",
+            "shape": [
+                3
+            ]
+        },
+        "obs.state.other.target_quat": {
+            "dtype": "float32",
+            "shape": [
+                4
+            ]
+        },
+        "obs.cameras.front.rgb": {
+            "dtype": "video",
+            "shape": [
+                224,
+                224,
+                3
+            ],
+            "info": {
+                "video.height": 224,
+                "video.width": 224,
+                "video.codec": "av1",
+                "video.pix_fmt": "yuv420p",
+                "video.is_depth_map": false,
+                "video.fps": 20,
+                "video.channels": 3,
+                "has_audio": false
+            }
+        },
+        "obs.cameras.wrist.rgb": {
+            "dtype": "video",
+            "shape": [
+                224,
+                224,
+                3
+            ],
+            "info": {
+                "video.height": 224,
+                "video.width": 224,
+                "video.codec": "av1",
+                "video.pix_fmt": "yuv420p",
+                "video.is_depth_map": false,
+                "video.fps": 20,
+                "video.channels": 3,
+                "has_audio": false
+            }
+        },
+        "timestamp": {
+            "dtype": "float32",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "frame_index": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "episode_index": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "index": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "task_index": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        }
+    },
+    "task": "reach",
+    "options": null
+}

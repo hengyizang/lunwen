@@ -1160,3 +1160,42 @@ Mendeley v1包含18个实体设计、43几何、稳态/瞬态CFD和POD/Gaussian-
 NoCTUS CNN、SVM和RF工件含已执行notebook、冻结模型、预测和校准。开发集6个试件/690层按层80:20拆分，相邻层跨分区会使val乐观；最终1,590层来自另12个物理试件，独立性显著更强。CNN-BCE最终accuracy 99.47%、balanced accuracy 87.71%、macro-F1 91.38%、mIoU 85.22%、ROC-AUC 99.23%，a90/95为432.9µm。Zenodo未给可核关联文章DOI，故只建数据/软件记录。
 
 数据2026-12-04 · [官方工件](https://doi.org/10.5281/zenodo.24811619) · [审计](../updates/2026-12-04/1458-parallel/lpbf_noctus/)
+
+
+## 2026-12-04 16:14 上海增量
+
+### P195 · Deep learning-driven inverse design of multi-material structures with tailored anisotropic mechanical responses
+
+2026-02-20 · Research Square v1 first public · [入口](https://doi.org/10.1038/s41467-026-79592-5) · 数据 `D206`
+
+用forward surrogate约束inverse generator生成匹配目标应力曲线的二相体素，并以HCC控制材料比例。 公开CSV规模/唯一性与论文8000不符；发布脚本只用1000行且缺test.csv/权重。物理重复数与误差条未披露。
+
+### P196 · RoboWild: Can Frontier Models Generalize to Robot Use in the Wild?
+
+2026-11-21 · report date · [入口](https://robowild.xlang.ai) · 数据 `D207`
+
+以统一RGB ReAct控制层比较五种VLM，并对深度与coding harness做消融。 每task/config一次、公开测试、无方差；341实例仅239独立setup；仅仿真且所有G1共享任务失败。
+
+### P197 · DexSuite: An All-in-One Framework for Dexterous Manipulation Across Arms, Hands, and Tasks
+
+2026-10-27 · arXiv v1 first submission · [入口](https://arxiv.org/abs/2610.37799v1) · 数据 `D208`
+
+在16个task-embodiment pair上统一比较五类模仿学习算法和状态/图像输入，并以新seed复评选中checkpoint。 数据只含成功rollout；同Genesis模拟器/任务。第三方资产许可不能由数据Apache或代码MIT覆盖。
+
+### P198 · Semi-Supervised Gearbox Anomaly Detection Under Variable Operating Conditions
+
+2026-09-17 · publisher online · [入口](https://doi.org/10.3390/machines14091060) · 数据 `D209`
+
+将速度趋势残差、机理残差、RB-HCW与DeepSVDD融合，并以SBQA确认持续异常。 同一healthy record用于趋势、训练、阈值和健康TN；窗口重叠且无跨load、fault onset或报警延迟验证。无代码。
+
+### P199 · Hardware-encoded modality separation for multimodal sensing and artificial perception
+
+2026-11-25 · online article date · [入口](https://doi.org/10.1126/sciadv.aek1093) · 数据 `D210`
+
+以硬件分离应变/温度通道，再将CWT张量送入深度网络做八类物体人工感知。 日期隔离但设备未留出；同对象/装置重复。外部运动与接触位置测试规模较小。
+
+### P200 · Closed-loop sweep planning for robotic 3D laser inspection with a generative defect model
+
+2026-11-29 · arXiv v1 first submission · [入口](https://arxiv.org/abs/2611.40080v1) · 数据 `D53`
+
+以条件VAE和图消息传递模型补全部分扫描缺陷场，闭环选择连续laser sweep并校准停止。 仅T30ID30的299个合成mesh；每test mesh两个起始角，50 inspection约25独立mesh/类。无反射/配准误差、无实机、无代码。
