@@ -1,0 +1,15 @@
+{
+  "execution_environment": "current 2026-12-04 batch worker",
+  "command_primary": "python scripts/reproduce_frozen.py",
+  "primary_runtime_seconds": 840.5,
+  "primary_configurations": 7,
+  "primary_all_match": true,
+  "primary_max_abs_diff": 0.0,
+  "command_imputation": "python imputation/validate_results.py",
+  "imputation_comparisons": 72,
+  "imputation_passed": true,
+  "imputation_max_abs_diff": 0.0,
+  "command_cost": "python scripts/verify_cost.py",
+  "cost_all_ok": true,
+  "note": "independent local execution after full archive extraction; archived author results were not merely copied"
+}

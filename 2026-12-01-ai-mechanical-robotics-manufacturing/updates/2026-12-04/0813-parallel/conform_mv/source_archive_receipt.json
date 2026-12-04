@@ -1,0 +1,20 @@
+{
+  "upstream_file": "CONFORM_MV_zenodo_package_v2.zip",
+  "upstream_bytes": 15866514,
+  "upstream_md5": "b44d8adf3105dd5a4f83a529c6eeb399",
+  "upstream_sha256": "be73f208ee22b9de625a4d463c7629ef779ae6e01f362146ba66522ea3073348",
+  "archive_files": 456,
+  "selected_files_retained": [
+    "README.md",
+    "LICENSE",
+    "data_manifest.csv",
+    "requirements.txt",
+    "repro/reproduce_cached.sh",
+    "results/eda/realiad_counts.json",
+    "results/summary_master.json",
+    "results/conformal/metrics_fastflow.json",
+    "results/proposed/E1/audiojack/scores.json"
+  ],
+  "cleaned_rows": 763,
+  "cleaned_unit": "physical sample; five synchronized view scores retained"
+}

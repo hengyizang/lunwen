@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\caption{Comparison between full 3D von~Mises metrics, $\sigma_{\mathrm{vM}}$, and in-plane von~Mises metrics, $\sigma_{\mathrm{vM,ip}}$, for both in-sample and zero-shot evaluation. Values denote means over the corresponding geometry sets.}
+\label{tab:vm_vs_vmip_all}
+\small
+\begin{tabular}{lllcccccc}
+\toprule
+Split & Benchmark & Load case & $R^2_{\sigma_{\mathrm{vM}}}$ & $p95_{\sigma_{\mathrm{vM}}}$ [\%] & $p99_{\sigma_{\mathrm{vM}}}$ [\%] & $R^2_{\sigma_{\mathrm{vM,ip}}}$ & $p95_{\sigma_{\mathrm{vM,ip}}}$ [\%] & $p99_{\sigma_{\mathrm{vM,ip}}}$ [\%] \\
+\midrule
+In-sample & Lug 3D & Compression & $0.924$ & $7.24\%$ & $12.45\%$ & $0.936$ & $6.21\%$ & $10.87\%$ \\
+In-sample & Lug 3D & Lateral bending & $0.898$ & $6.18\%$ & $11.77\%$ & $0.903$ & $5.54\%$ & $10.61\%$ \\
+\midrule
+Zero-shot & Lug 3D & Compression & $0.893$ & $7.64\%$ & $12.16\%$ & $0.898$ & $7.03\%$ & $11.70\%$ \\
+Zero-shot & Lug 3D & Lateral bending & $0.851$ & $8.15\%$ & $13.02\%$ & $0.852$ & $7.41\%$ & $12.43\%$ \\
+\midrule
+In-sample & Plate-with-hole & Compression & $0.814$ & $6.66\%$ & $12.11\%$ & $0.816$ & $6.44\%$ & $11.47\%$ \\
+In-sample & Plate-with-hole & Lateral bending & $0.888$ & $6.75\%$ & $12.40\%$ & $0.890$ & $6.00\%$ & $10.74\%$ \\
+\midrule
+Zero-shot & Plate-with-hole & Compression & $0.586$ & $6.90\%$ & $13.14\%$ & $0.592$ & $6.60\%$ & $12.00\%$ \\
+Zero-shot & Plate-with-hole & Lateral bending & $0.722$ & $8.53\%$ & $13.75\%$ & $0.730$ & $7.53\%$ & $12.06\%$ \\
+\bottomrule
+\end{tabular}
+\end{table*}

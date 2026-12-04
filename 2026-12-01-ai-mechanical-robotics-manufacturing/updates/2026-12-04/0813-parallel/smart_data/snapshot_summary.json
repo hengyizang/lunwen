@@ -1,0 +1,11 @@
+{
+  "data_revision": "f5dffcece350168c49b3fdd43911e0a39902f5e6",
+  "data_files": 504,
+  "data_logical_bytes": 2028760263759,
+  "data_used_storage_bytes": 2028764004433,
+  "model_revision": "800c13f23171740e5c89046a26a4589b62cfc21b",
+  "model_files": 23,
+  "model_logical_bytes": 9694391588,
+  "model_used_storage_bytes": 9689121800,
+  "redistribution_note": "large video/trajectory bodies not copied; third-party asset license matrix absent"
+}

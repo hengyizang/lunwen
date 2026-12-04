@@ -1,0 +1,15 @@
+{
+  "source_record": "10.5281/zenodo.20053482",
+  "source_file": "turbofan-sensor-fdi-bench.zip",
+  "source_bytes": 254035855,
+  "source_md5": "596b0909774d4926bd609f67f8b320ab",
+  "source_member": "turbofan-sensor-fdi-bench/DS03/test.parquet",
+  "source_member_rows": 16800,
+  "source_member_columns": 47,
+  "selection": "for each of 28 DS03 single-fault families, choose the lowest engine_id in test and retain all 200 flights",
+  "representative_rows": 5600,
+  "representative_columns": 47,
+  "representative_bytes": 4226010,
+  "representative_sha256": "e3e41933a6ae55614c32e996a5043bce160ed334d6827a731f5f1c7fbaeb1ac0",
+  "transform": "sort and filter only; no numeric transformation; original columns retained"
+}

@@ -1,0 +1,243 @@
+{
+  "published": {
+    "images": 151050,
+    "normal": 99721,
+    "anomalous": 51329,
+    "categories": 30
+  },
+  "observed": {
+    "categories": 30,
+    "images_total": 151050,
+    "train_normal_only": 36465,
+    "test_total": 114585,
+    "test_normal": 63256,
+    "test_anomalous": 51329,
+    "normal_total": 99721,
+    "anomalous_total": 51329,
+    "masks_total": 51329,
+    "physical_samples_total": 30210,
+    "views_per_sample_histogram": {
+      "5": 30210
+    }
+  },
+  "checks": {
+    "images": true,
+    "normal": true,
+    "anomalous": true,
+    "categories": true,
+    "masks_equal_anomalous": true
+  },
+  "all_pass": true,
+  "per_category": {
+    "audiojack": {
+      "train": 1235,
+      "test": 3815,
+      "test_normal": 2519,
+      "test_anomalous": 1296,
+      "masks": 1296
+    },
+    "bottle_cap": {
+      "train": 1230,
+      "test": 3785,
+      "test_normal": 2154,
+      "test_anomalous": 1631,
+      "masks": 1631
+    },
+    "button_battery": {
+      "train": 1210,
+      "test": 3790,
+      "test_normal": 1640,
+      "test_anomalous": 2150,
+      "masks": 2150
+    },
+    "end_cap": {
+      "train": 1205,
+      "test": 3805,
+      "test_normal": 1622,
+      "test_anomalous": 2183,
+      "masks": 2183
+    },
+    "eraser": {
+      "train": 1230,
+      "test": 3835,
+      "test_normal": 2347,
+      "test_anomalous": 1488,
+      "masks": 1488
+    },
+    "fire_hood": {
+      "train": 1255,
+      "test": 3770,
+      "test_normal": 2420,
+      "test_anomalous": 1350,
+      "masks": 1350
+    },
+    "mint": {
+      "train": 835,
+      "test": 4470,
+      "test_normal": 2371,
+      "test_anomalous": 2099,
+      "masks": 2099
+    },
+    "mounts": {
+      "train": 1250,
+      "test": 3800,
+      "test_normal": 2462,
+      "test_anomalous": 1338,
+      "masks": 1338
+    },
+    "pcb": {
+      "train": 1235,
+      "test": 3775,
+      "test_normal": 1486,
+      "test_anomalous": 2289,
+      "masks": 2289
+    },
+    "phone_battery": {
+      "train": 1210,
+      "test": 3790,
+      "test_normal": 2240,
+      "test_anomalous": 1550,
+      "masks": 1550
+    },
+    "plastic_nut": {
+      "train": 1255,
+      "test": 3755,
+      "test_normal": 2509,
+      "test_anomalous": 1246,
+      "masks": 1246
+    },
+    "plastic_plug": {
+      "train": 1215,
+      "test": 3780,
+      "test_normal": 2361,
+      "test_anomalous": 1419,
+      "masks": 1419
+    },
+    "porcelain_doll": {
+      "train": 1210,
+      "test": 3790,
+      "test_normal": 2535,
+      "test_anomalous": 1255,
+      "masks": 1255
+    },
+    "regulator": {
+      "train": 1245,
+      "test": 3855,
+      "test_normal": 2775,
+      "test_anomalous": 1080,
+      "masks": 1080
+    },
+    "rolled_strip_base": {
+      "train": 1245,
+      "test": 3805,
+      "test_normal": 1280,
+      "test_anomalous": 2525,
+      "masks": 2525
+    },
+    "sim_card_set": {
+      "train": 1245,
+      "test": 3785,
+      "test_normal": 1716,
+      "test_anomalous": 2069,
+      "masks": 2069
+    },
+    "switch": {
+      "train": 1230,
+      "test": 3820,
+      "test_normal": 1826,
+      "test_anomalous": 1994,
+      "masks": 1994
+    },
+    "tape": {
+      "train": 1250,
+      "test": 3850,
+      "test_normal": 2407,
+      "test_anomalous": 1443,
+      "masks": 1443
+    },
+    "terminalblock": {
+      "train": 1220,
+      "test": 3830,
+      "test_normal": 1822,
+      "test_anomalous": 2008,
+      "masks": 2008
+    },
+    "toothbrush": {
+      "train": 1225,
+      "test": 3780,
+      "test_normal": 1753,
+      "test_anomalous": 2027,
+      "masks": 2027
+    },
+    "toy": {
+      "train": 1250,
+      "test": 3775,
+      "test_normal": 1585,
+      "test_anomalous": 2190,
+      "masks": 2190
+    },
+    "toy_brick": {
+      "train": 1240,
+      "test": 3770,
+      "test_normal": 2234,
+      "test_anomalous": 1536,
+      "masks": 1536
+    },
+    "transistor1": {
+      "train": 1245,
+      "test": 3755,
+      "test_normal": 1638,
+      "test_anomalous": 2117,
+      "masks": 2117
+    },
+    "u_block": {
+      "train": 1250,
+      "test": 3740,
+      "test_normal": 2526,
+      "test_anomalous": 1214,
+      "masks": 1214
+    },
+    "usb": {
+      "train": 1230,
+      "test": 3820,
+      "test_normal": 2066,
+      "test_anomalous": 1754,
+      "masks": 1754
+    },
+    "usb_adaptor": {
+      "train": 1155,
+      "test": 3860,
+      "test_normal": 2340,
+      "test_anomalous": 1520,
+      "masks": 1520
+    },
+    "vcpill": {
+      "train": 1260,
+      "test": 3765,
+      "test_normal": 2295,
+      "test_anomalous": 1470,
+      "masks": 1470
+    },
+    "wooden_beads": {
+      "train": 1090,
+      "test": 3915,
+      "test_normal": 2231,
+      "test_anomalous": 1684,
+      "masks": 1684
+    },
+    "woodstick": {
+      "train": 1255,
+      "test": 3750,
+      "test_normal": 2677,
+      "test_anomalous": 1073,
+      "masks": 1073
+    },
+    "zipper": {
+      "train": 1255,
+      "test": 3750,
+      "test_normal": 1419,
+      "test_anomalous": 2331,
+      "masks": 2331
+    }
+  }
+}

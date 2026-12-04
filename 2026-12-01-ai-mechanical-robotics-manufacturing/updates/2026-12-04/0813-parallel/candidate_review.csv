@@ -1,0 +1,9 @@
+candidate,direction,decision,reason_zh
+FORGE manufacturing MLLM benchmark,智能制造,defer,有18 MLLM和held-out场景SFT实验，但当前官方HF为manual-gated placeholder，未给数据许可或DOI。
+XJTU-MPE LW-DED trajectories,智能制造,defer,60条真实轨迹、MIT和数据DOI齐全，但关联manuscript无公开全文/DOI，无法核验AI实验和split。
+Edge-AI dairy rotary valve,智能制造,exclude,"1,287记录不公开；标签由输入rms_mag阈值直接生成，record-random跨session且全数据调参，循环标签/泄漏严重。"
+Industrial Foundation Model video benchmark,智能制造,exclude,"3,009视频和18模型实验可核，但数据不再分发，代码与权重仅upon request。"
+Digital Volume Correlation Challenge 2.0,机械,exclude,公开数据不含可核对AI实验，未达到主清单门槛。
+CADFEM-Bench v1.9,机械,defer,来源混合许可含未许可/All rights reserved，公开答案且单模型单调用，无正式论文闭环。
+eVTOL SA-ESO fault diagnosis,机电一体化,defer,416+184个仿真run及严格工况组留出实验完整，但原始run、固定split、代码与许可均仅upon request，不满足可访问原始数据要求。
+Few-label envelope-order bearing diagnosis,机电一体化,defer,Sensors 10.3390/s26237643有record/bearing-disjoint实验，但五数据统一版本/许可链不完整，MFPT原站失效且JNU/SEU依赖GitHub镜像，无代码归档。

@@ -1,0 +1,38 @@
+{
+  "raw": {
+    "revision": "ece2ca011d2d59ae56f864cf91db8baeeaa847fd",
+    "files": 85,
+    "logical_bytes": 8073048051,
+    "used_storage_bytes": 8071112451,
+    "license_tags": [
+      "license:cc-by-4.0"
+    ]
+  },
+  "piper": {
+    "revision": "6810da460df7a9440eaa2e34d8af9a4fa2d025bb",
+    "files": 642,
+    "logical_bytes": 5017013393,
+    "used_storage_bytes": 5015809398,
+    "license_tags": [
+      "license:cc-by-4.0"
+    ]
+  },
+  "act": {
+    "revision": "4e1500766b53d8417204dbb882333a1d1065fd79",
+    "files": 11,
+    "logical_bytes": 206811274,
+    "used_storage_bytes": 206783680,
+    "license_tags": [
+      "license:apache-2.0"
+    ]
+  },
+  "pi05": {
+    "revision": "49971a4d7c52afcafce5fb5cdda741a8c3c279ae",
+    "files": 13,
+    "logical_bytes": 9388490101,
+    "used_storage_bytes": 9388456512,
+    "license_tags": [
+      "license:gemma"
+    ]
+  }
+}

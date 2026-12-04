@@ -1,0 +1,832 @@
+{
+  "created_at_utc": "2026-10-27T22:27:52.987352+00:00",
+  "research_status": "DEVELOPMENT_SENSOR_CONFIGURATION_NOT_PUBLICATION_EVIDENCE",
+  "reserved_test_scored": false,
+  "protocol": "docs/RESEARCH_PROTOCOL.md",
+  "classifier": {
+    "name": "RandomForestClassifier",
+    "n_estimators": 120,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "class_weight": "balanced_subsample",
+    "random_state": 20261026
+  },
+  "k_values": [
+    5,
+    8,
+    11
+  ],
+  "random_trials": 20,
+  "configurations": {
+    "full_14": {
+      "sensors": [
+        "PS1",
+        "PS2",
+        "PS3",
+        "PS4",
+        "PS5",
+        "PS6",
+        "EPS1",
+        "FS1",
+        "FS2",
+        "TS1",
+        "TS2",
+        "TS3",
+        "TS4",
+        "VS1"
+      ],
+      "sensor_count": 14,
+      "normal_component_macro_f1": {
+        "cooler": 1.0,
+        "valve": 0.46735433232667556,
+        "pump": 0.9349495557897907,
+        "accumulator": 0.819805531178392
+      },
+      "normal_mean_macro_f1": 0.8055273548237146,
+      "per_sensor_loss": {
+        "PS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.43730352639164116,
+            "pump": 0.9225025003320523,
+            "accumulator": 0.8223844052032352
+          },
+          "mean_macro_f1": 0.7955476079817321
+        },
+        "PS2": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.3084736060399777,
+            "pump": 0.9349495557897907,
+            "accumulator": 0.8223583380826662
+          },
+          "mean_macro_f1": 0.7664453749781086
+        },
+        "PS3": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.461420898920899,
+            "pump": 0.9318885448916409,
+            "accumulator": 0.8073461457767279
+          },
+          "mean_macro_f1": 0.800163897397317
+        },
+        "PS4": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.4975274468247418,
+            "pump": 0.9380111924235902,
+            "accumulator": 0.81896806400573
+          },
+          "mean_macro_f1": 0.8136266758135156
+        },
+        "PS5": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.4978973811505567,
+            "pump": 0.9349495557897907,
+            "accumulator": 0.8188313975401889
+          },
+          "mean_macro_f1": 0.812919583620134
+        },
+        "PS6": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.478259356119768,
+            "pump": 0.9349495557897907,
+            "accumulator": 0.8109653644938328
+          },
+          "mean_macro_f1": 0.8060435691008478
+        },
+        "EPS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.49811509506764484,
+            "pump": 0.9104458407497159,
+            "accumulator": 0.8131763050047606
+          },
+          "mean_macro_f1": 0.8054343102055302
+        },
+        "FS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.47058785655033475,
+            "pump": 0.9257668184551937,
+            "accumulator": 0.8245390292915493
+          },
+          "mean_macro_f1": 0.8052234260742694
+        },
+        "FS2": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.468368948383851,
+            "pump": 0.9410738515216127,
+            "accumulator": 0.6116141549033547
+          },
+          "mean_macro_f1": 0.7552642387022046
+        },
+        "TS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.4750648091044349,
+            "pump": 0.9410738515216127,
+            "accumulator": 0.8075405845732826
+          },
+          "mean_macro_f1": 0.8059198112998326
+        },
+        "TS2": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.500757885182664,
+            "pump": 0.9409925162292146,
+            "accumulator": 0.8223844052032352
+          },
+          "mean_macro_f1": 0.8160337016537784
+        },
+        "TS3": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.48572490389481815,
+            "pump": 0.9349495557897907,
+            "accumulator": 0.8157290242056484
+          },
+          "mean_macro_f1": 0.8091008709725642
+        },
+        "TS4": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.499071019753065,
+            "pump": 0.9288277640485655,
+            "accumulator": 0.813316263229522
+          },
+          "mean_macro_f1": 0.8103037617577882
+        },
+        "VS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.46781656083481676,
+            "pump": 0.9222647853753005,
+            "accumulator": 0.824513215722007
+          },
+          "mean_macro_f1": 0.8036486404830311
+        }
+      },
+      "worst_loss_sensor": "FS2",
+      "worst_case_mean_macro_f1": 0.7552642387022046,
+      "worst_case_component_macro_f1": {
+        "cooler": 1.0,
+        "valve": 0.3084736060399777,
+        "pump": 0.9104458407497159,
+        "accumulator": 0.6116141549033547
+      },
+      "standby_models_required": 15
+    },
+    "greedy_normal_k5": {
+      "sensors": [
+        "PS2",
+        "FS1",
+        "FS2",
+        "TS1",
+        "TS3"
+      ],
+      "sensor_count": 5,
+      "normal_component_macro_f1": {
+        "cooler": 1.0,
+        "valve": 0.675722857734031,
+        "pump": 0.9038580637447581,
+        "accumulator": 0.7952290764790765
+      },
+      "normal_mean_macro_f1": 0.8437024994894663,
+      "per_sensor_loss": {
+        "PS2": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.31580712728407995,
+            "pump": 0.9097567439424902,
+            "accumulator": 0.787642694063927
+          },
+          "mean_macro_f1": 0.7533016413226243
+        },
+        "FS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5666445821199955,
+            "pump": 0.6768392848674538,
+            "accumulator": 0.7435754359676052
+          },
+          "mean_macro_f1": 0.7467648257387636
+        },
+        "FS2": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.6642626763347976,
+            "pump": 0.9128635028890782,
+            "accumulator": 0.44676279084976567
+          },
+          "mean_macro_f1": 0.7559722425184104
+        },
+        "TS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.6969116819516054,
+            "pump": 0.9065422330809624,
+            "accumulator": 0.7556453848190499
+          },
+          "mean_macro_f1": 0.8397748249629045
+        },
+        "TS3": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.643234175272924,
+            "pump": 0.9069604539581597,
+            "accumulator": 0.7503575276869441
+          },
+          "mean_macro_f1": 0.8251380392295069
+        }
+      },
+      "worst_loss_sensor": "FS1",
+      "worst_case_mean_macro_f1": 0.7467648257387636,
+      "worst_case_component_macro_f1": {
+        "cooler": 1.0,
+        "valve": 0.31580712728407995,
+        "pump": 0.6768392848674538,
+        "accumulator": 0.44676279084976567
+      },
+      "standby_models_required": 6
+    },
+    "greedy_robust_k5": {
+      "sensors": [
+        "PS1",
+        "PS2",
+        "PS3",
+        "EPS1",
+        "FS2"
+      ],
+      "sensor_count": 5,
+      "normal_component_macro_f1": {
+        "cooler": 1.0,
+        "valve": 0.7414651852524883,
+        "pump": 0.9281107576091882,
+        "accumulator": 0.7185414014145146
+      },
+      "normal_mean_macro_f1": 0.8470293360690477,
+      "per_sensor_loss": {
+        "PS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.6821311788946952,
+            "pump": 0.9279830991046644,
+            "accumulator": 0.729617581060705
+          },
+          "mean_macro_f1": 0.8349329647650161
+        },
+        "PS2": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.29462989650679844,
+            "pump": 0.9311396011396011,
+            "accumulator": 0.7679017881009831
+          },
+          "mean_macro_f1": 0.7484178214368455
+        },
+        "PS3": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.6955790941085058,
+            "pump": 0.9404667174380839,
+            "accumulator": 0.5878202636716569
+          },
+          "mean_macro_f1": 0.8059665188045616
+        },
+        "EPS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.7345648398648367,
+            "pump": 0.8743303885505237,
+            "accumulator": 0.7173225748590129
+          },
+          "mean_macro_f1": 0.8315544508185932
+        },
+        "FS2": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.7190252155372208,
+            "pump": 0.9440559440559442,
+            "accumulator": 0.46076434506645736
+          },
+          "mean_macro_f1": 0.7809613761649056
+        }
+      },
+      "worst_loss_sensor": "PS2",
+      "worst_case_mean_macro_f1": 0.7484178214368455,
+      "worst_case_component_macro_f1": {
+        "cooler": 1.0,
+        "valve": 0.29462989650679844,
+        "pump": 0.8743303885505237,
+        "accumulator": 0.46076434506645736
+      },
+      "standby_models_required": 6
+    },
+    "random_k5": {
+      "sensor_count": 5,
+      "normal_mean_macro_f1_mean": 0.7274317217587938,
+      "normal_mean_macro_f1_p05": 0.6275033989761191,
+      "normal_mean_macro_f1_p95": 0.8095023270418308,
+      "worst_case_mean_macro_f1_mean": 0.6531807644283306,
+      "worst_case_mean_macro_f1_p05": 0.5963906360205099,
+      "worst_case_mean_macro_f1_p95": 0.7300191517607614
+    },
+    "greedy_normal_k8": {
+      "sensors": [
+        "PS1",
+        "PS2",
+        "EPS1",
+        "FS1",
+        "FS2",
+        "TS1",
+        "TS3",
+        "TS4"
+      ],
+      "sensor_count": 8,
+      "normal_component_macro_f1": {
+        "cooler": 1.0,
+        "valve": 0.5838841342313961,
+        "pump": 0.9435042735042737,
+        "accumulator": 0.8137214512049709
+      },
+      "normal_mean_macro_f1": 0.8352774647351602,
+      "per_sensor_loss": {
+        "PS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5739322615539557,
+            "pump": 0.9339465115334372,
+            "accumulator": 0.816178089837335
+          },
+          "mean_macro_f1": 0.831014215731182
+        },
+        "PS2": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.3244170965773643,
+            "pump": 0.9532619279454723,
+            "accumulator": 0.8305258432955834
+          },
+          "mean_macro_f1": 0.777051216954605
+        },
+        "EPS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5882392669309907,
+            "pump": 0.9161970583023215,
+            "accumulator": 0.7714415160123157
+          },
+          "mean_macro_f1": 0.818969460311407
+        },
+        "FS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5802761147235183,
+            "pump": 0.9404667174380839,
+            "accumulator": 0.781043357101877
+          },
+          "mean_macro_f1": 0.8254465473158697
+        },
+        "FS2": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5972319858350552,
+            "pump": 0.9404667174380839,
+            "accumulator": 0.51994707960668
+          },
+          "mean_macro_f1": 0.7644114457199548
+        },
+        "TS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.6096297875012324,
+            "pump": 0.937430927000746,
+            "accumulator": 0.7996489252532766
+          },
+          "mean_macro_f1": 0.8366774099388138
+        },
+        "TS3": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.6176495279504653,
+            "pump": 0.9373219373219372,
+            "accumulator": 0.7976641836848566
+          },
+          "mean_macro_f1": 0.8381589122393147
+        },
+        "TS4": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.6447720408223641,
+            "pump": 0.9404667174380839,
+            "accumulator": 0.7828232611766384
+          },
+          "mean_macro_f1": 0.8420155048592715
+        }
+      },
+      "worst_loss_sensor": "FS2",
+      "worst_case_mean_macro_f1": 0.7644114457199548,
+      "worst_case_component_macro_f1": {
+        "cooler": 1.0,
+        "valve": 0.3244170965773643,
+        "pump": 0.9161970583023215,
+        "accumulator": 0.51994707960668
+      },
+      "standby_models_required": 9
+    },
+    "greedy_robust_k8": {
+      "sensors": [
+        "PS1",
+        "PS2",
+        "PS3",
+        "EPS1",
+        "FS1",
+        "FS2",
+        "TS2",
+        "TS3"
+      ],
+      "sensor_count": 8,
+      "normal_component_macro_f1": {
+        "cooler": 1.0,
+        "valve": 0.5391127516759341,
+        "pump": 0.9410738515216127,
+        "accumulator": 0.8010162663423532
+      },
+      "normal_mean_macro_f1": 0.820300717384975,
+      "per_sensor_loss": {
+        "PS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5228895381590495,
+            "pump": 0.9343965102585793,
+            "accumulator": 0.8198238620625584
+          },
+          "mean_macro_f1": 0.8192774776200469
+        },
+        "PS2": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.34051919282574866,
+            "pump": 0.9472038303103499,
+            "accumulator": 0.8374902972924874
+          },
+          "mean_macro_f1": 0.7813033301071465
+        },
+        "PS3": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.7121712109541725,
+            "pump": 0.9343965102585793,
+            "accumulator": 0.7749359145946517
+          },
+          "mean_macro_f1": 0.8553759089518509
+        },
+        "EPS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5660926383146279,
+            "pump": 0.9040424211095296,
+            "accumulator": 0.7922550953320184
+          },
+          "mean_macro_f1": 0.8155975386890439
+        },
+        "FS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5847304382279227,
+            "pump": 0.9377380516267886,
+            "accumulator": 0.8091674649784558
+          },
+          "mean_macro_f1": 0.8329089887082918
+        },
+        "FS2": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.6361072657230621,
+            "pump": 0.9472038303103499,
+            "accumulator": 0.5860385271117708
+          },
+          "mean_macro_f1": 0.7923374057862957
+        },
+        "TS2": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.6402086838622995,
+            "pump": 0.9373219373219372,
+            "accumulator": 0.763086036022595
+          },
+          "mean_macro_f1": 0.835154164301708
+        },
+        "TS3": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.6353178279105953,
+            "pump": 0.9404667174380839,
+            "accumulator": 0.7603393630179345
+          },
+          "mean_macro_f1": 0.8340309770916534
+        }
+      },
+      "worst_loss_sensor": "PS2",
+      "worst_case_mean_macro_f1": 0.7813033301071465,
+      "worst_case_component_macro_f1": {
+        "cooler": 1.0,
+        "valve": 0.34051919282574866,
+        "pump": 0.9040424211095296,
+        "accumulator": 0.5860385271117708
+      },
+      "standby_models_required": 9
+    },
+    "random_k8": {
+      "sensor_count": 8,
+      "normal_mean_macro_f1_mean": 0.7790592747224296,
+      "normal_mean_macro_f1_p05": 0.7151969398825966,
+      "normal_mean_macro_f1_p95": 0.8184339704107493,
+      "worst_case_mean_macro_f1_mean": 0.720601956494263,
+      "worst_case_mean_macro_f1_p05": 0.6423260643833026,
+      "worst_case_mean_macro_f1_p95": 0.7565537084110393
+    },
+    "greedy_normal_k11": {
+      "sensors": [
+        "PS1",
+        "PS2",
+        "PS5",
+        "PS6",
+        "EPS1",
+        "FS1",
+        "FS2",
+        "TS1",
+        "TS3",
+        "TS4",
+        "VS1"
+      ],
+      "sensor_count": 11,
+      "normal_component_macro_f1": {
+        "cooler": 1.0,
+        "valve": 0.5276736300121483,
+        "pump": 0.9472038303103499,
+        "accumulator": 0.819805531178392
+      },
+      "normal_mean_macro_f1": 0.8236707478752225,
+      "per_sensor_loss": {
+        "PS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.49076167577260377,
+            "pump": 0.9161970583023215,
+            "accumulator": 0.8218113932810657
+          },
+          "mean_macro_f1": 0.8071925318389978
+        },
+        "PS2": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.32502850387379906,
+            "pump": 0.9501902455897614,
+            "accumulator": 0.824874739147503
+          },
+          "mean_macro_f1": 0.7750233721527658
+        },
+        "PS5": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5456754821426723,
+            "pump": 0.9441379310344828,
+            "accumulator": 0.8165583519834119
+          },
+          "mean_macro_f1": 0.8265929412901417
+        },
+        "PS6": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5527848497676394,
+            "pump": 0.9441379310344828,
+            "accumulator": 0.8100784665302311
+          },
+          "mean_macro_f1": 0.8267503118330883
+        },
+        "EPS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5052851175628463,
+            "pump": 0.919231399541134,
+            "accumulator": 0.7695492741776521
+          },
+          "mean_macro_f1": 0.7985164478204081
+        },
+        "FS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5138195059958595,
+            "pump": 0.922558994987846,
+            "accumulator": 0.8135694547770786
+          },
+          "mean_macro_f1": 0.812486988940196
+        },
+        "FS2": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5481950702974053,
+            "pump": 0.9472038303103499,
+            "accumulator": 0.5811399240613327
+          },
+          "mean_macro_f1": 0.769134706167272
+        },
+        "TS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5148464480147649,
+            "pump": 0.9472038303103499,
+            "accumulator": 0.7931940982934932
+          },
+          "mean_macro_f1": 0.8138110941546519
+        },
+        "TS3": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5451947741402547,
+            "pump": 0.9380111924235902,
+            "accumulator": 0.8172730709703618
+          },
+          "mean_macro_f1": 0.8251197593835516
+        },
+        "TS4": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5046516152962136,
+            "pump": 0.9441379310344828,
+            "accumulator": 0.8087103405453573
+          },
+          "mean_macro_f1": 0.8143749717190134
+        },
+        "VS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5238979431479244,
+            "pump": 0.9404667174380839,
+            "accumulator": 0.8141402633390146
+          },
+          "mean_macro_f1": 0.8196262309812558
+        }
+      },
+      "worst_loss_sensor": "FS2",
+      "worst_case_mean_macro_f1": 0.769134706167272,
+      "worst_case_component_macro_f1": {
+        "cooler": 1.0,
+        "valve": 0.32502850387379906,
+        "pump": 0.9161970583023215,
+        "accumulator": 0.5811399240613327
+      },
+      "standby_models_required": 12
+    },
+    "greedy_robust_k11": {
+      "sensors": [
+        "PS1",
+        "PS2",
+        "PS3",
+        "PS4",
+        "EPS1",
+        "FS1",
+        "FS2",
+        "TS2",
+        "TS3",
+        "TS4",
+        "VS1"
+      ],
+      "sensor_count": 11,
+      "normal_component_macro_f1": {
+        "cooler": 1.0,
+        "valve": 0.5199361915727179,
+        "pump": 0.9349495557897907,
+        "accumulator": 0.8127224357409029
+      },
+      "normal_mean_macro_f1": 0.8169020457758529,
+      "per_sensor_loss": {
+        "PS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.4852144441879962,
+            "pump": 0.9441379310344828,
+            "accumulator": 0.8191595163117464
+          },
+          "mean_macro_f1": 0.8121279728835564
+        },
+        "PS2": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.3337801048854755,
+            "pump": 0.9441379310344828,
+            "accumulator": 0.8265237450172349
+          },
+          "mean_macro_f1": 0.7761104452342983
+        },
+        "PS3": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.48744574339622143,
+            "pump": 0.9472038303103499,
+            "accumulator": 0.7991847331630613
+          },
+          "mean_macro_f1": 0.8084585767174082
+        },
+        "PS4": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5697697632901051,
+            "pump": 0.9441379310344828,
+            "accumulator": 0.8102873222473161
+          },
+          "mean_macro_f1": 0.831048754142976
+        },
+        "EPS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.590691856452726,
+            "pump": 0.9073359073359074,
+            "accumulator": 0.821174977480418
+          },
+          "mean_macro_f1": 0.8298006853172629
+        },
+        "FS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5413203253312258,
+            "pump": 0.9257668184551937,
+            "accumulator": 0.8194943667947299
+          },
+          "mean_macro_f1": 0.8216453776452873
+        },
+        "FS2": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5378317078801069,
+            "pump": 0.9533426935954207,
+            "accumulator": 0.5938666537540499
+          },
+          "mean_macro_f1": 0.7712602638073943
+        },
+        "TS2": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5797724661050438,
+            "pump": 0.9502719502719502,
+            "accumulator": 0.8070718780654855
+          },
+          "mean_macro_f1": 0.8342790736106198
+        },
+        "TS3": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.541899213057507,
+            "pump": 0.9441379310344828,
+            "accumulator": 0.807063450996968
+          },
+          "mean_macro_f1": 0.8232751487722395
+        },
+        "TS4": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.5575675339964671,
+            "pump": 0.9441379310344828,
+            "accumulator": 0.8270037886366912
+          },
+          "mean_macro_f1": 0.8321773134169104
+        },
+        "VS1": {
+          "component_macro_f1": {
+            "cooler": 1.0,
+            "valve": 0.529899261081281,
+            "pump": 0.937430927000746,
+            "accumulator": 0.8011155183316642
+          },
+          "mean_macro_f1": 0.8171114266034227
+        }
+      },
+      "worst_loss_sensor": "FS2",
+      "worst_case_mean_macro_f1": 0.7712602638073943,
+      "worst_case_component_macro_f1": {
+        "cooler": 1.0,
+        "valve": 0.3337801048854755,
+        "pump": 0.9073359073359074,
+        "accumulator": 0.5938666537540499
+      },
+      "standby_models_required": 12
+    },
+    "random_k11": {
+      "sensor_count": 11,
+      "normal_mean_macro_f1_mean": 0.796660200514419,
+      "normal_mean_macro_f1_p05": 0.7589633357146853,
+      "normal_mean_macro_f1_p95": 0.8224675698709951,
+      "worst_case_mean_macro_f1_mean": 0.7472785457495035,
+      "worst_case_mean_macro_f1_p05": 0.7181681640062572,
+      "worst_case_mean_macro_f1_p95": 0.7640547248408168
+    }
+  },
+  "total_models_trained": 5080,
+  "elapsed_seconds": 785.3
+}

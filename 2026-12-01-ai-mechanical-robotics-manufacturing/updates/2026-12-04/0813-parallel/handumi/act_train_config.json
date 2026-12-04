@@ -1,0 +1,333 @@
+{
+    "dataset": {
+        "repo_id": "NONHUMAN-RESEARCH/yellow-towel-562-piper-640",
+        "repo_type": "dataset",
+        "root": "/tmp/mu-datasets/yellow-towel-562-piper-640-87667c84e130",
+        "episodes": null,
+        "exclude_episodes": null,
+        "image_transforms": {
+            "enable": false,
+            "max_num_transforms": 3,
+            "random_order": false,
+            "tfs": {
+                "brightness": {
+                    "weight": 1.0,
+                    "type": "ColorJitter",
+                    "kwargs": {
+                        "brightness": [
+                            0.8,
+                            1.2
+                        ]
+                    }
+                },
+                "contrast": {
+                    "weight": 1.0,
+                    "type": "ColorJitter",
+                    "kwargs": {
+                        "contrast": [
+                            0.8,
+                            1.2
+                        ]
+                    }
+                },
+                "saturation": {
+                    "weight": 1.0,
+                    "type": "ColorJitter",
+                    "kwargs": {
+                        "saturation": [
+                            0.5,
+                            1.5
+                        ]
+                    }
+                },
+                "hue": {
+                    "weight": 1.0,
+                    "type": "ColorJitter",
+                    "kwargs": {
+                        "hue": [
+                            -0.05,
+                            0.05
+                        ]
+                    }
+                },
+                "sharpness": {
+                    "weight": 1.0,
+                    "type": "SharpnessJitter",
+                    "kwargs": {
+                        "sharpness": [
+                            0.5,
+                            1.5
+                        ]
+                    }
+                },
+                "affine": {
+                    "weight": 1.0,
+                    "type": "RandomAffine",
+                    "kwargs": {
+                        "degrees": [
+                            -5.0,
+                            5.0
+                        ],
+                        "translate": [
+                            0.05,
+                            0.05
+                        ]
+                    }
+                }
+            }
+        },
+        "revision": "main",
+        "use_imagenet_stats": true,
+        "video_backend": "torchcodec",
+        "return_uint8": false,
+        "depth_output_unit": "mm",
+        "streaming": false,
+        "eval_split": 0.1,
+        "train_with_subtasks": false,
+        "eval_split_seed": 42,
+        "skip_cameras": [
+            "top"
+        ]
+    },
+    "env": null,
+    "policy": {
+        "type": "act",
+        "n_obs_steps": 1,
+        "input_features": {
+            "observation.state": {
+                "type": "STATE",
+                "shape": [
+                    14
+                ]
+            },
+            "observation.images.left": {
+                "type": "VISUAL",
+                "shape": [
+                    3,
+                    480,
+                    640
+                ]
+            },
+            "observation.images.right": {
+                "type": "VISUAL",
+                "shape": [
+                    3,
+                    480,
+                    640
+                ]
+            }
+        },
+        "output_features": {
+            "action": {
+                "type": "ACTION",
+                "shape": [
+                    14
+                ]
+            }
+        },
+        "device": "cuda",
+        "use_amp": false,
+        "use_peft": false,
+        "push_to_hub": true,
+        "repo_id": "NONHUMAN-RESEARCH/yellow-towel-562-piper-640-act",
+        "private": null,
+        "tags": null,
+        "license": null,
+        "pretrained_path": null,
+        "pretrained_revision": null,
+        "chunk_size": 100,
+        "n_action_steps": 100,
+        "normalization_mapping": {
+            "VISUAL": "MEAN_STD",
+            "STATE": "MEAN_STD",
+            "ACTION": "MEAN_STD"
+        },
+        "vision_backbone": "resnet18",
+        "pretrained_backbone_weights": "ResNet18_Weights.IMAGENET1K_V1",
+        "replace_final_stride_with_dilation": 0,
+        "pre_norm": false,
+        "dim_model": 512,
+        "n_heads": 8,
+        "dim_feedforward": 3200,
+        "feedforward_activation": "relu",
+        "n_encoder_layers": 4,
+        "n_decoder_layers": 1,
+        "use_vae": true,
+        "latent_dim": 32,
+        "n_vae_encoder_layers": 4,
+        "temporal_ensemble_coeff": null,
+        "dropout": 0.1,
+        "kl_weight": 10.0,
+        "optimizer_lr": 1e-05,
+        "optimizer_weight_decay": 0.0001,
+        "optimizer_lr_backbone": 1e-05
+    },
+    "reward_model": null,
+    "output_dir": "/modal-volume/training/act-yellow-towel-562-piper-640",
+    "job_name": "act-yellow-towel-562-piper-640",
+    "resume": false,
+    "seed": 1000,
+    "cudnn_deterministic": false,
+    "num_workers": 8,
+    "batch_size": 96,
+    "prefetch_factor": 4,
+    "persistent_workers": true,
+    "dataloader_multiprocessing_context": "spawn",
+    "steps": 26150,
+    "env_eval_freq": 20000,
+    "log_freq": 200,
+    "eval_steps": 400,
+    "max_eval_samples": 0,
+    "tolerance_s": 0.0001,
+    "save_checkpoint": true,
+    "save_freq": 1000,
+    "checkpoint_format": "safetensors",
+    "use_policy_training_preset": true,
+    "optimizer": {
+        "type": "adamw",
+        "lr": 1e-05,
+        "weight_decay": 0.0001,
+        "grad_clip_norm": 10.0,
+        "betas": [
+            0.9,
+            0.999
+        ],
+        "eps": 1e-08
+    },
+    "scheduler": null,
+    "parallelism": {
+        "dp_replicate": 1,
+        "dp_shard": 1,
+        "context_parallel": {
+            "ring_degree": 1,
+            "ulysses_degree": 1
+        },
+        "cfg_parallel": 1
+    },
+    "accelerator": {
+        "mixed_precision": "bf16",
+        "gradient_accumulation": {
+            "steps": 1
+        },
+        "fsdp": {
+            "reshard_after_forward": true,
+            "wrap_modules": null,
+            "min_num_params": null,
+            "cpu_offload": false,
+            "ignored_modules": null
+        },
+        "ddp": {
+            "find_unused_parameters": true,
+            "gradient_as_bucket_view": false,
+            "static_graph": false
+        },
+        "compile": {
+            "enabled": false,
+            "backend": "inductor",
+            "mode": null,
+            "regional": true
+        },
+        "activation_checkpointing": {
+            "mode": "none"
+        }
+    },
+    "eval": {
+        "n_episodes": 50,
+        "batch_size": 16,
+        "use_async_envs": true,
+        "recording": false,
+        "recording_repo_id": null,
+        "recording_private": false
+    },
+    "ema": {
+        "enable": false,
+        "decay": null,
+        "update_after_step": 0,
+        "inv_gamma": 1.0,
+        "power": 0.75,
+        "min_decay": 0.0,
+        "max_decay": 0.9999,
+        "use_for_eval": true
+    },
+    "wandb": {
+        "enable": true,
+        "disable_artifact": false,
+        "project": "handumi",
+        "entity": "mu-robotics",
+        "notes": null,
+        "run_id": "u69zb4ft",
+        "resume": null,
+        "mode": null,
+        "console": "wrap",
+        "console_multipart": false,
+        "console_chunk_max_seconds": 0,
+        "add_tags": true
+    },
+    "peft": null,
+    "job": {
+        "target": null,
+        "image": "huggingface/lerobot-gpu:latest",
+        "timeout": "2d",
+        "detach": false,
+        "tags": []
+    },
+    "save_checkpoint_to_hub": false,
+    "sample_weighting": null,
+    "rename_map": {},
+    "checkpoint_path": null,
+    "data_ratio": null,
+    "trainer": {
+        "type": "default",
+        "class_path": null,
+        "options": {},
+        "loss_key": "loss",
+        "checkpoint_strategies": [
+            "best_mean"
+        ],
+        "save_last_checkpoint": true,
+        "rolling_last_checkpoint": true,
+        "stable_lambda": 1.0,
+        "robust_percentile": 90.0
+    },
+    "slack": {
+        "enable": true,
+        "wandb_url": "https://wandb.ai/mu-robotics",
+        "max_attempts": 3,
+        "retry_delay_seconds": 1.0
+    },
+    "modal": {
+        "app_name": "act-yellow-towel-562-piper-640",
+        "gpu": "A100-80GB",
+        "cpu": 16.0,
+        "memory_mb": 65536,
+        "timeout_s": 86400,
+        "max_retries": 10,
+        "retry_initial_delay_s": 1.0,
+        "container_image": "pytorch/pytorch:2.9.1-cuda12.8-cudnn9-runtime",
+        "volume_name": "act-yellow-towel-562-piper-640",
+        "volume_mount": "/modal-volume",
+        "volume_root": "training",
+        "pretrained_volume_name": null,
+        "pretrained_volume_mount": "/pretrained-models",
+        "pretrained_model_path": null,
+        "dataset_volume_name": "mu-datasets",
+        "dataset_volume_mount": "/datasets",
+        "dataset_path": "/datasets/NONHUMAN-RESEARCH/yellow-towel-562-piper-640",
+        "stage_dataset_locally": true,
+        "local_dataset_root": "/tmp/mu-datasets",
+        "ephemeral_disk_mb": null,
+        "runtime_secrets": [
+            "mu-training-leo"
+        ],
+        "detach": true,
+        "resumable": true,
+        "checkpoint_every_steps": 1000,
+        "video_backend": "torchcodec"
+    },
+    "save_best_only": true,
+    "save_training_state": true,
+    "use_relative_actions": false,
+    "relative_exclude_joints": [
+        "gripper"
+    ]
+}

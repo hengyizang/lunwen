@@ -1,0 +1,124 @@
+{
+  "accuracy_ladder_sample_auroc": {
+    "single_view_best": 0.8703,
+    "padim": 0.8795,
+    "wrn256": 0.9005,
+    "wrn512": 0.9193,
+    "dinov2": 0.9214,
+    "ensemble": 0.9429
+  },
+  "mondrian_bh_alpha0.1": {
+    "wrn256": {
+      "fdr": 0.0284,
+      "power": 0.5995
+    },
+    "dinov2": {
+      "fdr": 0.0258,
+      "power": 0.5329
+    },
+    "wrn512": {
+      "fdr": 0.0265,
+      "power": 0.6716
+    },
+    "padim": {
+      "fdr": 0.0233,
+      "power": 0.3792
+    },
+    "ensemble": {
+      "fdr": 0.0255,
+      "power": 0.7094
+    }
+  },
+  "storey_bh_ensemble": {
+    "0.05": {
+      "fdr": 0.0375,
+      "power": 0.7777
+    },
+    "0.1": {
+      "fdr": 0.0825,
+      "power": 0.8941
+    },
+    "0.2": {
+      "fdr": 0.1717,
+      "power": 0.9621
+    }
+  },
+  "views_ablation": {
+    "1": 0.82,
+    "2": 0.844,
+    "3": 0.8654,
+    "4": 0.8919,
+    "5": 0.9005
+  },
+  "calsize": {
+    "10": 0.0,
+    "20": 0.0,
+    "50": 0.6107,
+    "100": 0.6334,
+    "200": 0.669
+  },
+  "contamination_power": {
+    "0.0": 0.5023,
+    "0.02": 0.0078,
+    "0.05": 0.0,
+    "0.1": 0.0,
+    "0.2": 0.0
+  },
+  "loco_worst_undercov": {
+    "self": 0.0072,
+    "cross": 0.8145
+  },
+  "pvalue_uniformity_ks": 0.0196,
+  "crc_pixel_fnr": {
+    "0.05": 0.0488,
+    "0.1": 0.0965,
+    "0.2": 0.1921
+  },
+  "view_decomp_single_view_frac": 0.0875,
+  "defect_power": {
+    "ZW": 0.7485,
+    "QS": 0.617,
+    "HS": 0.3845,
+    "AK": 0.4391,
+    "CH": 0.7379,
+    "BX": 0.9389,
+    "PS": 0.8151,
+    "YW": 0.311
+  },
+  "transfer": {
+    "VisA": {
+      "auroc": 0.8927,
+      "fdr@0.1": 0.0387
+    },
+    "BTAD": {
+      "auroc": 0.9366,
+      "fdr@0.1": 0.0607
+    }
+  },
+  "res1024_subset_macros": {
+    "256": 0.8848,
+    "512": 0.8988,
+    "1024": 0.9027
+  },
+  "fuiad": {
+    "0.0": {
+      "cal_contam": 0.0,
+      "auroc": 0.9036,
+      "mond_bh_fdr": 0.0433,
+      "mond_bh_power": 0.566
+    },
+    "0.1": {
+      "cal_contam": 0.0859,
+      "auroc": 0.89,
+      "mond_bh_fdr": 0.0,
+      "mond_bh_power": 0.0
+    },
+    "0.2": {
+      "cal_contam": 0.2181,
+      "auroc": 0.8805,
+      "mond_bh_fdr": 0.0,
+      "mond_bh_power": 0.0
+    }
+  },
+  "note": "summary of the original-submission results; the revision results live under results/r1/ and results/conformal/metrics_fastflow.json"
+}

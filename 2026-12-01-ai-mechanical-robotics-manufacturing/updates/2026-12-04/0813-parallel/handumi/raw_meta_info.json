@@ -1,0 +1,1107 @@
+{
+    "codebase_version": "v3.0",
+    "robot_type": "handumi_raw",
+    "total_episodes": 562,
+    "total_frames": 201397,
+    "total_tasks": 1,
+    "chunks_size": 1000,
+    "data_files_size_in_mb": 100,
+    "video_files_size_in_mb": 200,
+    "fps": 30,
+    "splits": {
+        "train": "0:562"
+    },
+    "data_path": "data/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
+    "video_path": "videos/{video_key}/chunk-{chunk_index:03d}/file-{file_index:03d}.mp4",
+    "features": {
+        "observation.images.left": {
+            "dtype": "video",
+            "shape": [
+                960,
+                1280,
+                3
+            ],
+            "names": [
+                "height",
+                "width",
+                "channel"
+            ],
+            "info": {
+                "video.height": 960,
+                "video.width": 1280,
+                "video.codec": "h264",
+                "video.pix_fmt": "yuv420p",
+                "video.is_depth_map": false,
+                "video.fps": 30,
+                "video.channels": 3,
+                "has_audio": false
+            }
+        },
+        "observation.images.right": {
+            "dtype": "video",
+            "shape": [
+                960,
+                1280,
+                3
+            ],
+            "names": [
+                "height",
+                "width",
+                "channel"
+            ],
+            "info": {
+                "video.height": 960,
+                "video.width": 1280,
+                "video.codec": "h264",
+                "video.pix_fmt": "yuv420p",
+                "video.is_depth_map": false,
+                "video.fps": 30,
+                "video.channels": 3,
+                "has_audio": false
+            }
+        },
+        "observation.images.top": {
+            "dtype": "video",
+            "shape": [
+                376,
+                672,
+                3
+            ],
+            "names": [
+                "height",
+                "width",
+                "channel"
+            ],
+            "info": {
+                "video.height": 376,
+                "video.width": 672,
+                "video.codec": "h264",
+                "video.pix_fmt": "yuv420p",
+                "video.is_depth_map": false,
+                "video.fps": 30,
+                "video.channels": 3,
+                "has_audio": false
+            }
+        },
+        "observation.state": {
+            "dtype": "float32",
+            "shape": [
+                16
+            ],
+            "names": [
+                "left_x",
+                "left_y",
+                "left_z",
+                "left_qx",
+                "left_qy",
+                "left_qz",
+                "left_qw",
+                "right_x",
+                "right_y",
+                "right_z",
+                "right_qx",
+                "right_qy",
+                "right_qz",
+                "right_qw",
+                "left_gripper_width",
+                "right_gripper_width"
+            ]
+        },
+        "action": {
+            "dtype": "float32",
+            "shape": [
+                16
+            ],
+            "names": [
+                "left_x",
+                "left_y",
+                "left_z",
+                "left_qx",
+                "left_qy",
+                "left_qz",
+                "left_qw",
+                "right_x",
+                "right_y",
+                "right_z",
+                "right_qx",
+                "right_qy",
+                "right_qz",
+                "right_qw",
+                "left_gripper_width",
+                "right_gripper_width"
+            ]
+        },
+        "observation.feetech.left_ticks": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.feetech.left_width_mm": {
+            "dtype": "float32",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.feetech.left_normalized": {
+            "dtype": "float32",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.feetech.right_ticks": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.feetech.right_width_mm": {
+            "dtype": "float32",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.feetech.right_normalized": {
+            "dtype": "float32",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.feetech.sample_time_ns": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.feetech.sequence": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.feetech.healthy": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.tracking.left_device_controller_pose": {
+            "dtype": "float32",
+            "shape": [
+                7
+            ],
+            "names": [
+                "x",
+                "y",
+                "z",
+                "qx",
+                "qy",
+                "qz",
+                "qw"
+            ]
+        },
+        "observation.tracking.left_tracked": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.tracking.right_device_controller_pose": {
+            "dtype": "float32",
+            "shape": [
+                7
+            ],
+            "names": [
+                "x",
+                "y",
+                "z",
+                "qx",
+                "qy",
+                "qz",
+                "qw"
+            ]
+        },
+        "observation.tracking.right_tracked": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.tracking.device_hmd_pose": {
+            "dtype": "float32",
+            "shape": [
+                7
+            ],
+            "names": [
+                "x",
+                "y",
+                "z",
+                "qx",
+                "qy",
+                "qz",
+                "qw"
+            ]
+        },
+        "observation.tracking.workspace_from_device_pose": {
+            "dtype": "float32",
+            "shape": [
+                7
+            ],
+            "names": [
+                "x",
+                "y",
+                "z",
+                "qx",
+                "qy",
+                "qz",
+                "qw"
+            ]
+        },
+        "observation.tracking.device_time_ns": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.tracking.pc_monotonic_ns": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.tracking.aligned_time_ns": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.tracking.sequence": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.valid": {
+            "dtype": "int64",
+            "shape": [
+                8
+            ],
+            "names": [
+                "left_device_tracked",
+                "left_pose_valid",
+                "right_device_tracked",
+                "right_pose_valid",
+                "hmd_tracked",
+                "clock_synced",
+                "connected",
+                "streaming"
+            ]
+        },
+        "observation.sync.target_time_ns": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.sync.record_time_ns": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.camera.left.sample_time_ns": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.camera.left.sequence": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.camera.left.healthy": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.camera.right.sample_time_ns": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.camera.right.sequence": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.camera.right.healthy": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.camera.top.sample_time_ns": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.camera.top.sequence": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "observation.camera.top.healthy": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "timestamp": {
+            "dtype": "float32",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "frame_index": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "episode_index": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "index": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "task_index": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        }
+    },
+    "handumi": {
+        "active_sides": [
+            "left",
+            "right"
+        ],
+        "audio": {
+            "enabled": false,
+            "key": "observation.audio",
+            "path": "audio/{audio_key}/chunk-{chunk_index:03d}/file-{file_index:03d}.wav",
+            "container": "wav",
+            "encoding": "pcm_s16le",
+            "sample_width_bytes": 2,
+            "episode_aligned": true,
+            "frame_aligned": true,
+            "timestamp_clock": "pc_monotonic",
+            "sample_index_origin": "episode_start_time_ns"
+        },
+        "camera_fps": 30,
+        "camera_stale_timeout_s": 0.25,
+        "cameras": [
+            {
+                "name": "left",
+                "index_or_path": "/dev/v4l/by-path/pci-0000:06:00.4-usb-0:1:1.0-video-index0",
+                "type": "opencv",
+                "capture_width": 1280,
+                "capture_height": 960,
+                "output_width": 1280,
+                "output_height": 960,
+                "fps": 30
+            },
+            {
+                "name": "right",
+                "index_or_path": "/dev/v4l/by-path/pci-0000:06:00.4-usb-0:2:1.0-video-index0",
+                "type": "opencv",
+                "capture_width": 1280,
+                "capture_height": 960,
+                "output_width": 1280,
+                "output_height": 960,
+                "fps": 30
+            },
+            {
+                "name": "top",
+                "index_or_path": "/dev/v4l/by-path/pci-0000:06:00.3-usb-0:1:1.0-video-index0",
+                "type": "zedmini",
+                "capture_width": 1344,
+                "capture_height": 376,
+                "output_width": 672,
+                "output_height": 376,
+                "fps": 30
+            }
+        ],
+        "capture_schema": "synchronized_sources",
+        "controller_tcp_calibration": {
+            "schema_version": 2,
+            "source_path": "configs/calibration/controller_tcp/pico_piper_beta.yaml",
+            "sha256": "e728be9ae4760d9cf5105fb7df1af344e70cce9849a6228f227889b7035bd703",
+            "applied_to_state": false,
+            "frame_convention": "pose7=[x,y,z,qx,qy,qz,qw], meters, xyzw quaternion",
+            "controller_to_gripper_tcp": {
+                "left": {
+                    "position": [
+                        0.11936105787754059,
+                        -0.18687571585178375,
+                        -0.04237476363778114
+                    ],
+                    "quaternion": [
+                        0.5149461627006531,
+                        -0.039195578545331955,
+                        0.00036387675208970904,
+                        -0.8563258647918701
+                    ]
+                },
+                "right": {
+                    "position": [
+                        -0.11183188110589981,
+                        -0.18937373161315918,
+                        -0.04730425402522087
+                    ],
+                    "quaternion": [
+                        0.40989723801612854,
+                        -0.476044625043869,
+                        0.3014245927333832,
+                        -0.7172929048538208
+                    ]
+                }
+            },
+            "source_robot": "piper",
+            "source_gripper": "piper_beta",
+            "tracking_device": "pico",
+            "controller_mount": "handumi_v1"
+        },
+        "feetech_sample_hz": 100.0,
+        "gripper_stale_timeout_s": 0.1,
+        "max_sync_skew_s": 0.06,
+        "recording_device": "pico",
+        "sensor_loss_timeout_s": 1.0,
+        "sources": {
+            "tracking": {
+                "enabled": true
+            },
+            "feetech": {
+                "enabled": true
+            },
+            "audio": {
+                "enabled": false
+            },
+            "cameras": {
+                "left": {
+                    "enabled": true
+                },
+                "right": {
+                    "enabled": true
+                },
+                "top": {
+                    "enabled": true
+                }
+            }
+        },
+        "state_semantics": "workspace_controller_pose7_plus_gripper_widths",
+        "sync_lag_s": 0.04,
+        "target_robot": {
+            "name": "piper",
+            "config_path": "configs/robots/piper.yaml",
+            "sha256": "be58213541893cacb7e834cc38ea7c5d5ca0df758e6bac5f3bdb296898e9fe96",
+            "configuration": {
+                "kind": "piper",
+                "urdf": "assets/piper/piper.urdf",
+                "mjcf": "assets/piper/piper.xml",
+                "pkg_root": "assets/piper",
+                "mjcf_joint_prefix_map": {
+                    "left_": "izq_",
+                    "right_": "der_"
+                },
+                "arms": {
+                    "left": {
+                        "ee_link": "left_tcp",
+                        "joint_names": [
+                            "left_joint1",
+                            "left_joint2",
+                            "left_joint3",
+                            "left_joint4",
+                            "left_joint5",
+                            "left_joint6",
+                            "left_joint7"
+                        ],
+                        "gripper_joints": [
+                            {
+                                "name": "left_joint7",
+                                "open": 0.035
+                            }
+                        ]
+                    },
+                    "right": {
+                        "ee_link": "right_tcp",
+                        "joint_names": [
+                            "right_joint1",
+                            "right_joint2",
+                            "right_joint3",
+                            "right_joint4",
+                            "right_joint5",
+                            "right_joint6",
+                            "right_joint7"
+                        ],
+                        "gripper_joints": [
+                            {
+                                "name": "right_joint7",
+                                "open": 0.035
+                            }
+                        ]
+                    }
+                },
+                "home_q": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.4363323,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.4363323,
+                    0.0,
+                    0.0
+                ],
+                "posture_q": [
+                    0.0,
+                    1.7453293,
+                    -1.5358897,
+                    null,
+                    null,
+                    null,
+                    null,
+                    0.0,
+                    1.7453293,
+                    -1.5358897,
+                    null,
+                    null,
+                    null,
+                    null
+                ],
+                "gripper_max_width_m": 0.066,
+                "handumi_tool": {
+                    "gripper": "piper_beta",
+                    "controller_mount": "handumi_v1"
+                },
+                "controller_tcp_calibrations": {
+                    "meta": "configs/calibration/controller_tcp/meta_ARX5_beta.yaml",
+                    "pico": "configs/calibration/controller_tcp/pico_piper_beta.yaml"
+                },
+                "ik_weights": {
+                    "pos": 125.0,
+                    "ori": 20.0,
+                    "rest": 20.0,
+                    "max_joint_delta": 0.03490659,
+                    "max_reach": 0.7
+                },
+                "replay": {
+                    "max_joint_delta": 0.35,
+                    "ik_weights": {
+                        "ori": 4.5,
+                        "rest": 4.0,
+                        "posture": 2.0,
+                        "limit_margin": 5.0
+                    }
+                },
+                "real": {
+                    "backend": "piper_can",
+                    "command_rate_hz": 100,
+                    "max_joint_speed_deg_s": 180,
+                    "max_joint_acceleration_deg_s2": 720,
+                    "home_max_joint_speed_deg_s": 20,
+                    "home_timeout_s": 30,
+                    "home_tolerance_deg": 3,
+                    "startup_speed_percent": 10,
+                    "speed_percent": 80,
+                    "gripper_effort": 1000
+                }
+            }
+        },
+        "tracking_loss_timeout_s": 1.0,
+        "tracking_schema": "controller_raw_compact",
+        "tracking_workspace": "table",
+        "merge": {
+            "schema_version": 1,
+            "sources": [
+                {
+                    "repo_id": "local/yellow-towel-324-t2775",
+                    "total_episodes": 270,
+                    "total_frames": 90152,
+                    "output_episode_range": [
+                        0,
+                        270
+                    ]
+                },
+                {
+                    "repo_id": "local/yellow-towel-v5-t2775",
+                    "total_episodes": 292,
+                    "total_frames": 111245,
+                    "output_episode_range": [
+                        270,
+                        562
+                    ]
+                }
+            ],
+            "unified_task": "Fold the yellow towel",
+            "source_tasks": [
+                "fold the yellow towel"
+            ],
+            "video_copy": "Every source video file was copied verbatim (no concatenation), so episode timestamps are unchanged."
+        },
+        "source_provenance": [
+            {
+                "source": "NONHUMAN-RESEARCH/yellow-towel-279",
+                "output_episode_range": [
+                    0,
+                    279
+                ],
+                "recording_sessions_source_indices": [
+                    {
+                        "episode_from": 0,
+                        "episode_to": 49,
+                        "session_calibration_sha256": "32f17157115fad269406527b6f06ec969c9445d020c355af17c990b9613516f8",
+                        "session_created_at": "2026-10-11T22:57:08.094730+00:00",
+                        "spatial_calibration_sha256": "a09ed0a09944444ec55c201053e585a7549e66eaf5060bc5ca800121ba0b55ac"
+                    },
+                    {
+                        "episode_from": 49,
+                        "episode_to": 120,
+                        "session_calibration_sha256": "32f17157115fad269406527b6f06ec969c9445d020c355af17c990b9613516f8",
+                        "session_created_at": "2026-10-11T22:57:08.094730+00:00",
+                        "spatial_calibration_sha256": "a09ed0a09944444ec55c201053e585a7549e66eaf5060bc5ca800121ba0b55ac"
+                    },
+                    {
+                        "episode_from": 120,
+                        "episode_to": 166,
+                        "session_calibration_sha256": "32f17157115fad269406527b6f06ec969c9445d020c355af17c990b9613516f8",
+                        "session_created_at": "2026-10-11T22:57:08.094730+00:00",
+                        "spatial_calibration_sha256": "a09ed0a09944444ec55c201053e585a7549e66eaf5060bc5ca800121ba0b55ac"
+                    },
+                    {
+                        "episode_from": 166,
+                        "episode_to": 167,
+                        "session_calibration_sha256": "3753af63da1009e1571f642de22863b081062e2cf7fd062f61ba64778e5d22d4",
+                        "session_created_at": "2026-10-12T21:16:16.107793+00:00",
+                        "spatial_calibration_sha256": "a09ed0a09944444ec55c201053e585a7549e66eaf5060bc5ca800121ba0b55ac"
+                    },
+                    {
+                        "episode_from": 167,
+                        "episode_to": 179,
+                        "session_calibration_sha256": "3753af63da1009e1571f642de22863b081062e2cf7fd062f61ba64778e5d22d4",
+                        "session_created_at": "2026-10-12T21:16:16.107793+00:00",
+                        "spatial_calibration_sha256": "a09ed0a09944444ec55c201053e585a7549e66eaf5060bc5ca800121ba0b55ac"
+                    },
+                    {
+                        "episode_from": 179,
+                        "episode_to": 192,
+                        "session_calibration_sha256": "3753af63da1009e1571f642de22863b081062e2cf7fd062f61ba64778e5d22d4",
+                        "session_created_at": "2026-10-12T21:16:16.107793+00:00",
+                        "spatial_calibration_sha256": "a09ed0a09944444ec55c201053e585a7549e66eaf5060bc5ca800121ba0b55ac"
+                    },
+                    {
+                        "episode_from": 192,
+                        "episode_to": 224,
+                        "session_calibration_sha256": "3753af63da1009e1571f642de22863b081062e2cf7fd062f61ba64778e5d22d4",
+                        "session_created_at": "2026-10-12T21:16:16.107793+00:00",
+                        "spatial_calibration_sha256": "a09ed0a09944444ec55c201053e585a7549e66eaf5060bc5ca800121ba0b55ac"
+                    },
+                    {
+                        "episode_from": 224,
+                        "episode_to": 233,
+                        "session_calibration_sha256": "3753af63da1009e1571f642de22863b081062e2cf7fd062f61ba64778e5d22d4",
+                        "session_created_at": "2026-10-12T21:16:16.107793+00:00",
+                        "spatial_calibration_sha256": "a09ed0a09944444ec55c201053e585a7549e66eaf5060bc5ca800121ba0b55ac"
+                    },
+                    {
+                        "episode_from": 233,
+                        "episode_to": 254,
+                        "session_calibration_sha256": "3753af63da1009e1571f642de22863b081062e2cf7fd062f61ba64778e5d22d4",
+                        "session_created_at": "2026-10-12T21:16:16.107793+00:00",
+                        "spatial_calibration_sha256": "a09ed0a09944444ec55c201053e585a7549e66eaf5060bc5ca800121ba0b55ac"
+                    },
+                    {
+                        "episode_from": 254,
+                        "episode_to": 289,
+                        "session_calibration_sha256": "3753af63da1009e1571f642de22863b081062e2cf7fd062f61ba64778e5d22d4",
+                        "session_created_at": "2026-10-12T21:16:16.107793+00:00",
+                        "spatial_calibration_sha256": "a09ed0a09944444ec55c201053e585a7549e66eaf5060bc5ca800121ba0b55ac"
+                    },
+                    {
+                        "episode_from": 289,
+                        "episode_to": 298,
+                        "session_calibration_sha256": "3753af63da1009e1571f642de22863b081062e2cf7fd062f61ba64778e5d22d4",
+                        "session_created_at": "2026-10-12T21:16:16.107793+00:00",
+                        "spatial_calibration_sha256": "a09ed0a09944444ec55c201053e585a7549e66eaf5060bc5ca800121ba0b55ac"
+                    },
+                    {
+                        "episode_from": 298,
+                        "episode_to": 300,
+                        "session_calibration_sha256": "3753af63da1009e1571f642de22863b081062e2cf7fd062f61ba64778e5d22d4",
+                        "session_created_at": "2026-10-12T21:16:16.107793+00:00",
+                        "spatial_calibration_sha256": "a09ed0a09944444ec55c201053e585a7549e66eaf5060bc5ca800121ba0b55ac"
+                    }
+                ],
+                "curation": {
+                    "schema_version": 1,
+                    "source_dataset": "local/yellow-towel-300",
+                    "source_total_episodes": 300,
+                    "source_total_frames": 103126,
+                    "analysis_report": "handumi_analysis.json",
+                    "removed_source_episode_indices": [
+                        3,
+                        188,
+                        191,
+                        195,
+                        210,
+                        217,
+                        221,
+                        230,
+                        235,
+                        238,
+                        239,
+                        241,
+                        246,
+                        247,
+                        248,
+                        249,
+                        250,
+                        251,
+                        254,
+                        255,
+                        276
+                    ],
+                    "removed_automatically": [
+                        188,
+                        191,
+                        210,
+                        217,
+                        221,
+                        230,
+                        235,
+                        238,
+                        239,
+                        246,
+                        247,
+                        248,
+                        249,
+                        250,
+                        251,
+                        254,
+                        255,
+                        276
+                    ],
+                    "removed_by_reviewer": [
+                        3,
+                        195,
+                        241
+                    ],
+                    "removed_frames": 6849
+                },
+                "note": "ranges index NONHUMAN-RESEARCH/yellow-towel-324; this merge keeps its curated subset (see curation_324)"
+            },
+            {
+                "source": "NONHUMAN-RESEARCH/yellow-towel-42ep (table frame corrected, local yellow-towel-40-zfix)",
+                "output_episode_range": [
+                    279,
+                    319
+                ],
+                "recording_sessions_source_indices": [
+                    {
+                        "episode_from": 0,
+                        "episode_to": 12,
+                        "session_calibration_sha256": "66896bfa27f0a805ccecd358fd8b7a2da893acfd4881e12963b7dbaa0d4ff376",
+                        "session_created_at": "2026-10-13T22:32:24.584029+00:00",
+                        "spatial_calibration_sha256": "1e3833ed55944ce8cc153f2e6d96b98e9ddbaa2492f2a8a384501c4677a5a4b2"
+                    },
+                    {
+                        "episode_from": 12,
+                        "episode_to": 40,
+                        "session_calibration_sha256": "66896bfa27f0a805ccecd358fd8b7a2da893acfd4881e12963b7dbaa0d4ff376",
+                        "session_created_at": "2026-10-13T22:32:24.584029+00:00",
+                        "spatial_calibration_sha256": "1e3833ed55944ce8cc153f2e6d96b98e9ddbaa2492f2a8a384501c4677a5a4b2"
+                    }
+                ],
+                "table_frame_correction": {
+                    "translation_m": [
+                        0.0,
+                        0.0,
+                        0.01906871376984555
+                    ],
+                    "applied_to": [
+                        "observation.state (left/right z)",
+                        "observation.tracking.workspace_from_device_pose",
+                        "table_from_device in every session calibration"
+                    ],
+                    "reason": "2026-10-13 spatial recalibration moved the right wrist-camera mount by 41 mm / 6.2 deg, so the session table frame sat too high; grasp contacts were at -2.6/-2.5 cm.",
+                    "method": "z-only shift that matches the median closed-grip table-contact height of NONHUMAN-RESEARCH/yellow-towel-279 (-1.1/-0.3 cm); contact plane tilt < 1 deg, x/y differences inconsistent between sides so left uncorrected. Estimated from data, not a calibration.",
+                    "source_dataset": "NONHUMAN-RESEARCH/yellow-towel-42ep"
+                },
+                "note": "ranges index NONHUMAN-RESEARCH/yellow-towel-324; this merge keeps its curated subset (see curation_324)"
+            },
+            {
+                "source": "NONHUMAN-RESEARCH/yellow-towel-v4",
+                "output_episode_range": [
+                    319,
+                    324
+                ],
+                "recording_sessions_source_indices": [
+                    {
+                        "episode_from": 0,
+                        "episode_to": 5,
+                        "session_calibration_sha256": "4bfc71974a73d5ba629969321a24638bf0383d96bd828c538ce55e5fd8d6ce38",
+                        "session_created_at": "2026-10-14T17:38:59.750641+00:00",
+                        "spatial_calibration_sha256": "a09ed0a09944444ec55c201053e585a7549e66eaf5060bc5ca800121ba0b55ac"
+                    }
+                ],
+                "note": "ranges index NONHUMAN-RESEARCH/yellow-towel-324; this merge keeps its curated subset (see curation_324)"
+            },
+            {
+                "source": "NONHUMAN-RESEARCH/yellow-towel-v5",
+                "output_episode_range": [
+                    270,
+                    562
+                ],
+                "recording_sessions_source_indices": [
+                    {
+                        "episode_from": 0,
+                        "episode_to": 24,
+                        "session_calibration_sha256": "4bfc71974a73d5ba629969321a24638bf0383d96bd828c538ce55e5fd8d6ce38",
+                        "session_created_at": "2026-10-14T17:38:59.750641+00:00",
+                        "spatial_calibration_sha256": "a09ed0a09944444ec55c201053e585a7549e66eaf5060bc5ca800121ba0b55ac"
+                    },
+                    {
+                        "episode_from": 24,
+                        "episode_to": 100,
+                        "session_calibration_sha256": "4bfc71974a73d5ba629969321a24638bf0383d96bd828c538ce55e5fd8d6ce38",
+                        "session_created_at": "2026-10-14T17:38:59.750641+00:00",
+                        "spatial_calibration_sha256": "a09ed0a09944444ec55c201053e585a7549e66eaf5060bc5ca800121ba0b55ac"
+                    },
+                    {
+                        "episode_from": 100,
+                        "episode_to": 158,
+                        "session_calibration_sha256": "4bfc71974a73d5ba629969321a24638bf0383d96bd828c538ce55e5fd8d6ce38",
+                        "session_created_at": "2026-10-14T17:38:59.750641+00:00",
+                        "spatial_calibration_sha256": "a09ed0a09944444ec55c201053e585a7549e66eaf5060bc5ca800121ba0b55ac"
+                    },
+                    {
+                        "episode_from": 158,
+                        "episode_to": 300,
+                        "session_calibration_sha256": "4bfc71974a73d5ba629969321a24638bf0383d96bd828c538ce55e5fd8d6ce38",
+                        "session_created_at": "2026-10-14T17:38:59.750641+00:00",
+                        "spatial_calibration_sha256": "a09ed0a09944444ec55c201053e585a7549e66eaf5060bc5ca800121ba0b55ac"
+                    }
+                ]
+            }
+        ],
+        "curation_324": {
+            "schema_version": 1,
+            "source_dataset": "local/yellow-towel-324",
+            "source_total_episodes": 324,
+            "source_total_frames": 110442,
+            "analysis_report": "handumi_analysis.json",
+            "removed_source_episode_indices": [
+                65,
+                167,
+                168,
+                169,
+                170,
+                172,
+                173,
+                174,
+                175,
+                179,
+                187,
+                188,
+                194,
+                195,
+                196,
+                199,
+                200,
+                201,
+                212,
+                214,
+                215,
+                216,
+                223,
+                227,
+                228,
+                229,
+                230,
+                231,
+                234,
+                235,
+                236,
+                239,
+                246,
+                248,
+                249,
+                251,
+                252,
+                254,
+                255,
+                256,
+                257,
+                265,
+                266,
+                281,
+                289,
+                290,
+                291,
+                295,
+                297,
+                308,
+                315,
+                318,
+                322,
+                323
+            ],
+            "removed_automatically": [
+                65,
+                167,
+                168,
+                169,
+                170,
+                172,
+                173,
+                174,
+                175,
+                179,
+                187,
+                188,
+                194,
+                195,
+                196,
+                199,
+                200,
+                201,
+                212,
+                214,
+                215,
+                216,
+                223,
+                227,
+                228,
+                229,
+                230,
+                231,
+                234,
+                235,
+                236,
+                239,
+                246,
+                248,
+                249,
+                251,
+                252,
+                254,
+                255,
+                256,
+                257,
+                265,
+                266,
+                281,
+                289,
+                290,
+                291,
+                295,
+                297,
+                308,
+                315,
+                318,
+                322,
+                323
+            ],
+            "removed_by_reviewer": [],
+            "removed_frames": 20290
+        },
+        "curation_v5": {
+            "schema_version": 1,
+            "source_dataset": "local/yellow-towel-v5",
+            "source_total_episodes": 300,
+            "source_total_frames": 114579,
+            "analysis_report": "handumi_analysis.json",
+            "removed_source_episode_indices": [
+                2,
+                11,
+                15,
+                17,
+                20,
+                57,
+                124,
+                134
+            ],
+            "removed_automatically": [
+                2,
+                11,
+                15,
+                17,
+                20,
+                57,
+                124,
+                134
+            ],
+            "removed_by_reviewer": [],
+            "removed_frames": 3334
+        },
+        "table_placement_for_screening": {
+            "path": "configs/calibration/table/local/piper.yaml",
+            "lab": "nonhuman",
+            "robot_from_table": [
+                0.2775,
+                0.0,
+                -0.03
+            ],
+            "note": "Curation used PiPER screening with the measured lab table (ChArUco 0.2775 m ahead of the robot origin); episodes swinging a base joint past 60 deg were removed."
+        }
+    }
+}

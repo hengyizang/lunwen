@@ -1,0 +1,74 @@
+{
+  "dev_cycles": 1911,
+  "test_cycles": 294,
+  "tolerance": 1e-12,
+  "all_match": true,
+  "checks": {
+    "full_14": {
+      "max_abs_diff": 0.0,
+      "match": true
+    },
+    "normal_k5": {
+      "max_abs_diff": 0.0,
+      "match": true
+    },
+    "robust_k5": {
+      "max_abs_diff": 0.0,
+      "match": true
+    },
+    "normal_k8": {
+      "max_abs_diff": 0.0,
+      "match": true
+    },
+    "robust_k8": {
+      "max_abs_diff": 0.0,
+      "match": true
+    },
+    "normal_k11": {
+      "max_abs_diff": 0.0,
+      "match": true
+    },
+    "robust_k11": {
+      "max_abs_diff": 0.0,
+      "match": true
+    }
+  },
+  "reproduced_summary": {
+    "full_14": {
+      "normal_mean": 0.8663119349468447,
+      "J_component": 0.8114691176347242,
+      "J_system": 0.8211419278807013
+    },
+    "normal_k5": {
+      "normal_mean": 0.8820134241705763,
+      "J_component": 0.726470514140001,
+      "J_system": 0.7809126167982716
+    },
+    "robust_k5": {
+      "normal_mean": 0.8662939096393829,
+      "J_component": 0.7343833004977771,
+      "J_system": 0.7893683750496331
+    },
+    "normal_k8": {
+      "normal_mean": 0.8623648540403958,
+      "J_component": 0.8001108457859927,
+      "J_system": 0.8267243425695735
+    },
+    "robust_k8": {
+      "normal_mean": 0.8629858691727509,
+      "J_component": 0.7818449632083602,
+      "J_system": 0.8068760376076005
+    },
+    "normal_k11": {
+      "normal_mean": 0.86227207190219,
+      "J_component": 0.7927734605754969,
+      "J_system": 0.8185054740517078
+    },
+    "robust_k11": {
+      "normal_mean": 0.8542868936624907,
+      "J_component": 0.7752236324011479,
+      "J_system": 0.7926945528721621
+    }
+  },
+  "elapsed_seconds": 493.7
+}

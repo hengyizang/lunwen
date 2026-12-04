@@ -1,0 +1,17 @@
+# Pinned versions actually used and tested on Windows 11 (Python 3.13.16),
+# 2026-10-31. Core reproduction needs only the first five; the rest support
+# figure rendering and document/PDF verification tooling.
+#
+# Core (frozen reproduction + imputation + cost calculations)
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+#
+# Figure rendering
+matplotlib==3.11.2
+#
+# Document / PDF verification tooling
+python-docx==1.2.0
+PyMuPDF==2.0

@@ -1,0 +1,1506 @@
+{
+  "created_at_utc": "2026-10-28T00:13:50.460715+00:00",
+  "research_status": "FINAL_RESERVED_TEST_ONE_TIME_EVALUATION",
+  "freeze_id": "20261028_k8_v1",
+  "frozen_at": "2026-10-27T23:44:13.134074+00:00",
+  "frozen_scheme_ref": "config/frozen_config.json",
+  "final_train_partitions": [
+    "training",
+    "validation"
+  ],
+  "final_train_cycles": 1911,
+  "reserved_test_cycles": 294,
+  "primary_confirmatory_k": 8,
+  "configurations": {
+    "full_14": {
+      "sensors": [
+        "PS1",
+        "PS2",
+        "PS3",
+        "PS4",
+        "PS5",
+        "PS6",
+        "EPS1",
+        "FS1",
+        "FS2",
+        "TS1",
+        "TS2",
+        "TS3",
+        "TS4",
+        "VS1"
+      ],
+      "sensor_count": 14,
+      "standby_models_required": 15,
+      "components": {
+        "cooler": {
+          "normal": {
+            "macro_f1": 1.0,
+            "balanced_accuracy": 1.0
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS2": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS3": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS4": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS5": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS6": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "EPS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "FS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "FS2": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "TS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "TS2": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "TS3": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "TS4": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "VS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            }
+          },
+          "worst_loss_sensor": "PS1",
+          "worst_case": {
+            "macro_f1": 1.0,
+            "balanced_accuracy": 1.0
+          }
+        },
+        "valve": {
+          "normal": {
+            "macro_f1": 0.70905361684802,
+            "balanced_accuracy": 0.7411444805194805
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.6283760777512158,
+              "balanced_accuracy": 0.663409090909091
+            },
+            "PS2": {
+              "macro_f1": 0.505982049292824,
+              "balanced_accuracy": 0.540211038961039
+            },
+            "PS3": {
+              "macro_f1": 0.6988755299113144,
+              "balanced_accuracy": 0.7213636363636363
+            },
+            "PS4": {
+              "macro_f1": 0.6919957518232397,
+              "balanced_accuracy": 0.7262337662337662
+            },
+            "PS5": {
+              "macro_f1": 0.6888462096846244,
+              "balanced_accuracy": 0.7211769480519481
+            },
+            "PS6": {
+              "macro_f1": 0.6768873952347855,
+              "balanced_accuracy": 0.7088555194805195
+            },
+            "EPS1": {
+              "macro_f1": 0.6466359620771385,
+              "balanced_accuracy": 0.6731493506493507
+            },
+            "FS1": {
+              "macro_f1": 0.641518237215374,
+              "balanced_accuracy": 0.6568831168831168
+            },
+            "FS2": {
+              "macro_f1": 0.685723361356172,
+              "balanced_accuracy": 0.711599025974026
+            },
+            "TS1": {
+              "macro_f1": 0.6852838707923824,
+              "balanced_accuracy": 0.721112012987013
+            },
+            "TS2": {
+              "macro_f1": 0.6753772937612579,
+              "balanced_accuracy": 0.698327922077922
+            },
+            "TS3": {
+              "macro_f1": 0.6886827762665421,
+              "balanced_accuracy": 0.7218587662337662
+            },
+            "TS4": {
+              "macro_f1": 0.6594030871785287,
+              "balanced_accuracy": 0.6857386363636364
+            },
+            "VS1": {
+              "macro_f1": 0.6834608884354734,
+              "balanced_accuracy": 0.7129951298701299
+            }
+          },
+          "worst_loss_sensor": "PS2",
+          "worst_case": {
+            "macro_f1": 0.505982049292824,
+            "balanced_accuracy": 0.540211038961039
+          }
+        },
+        "pump": {
+          "normal": {
+            "macro_f1": 0.9676384432975311,
+            "balanced_accuracy": 0.9634615384615385
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.9648606655197532,
+              "balanced_accuracy": 0.9606837606837607
+            },
+            "PS2": {
+              "macro_f1": 0.9686119552963923,
+              "balanced_accuracy": 0.9634615384615385
+            },
+            "PS3": {
+              "macro_f1": 0.9565375982042649,
+              "balanced_accuracy": 0.9511599511599512
+            },
+            "PS4": {
+              "macro_f1": 0.9644613655614331,
+              "balanced_accuracy": 0.9586996336996337
+            },
+            "PS5": {
+              "macro_f1": 0.9602840120113356,
+              "balanced_accuracy": 0.953937728937729
+            },
+            "PS6": {
+              "macro_f1": 0.9565375982042649,
+              "balanced_accuracy": 0.9511599511599512
+            },
+            "EPS1": {
+              "macro_f1": 0.9727368844127987,
+              "balanced_accuracy": 0.9682234432234432
+            },
+            "FS1": {
+              "macro_f1": 0.9553018688083162,
+              "balanced_accuracy": 0.9491758241758242
+            },
+            "FS2": {
+              "macro_f1": 0.9686119552963923,
+              "balanced_accuracy": 0.9634615384615385
+            },
+            "TS1": {
+              "macro_f1": 0.9634901206504635,
+              "balanced_accuracy": 0.9586996336996337
+            },
+            "TS2": {
+              "macro_f1": 0.9602840120113356,
+              "balanced_accuracy": 0.953937728937729
+            },
+            "TS3": {
+              "macro_f1": 0.9644613655614331,
+              "balanced_accuracy": 0.9586996336996337
+            },
+            "TS4": {
+              "macro_f1": 0.9644613655614331,
+              "balanced_accuracy": 0.9586996336996337
+            },
+            "VS1": {
+              "macro_f1": 0.9680428401348556,
+              "balanced_accuracy": 0.9654456654456655
+            }
+          },
+          "worst_loss_sensor": "FS1",
+          "worst_case": {
+            "macro_f1": 0.9553018688083162,
+            "balanced_accuracy": 0.9491758241758242
+          }
+        },
+        "accumulator": {
+          "normal": {
+            "macro_f1": 0.7885556796418274,
+            "balanced_accuracy": 0.7981279093300953
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.8016830793759073,
+              "balanced_accuracy": 0.8108979710584902
+            },
+            "PS2": {
+              "macro_f1": 0.8099737069335888,
+              "balanced_accuracy": 0.8194804948391013
+            },
+            "PS3": {
+              "macro_f1": 0.7986077608643214,
+              "balanced_accuracy": 0.8077729710584902
+            },
+            "PS4": {
+              "macro_f1": 0.7988360503011487,
+              "balanced_accuracy": 0.8078115513054037
+            },
+            "PS5": {
+              "macro_f1": 0.8092229992229992,
+              "balanced_accuracy": 0.8200680530257032
+            },
+            "PS6": {
+              "macro_f1": 0.799199215435999,
+              "balanced_accuracy": 0.8087849119611414
+            },
+            "EPS1": {
+              "macro_f1": 0.8187493386553688,
+              "balanced_accuracy": 0.8225403511434932
+            },
+            "FS1": {
+              "macro_f1": 0.8141215435333082,
+              "balanced_accuracy": 0.82291413681441
+            },
+            "FS2": {
+              "macro_f1": 0.7845925524377566,
+              "balanced_accuracy": 0.7862698593402145
+            },
+            "TS1": {
+              "macro_f1": 0.8029768902745241,
+              "balanced_accuracy": 0.8112451932807123
+            },
+            "TS2": {
+              "macro_f1": 0.7989614254320136,
+              "balanced_accuracy": 0.8077729710584902
+            },
+            "TS3": {
+              "macro_f1": 0.7988850435279007,
+              "balanced_accuracy": 0.8077729710584902
+            },
+            "TS4": {
+              "macro_f1": 0.8024297073267611,
+              "balanced_accuracy": 0.8118713317142279
+            },
+            "VS1": {
+              "macro_f1": 0.7957444551535078,
+              "balanced_accuracy": 0.8046865513054038
+            }
+          },
+          "worst_loss_sensor": "FS2",
+          "worst_case": {
+            "macro_f1": 0.7845925524377566,
+            "balanced_accuracy": 0.7862698593402145
+          }
+        }
+      },
+      "normal_mean_macro_f1": 0.8663119349468447,
+      "worst_case_mean_macro_f1": 0.8114691176347242
+    },
+    "normal_k5": {
+      "sensors": [
+        "PS1",
+        "PS2",
+        "PS3",
+        "FS2",
+        "TS1"
+      ],
+      "sensor_count": 5,
+      "standby_models_required": 6,
+      "components": {
+        "cooler": {
+          "normal": {
+            "macro_f1": 1.0,
+            "balanced_accuracy": 1.0
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS2": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS3": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "FS2": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "TS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            }
+          },
+          "worst_loss_sensor": "PS1",
+          "worst_case": {
+            "macro_f1": 1.0,
+            "balanced_accuracy": 1.0
+          }
+        },
+        "valve": {
+          "normal": {
+            "macro_f1": 0.8204355195459265,
+            "balanced_accuracy": 0.8469642857142857
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.7537763616457435,
+              "balanced_accuracy": 0.7904464285714285
+            },
+            "PS2": {
+              "macro_f1": 0.3924601663933905,
+              "balanced_accuracy": 0.36750811688311685
+            },
+            "PS3": {
+              "macro_f1": 0.8286414136995888,
+              "balanced_accuracy": 0.8558035714285714
+            },
+            "FS2": {
+              "macro_f1": 0.8448983757618174,
+              "balanced_accuracy": 0.8677678571428572
+            },
+            "TS1": {
+              "macro_f1": 0.8261424836385195,
+              "balanced_accuracy": 0.8516964285714286
+            }
+          },
+          "worst_loss_sensor": "PS2",
+          "worst_case": {
+            "macro_f1": 0.3924601663933905,
+            "balanced_accuracy": 0.36750811688311685
+          }
+        },
+        "pump": {
+          "normal": {
+            "macro_f1": 0.9361891509804616,
+            "balanced_accuracy": 0.9273504273504273
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.8895330685720751,
+              "balanced_accuracy": 0.8859279609279609
+            },
+            "PS2": {
+              "macro_f1": 0.94481371220877,
+              "balanced_accuracy": 0.936874236874237
+            },
+            "PS3": {
+              "macro_f1": 0.9225761475761476,
+              "balanced_accuracy": 0.9146214896214896
+            },
+            "FS2": {
+              "macro_f1": 0.9322892291582537,
+              "balanced_accuracy": 0.9241452991452991
+            },
+            "TS1": {
+              "macro_f1": 0.9311766323415069,
+              "balanced_accuracy": 0.9237179487179487
+            }
+          },
+          "worst_loss_sensor": "PS1",
+          "worst_case": {
+            "macro_f1": 0.8895330685720751,
+            "balanced_accuracy": 0.8859279609279609
+          }
+        },
+        "accumulator": {
+          "normal": {
+            "macro_f1": 0.7714290261559168,
+            "balanced_accuracy": 0.781431516899413
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.8144682590276504,
+              "balanced_accuracy": 0.8186140204412061
+            },
+            "PS2": {
+              "macro_f1": 0.7863765885909262,
+              "balanced_accuracy": 0.796516393442623
+            },
+            "PS3": {
+              "macro_f1": 0.6779102528862012,
+              "balanced_accuracy": 0.7016210028334345
+            },
+            "FS2": {
+              "macro_f1": 0.6238888215945382,
+              "balanced_accuracy": 0.6318546346893342
+            },
+            "TS1": {
+              "macro_f1": 0.6910154275254946,
+              "balanced_accuracy": 0.7099423193685489
+            }
+          },
+          "worst_loss_sensor": "FS2",
+          "worst_case": {
+            "macro_f1": 0.6238888215945382,
+            "balanced_accuracy": 0.6318546346893342
+          }
+        }
+      },
+      "normal_mean_macro_f1": 0.8820134241705763,
+      "worst_case_mean_macro_f1": 0.726470514140001
+    },
+    "robust_k5": {
+      "sensors": [
+        "PS1",
+        "PS2",
+        "PS3",
+        "EPS1",
+        "TS2"
+      ],
+      "sensor_count": 5,
+      "standby_models_required": 6,
+      "components": {
+        "cooler": {
+          "normal": {
+            "macro_f1": 1.0,
+            "balanced_accuracy": 1.0
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS2": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS3": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "EPS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "TS2": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            }
+          },
+          "worst_loss_sensor": "PS1",
+          "worst_case": {
+            "macro_f1": 1.0,
+            "balanced_accuracy": 1.0
+          }
+        },
+        "valve": {
+          "normal": {
+            "macro_f1": 0.7798551386194642,
+            "balanced_accuracy": 0.8106574675324676
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.7532987023983253,
+              "balanced_accuracy": 0.7909821428571429
+            },
+            "PS2": {
+              "macro_f1": 0.4509465079902242,
+              "balanced_accuracy": 0.4458441558441558
+            },
+            "PS3": {
+              "macro_f1": 0.7856209302690966,
+              "balanced_accuracy": 0.8099512987012988
+            },
+            "EPS1": {
+              "macro_f1": 0.8490759528277646,
+              "balanced_accuracy": 0.8681574675324675
+            },
+            "TS2": {
+              "macro_f1": 0.7927817861532868,
+              "balanced_accuracy": 0.8223538961038961
+            }
+          },
+          "worst_loss_sensor": "PS2",
+          "worst_case": {
+            "macro_f1": 0.4509465079902242,
+            "balanced_accuracy": 0.4458441558441558
+          }
+        },
+        "pump": {
+          "normal": {
+            "macro_f1": 0.9605229511137416,
+            "balanced_accuracy": 0.953937728937729
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.9326767844854941,
+              "balanced_accuracy": 0.9288156288156287
+            },
+            "PS2": {
+              "macro_f1": 0.9520289022873002,
+              "balanced_accuracy": 0.9444139194139195
+            },
+            "PS3": {
+              "macro_f1": 0.935034285076766,
+              "balanced_accuracy": 0.9300366300366302
+            },
+            "EPS1": {
+              "macro_f1": 0.9687467028258187,
+              "balanced_accuracy": 0.9634615384615385
+            },
+            "TS2": {
+              "macro_f1": 0.9483435411000803,
+              "balanced_accuracy": 0.9412087912087913
+            }
+          },
+          "worst_loss_sensor": "PS1",
+          "worst_case": {
+            "macro_f1": 0.9326767844854941,
+            "balanced_accuracy": 0.9288156288156287
+          }
+        },
+        "accumulator": {
+          "normal": {
+            "macro_f1": 0.7247975488243255,
+            "balanced_accuracy": 0.7284051811374215
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.7509543878229614,
+              "balanced_accuracy": 0.7531857164541591
+            },
+            "PS2": {
+              "macro_f1": 0.7544980899210079,
+              "balanced_accuracy": 0.7567022110908723
+            },
+            "PS3": {
+              "macro_f1": 0.6420860427857883,
+              "balanced_accuracy": 0.6428493725966403
+            },
+            "EPS1": {
+              "macro_f1": 0.6995114915934131,
+              "balanced_accuracy": 0.7004319722728193
+            },
+            "TS2": {
+              "macro_f1": 0.5539099095153901,
+              "balanced_accuracy": 0.5545986389394859
+            }
+          },
+          "worst_loss_sensor": "TS2",
+          "worst_case": {
+            "macro_f1": 0.5539099095153901,
+            "balanced_accuracy": 0.5545986389394859
+          }
+        }
+      },
+      "normal_mean_macro_f1": 0.8662939096393829,
+      "worst_case_mean_macro_f1": 0.7343833004977771
+    },
+    "normal_k8": {
+      "sensors": [
+        "PS1",
+        "PS2",
+        "PS3",
+        "EPS1",
+        "FS1",
+        "FS2",
+        "TS1",
+        "VS1"
+      ],
+      "sensor_count": 8,
+      "standby_models_required": 9,
+      "components": {
+        "cooler": {
+          "normal": {
+            "macro_f1": 1.0,
+            "balanced_accuracy": 1.0
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS2": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS3": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "EPS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "FS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "FS2": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "TS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "VS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            }
+          },
+          "worst_loss_sensor": "PS1",
+          "worst_case": {
+            "macro_f1": 1.0,
+            "balanced_accuracy": 1.0
+          }
+        },
+        "valve": {
+          "normal": {
+            "macro_f1": 0.6868546246357341,
+            "balanced_accuracy": 0.7207305194805195
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.6931495503975511,
+              "balanced_accuracy": 0.7317938311688311
+            },
+            "PS2": {
+              "macro_f1": 0.524235695479882,
+              "balanced_accuracy": 0.5517938311688311
+            },
+            "PS3": {
+              "macro_f1": 0.7291899673203661,
+              "balanced_accuracy": 0.7518344155844155
+            },
+            "EPS1": {
+              "macro_f1": 0.6891992373007553,
+              "balanced_accuracy": 0.7186201298701299
+            },
+            "FS1": {
+              "macro_f1": 0.7372469648140251,
+              "balanced_accuracy": 0.7635551948051947
+            },
+            "FS2": {
+              "macro_f1": 0.7223330117757909,
+              "balanced_accuracy": 0.7539691558441558
+            },
+            "TS1": {
+              "macro_f1": 0.6819153512672298,
+              "balanced_accuracy": 0.7119237012987012
+            },
+            "VS1": {
+              "macro_f1": 0.7034582444350043,
+              "balanced_accuracy": 0.7353733766233767
+            }
+          },
+          "worst_loss_sensor": "PS2",
+          "worst_case": {
+            "macro_f1": 0.524235695479882,
+            "balanced_accuracy": 0.5517938311688311
+          }
+        },
+        "pump": {
+          "normal": {
+            "macro_f1": 0.9644613655614331,
+            "balanced_accuracy": 0.9586996336996337
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.9597761895978897,
+              "balanced_accuracy": 0.955921855921856
+            },
+            "PS2": {
+              "macro_f1": 0.9634901206504635,
+              "balanced_accuracy": 0.9586996336996337
+            },
+            "PS3": {
+              "macro_f1": 0.9634901206504635,
+              "balanced_accuracy": 0.9586996336996337
+            },
+            "EPS1": {
+              "macro_f1": 0.9634901206504635,
+              "balanced_accuracy": 0.9586996336996337
+            },
+            "FS1": {
+              "macro_f1": 0.9394571622954239,
+              "balanced_accuracy": 0.9316849816849816
+            },
+            "FS2": {
+              "macro_f1": 0.9676384432975311,
+              "balanced_accuracy": 0.9634615384615385
+            },
+            "TS1": {
+              "macro_f1": 0.9717614327942966,
+              "balanced_accuracy": 0.9682234432234432
+            },
+            "VS1": {
+              "macro_f1": 0.9634901206504635,
+              "balanced_accuracy": 0.9586996336996337
+            }
+          },
+          "worst_loss_sensor": "FS1",
+          "worst_case": {
+            "macro_f1": 0.9394571622954239,
+            "balanced_accuracy": 0.9316849816849816
+          }
+        },
+        "accumulator": {
+          "normal": {
+            "macro_f1": 0.7981434259644158,
+            "balanced_accuracy": 0.8084376897389192
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.8091370631275474,
+              "balanced_accuracy": 0.8250714683262497
+            },
+            "PS2": {
+              "macro_f1": 0.8191715541479483,
+              "balanced_accuracy": 0.8313897743371786
+            },
+            "PS3": {
+              "macro_f1": 0.7914320165684428,
+              "balanced_accuracy": 0.8002409684274437
+            },
+            "EPS1": {
+              "macro_f1": 0.7686245225059329,
+              "balanced_accuracy": 0.7776240892531876
+            },
+            "FS1": {
+              "macro_f1": 0.8225918963504282,
+              "balanced_accuracy": 0.8354881349929164
+            },
+            "FS2": {
+              "macro_f1": 0.736750525368665,
+              "balanced_accuracy": 0.7421992005666869
+            },
+            "TS1": {
+              "macro_f1": 0.7710447854229824,
+              "balanced_accuracy": 0.7809299736895365
+            },
+            "VS1": {
+              "macro_f1": 0.8015671683894097,
+              "balanced_accuracy": 0.8125360503946569
+            }
+          },
+          "worst_loss_sensor": "FS2",
+          "worst_case": {
+            "macro_f1": 0.736750525368665,
+            "balanced_accuracy": 0.7421992005666869
+          }
+        }
+      },
+      "normal_mean_macro_f1": 0.8623648540403958,
+      "worst_case_mean_macro_f1": 0.8001108457859927
+    },
+    "robust_k8": {
+      "sensors": [
+        "PS1",
+        "PS2",
+        "PS3",
+        "PS5",
+        "EPS1",
+        "FS2",
+        "TS1",
+        "TS2"
+      ],
+      "sensor_count": 8,
+      "standby_models_required": 9,
+      "components": {
+        "cooler": {
+          "normal": {
+            "macro_f1": 1.0,
+            "balanced_accuracy": 1.0
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS2": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS3": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS5": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "EPS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "FS2": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "TS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "TS2": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            }
+          },
+          "worst_loss_sensor": "PS1",
+          "worst_case": {
+            "macro_f1": 1.0,
+            "balanced_accuracy": 1.0
+          }
+        },
+        "valve": {
+          "normal": {
+            "macro_f1": 0.6970249674991236,
+            "balanced_accuracy": 0.7163961038961038
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.7125546542598604,
+              "balanced_accuracy": 0.7324675324675325
+            },
+            "PS2": {
+              "macro_f1": 0.4498622544112741,
+              "balanced_accuracy": 0.4450730519480519
+            },
+            "PS3": {
+              "macro_f1": 0.6905748036436649,
+              "balanced_accuracy": 0.6962094155844156
+            },
+            "PS5": {
+              "macro_f1": 0.6965097273686447,
+              "balanced_accuracy": 0.7059902597402598
+            },
+            "EPS1": {
+              "macro_f1": 0.7315092976643609,
+              "balanced_accuracy": 0.7480600649350649
+            },
+            "FS2": {
+              "macro_f1": 0.7150586284624387,
+              "balanced_accuracy": 0.7363311688311689
+            },
+            "TS1": {
+              "macro_f1": 0.6844184941168558,
+              "balanced_accuracy": 0.6946834415584416
+            },
+            "TS2": {
+              "macro_f1": 0.7043323859604453,
+              "balanced_accuracy": 0.7220211038961037
+            }
+          },
+          "worst_loss_sensor": "PS2",
+          "worst_case": {
+            "macro_f1": 0.4498622544112741,
+            "balanced_accuracy": 0.4450730519480519
+          }
+        },
+        "pump": {
+          "normal": {
+            "macro_f1": 0.9519243250403314,
+            "balanced_accuracy": 0.9444139194139195
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.9254346738400705,
+              "balanced_accuracy": 0.9232600732600732
+            },
+            "PS2": {
+              "macro_f1": 0.9645820996713095,
+              "balanced_accuracy": 0.9586996336996337
+            },
+            "PS3": {
+              "macro_f1": 0.943551383888293,
+              "balanced_accuracy": 0.9395604395604397
+            },
+            "PS5": {
+              "macro_f1": 0.9561720546569031,
+              "balanced_accuracy": 0.9491758241758242
+            },
+            "EPS1": {
+              "macro_f1": 0.9568904934738383,
+              "balanced_accuracy": 0.9527167277167278
+            },
+            "FS2": {
+              "macro_f1": 0.9519243250403314,
+              "balanced_accuracy": 0.9444139194139195
+            },
+            "TS1": {
+              "macro_f1": 0.9645820996713095,
+              "balanced_accuracy": 0.9586996336996337
+            },
+            "TS2": {
+              "macro_f1": 0.94764655521015,
+              "balanced_accuracy": 0.9396520146520148
+            }
+          },
+          "worst_loss_sensor": "PS1",
+          "worst_case": {
+            "macro_f1": 0.9254346738400705,
+            "balanced_accuracy": 0.9232600732600732
+          }
+        },
+        "accumulator": {
+          "normal": {
+            "macro_f1": 0.8029941841515487,
+            "balanced_accuracy": 0.8168747470147742
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.8140431783346422,
+              "balanced_accuracy": 0.828543690548472
+            },
+            "PS2": {
+              "macro_f1": 0.8130597963478188,
+              "balanced_accuracy": 0.8291698289819874
+            },
+            "PS3": {
+              "macro_f1": 0.7815303996398321,
+              "balanced_accuracy": 0.788868650070836
+            },
+            "PS5": {
+              "macro_f1": 0.8029941841515487,
+              "balanced_accuracy": 0.8168747470147742
+            },
+            "EPS1": {
+              "macro_f1": 0.815688660391405,
+              "balanced_accuracy": 0.8205430327868852
+            },
+            "FS2": {
+              "macro_f1": 0.7520829245820961,
+              "balanced_accuracy": 0.7527107366929771
+            },
+            "TS1": {
+              "macro_f1": 0.793117756118487,
+              "balanced_accuracy": 0.8055916059502124
+            },
+            "TS2": {
+              "macro_f1": 0.807678975542516,
+              "balanced_accuracy": 0.8223322707953855
+            }
+          },
+          "worst_loss_sensor": "FS2",
+          "worst_case": {
+            "macro_f1": 0.7520829245820961,
+            "balanced_accuracy": 0.7527107366929771
+          }
+        }
+      },
+      "normal_mean_macro_f1": 0.8629858691727509,
+      "worst_case_mean_macro_f1": 0.7818449632083602
+    },
+    "normal_k11": {
+      "sensors": [
+        "PS1",
+        "PS2",
+        "PS3",
+        "PS4",
+        "EPS1",
+        "FS1",
+        "FS2",
+        "TS1",
+        "TS3",
+        "TS4",
+        "VS1"
+      ],
+      "sensor_count": 11,
+      "standby_models_required": 12,
+      "components": {
+        "cooler": {
+          "normal": {
+            "macro_f1": 1.0,
+            "balanced_accuracy": 1.0
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS2": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS3": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS4": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "EPS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "FS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "FS2": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "TS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "TS3": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "TS4": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "VS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            }
+          },
+          "worst_loss_sensor": "PS1",
+          "worst_case": {
+            "macro_f1": 1.0,
+            "balanced_accuracy": 1.0
+          }
+        },
+        "valve": {
+          "normal": {
+            "macro_f1": 0.6998862847617313,
+            "balanced_accuracy": 0.7293912337662338
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.6702233854136902,
+              "balanced_accuracy": 0.712150974025974
+            },
+            "PS2": {
+              "macro_f1": 0.511653885919272,
+              "balanced_accuracy": 0.5279301948051948
+            },
+            "PS3": {
+              "macro_f1": 0.7069955658179554,
+              "balanced_accuracy": 0.7314772727272727
+            },
+            "PS4": {
+              "macro_f1": 0.7119706873675539,
+              "balanced_accuracy": 0.7457548701298702
+            },
+            "EPS1": {
+              "macro_f1": 0.6985794557558548,
+              "balanced_accuracy": 0.7290016233766233
+            },
+            "FS1": {
+              "macro_f1": 0.7063898310891836,
+              "balanced_accuracy": 0.7268993506493506
+            },
+            "FS2": {
+              "macro_f1": 0.707556468858594,
+              "balanced_accuracy": 0.7396266233766233
+            },
+            "TS1": {
+              "macro_f1": 0.7109673111698428,
+              "balanced_accuracy": 0.7442370129870131
+            },
+            "TS3": {
+              "macro_f1": 0.7357889722843189,
+              "balanced_accuracy": 0.7656655844155844
+            },
+            "TS4": {
+              "macro_f1": 0.7232629867553776,
+              "balanced_accuracy": 0.7560227272727272
+            },
+            "VS1": {
+              "macro_f1": 0.7065760171206154,
+              "balanced_accuracy": 0.7322808441558442
+            }
+          },
+          "worst_loss_sensor": "PS2",
+          "worst_case": {
+            "macro_f1": 0.511653885919272,
+            "balanced_accuracy": 0.5279301948051948
+          }
+        },
+        "pump": {
+          "normal": {
+            "macro_f1": 0.9602840120113356,
+            "balanced_accuracy": 0.953937728937729
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.9556042787893335,
+              "balanced_accuracy": 0.9511599511599512
+            },
+            "PS2": {
+              "macro_f1": 0.9644613655614331,
+              "balanced_accuracy": 0.9586996336996337
+            },
+            "PS3": {
+              "macro_f1": 0.9560787670813102,
+              "balanced_accuracy": 0.9491758241758242
+            },
+            "PS4": {
+              "macro_f1": 0.9551130967038378,
+              "balanced_accuracy": 0.9491758241758242
+            },
+            "EPS1": {
+              "macro_f1": 0.9686119552963923,
+              "balanced_accuracy": 0.9634615384615385
+            },
+            "FS1": {
+              "macro_f1": 0.9480612793274291,
+              "balanced_accuracy": 0.9412087912087913
+            },
+            "FS2": {
+              "macro_f1": 0.9565375982042649,
+              "balanced_accuracy": 0.9511599511599512
+            },
+            "TS1": {
+              "macro_f1": 0.9565375982042649,
+              "balanced_accuracy": 0.9511599511599512
+            },
+            "TS3": {
+              "macro_f1": 0.9602840120113356,
+              "balanced_accuracy": 0.953937728937729
+            },
+            "TS4": {
+              "macro_f1": 0.9602840120113356,
+              "balanced_accuracy": 0.953937728937729
+            },
+            "VS1": {
+              "macro_f1": 0.9634901206504635,
+              "balanced_accuracy": 0.9586996336996337
+            }
+          },
+          "worst_loss_sensor": "FS1",
+          "worst_case": {
+            "macro_f1": 0.9480612793274291,
+            "balanced_accuracy": 0.9412087912087913
+          }
+        },
+        "accumulator": {
+          "normal": {
+            "macro_f1": 0.788917990835693,
+            "balanced_accuracy": 0.7974631906496661
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.8024431904001906,
+              "balanced_accuracy": 0.8128446923699656
+            },
+            "PS2": {
+              "macro_f1": 0.797906644726126,
+              "balanced_accuracy": 0.8083991094920056
+            },
+            "PS3": {
+              "macro_f1": 0.7921273431202243,
+              "balanced_accuracy": 0.8005881906496661
+            },
+            "PS4": {
+              "macro_f1": 0.8016830793759073,
+              "balanced_accuracy": 0.8108979710584902
+            },
+            "EPS1": {
+              "macro_f1": 0.7709190283127434,
+              "balanced_accuracy": 0.7776361060514065
+            },
+            "FS1": {
+              "macro_f1": 0.7944667208866865,
+              "balanced_accuracy": 0.8043007488362679
+            },
+            "FS2": {
+              "macro_f1": 0.7113786770552865,
+              "balanced_accuracy": 0.7150981582675571
+            },
+            "TS1": {
+              "macro_f1": 0.8099198628610393,
+              "balanced_accuracy": 0.8194419145921878
+            },
+            "TS3": {
+              "macro_f1": 0.8055223112400977,
+              "balanced_accuracy": 0.8159696923699655
+            },
+            "TS4": {
+              "macro_f1": 0.802069762103173,
+              "balanced_accuracy": 0.8118713317142279
+            },
+            "VS1": {
+              "macro_f1": 0.7847373125196484,
+              "balanced_accuracy": 0.7940295486743574
+            }
+          },
+          "worst_loss_sensor": "FS2",
+          "worst_case": {
+            "macro_f1": 0.7113786770552865,
+            "balanced_accuracy": 0.7150981582675571
+          }
+        }
+      },
+      "normal_mean_macro_f1": 0.86227207190219,
+      "worst_case_mean_macro_f1": 0.7927734605754969
+    },
+    "robust_k11": {
+      "sensors": [
+        "PS1",
+        "PS2",
+        "PS3",
+        "PS4",
+        "PS5",
+        "EPS1",
+        "FS2",
+        "TS1",
+        "TS2",
+        "TS3",
+        "VS1"
+      ],
+      "sensor_count": 11,
+      "standby_models_required": 12,
+      "components": {
+        "cooler": {
+          "normal": {
+            "macro_f1": 1.0,
+            "balanced_accuracy": 1.0
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS2": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS3": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS4": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "PS5": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "EPS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "FS2": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "TS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "TS2": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "TS3": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            "VS1": {
+              "macro_f1": 1.0,
+              "balanced_accuracy": 1.0
+            }
+          },
+          "worst_loss_sensor": "PS1",
+          "worst_case": {
+            "macro_f1": 1.0,
+            "balanced_accuracy": 1.0
+          }
+        },
+        "valve": {
+          "normal": {
+            "macro_f1": 0.6755281617907456,
+            "balanced_accuracy": 0.6855762987012988
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.650584839540784,
+              "balanced_accuracy": 0.6619724025974025
+            },
+            "PS2": {
+              "macro_f1": 0.4063247863247863,
+              "balanced_accuracy": 0.39856331168831166
+            },
+            "PS3": {
+              "macro_f1": 0.6600190949201505,
+              "balanced_accuracy": 0.6658847402597403
+            },
+            "PS4": {
+              "macro_f1": 0.6500275670218599,
+              "balanced_accuracy": 0.666525974025974
+            },
+            "PS5": {
+              "macro_f1": 0.6829160164562349,
+              "balanced_accuracy": 0.6978896103896104
+            },
+            "EPS1": {
+              "macro_f1": 0.7473862818102597,
+              "balanced_accuracy": 0.7666558441558441
+            },
+            "FS2": {
+              "macro_f1": 0.66735091291766,
+              "balanced_accuracy": 0.6762905844155844
+            },
+            "TS1": {
+              "macro_f1": 0.6737848013126071,
+              "balanced_accuracy": 0.6929464285714285
+            },
+            "TS2": {
+              "macro_f1": 0.7070354628640557,
+              "balanced_accuracy": 0.7288311688311688
+            },
+            "TS3": {
+              "macro_f1": 0.6737126590786093,
+              "balanced_accuracy": 0.6906574675324675
+            },
+            "VS1": {
+              "macro_f1": 0.6830480280171234,
+              "balanced_accuracy": 0.6915584415584416
+            }
+          },
+          "worst_loss_sensor": "PS2",
+          "worst_case": {
+            "macro_f1": 0.4063247863247863,
+            "balanced_accuracy": 0.39856331168831166
+          }
+        },
+        "pump": {
+          "normal": {
+            "macro_f1": 0.9480612793274291,
+            "balanced_accuracy": 0.9412087912087913
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.9203650091141355,
+              "balanced_accuracy": 0.916086691086691
+            },
+            "PS2": {
+              "macro_f1": 0.9467563663840006,
+              "balanced_accuracy": 0.9396520146520148
+            },
+            "PS3": {
+              "macro_f1": 0.935034285076766,
+              "balanced_accuracy": 0.9300366300366302
+            },
+            "PS4": {
+              "macro_f1": 0.9394571622954239,
+              "balanced_accuracy": 0.9316849816849816
+            },
+            "PS5": {
+              "macro_f1": 0.9480612793274291,
+              "balanced_accuracy": 0.9412087912087913
+            },
+            "EPS1": {
+              "macro_f1": 0.94411430447038,
+              "balanced_accuracy": 0.9380036630036631
+            },
+            "FS2": {
+              "macro_f1": 0.9398322990054256,
+              "balanced_accuracy": 0.9332417582417584
+            },
+            "TS1": {
+              "macro_f1": 0.9480612793274291,
+              "balanced_accuracy": 0.9412087912087913
+            },
+            "TS2": {
+              "macro_f1": 0.9437745238778831,
+              "balanced_accuracy": 0.9364468864468866
+            },
+            "TS3": {
+              "macro_f1": 0.9480612793274291,
+              "balanced_accuracy": 0.9412087912087913
+            },
+            "VS1": {
+              "macro_f1": 0.9549025816480513,
+              "balanced_accuracy": 0.9476190476190477
+            }
+          },
+          "worst_loss_sensor": "PS1",
+          "worst_case": {
+            "macro_f1": 0.9203650091141355,
+            "balanced_accuracy": 0.916086691086691
+          }
+        },
+        "accumulator": {
+          "normal": {
+            "macro_f1": 0.7935581335317877,
+            "balanced_accuracy": 0.8065263863590366
+          },
+          "per_sensor_loss": {
+            "PS1": {
+              "macro_f1": 0.8124036197841765,
+              "balanced_accuracy": 0.8241664136814411
+            },
+            "PS2": {
+              "macro_f1": 0.8176970587798613,
+              "balanced_accuracy": 0.8336154118599473
+            },
+            "PS3": {
+              "macro_f1": 0.7742047341656699,
+              "balanced_accuracy": 0.7845862426634285
+            },
+            "PS4": {
+              "macro_f1": 0.7960203781021749,
+              "balanced_accuracy": 0.8086780257032988
+            },
+            "PS5": {
+              "macro_f1": 0.7934407826719508,
+              "balanced_accuracy": 0.8065263863590366
+            },
+            "EPS1": {
+              "macro_f1": 0.8175350548622258,
+              "balanced_accuracy": 0.8205550495851042
+            },
+            "FS2": {
+              "macro_f1": 0.7853459044449318,
+              "balanced_accuracy": 0.7856108328273629
+            },
+            "TS1": {
+              "macro_f1": 0.8050320958633359,
+              "balanced_accuracy": 0.8165958308034811
+            },
+            "TS2": {
+              "macro_f1": 0.797906644726126,
+              "balanced_accuracy": 0.8083991094920056
+            },
+            "TS3": {
+              "macro_f1": 0.7953226521437335,
+              "balanced_accuracy": 0.8093041641368144
+            },
+            "VS1": {
+              "macro_f1": 0.7861255043767778,
+              "balanced_accuracy": 0.7989558034810766
+            }
+          },
+          "worst_loss_sensor": "PS3",
+          "worst_case": {
+            "macro_f1": 0.7742047341656699,
+            "balanced_accuracy": 0.7845862426634285
+          }
+        }
+      },
+      "normal_mean_macro_f1": 0.8542868936624907,
+      "worst_case_mean_macro_f1": 0.7752236324011479
+    }
+  },
+  "total_models_trained": 276,
+  "elapsed_seconds": 945.9
+}
