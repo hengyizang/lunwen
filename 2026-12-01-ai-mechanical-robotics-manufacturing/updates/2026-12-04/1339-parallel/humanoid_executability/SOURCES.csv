@@ -1,0 +1,4 @@
+item,official_url,version_or_date,size_bytes,sha256_or_official_checksum,license,coverage
+paper,https://arxiv.org/abs/2612.00551,v2 revised 2026-12-02,4810306,c8b9ed6ba3584047fba977c1ce017bdfb5af87f4f5d319b05791ae64ee6e4cd9,CC BY 4.0,full official PDF audited locally but not mirrored
+ancillary ZIP,https://arxiv.org/src/2612.00551v2/anc/supplementary_material.zip,v2 ancillary retrieved 2026-12-04,19132823,dbd1a928565206be0a985f9f420fe06909d4706a4b223b6fd7b2b9dc1cf85e48,root MIT LICENSE; third-party assets retain own terms,full archive audited; representative rows and small official reproducibility files delivered
+

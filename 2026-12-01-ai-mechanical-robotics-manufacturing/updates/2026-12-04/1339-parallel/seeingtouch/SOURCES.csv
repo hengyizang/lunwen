@@ -1,0 +1,5 @@
+role,url,identifier,version_or_date,checked_utc,notes
+paper,https://arxiv.org/abs/2612.06044,arXiv:2612.06044,v1 submitted 2026-12-03 16:43 UTC,2026-12-04,Official paper record; no journal DOI found
+project,https://seeingtouch.github.io/,SeeingTouch project,current 2026-12-04,2026-12-04,Author project page
+dataset,https://huggingface.co/datasets/ZhiyuanZhangZhiyuan/SeeingTouch/tree/c144051cc9bfcdae3efc4ba94714fa8451d2621e,c144051cc9bfcdae3efc4ba94714fa8451d2621e,created 2026-12-03,2026-12-04,Official fixed dataset revision; CC BY 4.0
+model,https://huggingface.co/ZhiyuanZhangZhiyuan/SeeingTouch-Models/tree/10099eba1f1e2d23d172253d3d230653cdf89ba5,10099eba1f1e2d23d172253d3d230653cdf89ba5,fixed revision,2026-12-04,Official fixed weights; CC BY 4.0

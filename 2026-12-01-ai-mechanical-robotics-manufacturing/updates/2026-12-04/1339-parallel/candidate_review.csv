@@ -1,0 +1,9 @@
+candidate,direction,decision,reason,official_entry
+RoboChrono,机器人,defer,"两仓约74GB/1816 episodes/34713公开问题且CC BY 4.0，18 VLM实验可核；但无隐藏test/提交服务器、答案全公开，31/39场景动作顺序固定，须继续做公开benchmark污染与顺序捷径审计",https://arxiv.org/abs/2609.36605v1
+Evidence-Grounded Trajectory Diagnosis,机器人,defer,"193条失败轨迹的表格与复算充分，但完整193条图像/执行记录未发布；只能重算聚合，不能完整重跑模型推理",https://arxiv.org/abs/2612.05648v1
+RULix,机械,defer,"九个上游run-to-failure基准的版本和再分发许可不统一；合成预训练语料和固定seed抽样清单也未公开",https://arxiv.org/abs/2611.36076v1
+Motor-Bearing expanded dataset,机电一体化,defer,"24条连续轨迹虽CC BY-SA，但新论文精确指标未核得；旧论文随机打乱连续序列造成窗口泄漏",https://doi.org/10.48804/AZC8LR
+Weld bead point clouds,智能制造,defer,"110个PLY/953MB为CC BY，但释放包缺语义标签、代码、固定split和预测，无法复现实验",https://doi.org/10.17632/5ptjcc8fws.1
+DisasterWorld,机器人,exclude,"论文有120环境与基线，但官方项目页数据和代码均仍为Coming soon",https://arxiv.org/abs/2612.06219v1
+Secure edge WAAM gateway,智能制造,exclude,"新工件明确没有评估预测准确率，不满足实际AI实验门槛",https://doi.org/10.5281/zenodo.24769692
+Federated industrial CPS review,智能制造,exclude,"综述证据包而非原始AI实验",https://doi.org/10.5281/zenodo.24803200

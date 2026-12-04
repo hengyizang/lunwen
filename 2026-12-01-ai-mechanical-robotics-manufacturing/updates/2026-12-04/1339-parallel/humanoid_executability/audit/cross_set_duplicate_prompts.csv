@@ -1,0 +1,20 @@
+prompt,prompt_sets,phase2_rows,jump_heavy_rows,risk_note
+a person does a long jump forward.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+a person does jumping jacks.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+a person hops on their left leg.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+a person hops on their right leg.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+"a person jumping while rasing both hands, and  move apart legs.",jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+a person jumps and lands on one foot.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+a person jumps backward.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+a person jumps forward.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+a person jumps over an obstacle.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+a person jumps up and spins in the air.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+a person jumps up in place.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+a person jumps with both feet three times.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+a person leaps to the side.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+a person runs and jumps.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+a person skips forward.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+a person walks forward then turns around and takes long jumps.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+person appears to be running in straight line then jumps over something and continues running.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+the person jumps on foot.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set
+the person jumps over something and lands on feet.,jump_heavy|phase2,16,16,exact text is treated as two groups because group key prefixes prompt_set

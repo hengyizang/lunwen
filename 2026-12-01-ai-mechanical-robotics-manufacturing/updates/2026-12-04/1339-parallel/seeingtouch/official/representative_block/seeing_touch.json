@@ -1,0 +1,53 @@
+{
+  "contract": {
+    "version": "seeing_touch_act_v1",
+    "mode": "vision_led",
+    "cameras": [
+      "front",
+      "wrist"
+    ],
+    "policy_keys": [
+      "observation.images.front",
+      "observation.images.wrist",
+      "observation.state"
+    ],
+    "depth_shape": [
+      1,
+      240,
+      320
+    ],
+    "depth_scale": 1.0,
+    "normalization": "finite raw SDK depth / fixed scale; no clipping, per-frame statistics or colorization",
+    "units": "unverified SDK deformation units",
+    "led_mode": "led_rainbow"
+  },
+  "timestamp_convention": "monotonic host capture-return/retrieval timestamps, not physical exposure",
+  "protocol": "STD1",
+  "collection_mode": "vision_led",
+  "kinematics": "joint_space_only_v1; no FK or Delta EE",
+  "depth": "native float32 240x320; only vision_depth policy may consume depth",
+  "producer_configuration": {
+    "LED_mapping": {
+      "depth_min": 0.0,
+      "depth_max": 0.8,
+      "black_threshold": 0.0,
+      "black_zero": false,
+      "flip_x": false,
+      "flip_y": false,
+      "invert": false,
+      "colormap": "rainbow"
+    },
+    "producer_mock": false
+  },
+  "experiment": {
+    "block": 0,
+    "mode": "vision_led",
+    "task": "peg",
+    "episodes": 10,
+    "condition_id": "peg_formal_start_v1",
+    "success_criterion": "Peg successfully inserted into hole",
+    "round": 0,
+    "order": 0,
+    "plan": "seeing_touch_peg_abab_100/protocol/peg_abab_100.json"
+  }
+}

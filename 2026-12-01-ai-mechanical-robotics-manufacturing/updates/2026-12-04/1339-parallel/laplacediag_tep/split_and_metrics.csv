@@ -1,0 +1,8 @@
+scope,item,independent_units,repeated_evaluations,value,interpretation
+pump,all recordings,438,,15 train + 6 validation + 24 effect-reference + 24 prediction-check + 129 calibration + 240 test,Separate synthetic simulator; not the public TEP data
+pump,primary fault test,120,,117 detected; 113 uniquely isolated,30 bases x 4 fault variants; variants from one base are correlated
+pump,healthy primary check,30,,1 false alarm,Base-trajectory unit
+TEP,IDV7 reserved test,83,249,248/249 detected,Three frozen seeds reuse the same 83 base runs
+TEP,IDV14 reserved test,83,249,249/249 detected,Three frozen seeds reuse the same 83 base runs
+TEP,healthy reserved test,83,249,9/249 alarms,Do not treat 249 as independent physical runs
+TEP,known retrospective runs,80,,retrospective only,Not new test evidence

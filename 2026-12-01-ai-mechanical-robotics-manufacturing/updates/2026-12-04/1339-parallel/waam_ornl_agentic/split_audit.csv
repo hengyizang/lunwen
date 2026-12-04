@@ -1,0 +1,5 @@
+split,tracks,defective,clean,split_key,seed,leakage_note
+train,72,14,58,whole deposition track,42,all 2-second windows from a track remain together
+validation,9,2,7,whole deposition track,42,all 2-second windows from a track remain together
+test,9,2,7,whole deposition track,42,only two defective tracks; same physical build as train and validation
+

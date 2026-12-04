@@ -1,0 +1,118 @@
+{
+  "fixed_revision": "c144051cc9bfcdae3efc4ba94714fa8451d2621e",
+  "episodes": 600,
+  "frames": 279217,
+  "train": 540,
+  "validation": 60,
+  "tasks": [
+    "adapter",
+    "clip",
+    "gear",
+    "peg",
+    "plug",
+    "usb"
+  ],
+  "modes": [
+    "vision_depth",
+    "vision_led"
+  ],
+  "split_checks": [
+    {
+      "task": "adapter",
+      "mode": "vision_depth",
+      "train": 45,
+      "val": 5,
+      "overlap": 0,
+      "exact_match": true
+    },
+    {
+      "task": "adapter",
+      "mode": "vision_led",
+      "train": 45,
+      "val": 5,
+      "overlap": 0,
+      "exact_match": true
+    },
+    {
+      "task": "clip",
+      "mode": "vision_depth",
+      "train": 45,
+      "val": 5,
+      "overlap": 0,
+      "exact_match": true
+    },
+    {
+      "task": "clip",
+      "mode": "vision_led",
+      "train": 45,
+      "val": 5,
+      "overlap": 0,
+      "exact_match": true
+    },
+    {
+      "task": "gear",
+      "mode": "vision_depth",
+      "train": 45,
+      "val": 5,
+      "overlap": 0,
+      "exact_match": true
+    },
+    {
+      "task": "gear",
+      "mode": "vision_led",
+      "train": 45,
+      "val": 5,
+      "overlap": 0,
+      "exact_match": true
+    },
+    {
+      "task": "peg",
+      "mode": "vision_depth",
+      "train": 45,
+      "val": 5,
+      "overlap": 0,
+      "exact_match": true
+    },
+    {
+      "task": "peg",
+      "mode": "vision_led",
+      "train": 45,
+      "val": 5,
+      "overlap": 0,
+      "exact_match": true
+    },
+    {
+      "task": "plug",
+      "mode": "vision_depth",
+      "train": 45,
+      "val": 5,
+      "overlap": 0,
+      "exact_match": true
+    },
+    {
+      "task": "plug",
+      "mode": "vision_led",
+      "train": 45,
+      "val": 5,
+      "overlap": 0,
+      "exact_match": true
+    },
+    {
+      "task": "usb",
+      "mode": "vision_depth",
+      "train": 45,
+      "val": 5,
+      "overlap": 0,
+      "exact_match": true
+    },
+    {
+      "task": "usb",
+      "mode": "vision_led",
+      "train": 45,
+      "val": 5,
+      "overlap": 0,
+      "exact_match": true
+    }
+  ],
+  "independence_note": "Each 10-episode collection block contributes nine train and one validation episode; same robot/task/scene/block context remains shared."
+}

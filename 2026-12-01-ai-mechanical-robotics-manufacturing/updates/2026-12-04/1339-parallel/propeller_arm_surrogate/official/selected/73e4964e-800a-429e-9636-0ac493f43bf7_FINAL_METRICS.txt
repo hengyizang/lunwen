@@ -1,0 +1,761 @@
+FINAL METRIC PASS — FROZEN PREDICTIONS (10.11.2026)
+
+Scope: reporting metrics; not a model selection criterion. No retraining, no new CFD. That they were computed after the freeze is not a protocol issue.
+
+Sources:
+- diag\t4_final_logo.py → t4_final_logo.json (10-case LOGO and in-training error, with freeze\v2_pred.pred);
+- opening\a8_final_004.py → A8_FINAL_004.json (blind 004);
+- scalar\scalar_route.json.
+
+Definitions: diag\final_common.py docstring. Sub-region and absolute-unit principle: METHOD_PRINCIPLE_SUB_REGION.md.
+
+A. TRANSIENT ROUTE: TRAINING ERROR, LOGO ERROR AND OVERFITTING DIAGNOSTICS
+
+Training (in-sample) error: prediction while the case is in both the transient (10) and the steady (38) training set; in LOGO the case is removed from both sets.
+
+  output                         training   LOGO 10   ratio LOGO / training
+  ----------------------------   --------   -------   ---------------------   ----   ----
+  time mean U L2 %               1.37       2.74      2.00
+  time mean V L2 %               1.40       2.74      1.95
+  time mean W L2 %               1.43       2.79      1.95
+  time mean p L2 %               1.21       2.30      1.90
+  time mean                      V          L2 %      1.03                    1.97   1.92
+  phase-resolved U L2 %          2.17       5.10      2.35
+  phase-resolved V L2 %          2.21       4.84      2.19
+  phase-resolved W L2 %          2.49       5.72      2.30
+  phase-resolved p L2 %          1.98       4.23      2.14
+  phase-resolved                 V          L2 %      1.52                    3.37   2.22
+  arm map (time mean) L2 %       2.46       4.42      1.80
+  scalar B2 T |relative| %       0.147      0.303     2.06
+  scalar B2 Q |relative| %       0.055      0.356     6.46
+  scalar B2 D |relative| %       0.190      2.439     12.81
+  scalar B2 T_net |relative| %   0.162      0.414     2.55
+
+Notes:
+- The LOGO value of the arm map is with the same definition as METRIC_TABLES (area-weighted L2, %4.416).
+- LOGO is valid: the noise term is the same constant in all folds, there is no leakage. The ratio of 12.8 in D explains why the LOGO error is much worse than the training error. The noise was not tuned now (the model is frozen); a tuning sweep is done in the next round on LOGO only, as "post-freeze exploration".
+- Why the training error is not zero: the SteadyMatched affine β does not put exactly 1 on the training case because of the ridge prior (λ, towards the global β). The scalar Δ GP noise is 1e-7, but the steady GP input is a smooth surface.
+- No cliff in the fields: the LOGO / training ratio is 1.8–2.4. For the scalars there is a marked cliff in Q and especially in D (ratios 6.5 and 12.8): the solver of D (Δ) is good at the training points and weak outside. Because the noise is 1e-7, the Δ GP passes almost exactly through the training points; this difference is partly the definition of the method and partly the weakness of extrapolation in a sparse 9-point design.
+
+Structural diagnostics of the transient route:
+- Field route (SteadyMatched): no GP, length scale and noise undefined, no POD (on the transient side).
+  - Locality measure: effective training count of the global β 1/Σβ² = 0.4–2.7 (9 training cases). The model effectively relies on 1–3 neighbours.
+  - Selected λ: 1e-3 in most folds, γ = 0.
+  - POD rank of the steady input (with 37 steady): 6–8 / 37 = 0.16–0.22 (steady table).
+- Scalar Δ GP (scalar_delta_length.json):
+  - length T 2.0 (9 folds) / 1.0 (1); Q 2.0 (7) / 1.0 (3); D 2.0 (3) / 1.0 (7);
+  - transient nearest-neighbour median 0.30 → length / neighbour = 3–7;
+  - noise 1e-7, fixed (v1 rule; not selected; no regularisation);
+  - no POD (scalar).
+
+B. 3D FIELD: |V| AND BIAS
+
+Bias = Σ w e (volume-weighted, signed, dimensional). Relative bias = bias / RMS(t) %.
+
+time mean
+---------
+
+  U (m/s)
+      LOGO L2 % mean / worst: 2,74 / 3,96
+      LOGO RMSE mean: 0,0832
+      LOGO bias mean [min, max]: 0,0003 [-0,0448, 0,0268]
+      LOGO relative bias % mean [min, max]: 0,01 [-1,40, 0,99]
+      004 L2 %: 1,45
+      004 RMSE: 0,0410
+      004 bias: 0,0144
+      004 relative bias %: 0,51
+
+  V (m/s)
+      LOGO L2 % mean / worst: 2,74 / 4,37
+      LOGO RMSE mean: 0,0852
+      LOGO bias mean [min, max]: 0,0133 [-0,0349, 0,0834]
+      LOGO relative bias % mean [min, max]: 0,40 [-1,09, 2,42]
+      004 L2 %: 1,52
+      004 RMSE: 0,0448
+      004 bias: -0,0196
+      004 relative bias %: -0,67
+
+  W (m/s)
+      LOGO L2 % mean / worst: 2,79 / 3,91
+      LOGO RMSE mean: 0,0677
+      LOGO bias mean [min, max]: -0,0044 [-0,0276, 0,0141]
+      LOGO relative bias % mean [min, max]: -0,17 [-1,13, 0,64]
+      004 L2 %: 1,37
+      004 RMSE: 0,0315
+      004 bias: -0,0010
+      004 relative bias %: -0,05
+
+  p (Pa)
+      LOGO L2 % mean / worst: 2,30 / 5,04
+      LOGO RMSE mean: 0,7437
+      LOGO bias mean [min, max]: -0,0691 [-0,9417, 0,3206]
+      LOGO relative bias % mean [min, max]: -0,12 [-2,32, 1,27]
+      004 L2 %: 2,08
+      004 RMSE: 0,5684
+      004 bias: 0,3526
+      004 relative bias %: 1,29
+
+  
+      LOGO L2 % mean / worst: V
+      LOGO RMSE mean: (m/s)
+      LOGO bias mean [min, max]: 1,97 / 3,59
+      LOGO relative bias % mean [min, max]: 0,0985
+      004 L2 %: -0,0220 [-0,1482, 0,0400]
+      004 RMSE: -0,38 [-2,63, 0,89]
+      004 bias: 1,08
+      004 relative bias %: 0,0503
+      0,0303
+      0,65
+
+phase-resolved (mean over 36 phases)
+------------------------------------
+
+  U (m/s)
+      LOGO L2 % mean / worst: 5,10 / 10,28
+      LOGO RMSE mean: 0,1552
+      LOGO bias mean [min, max]: 0,0028 [-0,0337, 0,0259]
+      LOGO relative bias % mean [min, max]: 0,09 [-1,03, 0,91]
+      004 L2 %: 2,10
+      004 RMSE: 0,0597
+      004 bias: 0,0151
+      004 relative bias %: 0,53
+
+  V (m/s)
+      LOGO L2 % mean / worst: 4,84 / 8,26
+      LOGO RMSE mean: 0,1519
+      LOGO bias mean [min, max]: 0,0131 [-0,0354, 0,0839]
+      LOGO relative bias % mean [min, max]: 0,38 [-1,09, 2,37]
+      004 L2 %: 2,18
+      004 RMSE: 0,0648
+      004 bias: -0,0214
+      004 relative bias %: -0,72
+
+  W (m/s)
+      LOGO L2 % mean / worst: 5,72 / 10,47
+      LOGO RMSE mean: 0,1403
+      LOGO bias mean [min, max]: -0,0051 [-0,0268, 0,0131]
+      LOGO relative bias % mean [min, max]: -0,19 [-1,08, 0,60]
+      004 L2 %: 2,42
+      004 RMSE: 0,0559
+      004 bias: -0,0010
+      004 relative bias %: -0,04
+
+  p (Pa)
+      LOGO L2 % mean / worst: 4,23 / 7,91
+      LOGO RMSE mean: 1,2258
+      LOGO bias mean [min, max]: -0,0566 [-0,9657, 0,4013]
+      LOGO relative bias % mean [min, max]: -0,09 [-2,58, 2,05]
+      004 L2 %: 2,82
+      004 RMSE: 0,7049
+      004 bias: 0,3483
+      004 relative bias %: 1,45
+
+  
+      LOGO L2 % mean / worst: V
+      LOGO RMSE mean: (m/s)
+      LOGO bias mean [min, max]: 3,37 / 6,36
+      LOGO relative bias % mean [min, max]: 0,1690
+      004 L2 %: -0,0198 [-0,1407, 0,0589]
+      004 RMSE: -0,32 [-2,43, 1,31]
+      004 bias: 1,51
+      004 relative bias %: 0,0711
+      0,0299
+      0,63
+
+Reading:
+- In the LOGO mean the bias is small (|relative| ≤ %0.4), but per case it reaches ±%1–2.6; the sign changes from case to case (distribution table).
+- In 004 the relative bias in p is +%1.29 (time mean) and +%1.45 (phase): a systematic positive shift. The p L2 of 004 (%2.08) sits on top of this shift.
+- The L2 of |V| is smaller than that of the components (%1.97 / 3.37); the direction error is larger than the magnitude error.
+
+C. ARM PRESSURE MAP: C_P, PEAK PRESSURE AND BIAS
+
+Definitions:
+- C_p = p / q_tip; q_tip = 0,5 · ρ · U_tip² = 0,5 · 1,225 · 69,76524124² = 2981,15 Pa.
+- U_tip, ρ and the constants from APPENDIX-1 (Solve\_strip\strip_analysis.py); reference pressure gauge 0 Pa.
+- Peak: the maximum (and minimum) pressure face of the map.
+  - Value error = peak of the prediction − peak of the CFD.
+  - Position error = distance between the centres of the two peak faces (m) and the arm-axis s difference.
+- Time-mean map.
+
+  upper surface
+      LOGO RMSE Pa / C_p: 1.499 / 0.00050
+      LOGO MAE Pa / C_p: 1.241 / 0.00042
+      LOGO bias Pa (C_p): -0.364 (-0.00012)
+      LOGO max: |value error| Pa mean / worst; position m mean / worst: 2.28 / 9.28;
+      0.0065 / 0.0202
+      LOGO min: |value error| Pa mean; position m mean: 0.91; 0.0003
+      004 RMSE / MAE / bias Pa: 0.979 / 0.836 / 0.759
+      004 max: value Pa, position m: 1.12; 0.0000
+      004 min: value Pa, position m: -1.01; 0.0000
+
+  rest
+      LOGO RMSE Pa / C_p: 1.377 / 0.00046
+      LOGO MAE Pa / C_p: 0.735 / 0.00025
+      LOGO bias Pa (C_p): 0.048 (0.00002)
+      LOGO max: |value error| Pa mean / worst; position m mean / worst: 1.20 / 4.00;
+      0.0000 / 0.0000
+      LOGO min: |value error| Pa mean; position m mean: 3.25; 0.0027
+      004 RMSE / MAE / bias Pa: 0.426 / 0.290 / -0.064
+      004 max: value Pa, position m: 0.65; 0.0139
+      004 min: value Pa, position m: -0.68; 0.0000
+
+  total
+      LOGO RMSE Pa / C_p: 1.424 / 0.00048
+      LOGO MAE Pa / C_p: 0.802 / 0.00027
+      LOGO bias Pa (C_p): -0.006 (-0.00000)
+      LOGO max: |value error| Pa mean / worst; position m mean / worst: 2.28 / 9.28;
+      0.0065 / 0.0202
+      LOGO min: |value error| Pa mean; position m mean: 3.25; 0.0027
+      004 RMSE / MAE / bias Pa: 0.533 / 0.362 / 0.044
+      004 max: value Pa, position m: 1.12; 0.0000
+      004 min: value Pa, position m: -0.68; 0.0000
+
+Reading:
+- The peak pressure (on the upper surface) is 97.5 Pa in the LOGO mean; the peak value error of the prediction is 2.28 Pa on average.
+- The position error is 0.0065 m on average, 0.0202 m at worst (a few face sizes).
+- Phase-resolved map (mean over 36 phases, total): LOGO RMSE 1.786 Pa (C_p 0.00060), bias -0.006 Pa; 004 RMSE 0.648 Pa.
+
+D. SCALARS: ABSOLUTE ERROR IN PHYSICAL UNITS AND PER-CASE R²
+
+R² definition: over the 10 LOGO cases, R² = 1 − Σ (pred − observed)² / Σ (observed − mean observed)².
+- Basis: BETWEEN-CASES variance (relative to the mean of the observed transient window means of the 10 cases).
+
+  T (N)
+      route: B2
+      LOGO |absolute| mean / worst: 0,00839 / 0,02451
+      LOGO |relative| % mean: 0,303
+      LOGO R² (between cases): 0,9992
+      004 |absolute|: 0,00952
+      004 |relative| %: 0,373
+
+  T (N)
+      route: A
+      LOGO |absolute| mean / worst: 0,00999 / 0,02926
+      LOGO |relative| % mean: 0,393
+      LOGO R² (between cases): 0,9986
+      004 |absolute|: 0,00042
+      004 |relative| %: 0,016
+
+  T (N)
+      route: B1
+      LOGO |absolute| mean / worst: 0.00168 / 0.00512
+      LOGO |relative| % mean: 0.066
+      LOGO R² (between cases): 1.0000
+      004 |absolute|: not generated
+      004 |relative| %: —
+
+  Q (N·m)
+      route: B2
+      LOGO |absolute| mean / worst: 0,00013 / 0,00043
+      LOGO |relative| % mean: 0,356
+      LOGO R² (between cases): 0,9991
+      004 |absolute|: 0,00004
+      004 |relative| %: 0,102
+
+  Q (N·m)
+      route: A
+      LOGO |absolute| mean / worst: 0,00028 / 0,00074
+      LOGO |relative| % mean: 0,788
+      LOGO R² (between cases): 0,9966
+      004 |absolute|: 0,00002
+      004 |relative| %: 0,048
+
+  Q (N·m)
+      route: B1
+      LOGO |absolute| mean / worst: 0.00007 / 0.00020
+      LOGO |relative| % mean: 0.211
+      LOGO R² (between cases): 0.9998
+      004 |absolute|: not generated
+      004 |relative| %: —
+
+  P (W)
+      route: B2
+      LOGO |absolute| mean / worst: 0,08210 / 0,26034
+      LOGO |relative| % mean: 0,356
+      LOGO R² (between cases): 0,9991
+      004 |absolute|: 0,02151
+      004 |relative| %: 0,102
+
+  P (W)
+      route: A
+      LOGO |absolute| mean / worst: 0,17220 / 0,45280
+      LOGO |relative| % mean: 0,788
+      LOGO R² (between cases): 0,9966
+      004 |absolute|: 0,01008
+      004 |relative| %: 0,048
+
+  P (W)
+      route: B1
+      LOGO |absolute| mean / worst: 0.04168 / 0.12168
+      LOGO |relative| % mean: 0.211
+      LOGO R² (between cases): 0.9998
+      004 |absolute|: not generated
+      004 |relative| %: —
+
+  D (N)
+      route: B2
+      LOGO |absolute| mean / worst: 0,00907 / 0,02462
+      LOGO |relative| % mean: 2,439
+      LOGO R² (between cases): 0,9597
+      004 |absolute|: 0,00154
+      004 |relative| %: 0,480
+
+  D (N)
+      route: A
+      LOGO |absolute| mean / worst: 0,00689 / 0,02524
+      LOGO |relative| % mean: 2,018
+      LOGO R² (between cases): 0,9742
+      004 |absolute|: 0,00150
+      004 |relative| %: 0,466
+
+  D (N)
+      route: B1
+      LOGO |absolute| mean / worst: 0.00333 / 0.00817
+      LOGO |relative| % mean: 0.873
+      LOGO R² (between cases): 0.9955
+      004 |absolute|: not generated
+      004 |relative| %: —
+
+  T_net (N)
+      route: B2
+      LOGO |absolute| mean / worst: 0,00991 / 0,03276
+      LOGO |relative| % mean: 0,414
+      LOGO R² (between cases): 0,9983
+      004 |absolute|: 0,01107
+      004 |relative| %: 0,496
+
+  T_net (N)
+      route: A
+      LOGO |absolute| mean / worst: 0,01367 / 0,04042
+      LOGO |relative| % mean: 0,616
+      LOGO R² (between cases): 0,9965
+      004 |absolute|: 0,00108
+      004 |relative| %: 0,048
+
+  T_net (N)
+      route: B1
+      LOGO |absolute| mean / worst: 0.00410 / 0.00983
+      LOGO |relative| % mean: 0.169
+      LOGO R² (between cases): 0.9998
+      004 |absolute|: not generated
+      004 |relative| %: —
+
+- B1 was not generated for 004 (its input is the blind steady label).
+- Q and P carry the same information (P = |Q|ω); both are given because their units differ.
+
+E. TRANSIENT TIME BEHAVIOUR
+
+Blade-passing phase: the peak phase of the CFD arm pressure Fz(θ) signal (mod 180°).
+- In all 10 LOGO cases and in 004: θ = 90° and 270° (blade–arm alignment; 2 blades → once every 180°).
+- Definition from the data; not from the geometric angle.
+
+E1. Field error at each phase (L2 %, LOGO 10-case mean / worst case; 004)
+-------------------------------------------------------------------------
+
+- Full table: figure_data\s8_phase_per_error.csv.
+- Summary below; ★ marks the blade-passing phases.
+
+  30
+      U mean / worst: 5,44 / 11,09
+      p mean / worst: 4,67 / 9,21
+      |V| mean: 3,51
+      arm RMSE Pa mean / worst: 1,707 / 3,391
+      004 U: 2,26
+      004 p: 3,00
+      004 arm RMSE Pa: 0,584
+
+  60
+      U mean / worst: 5,26 / 10,80
+      p mean / worst: 2,96 / 5,57
+      |V| mean: 3,49
+      arm RMSE Pa mean / worst: 1,631 / 3,051
+      004 U: 2,20
+      004 p: 2,06
+      004 arm RMSE Pa: 0,569
+
+  90 ★
+      U mean / worst: 4,85 / 9,82
+      p mean / worst: 2,25 / 4,51
+      |V| mean: 3,25
+      arm RMSE Pa mean / worst: 1,798 / 3,871
+      004 U: 1,98
+      004 p: 1,29
+      004 arm RMSE Pa: 0,595
+
+  120
+      U mean / worst: 4,78 / 9,42
+      p mean / worst: 4,32 / 8,22
+      |V| mean: 3,20
+      arm RMSE Pa mean / worst: 1,885 / 4,512
+      004 U: 1,94
+      004 p: 3,14
+      004 arm RMSE Pa: 0,753
+
+  150
+      U mean / worst: 5,08 / 10,11
+      p mean / worst: 5,53 / 11,36
+      |V| mean: 3,35
+      arm RMSE Pa mean / worst: 1,826 / 4,035
+      004 U: 2,06
+      004 p: 3,67
+      004 arm RMSE Pa: 0,698
+
+  180
+      U mean / worst: 5,37 / 10,94
+      p mean / worst: 5,73 / 11,25
+      |V| mean: 3,49
+      arm RMSE Pa mean / worst: 1,839 / 4,304
+      004 U: 2,18
+      004 p: 3,54
+      004 arm RMSE Pa: 0,671
+
+  210
+      U mean / worst: 5,35 / 11,03
+      p mean / worst: 4,57 / 9,23
+      |V| mean: 3,46
+      arm RMSE Pa mean / worst: 1,713 / 3,418
+      004 U: 2,25
+      004 p: 3,23
+      004 arm RMSE Pa: 0,605
+
+  240
+      U mean / worst: 5,14 / 10,60
+      p mean / worst: 2,88 / 5,36
+      |V| mean: 3,44
+      arm RMSE Pa mean / worst: 1,623 / 3,090
+      004 U: 2,20
+      004 p: 2,10
+      004 arm RMSE Pa: 0,580
+
+  270 ★
+      U mean / worst: 4,76 / 9,62
+      p mean / worst: 2,25 / 4,88
+      |V| mean: 3,21
+      arm RMSE Pa mean / worst: 1,813 / 4,005
+      004 U: 1,99
+      004 p: 1,27
+      004 arm RMSE Pa: 0,603
+
+  300
+      U mean / worst: 4,70 / 9,21
+      p mean / worst: 4,30 / 8,54
+      |V| mean: 3,17
+      arm RMSE Pa mean / worst: 1,908 / 4,609
+      004 U: 1,96
+      004 p: 3,21
+      004 arm RMSE Pa: 0,755
+
+  330
+      U mean / worst: 5,03 / 9,93
+      p mean / worst: 5,43 / 10,47
+      |V| mean: 3,33
+      arm RMSE Pa mean / worst: 1,826 / 4,046
+      004 U: 2,07
+      004 p: 3,55
+      004 arm RMSE Pa: 0,678
+
+  360
+      U mean / worst: 5,38 / 10,86
+      p mean / worst: 5,75 / 10,95
+      |V| mean: 3,50
+      arm RMSE Pa mean / worst: 1,847 / 4,279
+      004 U: 2,17
+      004 p: 3,52
+      004 arm RMSE Pa: 0,642
+
+E2. Oscillation amplitude and phase error
+-----------------------------------------
+
+Signals:
+- arm pressure axial force Fz(θ) = Σ p n_z A (from the predicted phase-resolved map and from the CFD map);
+- BPF harmonic per cell / face for the field and the map.
+- Phase error in rotor degrees (angle difference of the BPF harmonic / 2).
+- Cross-correlation lag mod 180° (2 blades), 10° resolution.
+
+  arm pressure Fz(θ)
+      LOGO phase error ° mean [min, max]: -0.06 [-1.18, 0.53]
+      LOGO BPF amplitude ratio mean [min, max]: 1.004 [0.954, 1.075]
+      LOGO peak-to-peak ratio mean: 1.001
+      LOGO xcorr lag °: 0
+      004 phase °: -0.17
+      004 amplitude ratio: 0.994
+      004 peak-to-peak: 0.990
+      004 xcorr °: 0
+
+  arm map
+      LOGO circular mean phase error °: 0.08
+      LOGO mean |phase error| °: 1.47
+      LOGO phase consistency R: 0.993
+      LOGO amplitude ratio: 0.996
+      LOGO amplitude L2 %: 5.40
+      LOGO fluct. std L2 %: 4.76
+      004 mean |phase| °: 0.66
+      004 amplitude ratio: 1.005
+      004 amplitude L2 %: 2.02
+
+  U
+      LOGO circular mean phase error °: 0,81
+      LOGO mean |phase error| °: 4,06
+      LOGO phase consistency R: 0,975
+      LOGO amplitude ratio: 1,016
+      LOGO amplitude L2 %: 17,44
+      LOGO fluct. std L2 %: 17,02
+      004 mean |phase| °: 2,46
+      004 amplitude ratio: 0,980
+      004 amplitude L2 %: 6,03
+
+  V
+      LOGO circular mean phase error °: 0,69
+      LOGO mean |phase error| °: 4,16
+      LOGO phase consistency R: 0,975
+      LOGO amplitude ratio: 1,008
+      LOGO amplitude L2 %: 15,09
+      LOGO fluct. std L2 %: 14,40
+      004 mean |phase| °: 2,55
+      004 amplitude ratio: 0,970
+      004 amplitude L2 %: 6,01
+
+  W
+      LOGO circular mean phase error °: 0,89
+      LOGO mean |phase error| °: 4,16
+      LOGO phase consistency R: 0,978
+      LOGO amplitude ratio: 1,009
+      LOGO amplitude L2 %: 18,24
+      LOGO fluct. std L2 %: 17,83
+      004 mean |phase| °: 3,05
+      004 amplitude ratio: 0,969
+      004 amplitude L2 %: 6,70
+
+  p
+      LOGO circular mean phase error °: 0,03
+      LOGO mean |phase error| °: 1,18
+      LOGO phase consistency R: 0,995
+      LOGO amplitude ratio: 0,997
+      LOGO amplitude L2 %: 4,09
+      LOGO fluct. std L2 %: 3,47
+      004 mean |phase| °: 0,68
+      004 amplitude ratio: 1,004
+      004 amplitude L2 %: 1,80
+
+  
+      LOGO circular mean phase error °: V
+      LOGO phase consistency R: 0,83
+      LOGO amplitude ratio: 4,18
+      LOGO amplitude L2 %: 0,974
+      LOGO fluct. std L2 %: 1,009
+      004 mean |phase| °: 17,43
+      004 amplitude ratio: 16,68
+      004 amplitude L2 %: 2,55
+      0,979
+      6,58
+
+Reading:
+- Arm Fz(θ): phase error within ±1.2°, BPF amplitude within %5–8. No phase slip.
+- Velocity fields: mean |phase error| about 4° (U, |V|); the BPF amplitude is %17 L2 in error per cell. Amplitude ratio ≈ 1, i.e. no bias but a wide scatter.
+- p: mean |phase error| about 1.2°, amplitude L2 %4.
+
+The scalar route does NOT PRODUCE a time-resolved signal. The scalar route (B2 / A / B1) predicts only the window mean (last full revolution). The scalar claim is therefore a "revolution-mean prediction"; there is no phase or amplitude error for T, Q, D.
+A time-resolved force signal exists only from the field route, as the pressure integral of the arm map (row above; no viscous component).
+
+F. PHYSICAL CONSISTENCY
+
+F1. Mass flux balance (consistency check; not a model output)
+-------------------------------------------------------------
+
+Control volume Ω:
+- ROI cells all of whose face neighbours are in the ROI or wall: 10930 cells, %70.1 of the ROI volume.
+- Closed surface: the 9250 faces between Ω and the other cells of the ROI. Wall faces carry no flow.
+- Mesh case_026; the stationary zone is the same between cases.
+
+Calculation:
+- Face velocity, mean of the two cell centres; ρ = 1.225.
+- The net flux is not zero even for the CFD field itself: linear interpolation from cell centre to face, not Fluent's Rhie–Chow face flux. The correct comparison is the flux of the prediction and of the CFD computed by the same method.
+
+Rotor flow: momentum theory √(2ρ A_disk T), T = transient CFD window mean.
+
+  LOGO 10, time mean (mean)
+      rotor flow kg/s: 0.5205
+      net flux CFD kg/s: -0.000364
+      net flux pred kg/s: -0.000398
+      pred / rotor %: -0.0756
+      (pred − CFD) / rotor %: -0.0058
+      |flux| across the boundary CFD kg/s: 0.0611
+
+  LOGO 10, phase-resolved (mean over 36 phases)
+      rotor flow kg/s: 0.5205
+      net flux CFD kg/s: -0.000364
+      net flux pred kg/s: -0.000397
+      pred / rotor %: -0.0754
+      (pred − CFD) / rotor %: -0.0056
+      |flux| across the boundary CFD kg/s: —
+
+  blind 004, time mean
+      rotor flow kg/s: 0.5069
+      net flux CFD kg/s: -0.000312
+      net flux pred kg/s: -0.000315
+      pred / rotor %: -0.0622
+      (pred − CFD) / rotor %: -0.0006
+      |flux| across the boundary CFD kg/s: 0.0565
+
+Reading: the mass imbalance of the predicted field is about %0.08 of the rotor flow; it differs by %0.006 from the CFD imbalance found by the same method. Mass conservation is not broken.
+
+F2. Force from surface pressure vs scalar force (consistency check)
+-------------------------------------------------------------------
+
+Two quantities from two different models:
+- The time-mean arm map of the field route (SteadyMatched β mixture): Fz_p = Σ p n_z A, pressure only.
+- The D prediction of the scalar route (steady GP + Δ, B2): pressure + viscous total.
+- In the CFD the ratio of the two quantities is Fz_p / D = 1.0019–1.0028 (viscous contribution about −%0.2). In a consistent surrogate both ML routes should give the same ratio.
+
+  LOGO 10 mean
+      CFD Fz_p N: 0.3731
+      CFD D N: 0.3723
+      CFD Fz_p / D: 1.0023
+      ML Fz_p N (field route): 0.3709
+      ML D N (scalar route): 0.3680
+      ML Fz_p / D: 1.0077
+      difference between routes (ML Fz_p − ML D) / CFD D %: 0.76
+
+  LOGO 3
+      CFD Fz_p N: 0,2965
+      CFD D N: 0,2959
+      CFD Fz_p / D: 1,0021
+      ML Fz_p N (field route): 0,3008
+      ML D N (scalar route): 0,2713
+      ML Fz_p / D: 1,1088
+      difference between routes (ML Fz_p − ML D) / CFD D %: 9,98
+
+  LOGO 6
+      CFD Fz_p N: 0,3733
+      CFD D N: 0,3726
+      CFD Fz_p / D: 1,0019
+      ML Fz_p N (field route): 0,3761
+      ML D N (scalar route): 0,3868
+      ML Fz_p / D: 0,9724
+      difference between routes (ML Fz_p − ML D) / CFD D %: -2,86
+
+  LOGO 16
+      CFD Fz_p N: 0,3659
+      CFD D N: 0,3651
+      CFD Fz_p / D: 1,0021
+      ML Fz_p N (field route): 0,3694
+      ML D N (scalar route): 0,3610
+      ML Fz_p / D: 1,0233
+      difference between routes (ML Fz_p − ML D) / CFD D %: 2,30
+
+  LOGO 18
+      CFD Fz_p N: 0,4272
+      CFD D N: 0,4264
+      CFD Fz_p / D: 1,0020
+      ML Fz_p N (field route): 0,4150
+      ML D N (scalar route): 0,4193
+      ML Fz_p / D: 0,9899
+      difference between routes (ML Fz_p − ML D) / CFD D %: -1,00
+
+  LOGO 25
+      CFD Fz_p N: 0,2869
+      CFD D N: 0,2861
+      CFD Fz_p / D: 1,0028
+      ML Fz_p N (field route): 0,2835
+      ML D N (scalar route): 0,2867
+      ML Fz_p / D: 0,9891
+      difference between routes (ML Fz_p − ML D) / CFD D %: -1,09
+
+  LOGO 26
+      CFD Fz_p N: 0,3260
+      CFD D N: 0,3251
+      CFD Fz_p / D: 1,0026
+      ML Fz_p N (field route): 0,3276
+      ML D N (scalar route): 0,3225
+      ML Fz_p / D: 1,0159
+      difference between routes (ML Fz_p − ML D) / CFD D %: 1,58
+
+  LOGO 28
+      CFD Fz_p N: 0,4008
+      CFD D N: 0,3999
+      CFD Fz_p / D: 1,0024
+      ML Fz_p N (field route): 0,4053
+      ML D N (scalar route): 0,4033
+      ML Fz_p / D: 1,0050
+      difference between routes (ML Fz_p − ML D) / CFD D %: 0,51
+
+  LOGO 31
+      CFD Fz_p N: 0,4947
+      CFD D N: 0,4936
+      CFD Fz_p / D: 1,0023
+      ML Fz_p N (field route): 0,4655
+      ML D N (scalar route): 0,4700
+      ML Fz_p / D: 0,9905
+      difference between routes (ML Fz_p − ML D) / CFD D %: -0,90
+
+  LOGO 33
+      CFD Fz_p N: 0,4209
+      CFD D N: 0,4199
+      CFD Fz_p / D: 1,0024
+      ML Fz_p N (field route): 0,4235
+      ML D N (scalar route): 0,4152
+      ML Fz_p / D: 1,0201
+      difference between routes (ML Fz_p − ML D) / CFD D %: 1,99
+
+  LOGO 35
+      CFD Fz_p N: 0,3393
+      CFD D N: 0,3384
+      CFD Fz_p / D: 1,0027
+      ML Fz_p N (field route): 0,3417
+      ML D N (scalar route): 0,3442
+      ML Fz_p / D: 0,9927
+      difference between routes (ML Fz_p − ML D) / CFD D %: -0,74
+
+  blind 004
+      CFD Fz_p N: 0.3223
+      CFD D N: 0.3217
+      CFD Fz_p / D: 1.0020
+      ML Fz_p N (field route): 0.3283
+      ML D N (scalar route): 0.3201
+      ML Fz_p / D: 1.0257
+      difference between routes (ML Fz_p − ML D) / CFD D %: 2.56
+
+Reading:
+- In LOGO the difference between the two ML routes is between %-2.86 and %9.98 per case (mean %0.97); the CFD's own ratio is constant at 1.002.
+- In 004 the difference is %2.56. The earlier "unexplained arm Fz excess" (pressure Fz +%1.87 in the field route, scalar D −%0.48) is this consistency number itself: two independent models give the axial load of the arm with a %2.6 difference.
+- The cause (which model in which direction) cannot be separated by this check; recorded as a diagnosis.
+
+F3. Positivity
+--------------
+
+- k and ω: positive everywhere in the labels. The log transform is reversible (k 9.8e-16, ω 9.9e-16 relative; 48 base values masked; ingest\positive_verification.json).
+- μ_t: positive everywhere in the labels. Smallest value: transient 8.1e-21, steady 1.4e-20 Pa·s (in cells touching the k lower limit, positive).
+- Predictions: k, ω and μ_t were not within the freeze scope; the model does not predict these quantities. Prediction positivity is therefore undefined; there is no blind result.
+
+G. CONTOUR FIGURES: LEGEND RULE (FIGURE 6)
+
+Rule:
+- Prediction and CFD share the same colour range. The range comes from the min / max of the CFD field in the slice, not from the prediction.
+- Prediction values outside the range are marked as saturated; there is no silent clipping.
+- The error field is separate, symmetric and zero-centred (±a, a = max |error| in the slice).
+
+  U (m/s)
+      common range (CFD): [-3,262, 3,971]
+      low-saturated in the prediction: cells / largest excess: 1 / 0,0852
+      high-saturated in the prediction: cells / largest excess: 12 / 0,1022
+      error scale ±a: ±0,2730
+
+  V (m/s)
+      common range (CFD): [-4,604, 3,370]
+      low-saturated in the prediction: cells / largest excess: 1 / 0,0448
+      high-saturated in the prediction: cells / largest excess: 3 / 0,0813
+      error scale ±a: ±0,1354
+
+  W (m/s)
+      common range (CFD): [-7,587, 5,630]
+      low-saturated in the prediction: cells / largest excess: 1 / 0,0249
+      high-saturated in the prediction: cells / largest excess: 1 / 0,0657
+      error scale ±a: ±0,2772
+
+  p (Pa)
+      common range (CFD): [-13,275, 73,524]
+      low-saturated in the prediction: cells / largest excess: 1 / 0,0087
+      high-saturated in the prediction: cells / largest excess: 13 / 1,4055
+      error scale ±a: ±1,8756
+
+Slice of 1650 cells. These values were written to s6_field_slice_004_meta.json → the contour field; the caption will use these numbers.

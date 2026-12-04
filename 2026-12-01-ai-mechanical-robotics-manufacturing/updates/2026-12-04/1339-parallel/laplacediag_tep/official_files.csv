@@ -1,0 +1,5 @@
+filename,bytes,checksum_type,checksum
+TEP_FaultFree_Testing.RData,47327663,MD5,38ad9810fc871026157086ae2c2f0ee9
+TEP_FaultFree_Training.RData,24678017,MD5,ec126484534331f85001d8c4ebce6d17
+TEP_Faulty_Testing.RData,836882037,MD5,556bdb64c83021bc0c5f92e427753565
+TEP_Faulty_Training.RData,494063194,MD5,c5f594d54c47e620ff877feb58407fda

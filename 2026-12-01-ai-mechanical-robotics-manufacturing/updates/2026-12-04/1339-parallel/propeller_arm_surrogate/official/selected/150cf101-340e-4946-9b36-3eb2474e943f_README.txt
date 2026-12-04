@@ -1,0 +1,73 @@
+07_SURROGATE: POD/GP SURROGATE MODEL
+
+code/: training and prediction code
+model/: frozen model files
+training_data/: CFD data the model was trained on
+results/: evaluation results (Tables 9-13, Figs. 10-12)
+
+
+CODE/
+
+paper_scalar_route/run_b2.py: scalar route of the article (B2 and Direct); writes the
+   predictions of Table 12
+paper_scalar_route/baselines.py: simple baselines of Table 10
+paper_scalar_route/baseline_pred_steady.py: predicted-steady baselines of Table 10
+v2_frozen/: final prediction code (v2_pred.py), freezing step and the freeze record
+   (FREEZE_MANIFEST.json). EXPECTED_ERROR_004.json holds the error ranges fixed before the
+   blind case 004 was opened.
+v2_opening/: evaluation of the blind case 004
+v2_diag/: LOGO metrics and metric definitions
+v2_scalar/: scalar route of the v2 pipeline
+v2_ingest/: reads the transient CFD fields
+v2_gates/, v2_baseline_clean/, v2_tools/: checks, baseline model and helper tools
+ml_pipeline_scripts/train_native_aligned_heads.py: earlier script used by the frozen model
+requirements_transfer.txt: Python packages
+README_arm_pressure.txt: notes on the arm-pressure data
+
+The three paper_scalar_route scripts run from this dataset as they are (same as the copies
+in 08_figures/scripts). The other scripts also need the raw transient CFD fields and Fluent
+files, which are not included.
+
+
+MODEL/
+
+v2_frozen/PRED_004.npz: predicted fields for blind case 004
+v2_frozen/PRED_004_scalar.json: predicted loads for case 004; ML column of Table 11
+complete_native_release/aligned/ and geometry_transfer/: files of an earlier model version
+   that the frozen model reads
+
+
+TRAINING_DATA/
+
+datasets/train/, datasets/blind_test/: steady monitor histories (steady_report_histories.npz)
+   and final steady loads (steady_scalar_targets_and_qc.json) of each case
+datasets/*.npz: common fluid region and arm wall arrays
+steady_stationary/: steady flow fields used by the model
+transient_phase_fields/case_NNN.npz: transient fields at 36 rotor phases for 10 cases
+   (velocity, pressure, turbulence on 14,122 cells; arm pressure on 4,230 faces; loads)
+arm_pressure_41cases/: steady arm-surface pressure of 41 cases (see README.txt there)
+arm_faces_pressure_raw/: Fluent exports of the arm-surface pressure of each case
+
+
+RESULTS/
+
+FINAL_METRICS.txt: training and LOGO errors of the frozen model; Table 9 (transient rows) and
+   Table 13
+scalar/scalar_route.json: scalar route results; Table 9 (steady rows)
+diag/t4_final_logo.json: LOGO results of each fold
+opening/A8_FINAL_004.json: results for blind case 004; Table 11 and Table 13
+opening/: other records of the blind-case evaluation
+baselines.csv, baselines_perfold.csv, baseline_predicted_steady.txt: Table 10
+pred_6.json, surrogate_vs_exp_6.json: predictions for the six untested designs and the
+   comparison with the rig; Table 12
+figure_data/: plot-ready data (see README.txt there)
+
+Supplementary Table S1 has no single data file; its settings are defined in run_b2.py and
+v2_pred.py and the choices are recorded in FREEZE_MANIFEST.json and FINAL_METRICS.txt.
+
+
+NOTE
+
+The SHA-256 values written inside the freeze and opening records were computed before the
+files were translated into English, so they do not match the published code and JSON files.
+MANIFEST.csv gives the SHA-256 of the published files.

@@ -1,0 +1,5 @@
+item,official_url,identifier,first_public_date,version_or_revision,size_or_scale,license_or_rights,delivered
+raw data,https://doi.ccs.ornl.gov/dataset/26b6689a-ac45-52c6-8be7-92a43a3b29ce,10.13139/ORNLNCCS/2439935,2024-10-03,no version stated,2 files / about 103.92 GB,UT-Battelle bespoke non-assertion plus attribution request,no raw files; official Globus entry retained
+data descriptor,https://doi.org/10.1038/s41597-025-04638-0,10.1038/s41597-025-04638-0,2025-02-26,journal article,one WAAM build / 90 tracks,article CC BY-NC-ND 4.0; not the raw-data license,metadata only
+AI paper,https://arxiv.org/abs/2604.09889,arXiv:2604.09889v1,2026-04-10,v1,3434191-byte PDF / SHA256 845b418145a9061e129a96f4cee15f71bc2eb62e51457085e0d08ab9a7a6d5e9,arXiv record license; raw-data rights remain separate,metrics and split audit only
+

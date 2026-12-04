@@ -1,0 +1,73 @@
+{
+  "source_archive": {
+    "url": "https://arxiv.org/src/2612.00551v2/anc/supplementary_material.zip",
+    "bytes": 19132823,
+    "sha256": "dbd1a928565206be0a985f9f420fe06909d4706a4b223b6fd7b2b9dc1cf85e48",
+    "members": 234,
+    "uncompressed_bytes": 25414935
+  },
+  "per_motion": {
+    "rows": 7920,
+    "columns": 51,
+    "unique_motion_ids": 7920,
+    "prompt_group_keys": 495,
+    "unique_prompt_texts": 476,
+    "exact_prompt_texts_repeated_across_sets": 19,
+    "sampling_seeds": {
+      "0": 7920
+    },
+    "prompt_sets": {
+      "jump_heavy": 3920,
+      "phase2": 4000
+    },
+    "generators": {
+      "1000steps": 1980,
+      "50steps": 1980,
+      "momask": 1980,
+      "motiondiffuse": 1980
+    },
+    "flight_bands": {
+      "0": 3853,
+      "1": 712,
+      "2": 670,
+      "3": 2685
+    },
+    "protomotions_successes": 5295,
+    "gmt_successes": 5245,
+    "tracker_agreement": 0.920959595959596,
+    "cohen_kappa": 0.8225019466745429,
+    "success_rate_by_flight_band": {
+      "0": {
+        "n": 3853,
+        "protomotions": 0.9133143005450298,
+        "gmt": 0.8665974565273813
+      },
+      "1": {
+        "n": 712,
+        "protomotions": 0.9424157303370787,
+        "gmt": 0.9269662921348315
+      },
+      "2": {
+        "n": 670,
+        "protomotions": 0.7298507462686568,
+        "gmt": 0.8059701492537313
+      },
+      "3": {
+        "n": 2685,
+        "protomotions": 0.22942271880819368,
+        "gmt": 0.26294227188081937
+      }
+    }
+  },
+  "representative_sample": {
+    "rows": 64,
+    "rule": "first two motion IDs in every prompt_set x generator x flight_band stratum",
+    "strata": 32
+  },
+  "leakage_boundary": {
+    "primary_descriptive_metrics": "not a learned train/test task; repeated motions are clustered by prompt for uncertainty",
+    "learned_predictor": "5-fold StratifiedGroupKFold, 5 repeats, group key prompt_set:prompt_id",
+    "remaining_risk": "19 identical prompt texts occur in both prompt sets and are distinct groups; the feature-only predictor does not ingest text, but semantic duplicates may cross folds",
+    "independent_unit": "495 prompt-set prompt groups, not 7,920 independent motions"
+  }
+}

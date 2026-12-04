@@ -1106,3 +1106,33 @@ v3实验包公开59条MCC5-THU source recordings、32条Ottawa target recordings
 固定训练release为14任务×500=7,000 episodes、19,654,550 frames和504.19GiB。InternW0-Delta在14个示范任务为34.2% SR/60.7 stage score，但六个held-out任务只有0.8%/15.5%。同任务测试仍复用任务/资产/操作结构；四同步相机和所有帧必须以episode分组。完整680-episode测试只在在线服务，公开validation没有轨迹，不能声称离线精确复现。
 
 数据2026-11-20、论文2026-12-03 · [论文](https://arxiv.org/abs/2612.05836v1) · [数据](https://huggingface.co/datasets/InternRobotics/WETOP-Bench-Train/tree/043dbdb6a26134876bebf82b4468d922f614d0d9) · [代表episode](../updates/2026-12-04/1219-parallel/wetop_bench/)
+
+## P188/D195 · 文本动作“看起来合理”不等于仿真人形可执行
+
+7,920个动作由四个生成配置产生，再由ProtoMotions和GMT分别追踪。官方脚本50项复算全部通过：控制器一致率.920960、kappa .822502，最长腾空指标AUROC .8512/.8071；但在飞行强度分层后，skating AUROC只有.5156/.5394。预测CV按495个prompt-set组留出，不过19个相同prompt文本横跨两个prompt set；模型不直接读文本，因此这是相关性风险而非直接记忆。全部只用seed0、一个仿真Unitree G1，无实机。
+
+论文v1 2026-11-30、v2 12-02 · [论文](https://arxiv.org/abs/2612.00551v2) · [证据包](../updates/2026-12-04/1339-parallel/humanoid_executability/)
+
+## P189/D196 · WAAM agent重复调用不是独立物理试验
+
+2024 ORNL数据只有一个15层×6轨构建。seed42按轨分成72/9/9，能阻止窗口直接跨集，但九条测试轨只有两条缺陷，且邻轨/邻层共享热历史。CNN AUC为.677/.905；多agent decided-run accuracy .916、F1 .821。每种agent配置是9轨×15次=135次，四配置合计540次，但独立测试工程单位仍只有9轨，外部物理构建仅1个。原始数据用UT-Battelle/DOE定制条款，不能套用描述论文的CC BY-NC-ND。
+
+旧数据2024-10-03、新论文2026-04-10 · [论文](https://arxiv.org/abs/2604.09889v1) · [数据](https://doi.ccs.ornl.gov/dataset/26b6689a-ac45-52c6-8be7-92a43a3b29ce) · [审计包](../updates/2026-12-04/1339-parallel/waam_ornl_agentic/)
+
+## P190/D197 · LaplaceDiag：249次评估实际只有83个TEP base run
+
+2017 TEP V1的四个RData共1,402,950,911 bytes，官方MD5已固定。新论文在每条件83个预留base run上复用三个冻结模型seed，因此IDV7的248/249、IDV14的249/249和健康9/249不能当249个独立过程运行。另一个泵实验438条记录共享30个base trajectory；论文没有充分证明所有功能子集都按base隔离。TEP是旧数据配新方法，泵数据/代码只在GitHub且未核得官方许可，本批不镜像。
+
+旧数据2017-07-06、新论文2026-11-02 · [论文](https://arxiv.org/abs/2611.03849v1) · [数据](https://doi.org/10.7910/DVN/6C3JR1) · [审计包](../updates/2026-12-04/1339-parallel/laplacediag_tep/)
+
+## P191/D198 · SeeingTouch：1,400次实机trial，训练留出仍是同block
+
+固定CC BY数据有600 episodes/279,217帧。12个task×mode split逐项复算为每组45 train+5 val且episode零交叉；但每个10-episode采集block恰好九训一验，机器人、任务、场景和短期采集上下文仍共享。SeeingTouch-WAM六任务成功率68.3%，高于SeeingTouch 52.5%和AnyTouch2 49.2%；跨未见触觉传感器为65.0%。论文报告1,400次实机trial，但只有一个训练seed，且未发布逐trial日志/评估rollout。
+
+论文与数据2026-12-03 · [论文](https://arxiv.org/abs/2612.06044v1) · [数据](https://huggingface.co/datasets/ZhiyuanZhangZhiyuan/SeeingTouch/tree/c144051cc9bfcdae3efc4ba94714fa8451d2621e) · [代表原件](../updates/2026-12-04/1339-parallel/seeingtouch/)
+
+## D199 · 螺旋桨代理：目录test和case004 blind均不是完全未见几何
+
+Mendeley v1包含18个实体设计、43几何、稳态/瞬态CFD和POD/Gaussian-process冻结结果。38-case稳态与10-case瞬态LOGO可核；六个实体对照B2误差为2.7%、10.0%、12.2%、−1.4%、−1.4%、−11.8%，仅3/6落在2U95。case004只对冻结瞬态目标盲开，同几何稳态输入已见；case037–040虽标test也参加稳态LOGO。根README还与官方manifest的大小/哈希不一致。当前无公开支撑论文或DOI，故只新增数据工件。
+
+数据v1 2026-12-01 · [数据](https://doi.org/10.17632/txmgvhbxhs.1) · [代表原件](../updates/2026-12-04/1339-parallel/propeller_arm_surrogate/)

@@ -1,0 +1,5 @@
+system,evaluation_unit,base_units,repeated_calls,accuracy,precision,recall,f1,auc,reasoning_quality,scope_note
+1D-CNN current/voltage,windows within 9 held-out tracks,9,,0.5402,0.0840,1.0000,0.1550,0.677,,window metrics; test has two defective tracks
+2D-CNN audio STFT,windows within 9 held-out tracks,9,,0.7433,0.1410,1.0000,0.2472,0.905,,window metrics; test has two defective tracks
+GPT-4o-mini LangGraph multi-agent,decided agent calls over 9 fixed tracks,9,135,0.916,,,0.821,,3.74/5,15 calls per track and 100% multi-agent decision consistency; not 135 physical units
+

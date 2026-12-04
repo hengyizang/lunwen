@@ -1,0 +1,12 @@
+check,value,interpretation
+archive_bytes,579200406,Official v1 ZIP
+manifest_files,1145,Includes MANIFEST itself
+manifest_uncompressed_bytes,731385939,Sum reported by internal manifest
+geometries,43,36 grid train + 4 labelled test + 3 same-nominal-geometry mesh references
+physical_designs,18,17 printed plus one commercial reference
+runs_per_design,4,Repeated runs used for each design mean
+steady_logo_cases,38,Leave-one-geometry-out cases
+transient_logo_cases,10,Leave-one-geometry-out cases
+physical_external_comparisons,6,Only three within 2U95
+manifest_readme_expected,"4293 bytes; ed37d4bd8f1b394d8cb9b959fa04afc18a8ece9c47f508daed024e4b92d0f330",Does not match API-delivered root README
+api_readme_observed,"4247 bytes; 4deb984f00fcdd6e17d621c52f9c6c7bc76bdfc1a98b9755b86b309019db1aab",Preserved official-file inconsistency

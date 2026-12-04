@@ -1,0 +1,4 @@
+role,url,identifier,version_or_date,checked_utc,notes
+dataset,https://doi.org/10.17632/txmgvhbxhs.1,10.17632/txmgvhbxhs.1,v1 published 2026-12-01 07:49 UTC,2026-12-04,Official Mendeley record; CC BY 4.0
+metadata_api,https://data.mendeley.com/public-api/datasets/txmgvhbxhs?version=1,txmgvhbxhs v1,v1,2026-12-04,Official title authors method date and license
+archive,https://data.mendeley.com/public-api/zip/txmgvhbxhs/download/1,579200406 bytes,v1,2026-12-04,Official complete ZIP; not mirrored
