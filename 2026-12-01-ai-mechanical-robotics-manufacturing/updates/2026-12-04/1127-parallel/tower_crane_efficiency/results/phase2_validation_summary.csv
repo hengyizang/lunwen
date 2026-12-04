@@ -1,0 +1,5 @@
+check,value,detail
+Observed CatBoost 5s LOSO,0.13324240420764202,RMSE=0.165021; R2=0.418067; rho=0.647132
+Seed-stability MAE mean,0.13645614420864016,SD=0.003272; range=0.131369-0.141185
+Within-Level permutation p,0.009900990099009901,"permutations=100; null mean MAE=0.156435; 95% interval=(0.000000,0.036217)"
+Participants better than LevelMean,3.0,out of 5 participants

@@ -1,0 +1,4 @@
+model_tag,local_id,architecture,parameters,context_length,embedding_length,quantization,local_model_size_gb,main_paper_model
+qwen3:4b,359d7dd4bcda,qwen3,4.0B,262144,2560,Q4_K_M,2.5,True
+qwen3:8b,500a1f067a9f,qwen3,8.2B,40960,4096,Q4_K_M,5.2,True
+qwen3.6:latest,07d35212591f,qwen35moe,36.0B,262144,2048,Q4_K_M,23.0,False

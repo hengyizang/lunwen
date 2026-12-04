@@ -1,0 +1,192 @@
+{
+  "zenodo_record": 22895110,
+  "record_created_utc": "2026-09-22T10:50:09.459609+00:00",
+  "record_modified_utc": "2026-09-22T10:50:10.179015+00:00",
+  "license": "CC BY 4.0",
+  "official_zip_bytes": 5345723,
+  "official_zip_md5": "4f47aeb6e5a2657c91d12a168445f8aa",
+  "official_zip_sha256": "2791c3a10305cd1e0d4c10dee7ec929f020e25a36a65fdc06cb2064ddee5851f",
+  "archive_files": 280,
+  "uncompressed_bytes": 11050161,
+  "txt_experiments": 161,
+  "txt_rows_including_headers": 123947,
+  "mat_method_files": 17,
+  "fig_files": 51,
+  "svg_files": 51,
+  "biological_sample_ids": 15,
+  "experiment_count_by_sample_id": {
+    "1": 2,
+    "2": 2,
+    "3": 1,
+    "4": 11,
+    "5": 10,
+    "6": 10,
+    "7": 13,
+    "8": 14,
+    "9": 12,
+    "10": 22,
+    "11": 9,
+    "12": 9,
+    "13": 14,
+    "14": 19,
+    "15": 13
+  },
+  "method_folder_sample_ids": {
+    "24_02_06_RICCARDO_D6_Biphasic Asym_18mA_Max ms_diff frequencies": [
+      4,
+      5,
+      6
+    ],
+    "24_02_06_RICCARDO_D6_Biphasic Asym_Amplitud modulation_6 cycles 2s_from 3mA to 18mA": [
+      7,
+      8,
+      9
+    ],
+    "24_02_06_RICCARDO_D6_Biphasic Sym_Amplitud modulation_6 cycles 2s_from 3mA to 18mA": [
+      7,
+      8,
+      9
+    ],
+    "24_02_06_RICCARDO_D6_Mono_Amplitud modulation_6 cycles 2s_from 3mA to 18mA": [
+      7,
+      8,
+      9
+    ],
+    "24_02_06_RICCARDO_D6_Monophasic_18mA_Max ms_diff frequencies": [
+      4,
+      5,
+      6
+    ],
+    "24_02_06_RICCARDO_D6_Triangular_18mA_Max ms_diff frequencies": [
+      4,
+      5,
+      6
+    ],
+    "24_02_06_RICCARDO_D6_triangle_Amplitud modulation_6 cycles 2s_from 3mA to 18mA": [
+      7,
+      8,
+      9
+    ],
+    "24_02_07_RICCARDO_D7_18mA_Biphasic asym_freq modulatio at max pulse width": [
+      10,
+      11,
+      12
+    ],
+    "24_02_07_RICCARDO_D7_18mA_Biphasic sym_freq modulatio at max pulse width": [
+      10,
+      11,
+      12
+    ],
+    "24_02_07_RICCARDO_D7_18mA_biphasic Asym_pulse modulatio at max Hz": [
+      13,
+      14,
+      15
+    ],
+    "24_02_07_RICCARDO_D7_18mA_biphasic Sym_pulse modulatio at max Hz": [
+      13,
+      14,
+      15
+    ],
+    "24_02_07_RICCARDO_D7_18mA_monophasic_freq modulatio at max pulse width": [
+      10,
+      11,
+      12
+    ],
+    "24_02_07_RICCARDO_D7_18mA_monophasic_pulse modulatio at max Hz": [
+      13,
+      14,
+      15
+    ],
+    "24_02_07_RICCARDO_D7_18mA_triangular_freq modulatio at max pulse width": [
+      10,
+      11,
+      12
+    ],
+    "24_02_07_RICCARDO_D7_18mA_triangular_pulse modulatio at max Hz": [
+      13,
+      14,
+      15
+    ],
+    "24_02_08_RICCARDO_D8_Amplitud modulation_Biphasic Asym_linear transition": [
+      1,
+      2,
+      3
+    ],
+    "24_02_08_RICCARDO_D8_Amplitud modulation_Biphasic sym_linear transition": [
+      1,
+      2
+    ]
+  },
+  "dynamic_notebook_scaler_and_split_audit": [
+    {
+      "seed": 10,
+      "train_files": 11,
+      "validation_files": 3,
+      "test_files": 3,
+      "scaler_seed45_overlap_train": 8,
+      "scaler_seed45_overlap_validation": 3,
+      "scaler_seed45_overlap_test": 0,
+      "test_file_folders": [
+        "24_02_07_RICCARDO_D7_18mA_Biphasic asym_freq modulatio at max pulse width",
+        "24_02_07_RICCARDO_D7_18mA_triangular_freq modulatio at max pulse width",
+        "24_02_06_RICCARDO_D6_Biphasic Asym_Amplitud modulation_6 cycles 2s_from 3mA to 18mA"
+      ]
+    },
+    {
+      "seed": 25,
+      "train_files": 11,
+      "validation_files": 3,
+      "test_files": 3,
+      "scaler_seed45_overlap_train": 7,
+      "scaler_seed45_overlap_validation": 1,
+      "scaler_seed45_overlap_test": 3,
+      "test_file_folders": [
+        "24_02_06_RICCARDO_D6_Mono_Amplitud modulation_6 cycles 2s_from 3mA to 18mA",
+        "24_02_06_RICCARDO_D6_Biphasic Asym_18mA_Max ms_diff frequencies",
+        "24_02_07_RICCARDO_D7_18mA_monophasic_pulse modulatio at max Hz"
+      ]
+    },
+    {
+      "seed": 50,
+      "train_files": 11,
+      "validation_files": 3,
+      "test_files": 3,
+      "scaler_seed45_overlap_train": 7,
+      "scaler_seed45_overlap_validation": 3,
+      "scaler_seed45_overlap_test": 1,
+      "test_file_folders": [
+        "24_02_06_RICCARDO_D6_triangle_Amplitud modulation_6 cycles 2s_from 3mA to 18mA",
+        "24_02_07_RICCARDO_D7_18mA_biphasic Asym_pulse modulatio at max Hz",
+        "24_02_08_RICCARDO_D8_Amplitud modulation_Biphasic Asym_linear transition"
+      ]
+    },
+    {
+      "seed": 60,
+      "train_files": 11,
+      "validation_files": 3,
+      "test_files": 3,
+      "scaler_seed45_overlap_train": 7,
+      "scaler_seed45_overlap_validation": 2,
+      "scaler_seed45_overlap_test": 2,
+      "test_file_folders": [
+        "24_02_08_RICCARDO_D8_Amplitud modulation_Biphasic Asym_linear transition",
+        "24_02_08_RICCARDO_D8_Amplitud modulation_Biphasic sym_linear transition",
+        "24_02_07_RICCARDO_D7_18mA_Biphasic sym_freq modulatio at max pulse width"
+      ]
+    },
+    {
+      "seed": 80,
+      "train_files": 11,
+      "validation_files": 3,
+      "test_files": 3,
+      "scaler_seed45_overlap_train": 6,
+      "scaler_seed45_overlap_validation": 3,
+      "scaler_seed45_overlap_test": 2,
+      "test_file_folders": [
+        "24_02_08_RICCARDO_D8_Amplitud modulation_Biphasic sym_linear transition",
+        "24_02_07_RICCARDO_D7_18mA_monophasic_pulse modulatio at max Hz",
+        "24_02_07_RICCARDO_D7_18mA_biphasic Asym_pulse modulatio at max Hz"
+      ]
+    }
+  ]
+}

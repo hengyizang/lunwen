@@ -1,0 +1,5 @@
+target,horizon_s,feature_set,configuration,n,mae,rmse,r2,spearman_rho,model,family,mae_rank
+target_final_path_efficiency,3.0,trajectory_plus_level,default,69,0.1398340245441896,0.1702234727267142,0.3807997934653645,0.6397150164413592,CatBoost,CatBoost,1
+target_final_path_efficiency,5.0,trajectory_plus_level,default,69,0.133242404207642,0.1650214462749656,0.4180670103194615,0.6471318962367556,CatBoost,CatBoost,1
+target_final_path_efficiency,8.0,trajectory_plus_level,tuned,69,0.1343020926861271,0.1688175895191257,0.3909855606087402,0.6018633540372672,CatBoost,CatBoost,1
+target_final_path_efficiency,10.0,trajectory_plus_level,default,69,0.1378233805841391,0.1657905833250648,0.4126297863100179,0.5249543295579102,ExtraTrees,ExtraTrees,1

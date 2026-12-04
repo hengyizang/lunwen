@@ -1,0 +1,6 @@
+asset,role,license_or_terms,citation,redistribution_policy
+RoboProcessBench original contributions,original QA annotations and benchmark metadata,CC-BY-4.0,Robo2Process authors,original contributions only
+GM-100,upstream source dataset,MIT,upstream GM-100 release,raw videos and full frame caches are not redistributed here
+RH20T,upstream source dataset,CC BY-SA 4.0 & CC BY-NC 4.0,upstream RH20T release,raw videos and full frame caches are not redistributed here
+REASSEMBLE,upstream source dataset,CC BY 4.0,upstream REASSEMBLE release,raw videos and full frame caches are not redistributed here
+AIST-Bimanual,upstream source dataset,CC By 4.0,upstream AIST-Bimanual release,raw videos and full frame caches are not redistributed here

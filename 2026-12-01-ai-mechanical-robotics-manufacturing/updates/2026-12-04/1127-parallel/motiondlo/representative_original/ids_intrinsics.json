@@ -1,0 +1,39 @@
+{
+  "camera": "IDS U3-3680XCP",
+  "focus_setting": "OLD (matches the focus used during downstream measurements)",
+  "image_size": [
+    2592,
+    1944
+  ],
+  "K": {
+    "type_id": "opencv-matrix",
+    "rows": 3,
+    "cols": 3,
+    "dt": "d",
+    "data": [
+      2284.3699012513825,
+      0.0,
+      1337.4194707781592,
+      0.0,
+      2282.982613240725,
+      1006.6596572833738,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "dist": {
+    "type_id": "opencv-matrix",
+    "rows": 5,
+    "cols": 1,
+    "dt": "d",
+    "data": [
+      -0.04432240947658643,
+      -0.04653692468439015,
+      -0.0009832721949437975,
+      0.0007042362035052788,
+      0.45609808254400275
+    ]
+  },
+  "rms_reprojection_px": 0.3457282611585733
+}

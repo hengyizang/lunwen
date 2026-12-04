@@ -1,0 +1,20 @@
+{
+  "training_validation_rows": 30783,
+  "independent_simulation_cases": 10261,
+  "rows_per_case_counts": {
+    "3": 10261
+  },
+  "split_seed": 42,
+  "train_rows": 24626,
+  "validation_rows": 6157,
+  "train_cases": 10167,
+  "validation_cases": 4994,
+  "cross_split_simulation_cases": 4900,
+  "cross_split_train_rows": 8825,
+  "cross_split_validation_rows": 5875,
+  "validation_rows_from_cross_split_cases": 0.9541984732824428,
+  "test_rows": 735,
+  "test_simulation_cases": 147,
+  "test_turbines": 5,
+  "interpretation": "Published train/validation split is row-random after expanding each FAST.Farm operating case to three turbine rows. Shared SimulationCase groups cross the split, so validation is not simulation-case-disjoint. The 735-row five-turbine test is layout-disjoint but uses the same turbine, FAST.Farm and controller physics."
+}

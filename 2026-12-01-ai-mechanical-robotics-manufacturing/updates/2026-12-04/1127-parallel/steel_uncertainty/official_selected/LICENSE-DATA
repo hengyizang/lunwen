@@ -1,0 +1,17 @@
+The files in data/ and outputs/ of this repository (split manifests, per-image evaluation records,
+training logs, result tables, figures) are (c) 2026 Woowon Jeong and JongHwi Song and are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+The images and annotations of NEU-DET and GC10-DET are not part of this repository, with one exception: the 24
+example images in data/examples_rev1/ (12 per data set; data/examples_rev1/pairs.csv lists their file names in
+the mirrors), which are also shown in outputs/figures/S6_Fig.*.  These images are not the work of the authors of
+this repository.  They were taken from the mirrors below, which distribute them under CC BY 4.0, and were
+converted to greyscale and resized (512 x 512 pixels for GC10-DET, 200 x 200 pixels for NEU-DET).  NEU-DET was
+created by K. Song, Y. Yan and co-workers and GC10-DET by X. Lv, F. Duan, J. Jiang, X. Fu and L. Gan; the
+publications are cited in the article.
+
+The file names listed in data/splits/split_manifest.csv refer to the following mirrors, which are distributed
+under CC BY 4.0:
+  https://universe.roboflow.com/zekaikkkk/neu-det-new-6it3g/dataset/7
+  https://universe.roboflow.com/datasets-aaoen/gc10-det-hu31n/dataset/3

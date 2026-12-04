@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/6CWXfMa1NkN2jYGJmL0+tbg1uUA</id>
+  <title>arXiv Query: search_query=&amp;id_list=2606.13040&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-04T03:31:49Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2606.13040" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2606.13040v4</id>
+    <title>Robo2Process: Benchmarking and Learning Process-Aware Understanding in Vision-Language Robotic Manipulation</title>
+    <updated>2026-10-15T11:47:23Z</updated>
+    <link href="https://arxiv.org/abs/2606.13040v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.13040v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vision-language models (VLMs) used as robotic critics, reward generators, and failure detectors must understand how manipulation unfolds, not only whether it succeeds. Yet fine-grained process supervision is not readily available in a unified form, and existing evaluations do not systematically diagnose these abilities. We introduce Robo2Process, a trace-grounded framework for scalable construction of process-aware supervision from heterogeneous robotic execution data. It aligns visual observations with source-native signals and annotations, extracts local process units (LPUs), and generates structured QA supervision through task-specific sampling, deterministic label construction, and ambiguity filtering. We instantiate this framework as RoboProcessBench, a diagnostic benchmark with 12 question families spanning \emph{static monitoring} and \emph{dynamic reasoning}, and ProcessData, a corpus of 57,892 QA pairs across four data sources and 260 manipulation tasks, split into ProcessData-SFT and ProcessData-Eval. Evaluation of a broad suite of VLMs reveals uneven process understanding. Supervision from ProcessData-SFT improves \textit{Qwen2.5-VL-7B} and \textit{InternVL-3-8B} on local state, motion, progress, and primitive-aware cues. External evaluation on RoboRewardBench shows Robo2Process enables out-of-distribution process-aware reasoning abilities. Overall, Robo2Process provides a source-aware pipeline, diagnostic benchmark, and learnable substrate for process-aware understanding in robotic manipulation.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-11T08:20:42Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Dayu Xia</name>
+    </author>
+    <author>
+      <name>Yue Shi</name>
+    </author>
+    <author>
+      <name>Yao Mu</name>
+    </author>
+    <author>
+      <name>Huiting Ji</name>
+    </author>
+    <author>
+      <name>Chaofan Ma</name>
+    </author>
+    <author>
+      <name>Yingjie Zhou</name>
+    </author>
+    <author>
+      <name>Jiezhang Cao</name>
+    </author>
+    <author>
+      <name>Hua Chen</name>
+    </author>
+    <author>
+      <name>Yang Liu</name>
+    </author>
+    <author>
+      <name>Guangtao Zhai</name>
+    </author>
+  </entry>
+</feed>

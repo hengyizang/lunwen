@@ -1,0 +1,699 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataBiases": "cr:dataBiases",
+    "dataCollection": "cr:dataCollection",
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "personalSensitiveInformation": "cr:personalSensitiveInformation",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "repo",
+      "name": "repo",
+      "description": "The Hugging Face git repository.",
+      "contentUrl": "https://huggingface.co/datasets/ProcessBench-2026/RoboProcessBench/tree/refs%2Fconvert%2Fparquet",
+      "encodingFormat": "git+https",
+      "sha256": "https://github.com/mlcommons/croissant/issues/80"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "parquet-files-for-config-default",
+      "containedIn": {
+        "@id": "repo"
+      },
+      "encodingFormat": "application/x-parquet",
+      "includes": "default/*/*.parquet"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "dataType": "cr:Split",
+      "key": {
+        "@id": "default_splits/split_name"
+      },
+      "@id": "default_splits",
+      "name": "default_splits",
+      "description": "Splits for the default config.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "default_splits/split_name",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "default_splits/split_name": "train"
+        },
+        {
+          "default_splits/split_name": "eval"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "default",
+      "description": "ProcessBench-2026/RoboProcessBench - 'default' subset\n\nAdditional information:\n- 2 splits: train, eval",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "default/split",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "fileProperty": "fullpath"
+            },
+            "transform": {
+              "regex": "default/(?:partial-)?(train|eval)/.+parquet$"
+            }
+          },
+          "references": {
+            "field": {
+              "@id": "default_splits/split_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/item_id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "item_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/split",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "split"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/source",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "source"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/source_slug",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "source_slug"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/source_task_id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "source_task_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/source_unit_type",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "source_unit_type"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/source_unit_id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "source_unit_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/task_id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "task_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/task_name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "task_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/task_type_legacy",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "task_type_legacy"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/input_type",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "input_type"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/question",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "question"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/choice_A",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "choice_A"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/choice_B",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "choice_B"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/choice_C",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "choice_C"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/choice_D",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "choice_D"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/choice_E",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "choice_E"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/choice_F",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "choice_F"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/answer",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "answer"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/answer_text",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "answer_text"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/num_choices",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "num_choices"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/num_frames",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "num_frames"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/frame_indices_json",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "frame_indices_json"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/display_labels_json",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "display_labels_json"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/camera",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "camera"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/arm_type",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "arm_type"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/visual_ref",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "visual_ref"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/source_episode_ref",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "source_episode_ref"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/reconstruction_key_json",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "reconstruction_key_json"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/task_meta_in_source",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "task_meta_in_source"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/task_meta_public",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "task_meta_public"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/split_version",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "split_version"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/split_group_id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "split_group_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/builder_version",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "builder_version"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/prompt_version",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "prompt_version"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "default/sft_target",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-default"
+            },
+            "extract": {
+              "column": "sft_target"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "RoboProcessBench",
+  "description": "\n\t\n\t\t\n\t\tRoboProcessBench\n\t\n\n\n\t\n\t\t\n\t\tDataset Summary\n\t\n\nRoboProcessBench is a process-aware benchmark for vision-language robotic manipulation understanding. It evaluates whether VLMs can infer how a manipulation execution unfolds, including phase, contact, motion, bimanual coordination, primitive-local progress, temporal order, outcome, and primitive-level transitions.\nThis release contains 57,892 QA rows: 48,841 SFT rows and 9,051 evaluation rows across 12 task families and 260 manipulation tasks.… See the full description on the dataset page: https://huggingface.co/datasets/ProcessBench-2026/RoboProcessBench.",
+  "alternateName": [
+    "ProcessBench-2026/RoboProcessBench",
+    "RoboProcessBench"
+  ],
+  "creator": {
+    "@type": "Organization",
+    "name": "ProcessBench-2026",
+    "url": "https://huggingface.co/ProcessBench-2026"
+  },
+  "keywords": [
+    "visual-question-answering",
+    "English",
+    "other",
+    "10K - 100K",
+    "parquet",
+    "Image",
+    "Tabular",
+    "Text",
+    "Datasets",
+    "pandas",
+    "Polars",
+    "Croissant",
+    "🇺🇸 Region: US",
+    "robotics",
+    "embodied-ai",
+    "benchmark",
+    "vision-language-models",
+    "process-understanding",
+    "manipulation"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://huggingface.co/datasets/ProcessBench-2026/RoboProcessBench",
+  "rai:dataLimitations": "RoboProcessBench evaluates VLM-side process understanding in robotic manipulation, not closed-loop robot control or robot safety. It is derived from GM-100, RH20T, REASSEMBLE, and AIST-Bimanual, so source coverage, viewpoints, embodiments, sensing modalities, and task-family support are heterogeneous. Not every source supports every task family, and primitive-aware tasks depend on available primitive annotations. The benchmark uses multiple-choice QA and should be interpreted with task-level scores, random/majority baselines, human audit, and bootstrap CIs. It is not recommended for robot safety certification, deployment readiness claims, generic VLM ranking, or causal claims about downstream VLA policy improvement without additional validation.",
+  "rai:dataBiases": "RoboProcessBench inherits biases from its four upstream robotic datasets, including robot embodiment, camera viewpoint, tabletop scene layout, object category, task-family coverage, sensing availability, annotation granularity, and success/failure distribution. Some process cues are available only for sources with suitable native signals or annotations, so task-family coverage is uneven. Labels are generated by deterministic builders from source-native signals, and label quality depends on upstream signal resolution, annotation quality, and calibration choices. Models may learn source-specific visual or embodiment priors if results are not interpreted by task and source.",
+  "rai:personalSensitiveInformation": "None of the listed sensitive categories are intentionally included.",
+  "rai:dataUseCases": "RoboProcessBench measures process-aware VLM understanding in robotic manipulation: whether a model can infer how an execution is unfolding from visual observations. It covers phase, contact, motion, coordination, primitive-local progress, temporal order, outcome, and primitive-level transitions. Validated use cases include diagnostic VLM evaluation, task-family-level failure analysis, and process-aware VLM post-training, supported by deterministic GT builders, strict split isolation, human audit, random/majority baselines, and bootstrap CIs. Not validated: closed-loop robot policy evaluation, robot safety certification, deployment readiness, generic VLM ranking, fairness auditing of human populations, or causal claims about downstream VLA improvement.",
+  "rai:dataSocialImpact": "RoboProcessBench can improve transparency around VLM failure modes in robotic manipulation by evaluating process-level cues beyond final success. It may support research on visual critics, progress monitors, failure detectors, and process-aware VLM evaluators. The main risk is over-interpreting benchmark accuracy as evidence of safe or reliable robot behavior. Mitigations include intended-use and out-of-scope statements, task-level reporting, random/majority baselines, human audit summaries, bootstrap CIs, and reconstruction notes. Full upstream raw videos are not redistributed, and downstream robot deployment requires additional validation.",
+  "rai:hasSyntheticData": false,
+  "prov:wasDerivedFrom": [
+    {
+      "@id": "https://huggingface.co/datasets/rhos-ai/gm100-cobotmagic-lerobot",
+      "prov:label": "GM-100",
+      "sc:license": "MIT"
+    },
+    {
+      "@id": "https://rh20t.github.io/#download",
+      "prov:label": "RH20T",
+      "sc:license": "CC BY-SA 4.0 & CC BY-NC 4.0"
+    },
+    {
+      "@id": "https://researchdata.tuwien.ac.at/records/0ewrv-8cb44",
+      "prov:label": "REASSEMBLE",
+      "sc:license": "CC BY 4.0"
+    },
+    {
+      "@id": "https://aistairc.github.io/aist_bimanip_site/dataset.html",
+      "prov:label": "AIST-Bimanual",
+      "sc:license": "CC BY 4.0"
+    }
+  ],
+  "prov:wasGeneratedBy": [
+    {
+      "@type": "prov:Activity",
+      "prov:type": {
+        "@id": "https://www.wikidata.org/wiki/Q4929239"
+      },
+      "prov:label": "Source data collection",
+      "sc:description": "RoboProcessBench is derived from existing robotic manipulation datasets: GM-100, RH20T, REASSEMBLE, and AIST-Bimanual. The original robotic trajectories, videos, sensor signals, task metadata, primitive annotations, and success/failure records were collected by the upstream dataset creators. ProcessBench does not recollect raw robot trajectories and does not redistribute full upstream raw videos or full frame dumps."
+    },
+    {
+      "@type": "prov:Activity",
+      "prov:type": {
+        "@id": "https://www.wikidata.org/wiki/Q5227332"
+      },
+      "prov:label": "Source-aware preprocessing",
+      "sc:description": "We standardize source metadata into a unified RoboProcessBench schema with item IDs, source identifiers, task-family IDs, questions, answer choices, GT answers, visual references, reconstruction keys, split identifiers, builder versions, and prompt versions. Source-specific fields are preserved as reconstruction metadata when needed. Samples with unstable source references, missing visual inputs, or ambiguous local decision units are filtered."
+    },
+    {
+      "@type": "prov:Activity",
+      "prov:type": {
+        "@id": "https://www.wikidata.org/wiki/Q109719325"
+      },
+      "prov:label": "Ground-truth construction",
+      "sc:description": "Ground-truth labels are generated by deterministic, source-aware builders from dataset-native signals and annotations, including timestamps, force/torque, gripper state, TCP or motion statistics, stage/segment annotations, primitive chains, and success/failure records. The released task families cover phase, contact, motion direction, bimanual coordination, primitive-local progress, motion state, outcome prediction, temporal ordering, temporal priority, current primitive, next primitive, and primitive-chain restoration. Source-native signals used for GT construction are not exposed to evaluated models."
+    },
+    {
+      "@type": "prov:Activity",
+      "prov:type": {
+        "@id": "https://www.wikidata.org/wiki/Q5227332"
+      },
+      "prov:label": "Split generation",
+      "sc:description": "We generate SFT and evaluation splits with strict episode / recording / scene isolation to avoid leakage across training and evaluation. The released split contains 48,841 SFT items and 9,051 evaluation items across 12 task families and 260 manipulation tasks. Split metadata and source-level statistics are included in the release."
+    },
+    {
+      "@type": "prov:Activity",
+      "prov:type": {
+        "@id": "https://www.wikidata.org/wiki/Q3306762"
+      },
+      "prov:label": "Human reliability audit",
+      "sc:description": "Human reliability audit is used only for benchmark validation and quality control, not for dense frame-wise relabeling. Two annotators answer sampled benchmark items using the same rendered visual input, question, and choices shown to models. The audit checks visual answerability and supports interpretation of task difficulty, including temporal reasoning tasks. No personal or behavioral data about annotators is collected."
+    }
+  ]
+}

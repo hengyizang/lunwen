@@ -1,0 +1,11 @@
+candidate,domain_zh,decision,reason,official_url
+FAST.Farm wind-load surrogate,机械,include D182/P176,五涡轮独立仿真test可复算；validation case leakage显式记录,https://doi.org/10.5281/zenodo.23389387
+Biohybrid muscle-ring force prediction,机电一体化,include D183/P177,完整小型原始包与两类AI实验；scaler/test边界显式记录,https://doi.org/10.1002/aisy.70637
+RoboProcessBench / ProcessData,机器人,include D184/P178,完整QA与预测可核；episode隔离和prompt-prior风险均量化,https://arxiv.org/abs/2606.13040v4
+MotionDLO,机器人,include D185/P179,真实机器人多模态原始数据和具体AI跟踪实验；无held-out序列明确标注,https://doi.org/10.5281/zenodo.20509480
+Steel-defect uncertainty benchmark v1.1,智能制造,include D186/P180,v1.1实质更新与109逐图记录可复算；不冒充已发表论文,https://doi.org/10.5281/zenodo.24493616
+LiDAR geometric fingerprinting,机器人,include D187/P181,实测数据/模型/预测完整度高；Map2释放规模冲突作为主要审计结论,https://doi.org/10.17632/8vn4xh7y23.1
+Weld bead RGB-D point clouds,智能制造/机器人,defer,110个PLY无语义标签、processed labels或训练代码，不能重训核对PointCNN 97.75%,https://doi.org/10.17632/5ptjcc8fws.1
+Distance-aware IRL grasp trajectories,机器人,defer,37759行CSV缺trajectory ID和split列，无法重建README所述219/55轨迹划分，未定位论文指标,https://doi.org/10.17632/5jmk8cnmtg.2
+IDA 2026 industrial anomaly challenge,智能制造,defer,需邮件注册，许可与永久公开入口不足,https://zenodo.org/
+Tower-crane partial-trajectory efficiency,机械,include D188/P182,真实参与者模拟轨迹与participant-LOSO结果完整；官方ZIP去标识失败，交付仅安全处理表,https://doi.org/10.17632/npvyrh4hbf.2

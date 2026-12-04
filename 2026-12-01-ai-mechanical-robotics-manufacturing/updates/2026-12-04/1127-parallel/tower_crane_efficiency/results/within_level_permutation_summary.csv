@@ -1,0 +1,2 @@
+observed_mae,n_permutations,null_mean_mae,null_sd_mae,null_median_mae,null_best_mae,null_worst_mae,n_null_mae_le_observed,empirical_p,p_interval_low,p_interval_high
+0.13324240420764202,100,0.15643531239921826,0.007809350911697996,0.1560097750231351,0.14027074846743268,0.17272226887255274,0,0.009900990099009901,0.0,0.03621669264517641

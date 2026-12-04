@@ -1,0 +1,4 @@
+run,first_nan_epoch,best_epoch,epochs,zero_map_epochs
+runs_neu_r5__rtdetr-l,101,75,125,25
+runs_neu_s43__rtdetr-l,70,64,114,45
+runs_neu_s44__rtdetr-l,67,53,103,37

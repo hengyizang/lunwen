@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the article below."
+title: "Steel defect detection benchmark with test-set uncertainty quantification: data and code"
+authors:
+  - family-names: Jeong
+    given-names: Woowon
+    affiliation: "Institute of AI Convergence Science, Yonsei University"
+  - family-names: Song
+    given-names: JongHwi
+    affiliation: "Institute of AI Convergence Science, Yonsei University"
+license: MIT
+version: 1.1.0
+doi: 10.5281/zenodo.24493616
+preferred-citation:
+  type: article
+  title: "How much of a per-class gain is noise? A controlled multi-seed benchmark of YOLOv8, YOLO11, YOLO12 and RT-DETR for steel surface defect detection with test-set uncertainty quantification"
+  authors:
+    - family-names: Jeong
+      given-names: Woowon
+    - family-names: Song
+      given-names: JongHwi
+  status: in-review
+  year: 2026

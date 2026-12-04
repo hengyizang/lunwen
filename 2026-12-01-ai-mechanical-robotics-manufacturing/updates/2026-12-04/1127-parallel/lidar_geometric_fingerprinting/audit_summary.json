@@ -1,0 +1,44 @@
+{
+  "official_file_count": 339,
+  "official_logical_bytes": 3666770159,
+  "unique_sha256_objects": 285,
+  "unique_sha256_bytes": 2543118647,
+  "duplicate_groups": 18,
+  "duplicate_copies": 54,
+  "duplicate_extra_bytes": 1123651512,
+  "paper_raw_scan_counts": {
+    "Map1": 47359,
+    "Map2": 41477,
+    "Map3": 29481,
+    "total": 118317
+  },
+  "paper_augmented_counts": {
+    "Map1": 189436,
+    "Map2": 165908,
+    "Map3": 117924,
+    "total": 473268
+  },
+  "released_preprocessed_y_rows": {
+    "Map1": 189436,
+    "Map2": 52924,
+    "Map3": 117924
+  },
+  "released_preprocessor_num_original": {
+    "Map1": 47359,
+    "Map2": 13231,
+    "Map3": 29481
+  },
+  "paper_convmlp_rmse_m": {
+    "Map1": 0.131,
+    "Map2": 0.253,
+    "Map3": 0.717
+  },
+  "paper_recursive_ekf_rmse_m": {
+    "Map1": 0.05,
+    "Map2": 0.082,
+    "Map3": 0.06
+  },
+  "split": "80/20 ordered split; random 15% of training part for validation",
+  "scope": "one separately trained model per map; not a cross-map or cross-building test",
+  "reproducibility_gap": "Mendeley package contains data, weights and prediction logs but no training .py/code directory; released Map2 processed array covers only 13,231 originals, not the paper 41,477."
+}

@@ -1,0 +1,11 @@
+metric,value
+n_rows,276
+n_unique_episodes,69
+n_participants,5
+n_primary_features,26
+missing_values_total,0
+duplicate_rows,0
+rows_horizon_3s,69
+rows_horizon_5s,69
+rows_horizon_8s,69
+rows_horizon_10s,69

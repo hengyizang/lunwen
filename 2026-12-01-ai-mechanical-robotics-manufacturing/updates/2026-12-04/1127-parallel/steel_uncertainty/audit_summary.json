@@ -1,0 +1,35 @@
+{
+  "record_doi": "10.5281/zenodo.24493616",
+  "concept_doi": "10.5281/zenodo.23073154",
+  "version": "1.1.0",
+  "metadata_publication_date": "2026-11-24",
+  "record_created": "2026-11-26T01:49:03.199037+00:00",
+  "first_version": {"doi": "10.5281/zenodo.23073155", "version": "1.0.0", "date": "2026-10-01"},
+  "official_zip": {
+    "bytes": 101656026,
+    "md5": "65bcf21822fe4be82f69e36ded212cee",
+    "sha256": "8a68d5b21c895e2cc8bd7271fd5e07c5b9e1b1e6896d1214eea31b630a4e5b98",
+    "members": 790,
+    "uncompressed_bytes": 356821221
+  },
+  "licences": {"code": "MIT", "benchmark_data_outputs": "CC BY 4.0", "underlying_mirrors_as_stated_by_release": "CC BY 4.0"},
+  "paper_status": "PLOS ONE, in revision; no journal DOI or accepted Version of Record found",
+  "datasets": {
+    "NEU-DET": {"images": 1799, "train": 1259, "validation": 269, "test": 271},
+    "GC10-DET": {"images": 2292, "train": 1601, "validation": 340, "test": 351}
+  },
+  "experiments": {"training_runs": 106, "per_image_records": 109, "models": ["YOLOv8s", "YOLO11s", "YOLO12s", "RT-DETR-L"], "original_split_seeds": [42, 43, 44, 45, 46], "group_aware_repetitions_per_dataset": 5},
+  "original_split_map50": {
+    "NEU-DET": {"YOLOv8s": 0.731, "YOLO11s": 0.736, "YOLO12s": 0.742, "RT-DETR-L": 0.708},
+    "GC10-DET": {"YOLOv8s": 0.614, "YOLO11s": 0.645, "YOLO12s": 0.645, "RT-DETR-L": 0.668}
+  },
+  "group_aware_mean_map50": {
+    "NEU-DET": {"YOLOv8s": 0.701, "YOLO11s": 0.709, "YOLO12s": 0.712, "RT-DETR-L": 0.686},
+    "GC10-DET": {"YOLOv8s": 0.563, "YOLO11s": 0.559, "YOLO12s": 0.553, "RT-DETR-L": 0.608}
+  },
+  "original_test_share_with_train_group": {"NEU-DET": 0.505535, "GC10-DET": 0.891738},
+  "neu_original_test_fullres_overlap_gt_0_5": 0.490775,
+  "neu_group_aware_residual_fullres_overlap_gt_0_5_range": [0.057971, 0.102190],
+  "verification_max_abs_ap_difference": 1.110223e-16,
+  "diverged_rtdetr_runs": 3
+}

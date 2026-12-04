@@ -1026,3 +1026,47 @@ EpicWorldModel用flow matching/iMeanFlow训练随机JEPA世界模型并用预测
 数据首次公开于2026-12-03，不能倒灌为论文日期；论文v1是2026-10-05。公开卡没有PointMaze/CarRacing精确scene/seed manifest，RoboCasa原始demo也不在此仓，且同场景族不同seed不应表述成严格layout OOD。本批保存完整LabMaze 100-episode eval HDF5并核对LFS SHA-256。
 
 论文2026-10-05；数据/权重2026-12-03 · [论文](https://arxiv.org/abs/2610.05996) · [数据](https://huggingface.co/datasets/pci-lab/epic-world-model) · [代表原件](../updates/2026-12-04/0741-parallel/epic_world_model/)
+
+
+## P176 · 风机载荷代理：五涡轮test强于泄漏的validation
+
+三涡轮数据按行随机拆分后，4,900个SimulationCase跨train/validation，95.4198%验证行来自共享工况。释放权重在147新工况×5台涡轮test上仍得R² .9188–.9774，这是布局/工况独立的更强证据；但仍为同一IEA 3.4MW、控制器与FAST.Farm，不是现场验证。论文仍under review。
+
+数据2026-10-15、WES预印本2026-10-23 · [论文](https://doi.org/10.5194/wes-2026-191) · [数据](https://doi.org/10.5281/zenodo.23389387) · [证据包](../updates/2026-12-04/1127-parallel/wind_load_surrogate/)
+
+## P177 · 生物肌环：高R²依赖个体ID与预处理边界
+
+静态updated-NN R²为.9346，但去除sample ID后降至.7409。动态LSTM先按17个方法文件11/3/3再开窗是积极控制；然而固定seed-45 scaler随后复用于五个重划分，4/5轮测试文件进入其范围拟合，且五轮测试文件不同。不能称为未见执行器或固定test上的重复初始化。
+
+数据2026-09-22、论文2026-11-29 · [论文](https://doi.org/10.1002/aisy.70637) · [数据](https://doi.org/10.5281/zenodo.22895110) · [证据包](../updates/2026-12-04/1127-parallel/biohybrid_muscle/)
+
+## P178 · RoboProcessBench：组隔离成立，但文本模板可走捷径
+
+4,266个SFT组与753个Eval组在item/episode/recording/visual ID上零交叉。与此同时有1,372个精确QA元组跨split；仅凭SFT中的question+choices做多数答案查询覆盖95.20% Eval并得39.90%，T2/T7约61.9%。因此它既不是episode泄漏，也不是纯视觉推理证据。
+
+数据2026-05-03、论文v1 2026-06-11、v4 2026-10-15 · [论文](https://arxiv.org/abs/2606.13040v4) · [数据](https://huggingface.co/datasets/ProcessBench-2026/RoboProcessBench) · [证据包](../updates/2026-12-04/1127-parallel/roboprocessbench/)
+
+## P179 · MotionDLO：高速实机有效，但没有held-out序列
+
+54段Fanuc实机同步录制包含1,858 RGB帧、54个event RAW与27个RealSense BAG。SAM3+event geodesic CPD在100%速度三DLO的point-to-curve误差为0.55/0.43/0.78mm，更新12.34ms；但表格只选20时间戳或每DLO 15步，未说明阈值在held-out序列上冻结。
+
+数据2026-06-02、论文2026-08-23 · [论文](https://arxiv.org/abs/2608.22398v1) · [数据](https://doi.org/10.5281/zenodo.20509480) · [证据包](../updates/2026-12-04/1127-parallel/motiondlo/)
+
+## P180 · 钢缺陷不确定性：group-aware降低捷径但未完全消除
+
+原split中NEU/GC10测试图与训练共享定义组50.55%/89.17%；group-aware使定义组零交叉，NEU仍有5.80–10.22%测试图与训练full-resolution overlap>0.5。106训练runs和109逐图记录完整公开，本批重算AP最大差1.11e-16；研究稿仅in revision，不称已发表。
+
+v1 2026-10-01、v1.1 2026-11-24 · [工件](https://doi.org/10.5281/zenodo.24493616) · [证据包](../updates/2026-12-04/1127-parallel/steel_uncertainty/)
+
+## P181 · LiDAR几何指纹：Map2公开工件与论文规模冲突
+
+论文三地图ConvMLP RMSE为.131/.253/.717m，EKF为.050/.082/.060m。官方包却显示Map2预处理只有13,231原始/52,924增强样本，而论文写41,477/165,908；预测CSV也对应较小数组的20%。包内有raw/weights/predictions但没有训练代码，因此Map2不能称为论文级复现。
+
+论文2026-08-03、数据2026-08-18 · [论文](https://doi.org/10.3390/app16157718) · [数据](https://doi.org/10.17632/8vn4xh7y23.1) · [证据包](../updates/2026-12-04/1127-parallel/lidar_geometric_fingerprinting/)
+
+
+## P182 · 塔吊部分轨迹：LOSO有效，但只有5人且官方ZIP去标识失败
+
+69个episode×四个horizon采用outer participant-LOSO，调参模型再做inner participant-LOSO。5s CatBoost MAE .133242，只比LevelMean .141706改善.008464，且仅3/5参与者胜出；Qwen 4B/8.2B 3-shot MAE .153859/.169444，均更差。grounded explanation的满分只是在prompt已给OOF预测和SHAP因子后检查格式/复述，不是因果解释验证。
+
+v2和v1的ZIP逐字节相同，仅新增README。官方ZIP虽称anonymized，却含参与者姓名映射和绝对源路径；本批不镜像，只保留P01–P05伪名、去路径的72,302行时序、276行ML表和结果。数据首发2026-11-24、v2 2026-11-26 · [官方v2](https://doi.org/10.17632/npvyrh4hbf.2) · [安全证据包](../updates/2026-12-04/1127-parallel/tower_crane_efficiency/)

@@ -1,0 +1,7 @@
+file_or_scope,source,bytes_or_count,license_or_status,sha256_or_checksum
+Dataset_DLO.zip,https://zenodo.org/records/20509480,10811392575,CC BY 4.0,md5:76ab2645711944bfba57af4bc8340f7c
+arXiv 2608.22398v1,https://export.arxiv.org/api/query?id_list=2608.22398,2026-08-23,preprint v1,6a1f126d3fcfd3a56dd8a4d0e7128aa90d9a8057d2473b6aebb15a36f41631a4
+motiondlo_inventory.csv,HTTP Range audit,3576 ZIP entries,derived audit,7afd0b31570e1d771f7a4edc1330324c91843f2e3ec1d80b99755e622e5a06bf
+frame_000001.jpg,official ZIP member,1792393,CC BY 4.0,ad09fdd2348e2387d74e4638cc1bd063adf3c798b0dd930880413ecec88f2c0a
+gt_000001.npy,official ZIP member,288,CC BY 4.0,3888fb8f8e035bbac92612880cbe14f13c2464c4b89738c9e15f41a08fbbb77c
+mask_000001.png,official ZIP member,29657,CC BY 4.0,4a1c8452904f9821ad2db19d78499e9c7ef65a83497b4086fa15c6fcd3748472
