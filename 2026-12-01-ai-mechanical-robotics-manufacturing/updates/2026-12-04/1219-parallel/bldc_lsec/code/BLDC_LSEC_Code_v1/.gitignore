@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+results/
+logic_audit
+logic_audit.exe

@@ -1,0 +1,14 @@
+{
+  "actual_adversarial_cases": 9980,
+  "adversarial_calls": 129740,
+  "all_calls": 140556,
+  "clean_calls": 10816,
+  "design_adversarial_calls": 129792,
+  "design_adversarial_cases": 9984,
+  "evaluation_zip_bytes": 20974639,
+  "evaluation_zip_md5": "ea735237bced09e5511c97a7d3d47419",
+  "evaluation_zip_sha256": "3e60fed183eef8ee3f1c70d5a38998992a91855185805fa2a2ef75cb729020b5",
+  "scope_note": "Text-only audit; no source image, adversarial image, question text, option text, or model response is included.",
+  "source_paper": "https://arxiv.org/abs/2606.23892v2",
+  "source_record": "https://zenodo.org/records/23653093"
+}

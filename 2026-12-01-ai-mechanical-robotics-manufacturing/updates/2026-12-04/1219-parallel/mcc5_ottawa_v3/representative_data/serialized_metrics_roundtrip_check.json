@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "verified_from": "Saved CSV prediction files (not in-memory arrays)",
+  "csv_float_format": "%.17g",
+  "csv_reader": "pandas.read_csv(float_precision='round_trip')",
+  "binary64_round_trip_required": true,
+  "metric_absolute_tolerance": 1e-12,
+  "verified_target_groups": 225,
+  "verified_source_groups": 55,
+  "metric_comparisons": 4760,
+  "integrity_checks": 1746,
+  "failure_count": 0,
+  "failures_first_50": [],
+  "release_blocked_on_failure": true
+}

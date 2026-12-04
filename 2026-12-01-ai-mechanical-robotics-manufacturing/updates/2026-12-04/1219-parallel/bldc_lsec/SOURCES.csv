@@ -1,0 +1,5 @@
+source,role,version_or_date,url
+Mendeley Data record,official metadata data licence scale and access,v1 2026-12-01,https://doi.org/10.17632/gphc6wy6p5.1
+Mendeley snapshot API,machine-readable versioned metadata,v1,https://data.mendeley.com/public-api/datasets/gphc6wy6p5/snapshot/1
+Mendeley files API,official ZIP size SHA-256 and download link,v1,https://data.mendeley.com/public-api/datasets/gphc6wy6p5/files?folder_id=root&version=1&$start=0&$limit=1000
+Zenodo record,official companion-code metadata and licence,v1.0.0 2026-11-29,https://doi.org/10.5281/zenodo.24649878

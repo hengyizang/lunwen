@@ -1,0 +1,4 @@
+model,n_runs,n_condition_groups,mae_rpm,rmse_rpm,r2
+extra_trees,91,55,9.10589165,20.5939012,0.979457764
+identity_feedback,91,55,115.230495,611.544274,-17.114497
+ridge,91,55,8.22121339,19.7385048,0.981128824

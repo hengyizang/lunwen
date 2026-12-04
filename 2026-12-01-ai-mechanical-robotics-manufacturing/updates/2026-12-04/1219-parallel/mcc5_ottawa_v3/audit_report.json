@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "serialized_target_rows": 7200,
+  "target_recordings": 32,
+  "target_rows_per_class_across_all_225_model_rule_groups": {
+    "0": 3600,
+    "1": 3600
+  },
+  "source_split_rows": 177,
+  "outer_group_disjointness": [
+    {
+      "outer_fold": 1,
+      "train_group_count": 8,
+      "test_group_count": 4,
+      "train_test_group_overlap": []
+    },
+    {
+      "outer_fold": 2,
+      "train_group_count": 8,
+      "test_group_count": 4,
+      "train_test_group_overlap": []
+    },
+    {
+      "outer_fold": 3,
+      "train_group_count": 8,
+      "test_group_count": 4,
+      "train_test_group_overlap": []
+    }
+  ],
+  "recomputed_metrics": {
+    "table07_primary_raw_050": {
+      "n_records": 32,
+      "n_unique_records": 32,
+      "roc_auc": 0.728515625,
+      "macro_f1": 0.6101882613510521,
+      "correct": 21
+    },
+    "table07_primary_raw_source_threshold": {
+      "n_records": 32,
+      "n_unique_records": 32,
+      "roc_auc": 0.728515625,
+      "macro_f1": 0.7702564102564102,
+      "correct": 25
+    },
+    "table08_extra_trees_raw_source_threshold": {
+      "n_records": 32,
+      "n_unique_records": 32,
+      "roc_auc": 0.9921875,
+      "macro_f1": 0.9687194525904204,
+      "correct": 31
+    },
+    "table06_physical_time_snn": {
+      "n_records": 32,
+      "n_unique_records": 32,
+      "roc_auc": 0.9765625,
+      "macro_f1": 0.8745098039215686,
+      "correct": 28
+    },
+    "table06_continuous_extra_trees": {
+      "n_records": 32,
+      "n_unique_records": 32,
+      "roc_auc": 0.98046875,
+      "macro_f1": 0.906158357771261,
+      "correct": 29
+    }
+  },
+  "important_boundary": "Ottawa results are exploratory recording-level transfer results from two physical motors/classes; they are not independent validation on 32 motors, and target labels were used for evaluation."
+}

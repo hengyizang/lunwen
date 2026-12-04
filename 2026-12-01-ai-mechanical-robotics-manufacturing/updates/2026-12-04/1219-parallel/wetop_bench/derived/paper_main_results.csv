@@ -1,0 +1,4 @@
+model,demo14_SR_pct,demo14_stage,zeroshot6_SR_pct,zeroshot6_stage,overall20_SR_pct,overall20_stage
+pi0.5,25.2,51.1,0.0,13.7,17.7,39.9
+OpenWAM,23.4,55.9,0.3,12.7,16.5,42.9
+InternW0-Delta,34.2,60.7,0.8,15.5,24.2,47.1

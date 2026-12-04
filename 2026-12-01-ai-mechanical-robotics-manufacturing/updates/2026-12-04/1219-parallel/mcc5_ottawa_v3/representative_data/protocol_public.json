@@ -1,0 +1,89 @@
+{
+  "version": "MCC5_OTTAWA_PUBLIC_RELEASE_2026_11_20_PRECISION17_V2_VISUAL_PRESENTATION_V105_OUTPUT_PATH",
+  "code_sha256": "4a59c586903a442ee091c0732937a5211b072305c276095af267e1d9270f42ee",
+  "source_records": 59,
+  "target_records": 32,
+  "target_evaluation": "EXPLORATORY_PREVIOUSLY_SEEN",
+  "target_motor_identity_independent_validation": false,
+  "arms": [
+    [
+      "T0",
+      "GAIN_SHAPE_9"
+    ],
+    [
+      "T0",
+      "GAIN8_MEDIAN"
+    ],
+    [
+      "T0",
+      "GAIN_INVARIANT_16"
+    ],
+    [
+      "T1",
+      "GAIN_INVARIANT_16"
+    ],
+    [
+      "T2",
+      "GAIN_INVARIANT_16"
+    ]
+  ],
+  "primary_arm": [
+    "T0",
+    "GAIN_INVARIANT_16"
+  ],
+  "nine_feature_arm": [
+    "T0",
+    "GAIN_SHAPE_9"
+  ],
+  "models": [
+    "SNN_PHYS",
+    "SNN_RESET",
+    "RF",
+    "EXTRA_TREES",
+    "SVM",
+    "RF_ET_2",
+    "ENSEMBLE_3",
+    "SNN_ET_EQUAL",
+    "RF_CONTINUOUS",
+    "ET_CONTINUOUS",
+    "SVM_CONTINUOUS"
+  ],
+  "decision_rules": [
+    "K0_RAW_050",
+    "K1_RAW_SRC_BA",
+    "K2_PLATT_050",
+    "K3_PLATT_SRC_BA"
+  ],
+  "target_in_training_calibration_or_threshold_selection": false,
+  "signal_sampling_hz": [
+    12800,
+    42000
+  ],
+  "samples_per_record": [
+    1152000,
+    420000
+  ],
+  "windows_per_record": 12,
+  "outer_group_folds": 3,
+  "inner_group_folds": 2,
+  "random_seed": 20261116,
+  "snn_seeds": [
+    11,
+    23,
+    37
+  ],
+  "snn_epochs": 60,
+  "snn_batch_size": 12,
+  "snn_hidden_neurons": 64,
+  "snn_learning_rate": 0.003,
+  "membrane_time_constant_seconds": 1.0,
+  "random_forest_trees": 250,
+  "extra_trees_trees": 250,
+  "source_grouping": "operating_mode/torque/rpm",
+  "evaluation_unit": "recording",
+  "threshold_objective": "source-group out-of-fold balanced accuracy",
+  "calibration": "source-only sigmoid Platt",
+  "training": "TRAIN_ALL_MODELS_FROM_SCRATCH",
+  "external_model_files_loaded": false,
+  "raw_data_must_be_downloaded_separately": true
+}

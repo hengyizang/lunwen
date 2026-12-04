@@ -1,0 +1,108 @@
+file,field,unit_or_encoding,definition
+run.json,command_kind,category,gui_duty_pct or speed_rpm.
+run.json,command_value,% or rpm,Operator setting; interpret using command_kind.
+run.json,direction,category,Declared shaft direction.
+run.json,duration_s,s,Requested recording interval.
+run.json,exit_code,integer,Acquisition process exit status; 0 indicates success.
+run.json,f280_baud,baud,F280 serial link rate.
+run.json,f280_firmware_build,identifier,Recorded F280 image build identifier; historical spelling is preserved.
+run.json,f280_max_age_ms,ms,Configured relay freshness limit.
+run.json,f280_port,device name,Encoder processor serial port on acquisition host.
+run.json,load_condition,category,"Uncoupled, generator coupled with DL24 disabled, or generator-side constant-current setting."
+run.json,motor_id,identifier,Motor under test.
+run.json,msp_baud,baud,MSP serial link rate.
+run.json,msp_firmware_build,identifier,Recorded MSP image build identifier.
+run.json,msp_port,device name,MSP serial port on acquisition host.
+run.json,nominal_vdc_V,V,Nominal bus voltage entered for the run.
+run.json,operating_mode,category,Back-EMF duty or back-EMF speed PI.
+run.json,platform,category,MSP firmware/platform label.
+run.json,pwm_frequency_Hz,Hz,Nominal PWM switching frequency.
+run.json,pyserial,version,Serial library version used for acquisition.
+run.json,python,version,Python interpreter version used for acquisition.
+run.json,recorder_sha256,name to SHA-256 mapping,Digests of the five acquisition source modules.
+run.json,run_id,identifier,Acquisition identifier shared by telemetry tables.
+run.json,scheduled_start_utc,UTC ISO 8601,Shared host schedule for the two serial readers.
+run.json,schema,identifier,Acquisition schema version.
+run.json,session_id,identifier,Operator-assigned session identifier.
+run.json,speed_reference_source,category,Recorded source label for the encoder reference.
+run.json,status,category,Recorded when acquisition ended with success.
+run.json,test_id,identifier,Condition identifier passed to the recorder.
+msp.csv,run_id,identifier,Acquisition identifier shared by telemetry tables.
+msp.csv,sample_index,index,Zero-based accepted packet index in its stream. Controller and PI share this key.
+msp.csv,capture_start_utc,UTC ISO 8601,Host start recorded by this serial reader.
+msp.csv,timestamp_us,us,Host receipt elapsed time since the MSP reader start.
+msp.csv,tseq,count,MSP 16-bit telemetry packet sequence; wraps.
+msp.csv,ms,ms,Device uptime counter. MSP 16-bit and F280 32-bit counters have different origins.
+msp.csv,state,enum,"Application state: 0 system init, 1 system idle, 2 motor idle, 3 initial speed check, 4 align, 5 initial position detect, 6 start, 7 run, 8 stop, 9 fault, 10 direction change."
+msp.csv,fault,enum,"0 clear, 1 voltage, 2 overcurrent, 3 overtemperature, 4 motor stall, 5 gate driver, 6 unknown."
+msp.csv,commst,sector,Firmware six-step commutation state; interpret in the context of state and direction.
+msp.csv,duty,timer counts,Applied PWM pulse-width command.
+msp.csv,target,timer counts,Firmware duty target; the speed PI can adjust this field.
+msp.csv,pwmper,timer counts,PWM period used for the duty-count conversion.
+msp.csv,spd,timer counts,Commutation-derived period feedback before conversion to speed.
+msp.csv,rpm,rpm,MSP mechanical speed estimate; behavior depends on motor state.
+msp.csv,elhz,Hz,Electrical frequency derived by the MSP.
+msp.csv,vcc,ADC counts,Firmware DC-bus voltage reading.
+msp.csv,vccmV,mV,Firmware-scaled DC-bus estimate.
+msp.csv,iph,firmware counts,Phase current-sense amplifier protection proxy. No calibrated three-phase currents.
+msp.csv,shuntraw,ADC counts,Raw current-sense reading retained by firmware.
+msp.csv,dir,code,Firmware direction code. Manifest direction provides the human-readable setting.
+msp.csv,hall,bit pattern,Packed three-channel Hall state. Valid rotating sectors use 1 through 6.
+msp.csv,hvalid,flag,Firmware Hall-state validity.
+msp.csv,htrans,count,Firmware Hall transition counter.
+msp.csv,hinv,count,Firmware invalid Hall-state counter.
+msp.csv,hrpm,rpm,Hall-derived firmware speed diagnostic. Distinct from direct encoder.
+msp.csv,bemfraw,ADC counts,Raw floating-phase back-EMF sample.
+msp.csv,bemfsamp,scaled counts,Detector sample after firmware scaling.
+msp.csv,bemfmid,scaled counts,Detector midpoint used by the commutation algorithm.
+msp.csv,bemfsum,accumulator counts,Accumulated back-EMF signal for the current sector.
+msp.csv,bemf,accumulator counts,Commutation threshold for the back-EMF accumulator.
+msp.csv,bemfblank,PWM cycles,Firmware ADC/blanking counter since commutation.
+msp.csv,bemfcomm,count,Back-EMF commutation-event counter.
+msp.csv,bemfvalid,flag,1 in firmware MOTOR_RUN. This flag alone does not validate an individual crossing or shaft-speed reading.
+msp.csv,run,flag,Host motor start command active.
+msp.csv,syncen,flag,MSP PWM synchronization output enabled.
+msp.csv,syncpw,timer ticks,"Programmed high pulse width on P7.4, in 25 MHz timer ticks."
+msp.csv,smoprof,code,Reserved profile diagnostic in this back-EMF build; the compact transmitter emits zero.
+msp.csv,f280ok,flag,MSP has a valid relayed F280 frame.
+msp.csv,f280seq,count,Sequence of the latest F280 relay frame at the MSP.
+msp.csv,f280age,ms,MSP age of last accepted relay frame. Interpret with validity and configured age limit.
+msp.csv,f280pos,encoder counts,Encoder position copied from the latest relay frame.
+msp.csv,f280rpm,rpm,Signed mechanical speed in the latest relay frame.
+msp.csv,f280stat,bits,F280 relay status word; bit 0 indicates encoder validity.
+msp.csv,pwm_duty_cmd_pct,%,100 times applied duty counts divided by PWM period; distinct from GUI command.
+msp.csv,vdc_est_V,V,Recorder bus estimate derived from firmware voltage or configured calibration.
+msp.csv,encoder_reference_valid,flag,"Recorder accepted the relayed speed under its validity, status and age tests."
+msp.csv,dropped_sample_counter,count,Cumulative sequence loss detected by MSP recorder since acquisition start.
+msp.csv,raw,ASCII,Original serial packet text without line terminator. Retained for independent decoding.
+f280.csv,run_id,identifier,Acquisition identifier shared by telemetry tables.
+f280.csv,sample_index,index,Zero-based accepted packet index in its stream. Controller and PI share this key.
+f280.csv,capture_start_utc,UTC ISO 8601,Host start recorded by this serial reader.
+f280.csv,host_elapsed_s,s,Host elapsed time from F280 reader start to receipt.
+f280.csv,fw_time_s,s,F280 uptime in seconds derived from device milliseconds.
+f280.csv,ms,ms,Device uptime counter. MSP 16-bit and F280 32-bit counters have different origins.
+f280.csv,encoder_rpm,rpm,Signed speed from the direct encoder packet.
+f280.csv,encoder_count_unwrapped,counts,Cumulative quadrature position as signed 32-bit value; 4000 counts/revolution. Handle rollover before differencing.
+f280.csv,encoder_raw_position,counts,"Within-turn encoder count, 0 through 3999."
+f280.csv,raw,ASCII,Original serial packet text without line terminator. Retained for independent decoding.
+pi.csv,run_id,identifier,Acquisition identifier shared by telemetry tables.
+pi.csv,sample_index,index,Zero-based accepted packet index in its stream. Controller and PI share this key.
+pi.csv,control_mode,enum,"0 manual duty, 1 speed PI."
+pi.csv,target_rpm,rpm,Requested mechanical speed in firmware.
+pi.csv,filtered_rpm,rpm,Filtered internal speed feedback presented to the PI.
+pi.csv,speed_error,rpm,Signed internal target-minus-feedback speed error.
+pi.csv,pi_p,duty counts,Signed proportional contribution reported by PI.
+pi.csv,pi_i,duty counts,Signed integral contribution reported by PI.
+pi.csv,pi_duty,duty counts,Command computed by speed PI.
+pi.csv,pi_sat,flag,Firmware PI saturation indication.
+pi.csv,speed_valid,flag,Validity of PI feedback as judged by the controller.
+pi.csv,speed_age_ms,ms,Age of PI speed feedback; 65535 denotes reset or maximum counter.
+digital.csv.gz,Time [s],UTC ISO 8601,Absolute timestamp in these exports despite the generic header. Offsets and fractional seconds appear in the file.
+digital.csv.gz,Hall Sensor A,logic level,D0 rotor Hall A.
+digital.csv.gz,Hall Sensor B,logic level,D1 rotor Hall B.
+digital.csv.gz,Hall Sensor C,logic level,D2 rotor Hall C.
+digital.csv.gz,INHA,logic level,D3 phase-A high-side gate-driver input.
+digital.csv.gz,INHB,logic level,D4 phase-B high-side gate-driver input.
+digital.csv.gz,INHC,logic level,D5 phase-C high-side gate-driver input.
+digital.csv.gz,P7.4 MSP_SYNCH_PWM,logic level,D6 MSP PWM synchronization output.
+digital.csv.gz,nFault,logic level,D7 active-low gate-driver fault. Zero means asserted.

@@ -1,0 +1,153 @@
+{
+  "status": "MATCHES_ARTICLE",
+  "publication_ready": true,
+  "precision": "reported four decimal places",
+  "checks": [
+    {
+      "arm": "T0__GAIN_INVARIANT_16",
+      "model": "SNN_PHYS",
+      "decision": "K0_RAW_050",
+      "metric": "roc_auc",
+      "article_value": 0.7285,
+      "computed_value": 0.728515625,
+      "passed": true
+    },
+    {
+      "arm": "T0__GAIN_INVARIANT_16",
+      "model": "SNN_PHYS",
+      "decision": "K0_RAW_050",
+      "metric": "macro_f1",
+      "article_value": 0.6102,
+      "computed_value": 0.6101882613510521,
+      "passed": true
+    },
+    {
+      "arm": "T0__GAIN_INVARIANT_16",
+      "model": "SNN_PHYS",
+      "decision": "K0_RAW_050",
+      "metric": "correct",
+      "article_value": 21,
+      "computed_value": 21.0,
+      "passed": true
+    },
+    {
+      "arm": "T0__GAIN_SHAPE_9",
+      "model": "SNN_PHYS",
+      "decision": "K0_RAW_050",
+      "metric": "roc_auc",
+      "article_value": 0.9766,
+      "computed_value": 0.9765625,
+      "passed": true
+    },
+    {
+      "arm": "T0__GAIN_SHAPE_9",
+      "model": "SNN_PHYS",
+      "decision": "K0_RAW_050",
+      "metric": "macro_f1",
+      "article_value": 0.8745,
+      "computed_value": 0.8745098039215686,
+      "passed": true
+    },
+    {
+      "arm": "T0__GAIN_SHAPE_9",
+      "model": "SNN_PHYS",
+      "decision": "K0_RAW_050",
+      "metric": "correct",
+      "article_value": 28,
+      "computed_value": 28.0,
+      "passed": true
+    },
+    {
+      "arm": "T0__GAIN_SHAPE_9",
+      "model": "ET_CONTINUOUS",
+      "decision": "K0_RAW_050",
+      "metric": "correct",
+      "article_value": 29,
+      "computed_value": 29.0,
+      "passed": true
+    },
+    {
+      "arm": "T2__GAIN_INVARIANT_16",
+      "model": "ET_CONTINUOUS",
+      "decision": "K0_RAW_050",
+      "metric": "correct",
+      "article_value": 21,
+      "computed_value": 21.0,
+      "passed": true
+    },
+    {
+      "arm": "T2__GAIN_INVARIANT_16",
+      "model": "ET_CONTINUOUS",
+      "decision": "K1_RAW_SRC_BA",
+      "metric": "roc_auc",
+      "article_value": 0.9922,
+      "computed_value": 0.9921875,
+      "passed": true
+    },
+    {
+      "arm": "T2__GAIN_INVARIANT_16",
+      "model": "ET_CONTINUOUS",
+      "decision": "K1_RAW_SRC_BA",
+      "metric": "macro_f1",
+      "article_value": 0.9687,
+      "computed_value": 0.9687194525904204,
+      "passed": true
+    },
+    {
+      "arm": "T2__GAIN_INVARIANT_16",
+      "model": "ET_CONTINUOUS",
+      "decision": "K1_RAW_SRC_BA",
+      "metric": "correct",
+      "article_value": 31,
+      "computed_value": 31.0,
+      "passed": true
+    },
+    {
+      "arm": "T2__GAIN_INVARIANT_16",
+      "model": "ET_CONTINUOUS",
+      "decision": "K1_RAW_SRC_BA",
+      "metric": "threshold",
+      "article_value": 0.6876,
+      "computed_value": 0.6875825604912607,
+      "passed": true
+    },
+    {
+      "arm": "T0__GAIN_INVARIANT_16",
+      "model": "SNN_PHYS",
+      "decision": "OOF_RAW_050",
+      "metric": "roc_auc",
+      "article_value": 0.9504,
+      "computed_value": 0.950354609929078,
+      "passed": true
+    },
+    {
+      "arm": "PRIMARY_BOOTSTRAP",
+      "model": "SNN_PHYS_MINUS_SNN_RESET",
+      "decision": "SOURCE_GROUPS",
+      "metric": "delta_auc_point",
+      "article_value": 0.0018,
+      "computed_value": 0.0017730496453900457,
+      "passed": true
+    },
+    {
+      "arm": "PRIMARY_BOOTSTRAP",
+      "model": "SNN_PHYS_MINUS_SNN_RESET",
+      "decision": "SOURCE_GROUPS",
+      "metric": "cluster_bootstrap_ci2p5",
+      "article_value": -0.0071,
+      "computed_value": -0.007092198581560294,
+      "passed": true
+    },
+    {
+      "arm": "PRIMARY_BOOTSTRAP",
+      "model": "SNN_PHYS_MINUS_SNN_RESET",
+      "decision": "SOURCE_GROUPS",
+      "metric": "cluster_bootstrap_ci97p5",
+      "article_value": 0.0109,
+      "computed_value": 0.010869565217391353,
+      "passed": true
+    }
+  ],
+  "validation_performed": true,
+  "non_matching_runs_must_not_be_claimed_as_article_reproduction": true
+}

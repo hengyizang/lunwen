@@ -1,0 +1,13 @@
+candidate,domain_zh,decision,reason,official_url
+MCC5-THU→Ottawa v3,机械,include D189/P183,新实验工件完整split/逐记录预测可复算；物理电机单位边界明确,https://doi.org/10.5281/zenodo.24503848
+BLDC-LSEC v1,机电一体化,include D190,官方192 run数据配本批严格按condition分组的可重做AI基线,https://doi.org/10.17632/gphc6wy6p5.1
+ShapeGen3DCP v1.1,智能制造,include D191/P184,出版全文有真实PFEM/外部实验评估；v1.1十二文件实质修正与许可缺失显式审计,https://doi.org/10.5281/zenodo.22897761
+RedPhys/REALM,机器人,include D192/P185,固定evaluation结果有13模型×12攻击；实际文件规模、版本错位与混合许可已纠正,https://doi.org/10.5281/zenodo.23653093
+ML for Microscopy Hackathon 3,智能制造,promote D193/P186 from prior exclusion,实际提取模型输出并核出169图四重复制；明确仅开发集和源库匹配风险,https://doi.org/10.5281/zenodo.24786597
+WET-OP Bench,机器人,include D194/P187,504GiB固定manifest和原始episode；三策略三runs且任务级零样本结果可核,https://arxiv.org/abs/2612.05836v1
+PVD APC/SPC v2,智能制造,dedupe,已于12-03交付；本轮新核出lot/batch随机拆分泄漏但不重复计数,https://doi.org/10.5281/zenodo.23442538
+Industrial Foundation Model,智能制造,defer,数据不公开再分发、代码/权重仅请求，缺原始数据和复现资产,https://doi.org/10.3390/technologies14120816
+Sensors physics-informed bearing representations,机械,defer,分实例拆分良好但无作者代码/固定split，若干源数据版本和许可不足,https://doi.org/10.3390/s26237643
+Microscopy mask collection v1.1,智能制造,defer,无聚合分数且MetalDAM上游CC BY-NC-ND与集合CC BY冲突，spot跨split,https://doi.org/10.5281/zenodo.24402746
+TDCR current/vision,机电一体化,exclude,主要是物理最小二乘而非AI，电流与视觉不同步且仅按14命令配对,https://doi.org/10.17632/zxgrzmyn52.1
+HuGEM/RoboIntervene/FINEST/TachinPose-VET,机器人,defer,固定公开数据、许可或论文监督集尚不可得,https://arxiv.org/abs/2612.05836v1

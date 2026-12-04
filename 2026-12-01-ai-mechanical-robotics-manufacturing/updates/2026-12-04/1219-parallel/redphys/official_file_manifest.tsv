@@ -1,0 +1,7 @@
+filename	bytes	official_checksum	official_download_url
+LICENSE	11358	md5:2a944942e1496af1886903d274dedb13	https://zenodo.org/api/records/23653093/files/LICENSE/content
+README.md	4266	md5:c278d8b311db26bfc01d79d79165aacc	https://zenodo.org/api/records/23653093/files/README.md/content
+evaluation.zip	20974639	md5:ea735237bced09e5511c97a7d3d47419	https://zenodo.org/api/records/23653093/files/evaluation.zip/content
+croissant.json	31467	md5:57f5a383b2a6692d5c94cab6f2620b50	https://zenodo.org/api/records/23653093/files/croissant.json/content
+clean.zip	783058115	md5:040f971c7d4cef683f25fd8883073336	https://zenodo.org/api/records/23653093/files/clean.zip/content
+adversarial.zip	1268191715	md5:8246b2d0b068160a86a34773c4b3da2e	https://zenodo.org/api/records/23653093/files/adversarial.zip/content

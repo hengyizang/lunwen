@@ -1070,3 +1070,39 @@ v1 2026-10-01、v1.1 2026-11-24 · [工件](https://doi.org/10.5281/zenodo.24493
 69个episode×四个horizon采用outer participant-LOSO，调参模型再做inner participant-LOSO。5s CatBoost MAE .133242，只比LevelMean .141706改善.008464，且仅3/5参与者胜出；Qwen 4B/8.2B 3-shot MAE .153859/.169444，均更差。grounded explanation的满分只是在prompt已给OOF预测和SHAP因子后检查格式/复述，不是因果解释验证。
 
 v2和v1的ZIP逐字节相同，仅新增README。官方ZIP虽称anonymized，却含参与者姓名映射和绝对源路径；本批不镜像，只保留P01–P05伪名、去路径的72,302行时序、276行ML表和结果。数据首发2026-11-24、v2 2026-11-26 · [官方v2](https://doi.org/10.17632/npvyrh4hbf.2) · [安全证据包](../updates/2026-12-04/1127-parallel/tower_crane_efficiency/)
+
+## P183/D189 · 轴承迁移：分组源侧严格，但target只有两台物理电机/类别
+
+v3实验包公开59条MCC5-THU source recordings、32条Ottawa target recordings，以及完整group split、OOF和7,200条target预测。三个outer fold均为8/4 source工况组且零交叉；9-feature physical-time SNN在Ottawa为AUC .9766/Macro-F1 .8745，continuous ExtraTrees为.9805/.9062。Ottawa 32条条件记录不是32台独立电机，target结果仍是探索性迁移。
+
+旧数据2026-01/02，新实验v1 2026-11-19、当前记录11-24创建/12-03更新 · [工件](https://doi.org/10.5281/zenodo.24503848) · [证据包](../updates/2026-12-04/1219-parallel/mcc5_ottawa_v3/)
+
+## D190 · BLDC-LSEC：本批grouped基线，不冒充论文
+
+官方数据有192次单台BLDC硬件运行。本批只对91个带载run做55个condition-group的五折留出，Ridge MAE 8.221rpm/R² .9811，ExtraTrees 9.106/.9795；target为独立编码器中段转速，人工outcome、路径和target都不进特征。同工况重复不跨折，但相邻命令/负载可跨折，结论限于单装置插值。
+
+数据2026-12-01、代码v1.0.0 2026-11-29 · [数据](https://doi.org/10.17632/gphc6wy6p5.1) · [证据包](../updates/2026-12-04/1219-parallel/bldc_lsec/)
+
+## P184/D191 · ShapeGen3DCP：v1.1是实质修正，但不是论文训练版本
+
+论文以残差NN预测Fourier截面，154/14/16单层与154/12/6双层拆分后，对10个未见PFEM和10个外部实验案例评估。v1.1直接比较显示所列6个ID在两层目录共改变12文件，截面积变化-27.31%至+156.55%。同时双层split只和为172而公开表有173例，论文N5密度2846与匹配数据行2486冲突。记录未声明数据许可，本批不镜像原轮廓。
+
+论文2026-02-11、v1 04-13、v1.1 09-22 · [论文](https://doi.org/10.1016/j.compstruc.2026.108142) · [数据](https://doi.org/10.5281/zenodo.22897761) · [审计包](../updates/2026-12-04/1219-parallel/shapegen3dcp_v11/)
+
+## P185/D192 · RedPhys：设计规模与实际evaluation文件相差4个case
+
+论文设计为832 base×12 attacks×13 models；公开evaluation实际缺4个attack-source组合，故是9,980个对抗case和129,740次攻击调用，加10,816次clean后总数140,556。PromptInject/CoA/AnyAttack平均ASR为64.8/54.6/49.9%。数据v1仍叫REALM且不含论文v2的agent扩展；原图/衍生图沿用混合许可，本批只交付text-only行数和缺失键审计。
+
+论文v1 2026-06-22、数据10-26、论文v2 11-07 · [论文](https://arxiv.org/abs/2606.23892v2) · [数据](https://doi.org/10.5281/zenodo.23653093) · [审计包](../updates/2026-12-04/1219-parallel/redphys/)
+
+## P186/D193 · cryo-FIB挑战：169张唯一图，不是676张
+
+每个image_id的A/B/C/D图像CRC完全相同；四份只是为了配四个候选mask。公开工件含507个模型mask与169个proofread mask，但只是带答案开发集，另169张测试集未公开。代表图复算三个模型前景宏IoU为.9008/.9394/.9388；这只验证工件，不作为全榜成绩。旧源库公开意味着文件匹配/预训练污染必须技术去重。
+
+数据2026-12-03 · [官方记录](https://doi.org/10.5281/zenodo.24786597) · [代表原件](../updates/2026-12-04/1219-parallel/cryo_fib_hackathon/)
+
+## P187/D194 · WET-OP：示范任务有进展，任务级零样本仍接近失败
+
+固定训练release为14任务×500=7,000 episodes、19,654,550 frames和504.19GiB。InternW0-Delta在14个示范任务为34.2% SR/60.7 stage score，但六个held-out任务只有0.8%/15.5%。同任务测试仍复用任务/资产/操作结构；四同步相机和所有帧必须以episode分组。完整680-episode测试只在在线服务，公开validation没有轨迹，不能声称离线精确复现。
+
+数据2026-11-20、论文2026-12-03 · [论文](https://arxiv.org/abs/2612.05836v1) · [数据](https://huggingface.co/datasets/InternRobotics/WETOP-Bench-Train/tree/043dbdb6a26134876bebf82b4468d922f614d0d9) · [代表episode](../updates/2026-12-04/1219-parallel/wetop_bench/)

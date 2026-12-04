@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/3tjfZPlTQkOxn/SBWpJ2x06/7rE</id>
+  <title>arXiv Query: search_query=&amp;id_list=2612.05836&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-04T04:48:04Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2612.05836" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.05836v1</id>
+    <title>Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures</title>
+    <updated>2026-12-03T14:47:05Z</updated>
+    <link href="https://arxiv.org/abs/2612.05836v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.05836v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Completing a manipulation sequence does not guarantee wet-lab task success: an agent may still spill a reagent, miss a target mass, or overshoot a titration endpoint. We therefore introduce a 20-task dual-arm simulation benchmark, called WET-OP Bench, which couples manipulation with evolving experimental states. Tasks are organized around laboratory operations composed of shared atomic manipulation skills, spanning basic operations and experimental procedures of varying horizons. Task-specific demonstrations are provided for fourteen tasks, while six are held out to assess zero-shot generalization to new operation compositions and experimental conditions. For demonstrated tasks, controlled variations in task configuration, background, and instruction enable systematic evaluation of within-task generalization. The simulator couples manipulation with dynamic liquid transfer, quantitative instrument feedback, and procedure-conditioned appearance changes; the same underlying states drive observable feedback and success checks for containment, quantitative targets, and reaction outcomes. Reusable interaction graphs implement these state-action couplings across tasks, while Lab2Sim, an agentic asset-compilation pipeline, constructs specification-grounded, validated manipulation-ready assets. Finally, we conduct a capability-oriented evaluation of representative vision-language-action and world-action models under controlled within-task and zero-shot settings, combining task success rates with stage scores and visual-feedback ablations for partial-progress tracking and failure diagnosis.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-03T14:47:05Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Xing Gao</name>
+    </author>
+    <author>
+      <name>Jiantong Chen</name>
+    </author>
+    <author>
+      <name>Zihou Zhu</name>
+    </author>
+    <author>
+      <name>Yude Zou</name>
+    </author>
+    <author>
+      <name>Xinyu Li</name>
+    </author>
+    <author>
+      <name>Yifei Yao</name>
+    </author>
+    <author>
+      <name>Shuai Wang</name>
+    </author>
+    <author>
+      <name>Zhaoyang Lyu</name>
+    </author>
+    <author>
+      <name>Jiafei Cao</name>
+    </author>
+    <author>
+      <name>Jianming Ma</name>
+    </author>
+    <author>
+      <name>Guanbo Jiao</name>
+    </author>
+    <author>
+      <name>Yukai Wang</name>
+    </author>
+    <author>
+      <name>Jian Mao</name>
+    </author>
+    <author>
+      <name>Kaixu Chen</name>
+    </author>
+    <author>
+      <name>Xinyu Lian</name>
+    </author>
+    <author>
+      <name>Shengxin Zhang</name>
+    </author>
+    <author>
+      <name>Dong Wang</name>
+    </author>
+    <author>
+      <name>Dongzhan Zhou</name>
+    </author>
+    <author>
+      <name>Ning Gao</name>
+    </author>
+    <author>
+      <name>Haoxiang Ma</name>
+    </author>
+    <author>
+      <name>Ningyu Yan</name>
+    </author>
+    <author>
+      <name>Bin Zhao</name>
+    </author>
+    <author>
+      <name>Weinan Zhang</name>
+    </author>
+    <author>
+      <name>Chunhua Shen</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,22 @@
+{
+  "task": "estimate independent encoder middle-window RPM from controller-side run summaries",
+  "cohort": "91 At_Load hardware runs",
+  "experimental_unit": "run",
+  "group": "condition (all repeats of a condition stay in one fold)",
+  "split": "deterministic 5-fold GroupKFold, row order from official run_index.csv",
+  "features": [
+    "command",
+    "nominal_vdc_V_metrics",
+    "load_A",
+    "feedback_middle_rpm",
+    "duty_middle_counts"
+  ],
+  "target": "encoder_middle_rpm",
+  "seed": 42,
+  "leakage_notes": [
+    "No run_id, source path, repeat number, date, or encoder target enters the model.",
+    "feedback_middle_rpm is an intended controller-side sensorless estimate and is also reported as an identity baseline.",
+    "Neighbouring command/load conditions occur across folds, so this tests interpolation to unseen condition groups, not new hardware or campaigns.",
+    "Multiple runs come from one apparatus and are not independent motors."
+  ]
+}

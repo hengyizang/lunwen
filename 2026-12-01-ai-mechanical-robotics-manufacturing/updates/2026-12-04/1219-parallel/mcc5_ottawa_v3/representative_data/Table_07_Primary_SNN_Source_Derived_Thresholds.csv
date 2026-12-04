@@ -1,0 +1,5 @@
+﻿Decision rule,Threshold,ROC-AUC,Macro-F1,Healthy recordings,Faulty recordings,Correct recordings
+Raw score / 0.50,0.5,0.728515625,0.61018826135105209,5/16,16/16,21/32
+Raw score / source threshold,0.87659347057342529,0.728515625,0.77025641025641023,9/16,16/16,25/32
+Platt calibrated / 0.50,0.5,0.71484375,0.56363636363636371,4/16,16/16,20/32
+Platt calibrated / source threshold,0.92003219635609534,0.71484375,0.77025641025641023,9/16,16/16,25/32
