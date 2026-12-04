@@ -1,0 +1,15 @@
+candidate,decision,reason
+CADBench 18K,纳入D160/P154（旧漏项）,"18,000对象、11模型和>140万程序的真实评测完整；复合许可、对象级实验单位和公开评测污染单列"
+PMSM Drive Fault v3,实质修正D14/P13,原条目把规模误写为10状态；补齐252126恒速行、22500 MC故障仿真、完整转速留出和20次重复训练
+CAD-bench Functional Failure Modes,暂缓,仅17个公共任务且gold.py与答案公开、无holdout；优先保留规模和许可链更完整的CADBench 18K
+DexUnison,暂缓,论文有100任务/9000 demonstrations/六策略实验，但项目页明确Code & Data Coming soon
+RePatchNet / MSC-YOLO / 纳米流ANN,淘汰,2026-12-04新上线，但固定划分、代码、公开原始数据或许可不足
+EmbodiVerse / AerialDojo,继续暂缓,分别缺明确数据许可正文，或MIT标签与禁止修改/再上传条款冲突
+TouchWAM-AgiBotWorld-Beta,暂缓,声明401809 episodes/960.7366小时和约4.002TB，但固定树只约346.84GB；训练代码、checkpoint与精确split不可访问
+Liaohe-CobotMagic-PnP,暂缓,有ACT与pi0工业操作实验及约1.116TB CC BY数据，但仅train；表II合计2170与正文2320相差150，缺split/seed/完整训练代码
+MOLA MVSim-SLAM-Bench v2.1,淘汰,270序列/272GB和CC BY数据完整，但论文只评经典LO/LIO/SLAM算法，没有实际AI模型实验
+HapticWAM,纳入D161/P155（旧漏项）,真实机teacher/student实验、CC BY训练/评估/逐试验证据完整；论文split与公开扩展manifest分列并实测纠正数据卡错误
+EpicWorldModel,纳入D162/P156（12月新数据/权重）,旧论文配12月3日首次公开7个HDF5与12权重；拆分、实验、Apache-2.0和代表原件均可核
+UnloadBench,暂缓,"论文有强实验、106/160/1000 seed拆分及许可声明，但没有可访问的官方代码/原始数据入口"
+stc_twin_hang_plastic_mug_sim50,淘汰,"50仿真episodes和Apache-2.0数据公开，但作者明确本release未与真实记录比较，也无AI模型实验"
+openentre/uploadtest / sim-envs-5tasks,淘汰,"有少量或多任务仿真轨迹，但无论文绑定、可核AI模型实验或完整引用"

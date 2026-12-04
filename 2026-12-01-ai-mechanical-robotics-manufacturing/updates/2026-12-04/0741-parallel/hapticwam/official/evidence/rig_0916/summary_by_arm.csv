@@ -1,0 +1,9 @@
+task,arm,n,operator_placed,grasp_success,proper_haptic,over_grasp,under_grasp,never_reached,closed_on_air,pinch_placed_mean_n,pinch_placed_sd_n,pinch_placed_min_n,pinch_placed_max_n,pinch_proper_mean_n,pinch_proper_sd_n,fails,fail_touched,fail_never_touched,fail_no_close_cmd,safety_stop,protective_stop,control_lost,veto_retry_cap,operator_stop,mean_replans,mean_duration_s,wrench_limit_events,reach_clamp_events,workspace_clamp_events,tactile_depth_events
+waffles,v6_simft2k,20,14,18,11,2,5,1,1,16.66,4.69,12.59,27.78,14.85,1.65,6,2,4,1,2,0,0,1,17,74.5,33.9,2,1,0,0
+waffles,stu_simft_001000,20,19,19,19,0,0,1,0,14.34,3.57,8.29,20.84,14.34,3.57,1,0,1,1,8,0,0,0,12,56.95,36.4,8,1,2,0
+waffles,pi05,20,4,15,5,0,7,2,3,13.41,1.99,11.1,15.09,13.41,1.99,16,12,4,2,4,0,1,0,15,33.35,16.1,4,2,1,0
+waffles,dp,20,2,11,1,0,10,8,1,14.11,,14.11,14.11,14.11,,18,6,12,8,3,0,0,0,17,32.85,15.9,3,5,2,0
+Carton,v6_simft2k,20,12,13,12,0,1,7,0,11.4,1.36,9.66,14.17,11.4,1.36,8,2,6,7,3,0,0,0,17,54.9,26.8,3,1,0,0
+Carton,stu_simft_001000,20,17,18,16,0,2,2,0,11.82,2.24,8.39,16.21,11.82,2.24,3,1,2,2,11,0,0,0,9,50.5,31.8,11,1,0,0
+Carton,pi05,20,6,10,5,2,3,9,1,16.05,4.92,10.19,22.04,16.05,4.92,14,8,6,9,6,2,2,0,10,28.1,13.3,5,3,0,1
+Carton,dp,20,3,3,2,0,1,12,5,10.09,0.05,10.05,10.12,10.09,0.05,17,6,11,12,3,0,1,0,16,27.15,13.0,2,3,1,1

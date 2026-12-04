@@ -1,0 +1,77 @@
+CITATION.txt
+=============
+
+V3 - Montecarlo dataset has been added: the dataset is divided into 5 folders, each containing 500 simulations data in terms of signals acquired and relative injected fault.
+MonteCarloDataset5 contains also MC_params, where the empirical sampling of R and L are resumed.
+
+How to cite this dataset
+-------------------------
+If you use this dataset, please cite the dataset itself AND the two related
+publications listed below.
+
+Dataset citation:
+Mazzone, A.; Di Rito, G.; Lucarini, M. "PMSM Drive Fault Dataset Under 
+Constant-Speed Conditions for Fault Detection and Isolation." Zenodo, 2026. 
+DOI: [dataset DOI].
+
+Related publications (please cite both):
+
+
+[1] Mazzone, A.; Di Rito, G.; Lucarini, M. Development and Model-In-the-Loop 
+    Validation of a Neural-Network Algorithm for the Detection and Isolation 
+    of Faults in PMSM Drives for UAV Propellers. Actuators 2026, 15, 539. 
+    DOI: 10.3390/act15100539.
+
+[2] Suti, A.; Di Rito, G.; Mattei, G. Condition Monitoring of the Torque 
+    Imbalance in a Dual-Stator Permanent Magnet Synchronous Motor for the 
+    Propulsion of a Lightweight Fixed-Wing UAV. Drones 2023, 7, 618. 
+    DOI: 10.3390/drones7100618.
+
+
+
+BibTeX
+------
+
+@misc{mazzone2026dataset,
+  author    = {Mazzone, A. and Di Rito, G. and Lucarini, M.},
+  title     = {{PMSM Drive Fault Dataset Under Constant-Speed Conditions 
+               for Fault Detection and Isolation}},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {[10.5281/zenodo.22744390]}
+}
+
+@article{mazzone2026development,
+  author  = {Mazzone, A. and Di Rito, G. and Lucarini, M.},
+  title   = {Development and Model-In-the-Loop Validation of a 
+             Neural-Network Algorithm for the Detection and Isolation of 
+             Faults in PMSM Drives for UAV Propellers},
+  journal = {Actuators},
+  year    = {2026},
+  volume  = {15},
+  number  = {10},
+  pages   = {539},
+  doi     = {10.3390/act15100539}
+}
+
+@article{suti2023condition,
+  author  = {Suti, A. and Di Rito, G. and Mattei, G.},
+  title   = {Condition Monitoring of the Torque Imbalance in a Dual-Stator 
+             Permanent Magnet Synchronous Motor for the Propulsion of a 
+             Lightweight Fixed-Wing UAV},
+  journal = {Drones},
+  year    = {2023},
+  volume  = {7},
+  number  = {10},
+  pages   = {618},
+  doi     = {10.3390/drones7100618}
+}
+
+
+
+
+License
+-------
+This dataset is released under the Creative Commons Attribution 4.0 
+International License (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/

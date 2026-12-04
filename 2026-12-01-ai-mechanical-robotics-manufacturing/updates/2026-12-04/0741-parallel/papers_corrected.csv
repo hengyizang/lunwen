@@ -1,0 +1,3 @@
+paper_id,field,old_value,new_value
+P13,method_zh,通过模型在环仿真评估神经网络识别永磁同步电机驱动故障的能力。,以六输入、75隐层、十输出的前馈NN识别一类健康与九类MOSFET/开相故障，并用Stateflow计数器抑制瞬时误判；完成转速外推、20次独立训练及R/L全因子Monte Carlo MIL验证。
+P13,limitation_zh,运行工况、Monte Carlo 扰动和类别标签来自仿真。真实驱动器上的有效性需要独立数据。,训练、验证、测试和MC均来自同一Simulink模型；无HIL/实机验证。模拟器与训练代码未随数据归档，公开的是信号和MC结果；重新建模必须按完整转速/仿真运行分组，不能随机拆相邻时间窗。

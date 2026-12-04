@@ -1,0 +1,6 @@
+source_family,license,redistribution_decision
+DeepCAD,MIT,本批不镜像；官方CADBench入口覆盖
+ABC,MIT,本批不镜像；官方CADBench入口覆盖
+MCB,MIT,本批不镜像；官方CADBench入口覆盖
+Fusion 360 Gallery,non-commercial research only; ImageNet-like terms,不再分发
+Objaverse,ODC-By 1.0 aggregate + per-object Creative Commons,不再分发，须逐对象核许可

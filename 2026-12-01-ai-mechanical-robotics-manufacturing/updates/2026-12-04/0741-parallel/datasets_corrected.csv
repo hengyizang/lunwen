@@ -1,0 +1,4 @@
+dataset_id,field,old_value,new_value
+D14,count/unit,10 运行状态,252126 + 22500 恒速时间样本行 + Monte Carlo故障仿真
+D14,access/included_directory,官方文件 / ,7文件共1651440334 bytes公开；本批提取覆盖14转速×10类的1400行CC BY代表子集 / updates/2026-12-04/0741-parallel/pmsm_v3/
+D14,split/results/scope,基于模型在环和蒙特卡洛工况识别电机故障；电流与转速来自 Simulink。,按完整转速留出：6300/6400 rpm测试、6200/7000 rpm验证；z-score只拟合训练。20次独立训练准确率94.86±0.33/95.12±0.33/95.01±0.27%；MC各故障隔离成功99.68–99.96%。

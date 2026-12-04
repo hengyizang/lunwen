@@ -1,0 +1,7 @@
+dataset_id,field,old_value,new_value
+D141,version_or_revision,38a7319f759f7f0b9da53514cfb1f08438835c19（移动main，本批cut-off）,506f9b3b1d5b196719d339d4b74d7de7b2d8ad86（移动main，本批cut-off）
+D141,unit_zh,episodes；974544367 frames、约9023.56小时；11642 live files/1992328725405 live-tree bytes；API usedStorage 2311477546071 bytes,episodes；974544367 frames、约9023.56小时；12598 live files/2303741704576 live-tree bytes；API usedStorage 2622890423906 bytes
+D141,access_zh,固定提交公开；相对2eb86b58增加308个RGB MP4。egocentric_100k固定树实有7810/7812 data shards、2522/7812 RGB video shards，上传仍未完成；部分媒体按上游条款取得，不再分发,固定提交公开；相对38a7319f增加956个RGB MP4。egocentric_100k固定树实有7810/7812 data shards、3478/7812 RGB video shards，上传仍未完成；部分媒体按上游条款取得，不再分发
+D141,scope_note_zh,8个config全部只有train；随机episode划分会泄漏同source_media/场景/人员。应按source dataset+source_media分组。论文3K/6K/9.6K不仅数据量不同，steps/GPU/global batch也变化。当前包缺4个论文来源；本轮新增只是媒体覆盖，语义总数不变。移动head在审计时已继续推进，复现固定本批cut-off。,8个config全部只有train；随机episode划分会泄漏同source_media/场景/人员。应按source dataset+source_media分组。论文3K/6K/9.6K不仅数据量不同，steps/GPU/global batch也变化。当前包缺4个论文来源；本轮新增只是媒体覆盖，语义总数不变。README仍称无图像/视频但固定树已有MP4；移动head复现必须固定本批cut-off。
+D141,evidence_type_zh,arXiv v2+作者项目页+HF 2026-12-03T22:03:40Z固定API/tree+八个meta/info.json逐项复核；语义规模未变,arXiv v2+作者项目页+HF 2026-12-03T23:51:11Z固定API/tree+八个meta/info.json逐项复核；语义规模未变
+D141,included_directory,updates/2026-12-04/0557-parallel/corrections/,updates/2026-12-04/0741-parallel/egosteer/

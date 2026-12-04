@@ -1,0 +1,20 @@
+{
+  "id": "DeCoDELab/CADBench",
+  "sha": "7cf5b3ec195228e4342cfa534d25662d36e96cbc",
+  "createdAt": "2026-02-21T04:50:23Z",
+  "lastModified": "2026-06-10T02:01:54Z",
+  "doi": "10.57967/hf/8666",
+  "download_size": 80229154806,
+  "dataset_size": 103734295182,
+  "usedStorage_api": 650351759824,
+  "siblings_count": 211,
+  "splits": {
+    "benchB": 3000,
+    "benchF": 3000,
+    "benchE": 3000,
+    "benchA": 3000,
+    "benchM": 3000,
+    "benchO": 3000
+  },
+  "warning": "usedStorage includes repository/Xet history and is not the current logical dataset size; use download_size/dataset_size for current coverage."
+}

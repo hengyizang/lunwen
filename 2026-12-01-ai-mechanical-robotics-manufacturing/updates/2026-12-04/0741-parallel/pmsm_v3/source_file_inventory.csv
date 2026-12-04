@@ -1,0 +1,8 @@
+filename,size_bytes,md5,coverage
+Training_constantspeed.zip,17128603,1ee350d626aafc42ea4554e1380befec,14 speeds 5800-7100 rpm; 252126 rows
+MonteCarloDataset1.7z,326861176,254d1c7276cb13afb3fd099ee4d545c5,Monte Carlo partition 1 of 5
+MonteCarloDataset2.7z,326898673,c5728ee5322f09f6f9e6c1d007e6a3d6,Monte Carlo partition 2 of 5
+MonteCarloDataset3.7z,326761685,ed8d2f49b41e70d33a900fd3ca1fbafa,Monte Carlo partition 3 of 5
+MonteCarloDataset4.7z,326851667,168cd21249b99aa60fa85362d238b7da,Monte Carlo partition 4 of 5
+MonteCarloDataset5.7z,326935932,97e7f52579c3816e2f5be228d7b49e35,Monte Carlo partition 5 of 5
+CITATION.txt,2598,0fa22463378799d41e8271c9fa46b8bf,upstream citation metadata

@@ -1,0 +1,23 @@
+{
+  "dataset": {
+    "id": "pci-lab/epic-world-model",
+    "sha": "6dc8bc8368ab64e522767165dc67fe9234e26e68",
+    "createdAt": "2026-12-03T21:26:58.000Z",
+    "lastModified": "2026-12-03T21:31:57.000Z",
+    "license": "Apache-2.0",
+    "hdf5_files": 7,
+    "episodes": 59400,
+    "steps": 5249853,
+    "logical_bytes": 17084850384
+  },
+  "model": {
+    "id": "pci-lab/epic-world-model",
+    "sha": "300b5a283bafea035b99b7d10bb038bf8b68c7c3",
+    "createdAt": "2026-12-03T13:16:12.000Z",
+    "lastModified": "2026-12-03T22:34:54.000Z",
+    "license": "Apache-2.0",
+    "weights": 12,
+    "weights_bytes": 934459532,
+    "repository_logical_bytes": 934478331
+  }
+}

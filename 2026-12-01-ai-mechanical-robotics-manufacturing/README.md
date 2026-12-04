@@ -115,3 +115,9 @@ D156–D157 于 2026-12-04 05:57 批次并行复核。D156把RCT的29,279帧还�
 
 
 D158–D159 于 2026-12-04 07:20 批次并行复核。D158补齐HABIT的10,563个真实有人共域双臂episode、两类VLA真机对照和OOD/匿名化复核，同时明确full仅train、六个测试任务已见及sample的60 episode/58 instruction差异；D159把2026-07 RoboArena旧快照与12-01新VLM裁判论文分开，公开树3,883 sessions不冒充论文3,884/3,879口径，代表metadata已去除邮箱PII。P79/D88正式题名与IEEE DOI同步纠正；EmbodiVerse、AerialDojo及当日制造/机械候选因许可或原始数据固定版本不足继续暂缓。完整证据、原始代表数据、split与校验和见07:20批次。
+
+
+D160/P154 与 D14/P13 于 2026-12-04 07:41 批次并行复核。D160补入18,000对象、六family、五模态和超过140万次模型生成的CADBench，并把复合许可、对象级实验单位、公开evaluation suite污染风险单列；不镜像受Fusion 360非商业条款和Objaverse逐对象CC约束的原件。D14原先以“10运行状态”代替规模，本轮纠正为252,126恒速时间行及v3的22,500次Monte Carlo故障仿真，实际抽取覆盖14转速×10类的1,400行CC BY代表子集，并补齐完整转速留出、20次重复训练及无HIL/实机限制。D141固定到`506f9b3b…`，RGB覆盖更新为3,478/7,812；语义episode/frame不变，且README与实际MP4树不一致。完整证据和校验和见07:41批次。
+
+
+同一07:41批次再补入D161/P155 HapticWAM与D162/P156 EpicWorldModel。D161把论文855=761/94与公开1,115/1,161 manifest严格分开，实测纠正数据卡split错误，并完整提取CC BY逐试验证据；D162把2026-10论文与12月3日首次公开的59,400 episodes和12权重分开，保存完整LabMaze eval原件，同时标明缺精确scene manifest及RoboCasa同场景族风险。

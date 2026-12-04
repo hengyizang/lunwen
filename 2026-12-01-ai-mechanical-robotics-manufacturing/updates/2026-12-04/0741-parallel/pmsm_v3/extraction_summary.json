@@ -1,0 +1,263 @@
+{
+  "source_zip": "Training_constantspeed.zip",
+  "source_zip_size": 17128603,
+  "source_zip_md5": "1ee350d626aafc42ea4554e1380befec",
+  "source_rows": 252126,
+  "representative_rows": 1400,
+  "selection": "For each of 14 speeds and 10 operation labels, select 10 evenly spaced source rows including endpoints.",
+  "representative_sha256": "07c207fbbb4f048e265f813fb16846a5c52de33c94f6216dfcf0730bc3a15855",
+  "inventory": [
+    {
+      "file": "Dataset5800.csv",
+      "speed_rpm": 5800,
+      "rows": 18009,
+      "columns": 12,
+      "class_counts": {
+        "Fault MOSFET AH": 1000,
+        "Fault MOSFET AL": 1000,
+        "Fault MOSFET BH": 1000,
+        "Fault MOSFET BL": 1000,
+        "Fault MOSFET CH": 1000,
+        "Fault MOSFET CL": 1000,
+        "Nominal": 9009,
+        "Open-Phase A": 1000,
+        "Open-Phase B": 1000,
+        "Open-Phase C": 1000
+      }
+    },
+    {
+      "file": "Dataset5900.csv",
+      "speed_rpm": 5900,
+      "rows": 18009,
+      "columns": 12,
+      "class_counts": {
+        "Fault MOSFET AH": 1000,
+        "Fault MOSFET AL": 1000,
+        "Fault MOSFET BH": 1000,
+        "Fault MOSFET BL": 1000,
+        "Fault MOSFET CH": 1000,
+        "Fault MOSFET CL": 1000,
+        "Nominal": 9009,
+        "Open-Phase A": 1000,
+        "Open-Phase B": 1000,
+        "Open-Phase C": 1000
+      }
+    },
+    {
+      "file": "Dataset6000.csv",
+      "speed_rpm": 6000,
+      "rows": 18009,
+      "columns": 12,
+      "class_counts": {
+        "Fault MOSFET AH": 1000,
+        "Fault MOSFET AL": 1000,
+        "Fault MOSFET BH": 1000,
+        "Fault MOSFET BL": 1000,
+        "Fault MOSFET CH": 1000,
+        "Fault MOSFET CL": 1000,
+        "Nominal": 9009,
+        "Open-Phase A": 1000,
+        "Open-Phase B": 1000,
+        "Open-Phase C": 1000
+      }
+    },
+    {
+      "file": "Dataset6100.csv",
+      "speed_rpm": 6100,
+      "rows": 18009,
+      "columns": 12,
+      "class_counts": {
+        "Fault MOSFET AH": 1000,
+        "Fault MOSFET AL": 1000,
+        "Fault MOSFET BH": 1000,
+        "Fault MOSFET BL": 1000,
+        "Fault MOSFET CH": 1000,
+        "Fault MOSFET CL": 1000,
+        "Nominal": 9009,
+        "Open-Phase A": 1000,
+        "Open-Phase B": 1000,
+        "Open-Phase C": 1000
+      }
+    },
+    {
+      "file": "Dataset6200.csv",
+      "speed_rpm": 6200,
+      "rows": 18009,
+      "columns": 12,
+      "class_counts": {
+        "Fault MOSFET AH": 1000,
+        "Fault MOSFET AL": 1000,
+        "Fault MOSFET BH": 1000,
+        "Fault MOSFET BL": 1000,
+        "Fault MOSFET CH": 1000,
+        "Fault MOSFET CL": 1000,
+        "Nominal": 9009,
+        "Open-Phase A": 1000,
+        "Open-Phase B": 1000,
+        "Open-Phase C": 1000
+      }
+    },
+    {
+      "file": "Dataset6300.csv",
+      "speed_rpm": 6300,
+      "rows": 18009,
+      "columns": 12,
+      "class_counts": {
+        "Fault MOSFET AH": 1000,
+        "Fault MOSFET AL": 1000,
+        "Fault MOSFET BH": 1000,
+        "Fault MOSFET BL": 1000,
+        "Fault MOSFET CH": 1000,
+        "Fault MOSFET CL": 1000,
+        "Nominal": 9009,
+        "Open-Phase A": 1000,
+        "Open-Phase B": 1000,
+        "Open-Phase C": 1000
+      }
+    },
+    {
+      "file": "Dataset6400.csv",
+      "speed_rpm": 6400,
+      "rows": 18009,
+      "columns": 12,
+      "class_counts": {
+        "Fault MOSFET AH": 1000,
+        "Fault MOSFET AL": 1000,
+        "Fault MOSFET BH": 1000,
+        "Fault MOSFET BL": 1000,
+        "Fault MOSFET CH": 1000,
+        "Fault MOSFET CL": 1000,
+        "Nominal": 9009,
+        "Open-Phase A": 1000,
+        "Open-Phase B": 1000,
+        "Open-Phase C": 1000
+      }
+    },
+    {
+      "file": "Dataset6500.csv",
+      "speed_rpm": 6500,
+      "rows": 18009,
+      "columns": 12,
+      "class_counts": {
+        "Fault MOSFET AH": 1000,
+        "Fault MOSFET AL": 1000,
+        "Fault MOSFET BH": 1000,
+        "Fault MOSFET BL": 1000,
+        "Fault MOSFET CH": 1000,
+        "Fault MOSFET CL": 1000,
+        "Nominal": 9009,
+        "Open-Phase A": 1000,
+        "Open-Phase B": 1000,
+        "Open-Phase C": 1000
+      }
+    },
+    {
+      "file": "Dataset6600.csv",
+      "speed_rpm": 6600,
+      "rows": 18009,
+      "columns": 12,
+      "class_counts": {
+        "Fault MOSFET AH": 1000,
+        "Fault MOSFET AL": 1000,
+        "Fault MOSFET BH": 1000,
+        "Fault MOSFET BL": 1000,
+        "Fault MOSFET CH": 1000,
+        "Fault MOSFET CL": 1000,
+        "Nominal": 9009,
+        "Open-Phase A": 1000,
+        "Open-Phase B": 1000,
+        "Open-Phase C": 1000
+      }
+    },
+    {
+      "file": "Dataset6700.csv",
+      "speed_rpm": 6700,
+      "rows": 18009,
+      "columns": 12,
+      "class_counts": {
+        "Fault MOSFET AH": 1000,
+        "Fault MOSFET AL": 1000,
+        "Fault MOSFET BH": 1000,
+        "Fault MOSFET BL": 1000,
+        "Fault MOSFET CH": 1000,
+        "Fault MOSFET CL": 1000,
+        "Nominal": 9009,
+        "Open-Phase A": 1000,
+        "Open-Phase B": 1000,
+        "Open-Phase C": 1000
+      }
+    },
+    {
+      "file": "Dataset6800.csv",
+      "speed_rpm": 6800,
+      "rows": 18009,
+      "columns": 12,
+      "class_counts": {
+        "Fault MOSFET AH": 1000,
+        "Fault MOSFET AL": 1000,
+        "Fault MOSFET BH": 1000,
+        "Fault MOSFET BL": 1000,
+        "Fault MOSFET CH": 1000,
+        "Fault MOSFET CL": 1000,
+        "Nominal": 9009,
+        "Open-Phase A": 1000,
+        "Open-Phase B": 1000,
+        "Open-Phase C": 1000
+      }
+    },
+    {
+      "file": "Dataset6900.csv",
+      "speed_rpm": 6900,
+      "rows": 18009,
+      "columns": 12,
+      "class_counts": {
+        "Fault MOSFET AH": 1000,
+        "Fault MOSFET AL": 1000,
+        "Fault MOSFET BH": 1000,
+        "Fault MOSFET BL": 1000,
+        "Fault MOSFET CH": 1000,
+        "Fault MOSFET CL": 1000,
+        "Nominal": 9009,
+        "Open-Phase A": 1000,
+        "Open-Phase B": 1000,
+        "Open-Phase C": 1000
+      }
+    },
+    {
+      "file": "Dataset7000.csv",
+      "speed_rpm": 7000,
+      "rows": 18009,
+      "columns": 12,
+      "class_counts": {
+        "Fault MOSFET AH": 1000,
+        "Fault MOSFET AL": 1000,
+        "Fault MOSFET BH": 1000,
+        "Fault MOSFET BL": 1000,
+        "Fault MOSFET CH": 1000,
+        "Fault MOSFET CL": 1000,
+        "Nominal": 9009,
+        "Open-Phase A": 1000,
+        "Open-Phase B": 1000,
+        "Open-Phase C": 1000
+      }
+    },
+    {
+      "file": "Dataset7100.csv",
+      "speed_rpm": 7100,
+      "rows": 18009,
+      "columns": 12,
+      "class_counts": {
+        "Fault MOSFET AH": 1000,
+        "Fault MOSFET AL": 1000,
+        "Fault MOSFET BH": 1000,
+        "Fault MOSFET BL": 1000,
+        "Fault MOSFET CH": 1000,
+        "Fault MOSFET CL": 1000,
+        "Nominal": 9009,
+        "Open-Phase A": 1000,
+        "Open-Phase B": 1000,
+        "Open-Phase C": 1000
+      }
+    }
+  ]
+}

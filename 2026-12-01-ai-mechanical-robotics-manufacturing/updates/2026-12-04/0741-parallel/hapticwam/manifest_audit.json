@@ -1,0 +1,53 @@
+{
+  "paper_split": {
+    "episodes": 855,
+    "train": 761,
+    "validation": 94,
+    "tasks": 3,
+    "source": "arXiv:2609.23888 §IV-B"
+  },
+  "public_manifest_revision": "50ee4af29e437b6be5e9dbba37ecf23f468ec280",
+  "manifest_views": {
+    "all.jsonl": {
+      "episodes": 1115,
+      "split_counts": {
+        "train": 991,
+        "val": 124
+      },
+      "session_key": "session",
+      "sessions": 115,
+      "train_validation_session_overlap": 0,
+      "task_counts": {
+        "Carton": 250,
+        "Carton_fail": 35,
+        "egg": 250,
+        "egg_fail": 35,
+        "waffles": 250,
+        "waffles_fail": 35,
+        "whiteboard": 250,
+        "whiteboard_fail": 10
+      }
+    },
+    "all_r2.jsonl": {
+      "episodes": 1161,
+      "split_counts": {
+        "train": 1037,
+        "val": 124
+      },
+      "session_key": "session",
+      "sessions": 117,
+      "train_validation_session_overlap": 0,
+      "task_counts": {
+        "Carton": 252,
+        "Carton_fail": 35,
+        "egg": 250,
+        "egg_fail": 35,
+        "waffles": 293,
+        "waffles_fail": 35,
+        "whiteboard": 251,
+        "whiteboard_fail": 10
+      }
+    }
+  },
+  "warning": "Public repository manifests do not reproduce the paper's 855/761/94 subset one-to-one. Do not merge these split claims."
+}

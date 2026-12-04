@@ -990,3 +990,39 @@ HABIT固定公开版含10,563个真实双臂episode、5,946,347帧、164.19小�
 ## P79/D88 元数据纠错 · Bi3并非“Bidirectional Influence”缩写
 
 正式题名为 *Bi3: A Biplatform, Bicultural, Biperson Dataset for Social Robot Navigation*，数据页题名为 *Bi3 Dataset for Social Robot Navigation*。本轮补入IEEE DOI `10.1109/ICRA57385.2026.11695969`，同时保留2026-05-07为arXiv首次公开日；ICRA会议月份不冒充首发日。
+
+
+## P154 · CADBench：规模充分，但六个公开split都是evaluation suite
+
+CADBench把18,000个CAD对象分成六个family，每个对象提供clean/noisy mesh、单视图、PBR和多视图五种输入。论文对11个专用CAD模型和VLM执行超过140万次生成；除确定性模型外做三次独立运行。clean mesh上CADFit的IoU/SIoU/CD/VSR为0.859/0.679/0.038/0.981；单视图上Claude Opus 4.7的IoU最高0.412，Gemini 3.1 Pro的CD最低0.087，CAD-Coder的VSR最高0.950。
+
+六个split各3000对象，但不是训练/验证/隐藏测试。B/F/E/A按B-rep face count分层后各层抽1000，M/O各做k=3000多样性抽样。同一几何的五种模态是配对观测，不能当成五个独立样本。DeepCAD、Fusion 360、ABC、MCB和Objaverse长期公开，且部分直接来自既有test集，预训练记忆和公开基准适配风险无法排除。
+
+数据采用复合许可：DeepCAD/ABC/MCB为MIT，Fusion 360仅许可非商业研究，Objaverse整体ODC-By 1.0且每个对象另有CC条款。因此本批只保存官方revision、规模、split和许可覆盖，不再分发对象原件。
+
+论文v1 2026-05-11、v2 2026-06-18 · [论文](https://arxiv.org/abs/2605.10873v2) · [数据](https://huggingface.co/datasets/DeCoDELab/CADBench) · [证据包](../updates/2026-12-04/0741-parallel/cadbench/)
+
+## P13/D14 实质修正 · PMSM v3规模与泄漏边界
+
+D14原条目只把“10个运行状态”写作规模。本轮官方原件核验后，基础ZIP实际为14个转速CSV、每个18,009行，共252,126个时间样本；v3又发布五个Monte Carlo分卷，对R/L各50个样本的2,500种组合逐一测试九种故障，即22,500次故障仿真。官方七文件合计1,651,440,334 bytes。
+
+论文的拆分按完整转速执行：6300/6400 rpm为测试，6200/7000 rpm为验证，z-score只在训练侧拟合。6-75-10前馈NN的20次独立训练准确率为94.86±0.33%/95.12±0.33%/95.01±0.27%；Stateflow计数逻辑在MC网格上各故障隔离成功率99.68–99.96%。不过全部来自同一个Simulink模型，没有HIL或实机；重新建模不得随机拆分相邻时间窗。
+
+论文2026-10-14、v3数据2026-11-16 · [论文](https://doi.org/10.3390/act15100539) · [数据](https://doi.org/10.5281/zenodo.24275093) · [代表数据](../updates/2026-12-04/0741-parallel/pmsm_v3/)
+
+
+## P155/D161 · HapticWAM：论文split与公开扩展manifest不可混写
+
+HapticWAM以触觉teacher生成未来接触状态，再把接触未来和动作预测蒸馏给部署时不读指尖触觉图像的student。三项UR3真实机任务中student为41/50（82% pooled、每任务均值77%），teacher为30/50；接触帧clamp使共享30 starts的成功从21降到4。
+
+论文数据是三任务855 episodes=761 train/94 validation，validation只来自nominal且不进入训练；student还加入99条早期rollout。公开仓后来扩展：固定manifests_v6的all.jsonl是1,115=991/124，all_r2是1,161=1,037/124，二者train/val session交集为0。数据卡把1,115误写成1,037/78，本批以原始manifest实测纠正，但不声称公开扩展能逐条复原论文855 split。
+
+论文2026-09-20 · [论文](https://arxiv.org/abs/2609.23888) · [数据](https://huggingface.co/datasets/armteam/hapticwam-teleop-dataset) · [原始证据包](../updates/2026-12-04/0741-parallel/hapticwam/)
+
+## P156/D162 · EpicWorldModel：旧论文配12月新数据与权重
+
+EpicWorldModel用flow matching/iMeanFlow训练随机JEPA世界模型并用预测方差引导CEM。公开包含PointMaze、CarRacing、LabMaze共59,400 episodes/5,249,853 steps和12个FM/iMF checkpoints。PointMaze success为iMF 84±3.6%、FM 86±2.6%，CarRacing为30/28%；RoboCasa每方法60 episodes，iMF beta0/beta0.1/FM为71.7/80/90%。
+
+数据首次公开于2026-12-03，不能倒灌为论文日期；论文v1是2026-10-05。公开卡没有PointMaze/CarRacing精确scene/seed manifest，RoboCasa原始demo也不在此仓，且同场景族不同seed不应表述成严格layout OOD。本批保存完整LabMaze 100-episode eval HDF5并核对LFS SHA-256。
+
+论文2026-10-05；数据/权重2026-12-03 · [论文](https://arxiv.org/abs/2610.05996) · [数据](https://huggingface.co/datasets/pci-lab/epic-world-model) · [代表原件](../updates/2026-12-04/0741-parallel/epic_world_model/)

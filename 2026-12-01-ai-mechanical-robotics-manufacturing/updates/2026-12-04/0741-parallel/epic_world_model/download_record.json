@@ -1,0 +1,9 @@
+{
+  "source_url": "https://huggingface.co/datasets/pci-lab/epic-world-model/resolve/6dc8bc8368ab64e522767165dc67fe9234e26e68/labmaze/bfs_val_v0/combined.h5?download=true",
+  "revision": "6dc8bc8368ab64e522767165dc67fe9234e26e68",
+  "upstream_path": "labmaze/bfs_val_v0/combined.h5",
+  "bytes": 1103804,
+  "sha256": "fd9aaffc0ad4f7536c60788ffcec831e9275c6254683ccb72838200ae1f76523",
+  "license": "Apache-2.0",
+  "coverage": "LabMaze default-maze evaluation: 100 episodes / 775 steps"
+}
