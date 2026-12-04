@@ -1,0 +1,30 @@
+{
+  "source": "https://data.mendeley.com/datasets/27xts4ddtx/1",
+  "doi": "10.17632/27xts4ddtx.1",
+  "version": 1,
+  "rows": 10000,
+  "columns": 24,
+  "missing_cells": 0,
+  "duplicate_rows": 0,
+  "unique_pcr_kg": 10000,
+  "material_counts": {
+    "GFRP": 5000,
+    "CFRP": 5000
+  },
+  "regime_counts": {
+    "Case_6_Combinatorial_Mix": 5000,
+    "Case_5_Symmetric_Core_0_30": 1000,
+    "Case_2_Cross_Ply_0_90": 1000,
+    "Case_1_Unidirectional_0": 1000,
+    "Case_3_Single_OffAxis_30": 1000,
+    "Case_4_Balanced_AnglePly_45": 1000
+  },
+  "official_zip_bytes": 23967130,
+  "official_zip_sha256": "90c54d29e2385b0e2a6fe5f05fa93a84d30e4b1074e0f6edad555bb725c4452d",
+  "main_csv_bytes": 3255782,
+  "main_csv_sha256": "1edb90229992d75f2fe4c1b00eca1c3939ecce0463d3a8f71d21957e6bae9f9e",
+  "representative_rows": 200,
+  "representative_selection": "Per material: first 50 Case_6 rows and first 10 rows from each of Cases_1-5, preserving source row order.",
+  "representative_csv_bytes": 64695,
+  "representative_csv_sha256": "a132be2616d5fcf747e4b322bfc337cfc5c9b101e478a3d81ea4525f2162421e"
+}

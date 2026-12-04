@@ -1,0 +1,21 @@
+variant,n_features,model,test_R2,RMSE_kg,MAE_kg,MAPE_pct,train_time_s
+angles_only,21,XGBoost,0.4631,7.509,4.981,50.961,1.63
+angles_only,21,LightGBM,0.46671,7.4838,4.9747,50.571,0.8
+angles_only,21,Random Forest,0.4733,7.4374,4.9464,50.281,1.04
+angles_only,21,Deep ANN (MLP),0.49338,7.2942,4.9194,50.689,1.85
+angles_only,21,Support Vector Regressor,0.35853,8.2078,5.3865,55.743,4.14
+invariants_no_geom,30,XGBoost,0.57641,6.6698,4.5202,41.856,2.79
+invariants_no_geom,30,LightGBM,0.57152,6.7082,4.5396,42.307,1.39
+invariants_no_geom,30,Random Forest,0.57533,6.6783,4.5212,42.231,4.11
+invariants_no_geom,30,Deep ANN (MLP),0.57788,6.6582,4.4355,40.365,2.22
+invariants_no_geom,30,Support Vector Regressor,0.52515,7.0618,4.748,45.117,6.73
+pure,27,XGBoost,0.98863,1.0928,0.7359,7.491,2.93
+pure,27,LightGBM,0.98912,1.069,0.7187,7.243,1.47
+pure,27,Random Forest,0.98086,1.4177,0.9284,9.6,3.56
+pure,27,Deep ANN (MLP),0.98786,1.1291,0.7465,7.557,2.66
+pure,27,Support Vector Regressor,0.98914,1.068,0.7111,7.001,10.02
+physics,36,XGBoost,0.99711,0.5507,0.3326,3.415,3.74
+physics,36,LightGBM,0.99726,0.5359,0.3278,3.309,1.78
+physics,36,Random Forest,0.98834,1.1067,0.6547,6.347,5.54
+physics,36,Deep ANN (MLP),0.99717,0.5455,0.2914,3.093,4.02
+physics,36,Support Vector Regressor,0.9982,0.4343,0.2044,2.042,1.17

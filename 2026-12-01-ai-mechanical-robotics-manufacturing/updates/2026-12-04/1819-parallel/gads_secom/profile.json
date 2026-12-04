@@ -1,0 +1,20 @@
+{
+  "source": "https://archive.ics.uci.edu/dataset/179/secom",
+  "source_doi": "10.24432/C54305",
+  "records": 1567,
+  "sensor_columns": 590,
+  "output_columns": 592,
+  "fail_label_1": 104,
+  "pass_label_minus_1": 1463,
+  "missing_sensor_cells": 41951,
+  "constant_or_single_valued_sensor_columns": 116,
+  "raw_zip_bytes": 1964989,
+  "raw_zip_sha256": "eea568baf3c2229096d7d294cf0b096b5502bd96d92c0b80a65b84714059be8e",
+  "representative_records": 200,
+  "representative_fail_label_1": 13,
+  "representative_pass_label_minus_1": 187,
+  "representative_selection": "First 13 failures and first 187 passes in source order, then restored to source row order.",
+  "representative_gzip_bytes": 256684,
+  "representative_gzip_sha256": "941e7a64ad86f14f733dd63c8628290c9e62fe1f505e97375fa45bb40afc0c5d",
+  "transformation": "Stable sensor names were added and label/timestamp joined by row order; no imputation, scaling, feature deletion, or label change."
+}

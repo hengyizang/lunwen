@@ -1,0 +1,9 @@
+candidate,domain_zh,decision,reason_zh,official_url
+RoboInF-4K,机器人,duplicate already delivered,已作为D66/P65交付并固定revision 1893df…、场景级划分及clear/random配对风险。,https://sjtu-deepvisionlab.github.io/RoboInF/
+NORA industrial 3D dataset,智能制造,defer,公开数据CC BY 4.0且有NORA测试成绩，但训练/验证数据和checkpoint私有，只能部分复现。,https://doi.org/10.1038/s41597-026-08663-5
+EoL3D desktop disassembly,机器人/智能制造,defer,数据卡仍pre-release且无正式data license/tag/DOI，只允许inspection/research evaluation并禁止未经许可再分发。,https://arxiv.org/abs/2611.41449v1
+SafeCasa,机器人,exclude,无可访问原始数据、固定版本或许可；输入帧以真值unsafe onset为中心采样，存在标签相关选择泄漏。,https://arxiv.org/abs/2611.38430v1
+Milling-entry force/vibration quaternion dataset,机械,defer,数据公开但关联论文/DOI不可核，官方ZIP下载持续502，无法复跑成绩并确认窗口/记录是否跨折。,https://data.mendeley.com/datasets/y93db8mvhm/1
+Few-label envelope-order bearing diagnosis,机电一体化,already deferred,Sensors 10.3390/s26237643已在08:13批次延后；五数据许可链与复现代码仍不完整。,https://doi.org/10.3390/s26237643
+HuGEM,机器人,defer,论文实验强，但作者数据Hub仍称开发测试、公开数据集为0，且无可访问原始数据许可。,https://arxiv.org/abs/2612.05026v1
+RoboMoCap,机器人,defer,公开split manifest的test仅151路径，而论文基准称543 sessions；代码仍Coming soon，当前不能复现论文测试切片。,https://bitrobot-foundation.github.io/robomocap/
