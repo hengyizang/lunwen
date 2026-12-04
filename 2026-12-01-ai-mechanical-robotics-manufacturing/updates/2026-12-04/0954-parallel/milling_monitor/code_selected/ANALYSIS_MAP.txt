@@ -1,0 +1,53 @@
+Analysis map
+
+Release entry point: reproduce.py. Commands in README.txt use an isolated copy.
+The following paths locate the substantive computations and archived results.
+
+Original HMoTP2024 and PHM2010 evaluations, MCDM and uncertainty comparisons:
+  original/workspace/07_原研究代码与数据/03_必要管线/
+  original/workspace/06_分析代码与阶段证据/阶段1_... through 阶段10_...
+  Saved fold errors: python reproduce.py quick (original_metrics).
+
+Source-to-target models and T01-T03 measured evaluations:
+  workspace/03_数据与复现/当前目标数据/05_analysis/
+  workspace/03_数据与复现/当前目标数据/06_processing/validate_method.py
+  Checkpoint replay: python reproduce.py models.
+
+Component ablations and audit terms:
+  original/workspace/06_分析代码与阶段证据/阶段23_组件消融与作用分解_20261111/
+  Independent decision check: python reproduce.py quick (audit_components).
+
+Fixed-152-cut comparison and strong simple baselines (Section 4.6):
+  original/workspace/06_分析代码与阶段证据/阶段32_复审问题修正与固定试采集_20261112/
+  v33_attribution/; quick modes fixed_152 and attribution.
+  Source-population, C1 and C1*q comparisons retain both gains and losses.
+
+Public cross-machine check:
+  workspace/03_数据与复现/公开三机床对照/
+  quick mode public_cross_machine; external raw download links in PUBLIC_DATA_SOURCES.txt.
+
+Controlled sensor disturbances and paired timing (Section 4.9):
+  当前目标数据/09_controlled_replay, 10_heldout_replay, 11_attenuation_replay,
+  12_prefix_calibration, 13_prefix_centered_predictor, 14_signal_mechanism.
+  Scientific scripts are in 当前目标数据/06_processing/.
+  quick mode controlled_replay uses saved predictions; optional waveform-level
+  checks require the public Part1.zip and the explicit MILLING_SOURCE_DIR setting.
+
+History coverage and resolution/retention checks (Section 4.10; Tables S74-S81):
+  当前目标数据/15_history_coverage and 17_history_robustness.
+  python reproduce.py history covers the 3 coverage and 13 robustness settings.
+
+Same-information experts and quoted costs (Sections 3.3.5, 4.4.2 and 4.7;
+Tables S82-S90):
+  workspace/03_数据与复现/同信息专家对照/
+  quick mode expert_and_cost; inputs and 评估记录 are the coded numerical records.
+
+R10-4 original 18-cell diagnostic and criterion validation (Tables S91-S92):
+  diagnostics_r10/ and workspace/03_数据与复现/R10-4诊断验证/.
+  quick mode r10_diagnostics recalculates the two frozen tables.
+
+Training/source scripts outside the supported runner retain the study's original
+module structure. The release verification covers numerical replay and model
+inference; it does not claim a complete fresh retraining from every public raw
+archive. In particular, initial HMoTP/PHM fold errors can be recomputed from saved
+predictions; their original full training run is not reconstructed by quick.

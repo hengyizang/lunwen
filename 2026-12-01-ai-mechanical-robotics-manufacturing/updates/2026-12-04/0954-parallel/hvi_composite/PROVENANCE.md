@@ -1,0 +1,9 @@
+# HVI biphasic-composite provenance
+
+- Publisher article: <https://doi.org/10.1038/s41467-026-76632-y>, first published online 2026-08-15; Version of Record marker 2026-09-15. The later volume/article assignment is not used as the first-public date.
+- Data: <https://doi.org/10.5281/zenodo.20728775>, v2.0.0, 2026-06-17, CC BY 4.0. `Source Data.xlsx` is 9,628,943 bytes (MD5 `1b8db29c58035021c7a7a466ad6ae327`) and contains 19 figure/table sheets, not the full training tensors.
+- Software/training assets: <https://doi.org/10.5281/zenodo.20713117>, v2.0.0, 2026-06-16, MIT. Official ZIP: 78,403,486 bytes, MD5 `9137ca77e3ea56e6dc96223bec7f4034`; its complete inventory is retained while a deterministic 242-row split-aware subset is extracted from the 12,002×3,375 tensor and 12,002×2 labels.
+- Article license is CC BY-NC-ND 4.0; data CC BY 4.0 and code MIT are recorded separately.
+- Published experiment: 3D-CNN on 12,002 Abaqus/Explicit simulations, random 80/10/10; test MARE about 3.9% and R² > 0.98 for strain-energy density and peak stress. Split seed 4 in the released script yields 9,602/1,200/1,200 rows.
+- Leakage/validity: the 12,002 rows contain only 11,159 unique input tensors (843 duplicate extras). Under released seed 4, 146 duplicate groups / 685 rows cross splits; train shares 84 exact tensors with validation and 84 with test. Duplicate targets are consistent, but the reported random test is directly contaminated. All 26 stiff-fraction families also cross splits, so this is not unseen-material or unseen-volume-fraction validation.
+- Reproduction conflict: the paper uses LR 0.01→0.001 at epoch 50, log-MSE and best epoch 81; the current script uses LR 0.001 with exponential decay and ordinary MSE. The distributed H5 has three outputs although the released labels/current code have two. Data and inference are auditable, but exact paper retraining is not established.

@@ -1,0 +1,2 @@
+local_path,source_doi,source_archive,source_archive_bytes,source_archive_md5,archive_member,local_bytes,sha256,audio_unit,license
+representative/section_00_source_test_anomaly_0000_noAttribute.wav,10.5281/zenodo.19336329,dev_valveEmu.zip,574561173,f7f74e59773eefa512f24625d88d58f0,valveEmu/test/section_00_source_test_anomaly_0000_noAttribute.wav,640044,cbe93d32a96021ff45dcb2600478755814cd872bebb0d89b6dd9341826bcd6ab,"10.0 s; 16000 Hz; stereo; 16-bit PCM",CC BY-NC-SA 4.0

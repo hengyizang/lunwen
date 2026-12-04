@@ -1,0 +1,154 @@
+{
+  "full_rows": 12002,
+  "input_width": 3375,
+  "output_width": 2,
+  "seed": 4,
+  "split_counts": {
+    "train": 9602,
+    "validation": 1200,
+    "test": 1200
+  },
+  "fraction_counts": {
+    "0.00": 1,
+    "0.04": 500,
+    "0.08": 500,
+    "0.12": 500,
+    "0.16": 500,
+    "0.20": 500,
+    "0.24": 500,
+    "0.28": 500,
+    "0.32": 500,
+    "0.36": 500,
+    "0.40": 500,
+    "0.44": 500,
+    "0.48": 500,
+    "0.52": 500,
+    "0.56": 500,
+    "0.60": 500,
+    "0.64": 500,
+    "0.68": 500,
+    "0.72": 500,
+    "0.76": 500,
+    "0.80": 500,
+    "0.84": 500,
+    "0.88": 500,
+    "0.92": 500,
+    "0.96": 500,
+    "1.00": 1
+  },
+  "unique_input_rows": 11159,
+  "duplicate_input_rows": 843,
+  "duplicate_groups": 281,
+  "duplicate_rows_total": 1124,
+  "cross_split_duplicate_groups": 146,
+  "cross_split_duplicate_rows": 685,
+  "cross_split_rows_by_split": {
+    "train": 483,
+    "test": 103,
+    "validation": 99
+  },
+  "shared_unique_hashes_train_validation": 84,
+  "shared_unique_hashes_train_test": 84,
+  "shared_unique_hashes_validation_test": 24,
+  "duplicate_groups_with_conflicting_outputs": 0,
+  "representative_rows": 242,
+  "source_data_sheets": [
+    {
+      "sheet": "Fig. 1",
+      "rows": 1201,
+      "columns": 7
+    },
+    {
+      "sheet": "Fig. 2",
+      "rows": 1864,
+      "columns": 108
+    },
+    {
+      "sheet": "Fig. 3",
+      "rows": 8009,
+      "columns": 103
+    },
+    {
+      "sheet": "Fig. 4",
+      "rows": 12,
+      "columns": 8
+    },
+    {
+      "sheet": "Fig. 5",
+      "rows": 103,
+      "columns": 20
+    },
+    {
+      "sheet": "Fig. 6",
+      "rows": 10005,
+      "columns": 79
+    },
+    {
+      "sheet": "Fig. 7",
+      "rows": 9003,
+      "columns": 9
+    },
+    {
+      "sheet": "Supp Fig. 1",
+      "rows": 1217,
+      "columns": 30
+    },
+    {
+      "sheet": "Supp Fig. 2",
+      "rows": 6008,
+      "columns": 10
+    },
+    {
+      "sheet": "Supp Fig. 3",
+      "rows": 1620,
+      "columns": 7
+    },
+    {
+      "sheet": "Supp Fig. 4",
+      "rows": 1218,
+      "columns": 10
+    },
+    {
+      "sheet": "Supp Fig. 5",
+      "rows": 1159,
+      "columns": 7
+    },
+    {
+      "sheet": "Supp Table 1",
+      "rows": 7,
+      "columns": 6
+    },
+    {
+      "sheet": "Supp Table 2",
+      "rows": 4,
+      "columns": 7
+    },
+    {
+      "sheet": "Supp Table 3",
+      "rows": 4,
+      "columns": 7
+    },
+    {
+      "sheet": "Supp Table 4",
+      "rows": 8,
+      "columns": 4
+    },
+    {
+      "sheet": "Supp Table 5",
+      "rows": 8,
+      "columns": 4
+    },
+    {
+      "sheet": "Supp Table 6",
+      "rows": 8,
+      "columns": 4
+    },
+    {
+      "sheet": "Supp Table 7",
+      "rows": 8,
+      "columns": 4
+    }
+  ],
+  "official_data_sha256": "86ccf9185fb25e052f73c69325f5d37ffabada941f1fbca696f6a9e1b01bf6c9",
+  "official_code_zip_sha256": "530e42e8b0952b3c4dfb9db66acda2893564df9129a931943356e726fa1cbd2a"
+}

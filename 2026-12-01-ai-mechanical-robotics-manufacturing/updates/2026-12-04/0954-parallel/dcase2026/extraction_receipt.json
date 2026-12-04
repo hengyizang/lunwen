@@ -1,0 +1,9 @@
+{
+  "source_record": "https://zenodo.org/records/19336329",
+  "source_file": "dev_valveEmu.zip",
+  "source_bytes": 574561173,
+  "source_checksum": "md5:f7f74e59773eefa512f24625d88d58f0",
+  "member": "valveEmu/test/section_00_source_test_anomaly_0000_noAttribute.wav",
+  "member_bytes": 640044,
+  "local_file": "dcase2026_representative/section_00_source_test_anomaly_0000_noAttribute.wav"
+}

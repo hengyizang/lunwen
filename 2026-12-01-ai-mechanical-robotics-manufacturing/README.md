@@ -1,8 +1,10 @@
 # AI × 机械、机器人、机电一体化与智能制造
 
-**核心清单含 168 个数据集，文献表含 169 条研究记录。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
+**核心清单含 174 个数据集，文献表含 175 条研究记录。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
 
-最新增量：[12 月 4 日 08:48 七项并行增量、AMVOS、Robot40、RAM与机械代理审计](updates/2026-12-04/0848-parallel/)。
+最新增量：[12 月 4 日 09:54 六项新增与D01实质补证、HVI、Transonic Wing、PINO、TiROD、DCASE和铣削监测](updates/2026-12-04/0954-parallel/)。
+
+上一轮：[12 月 4 日 08:48 七项并行增量、AMVOS、Robot40、RAM与机械代理审计](updates/2026-12-04/0848-parallel/)。
 
 上一轮：[12 月 4 日 08:13 四方向并行增量、GeoPINONet、CONFORM‑MV、SMART‑Data、HandUMI与两项传感器研究](updates/2026-12-04/0813-parallel/)。
 
@@ -44,10 +46,10 @@
 
 | 方向 | 核心数据集 | 示例及所测问题 |
 |---|---:|---|
-| AI × 机械 | 35 | [OLBC](updates/2026-12-04/0524-parallel/olbc/) 固定18个复杂边界FEM数据集和156,672个完整realization；RIGNO learned extension平均误差30.6%→11.0%，但跨几何结果含目标域微调。 |
-| AI × 机器人 | 60 | [RCT](updates/2026-12-04/0557-parallel/rct/) 的frame-random触觉检索80.01%在sequence-disjoint下只有62.33%，K=20未见材料为25.13±6.14%；独立单位是press/material。 |
+| AI × 机械 | 38 | [OLBC](updates/2026-12-04/0524-parallel/olbc/) 固定18个复杂边界FEM数据集和156,672个完整realization；RIGNO learned extension平均误差30.6%→11.0%，但跨几何结果含目标域微调。 |
+| AI × 机器人 | 61 | [RCT](updates/2026-12-04/0557-parallel/rct/) 的frame-random触觉检索80.01%在sequence-disjoint下只有62.33%，K=20未见材料为25.13±6.14%；独立单位是press/material。 |
 | AI × 机电一体化 | 34 | [DUDU-BLDC 1.5](updates/2026-12-03/2006-parallel/dudu_bldc_15/) 按recording分组约0.76 BAcc，但motor-held-out降至0.500/0.554；电气故障和电机身份混杂没有隐藏。 |
-| AI × 智能制造 | 39 | [InspecSafe‑V1](updates/2026-12-04/0557-parallel/inspecsafe/) 覆盖41台真实巡检机器人；15个VLM在1,250帧上评测，但point/robot/site级train-test互斥未证实。 |
+| AI × 智能制造 | 41 | [InspecSafe‑V1](updates/2026-12-04/0557-parallel/inspecsafe/) 覆盖41台真实巡检机器人；15个VLM在1,250帧上评测，但point/robot/site级train-test互斥未证实。 |
 
 **如何使用。** 在主清单筛选 `domain_zh`，按 `data_origin_zh` 区分实测与仿真。最后四列说明模型、实验证据、证据类型与出处。`included_directory` 指向已归档表格；对只收录索引或论文评测结果的条目，完整图像、视频和信号从发布方获取。公开访问条件和许可逐项列出。数据及文章沿用各自的引用要求。
 
@@ -130,3 +132,6 @@ D160/P154 与 D14/P13 于 2026-12-04 07:41 批次并行复核。D160补入18,000
 
 
 D163–D168 于 2026-12-04 08:13 批次并行复核。D163把160个几何与320个载荷FEM解分开，保存完整小型结果包，同时明确物理单位恢复需要几何专属尺度；D164把Real-IAD的30,210个五视角物理样本与151,050张图分开，以100次重划分和污染负结果核验FDR保证边界；D165固定2.03TB SMART-Data与公开4.44B模型，真机76.7%属于每任务500条合成示范后的无真实示范sim-to-real，不是未见任务零样本；D166完整保存CC BY研究工件，并把robust k8未在reserved test复现的负结果作为主结论；D167固定HandUMI raw/PiPER数据和两套权重，真实20-trial结果与同session episode holdout风险分列；D168从DLR官方v1.1实际抽取28个故障族完整测试轨迹，并保留36.9%检测率及重构选择性分母。同期纠正D141移动head、D161 manifest-of-record口径及P155/P156 v1修订字段。完整证据、代表数据、版本、split和校验和见08:13批次。
+
+
+D176–D181/P170–P175 于 2026-12-04 09:54 批次并行复核。HVI公开配置与H5不一致、PINO v1/v1.2和小样本归一化边界、TiROD时间邻帧依赖、DCASE blind结果证据链、Transonic Wing定性OOD与铣削三刀统计边界均未隐藏；同期以完整官方包实质补正D01。

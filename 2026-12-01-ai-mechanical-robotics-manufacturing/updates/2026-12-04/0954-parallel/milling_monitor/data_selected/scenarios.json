@@ -1,0 +1,6 @@
+{
+  "S00": "base target platform",
+  "S01": "Fy colored-noise bursts after 25% of trajectory, 8 of each 40 cuts, added noise SD 0.45 of base channel SD",
+  "S02": "Fz smooth gain drift from 0.8 to 1.35 and a 0 to 5 N zero shift",
+  "S03": "Fx intermittent attenuation to 0.35, 8 of each 40 cuts after halfway"
+}

@@ -1,0 +1,28 @@
+SUPPLEMENTARY INFORMATION — REPRODUCIBLE R ANALYSIS (DRAFT)
+
+The enclosed RStudio project contains nine original SunnySky X2216 V3
+KV950 experimental CSV files (SHA-256 manifest supplied), an extraction
+script defining the steady-state observation window, five explicitly
+parameterized prediction baselines, two held-out validation procedures,
+all tabular prediction/metric exports, and seven plots in high-resolution
+PNG/TIFF plus vector PDF (and optional SVG).
+
+Reproduce the analysis by opening JEST_KV950_Reproducibility.Rproj,
+installing packages with source('install_packages.R'), and running
+source('run_all.R'). A full sessionInfo() is saved automatically.
+
+The measured datasets contain 40,309 sensor records from 45 operating
+conditions (9 propellers, 5 PWM stages each), but only one independent run
+per propeller. The 27 interior PWM and 45 LOPO test points are different
+test protocols, not independent physical repeatability experiments.
+
+IMPORTANT: This R code re-implements rather than directly executes the
+previous Python models. Therefore its exact numerical outputs have not
+been demonstrated to match the earlier Python-based manuscript metrics.
+See IMPLEMENTATION_DIFFERENCES.md. The submitting authors must reconcile
+R-run tables and figures with the final article before representing the
+package as exact reproduction of published numerical results.
+
+Please do not use earlier generative-illustration graphics as scientific
+outputs. The new figures are created directly from experimental records
+and R out-of-fold predictions.

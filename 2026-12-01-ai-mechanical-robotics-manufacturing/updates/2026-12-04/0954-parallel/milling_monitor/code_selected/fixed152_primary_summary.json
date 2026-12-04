@@ -1,0 +1,18 @@
+{
+  "tools": 3,
+  "pilot_cuts": 152,
+  "C1_mean_later_RMSE_um": 55.738320954166305,
+  "C1q_mean_later_RMSE_um": 50.89766330349988,
+  "population_mean_later_RMSE_um": 20.599326315987454,
+  "paired_reductions_um": [
+    0.0,
+    0.0,
+    14.521972951999274
+  ],
+  "mean_gain_um": 4.840657650666425,
+  "CI95_um": [
+    -15.987011203756083,
+    25.668326505088935
+  ],
+  "exact_signflip_p": 1.0
+}

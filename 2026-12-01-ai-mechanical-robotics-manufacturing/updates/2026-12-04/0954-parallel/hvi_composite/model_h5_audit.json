@@ -1,0 +1,32 @@
+{
+  "dense_units": [
+    256,
+    128,
+    64,
+    3
+  ],
+  "distributed_model_output_units": 3,
+  "released_label_columns": 2,
+  "optimizer_training_config": {
+    "class_name": "Adam",
+    "config": {
+      "name": "Adam",
+      "learning_rate": {
+        "class_name": "ExponentialDecay",
+        "config": {
+          "initial_learning_rate": 0.001,
+          "decay_steps": 30,
+          "decay_rate": 0.96,
+          "staircase": true,
+          "name": null
+        }
+      },
+      "decay": 0.0,
+      "beta_1": 0.8999999761581421,
+      "beta_2": 0.9990000128746033,
+      "epsilon": 1e-07,
+      "amsgrad": false
+    }
+  },
+  "mismatch": "Distributed H5 has 3 outputs and decay_steps=30; current training script and labels have 2 outputs and decay_steps=50."
+}

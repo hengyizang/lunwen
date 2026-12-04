@@ -1,0 +1,108 @@
+---
+language: en
+library_name: tensorflow
+tags:
+  - 3d-cnn
+  - materials-science
+  - mechanics
+  - surrogate-model
+  - regression
+  - composites
+license: mit
+---
+
+# 3D CNN for Biphasic Composite Impact Response (SED & Peak Stress)
+
+## Model description
+This model is a 3D convolutional neural network (3D CNN) surrogate for predicting **impact-response metrics** of voxelized **biphasic (soft–stiff) composite microstructures**.  
+Given a **15×15×15** binary voxel representation of a microstructure (channel-last), the model outputs **two continuous targets**:
+
+1. **Strain Energy Density (SED)** (from FE/SHPB post-processing, depending on your dataset definition)
+2. **Peak stress** (or the second scalar metric used in `output_SED_Stress.txt`)
+
+The architecture uses two Conv3D + MaxPool3D blocks with BatchNorm, followed by GlobalAveragePooling3D and a small MLP head.
+
+## Intended uses & limitations
+
+### Intended uses
+- Fast surrogate prediction of impact-response metrics for **microstructure screening** and **design exploration**
+- Evaluating sensitivity to microstructure connectivity/topology within the training distribution
+- Enabling optimization workflows (e.g., search or inverse design) using the trained surrogate as a cheap forward model
+
+### Out-of-scope uses
+- Direct deployment on microstructures with **different voxel resolution**, encoding conventions, or phase definitions
+- Extrapolation to **new materials**, constitutive laws, loading conditions, or boundary conditions not represented in the training data
+- Safety-critical decisions without additional verification
+
+### Limitations
+- The model is trained on a **specific simulated dataset** (and possibly a specific experiment/simulation processing pipeline). Generalization outside that distribution is not guaranteed.
+- Interpretability analysis (e.g., saliency maps / attribution / concept probing) is not included by default.
+
+## Model architecture
+**Input:** `(15, 15, 15, 1)` (float32), channel-last  
+**Output:** `(2,)` (float32), linear regression head
+
+Layers (high level):
+- Conv3D(32, k=3, relu) → MaxPool3D(2) → BatchNorm
+- Conv3D(64, k=3, relu) → MaxPool3D(2) → BatchNorm
+- GlobalAveragePooling3D
+- Dense(256, relu) → Dense(128, relu) → Dense(64, relu)
+- Dense(2) (linear)
+
+## Training procedure
+
+### Training data
+- `input_microstructure.txt`: flattened voxel microstructures reshaped into `(N, 15, 15, 15)`
+- `output_SED_Stress.txt`: flattened labels reshaped into `(N, 2)`
+- The provided script uses the first **12002** samples:
+  - `Input_data = input_all_data[:12002]`
+  - `Output_data = output_all_data[:12002]`
+
+**Input encoding**
+- Voxel values are loaded and cast to `float32`
+- A channel dimension is added: `(N, 15, 15, 15, 1)`
+
+### Data splits
+The split is performed by `shuttle_data()` with:
+- Random seed: `4`
+- Shuffle indices and split:
+  - 80% training
+  - 10% validation
+  - 10% test
+
+### Optimization
+- Loss: Mean Squared Error (MSE)
+- Metric: MSE
+- Optimizer: Adam
+- Learning rate: ExponentialDecay
+  - initial LR = `1e-3`
+  - decay_steps = `50`
+  - decay_rate = `0.96`
+  - staircase = True
+- Early stopping:
+  - monitor = `val_mse`
+  - patience = `20`
+  - restore_best_weights = True
+- Epochs: 100
+- Batch size: 20
+
+### Hardware
+- TensorFlow GPU is supported; the script enables memory growth when GPUs are available.
+
+## Evaluation
+The script tracks:
+- Training/validation MSE (and log(MSE) plot)
+- Training/validation loss curves
+
+**Note:** The script prepares `X_test, Y_test` but does not compute test metrics by default.  
+A recommended evaluation step is:
+- `model.evaluate(X_test, Y_test)`
+- and report additional regression metrics (R², MAE, relative error) if desired.
+
+## How to use
+
+### Load the model
+If you saved the trained model in Keras format:
+```python
+import tensorflow as tf
+model = tf.keras.models.load_model("3dcnn_trained_model.keras")

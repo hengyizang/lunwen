@@ -1,0 +1,13 @@
+{
+  "material": "cast iron 600-3/S",
+  "cutter_manufacturer": "Gühring KG",
+  "diameter_mm": 8.0,
+  "flutes": 4,
+  "coating": "TiN–TiAlN",
+  "vc_m_min": 200.0,
+  "rpm": 7957.747154594767,
+  "feed_mm_min": 1592.0,
+  "ap_mm": 2.0,
+  "ae_mm": 4.0,
+  "effective_path_mm": 100.0
+}

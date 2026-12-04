@@ -1,0 +1,83 @@
+Data dictionary
+
+Paths below are relative to workspace/03_数据与复现/当前目标数据 unless noted.
+CSV files use a header row, comma separators and UTF-8 (some include a BOM).
+Identifier and scheme columns are strings. Keep leading zeros in T01, N01, etc.
+Blank values denote unavailable/not-applicable fields, not numerical zeros.
+
+01_raw/{T01,T02,T03,P01}/*.h5
+  force_N: [cut, sample, channel] waveform array; channel order Fx,Fy,Fz; newtons.
+  cut_index: cut identifier aligned with the first force_N dimension.
+  t_s: time within the recorded segment, seconds; 25,000 samples per second.
+  Each cut segment has 110,000 samples and three channels. File attributes repeat
+  the sampling rate, unit and channel order. P01 is the measured pilot.
+  CSV_examples contains three human-readable waveform examples from those files.
+
+02_wear/edge_readings.csv
+  measurement_id: join key identifying tool and wear-reference checkpoint.
+  tool_id, cut: parent history and cut number; edge_id: cutting-edge identifier.
+  VB_read1_um, VB_read2_um, VB_mean_um: measured repeated edge-wear readings and
+  their mean, micrometres. image_path is an optional legacy field; it is empty.
+
+02_wear/tool_mean_wear.csv
+  tool_id, cut, measurement_id: checkpoint identity.
+  VB_mean_um: mean wear-reference value across edges, micrometres.
+  reference_mean_um: corresponding wear reference, micrometres.
+
+04_process/cut_log.csv
+  file, row_index_zero_based: waveform file and zero-based record index.
+  sample_rate_Hz, samples, record_duration_s: acquisition schema.
+  effective_cutting_s, cumulative_cutting_s: measured cutting exposure.
+  measurement_id_after: checkpoint link when available.
+04_process/tools.csv: history length, wear checkpoints, duration and geometry.
+03_setup/channel_config.csv: channel order, units and sampling configuration.
+
+05_analysis and 06_processing
+  source_training_features.csv / target_features.csv: one feature row per source
+  record or target tool/cut/scenario. Feature names combine channel and statistic.
+  Features retain their statistic-specific units; dimensionless moment ratios
+  and log-power features must not be read as raw force in newtons.
+  source_predictions.csv / target_predictions.csv: family, configuration, tool,
+  cut/run and scenario keys; prediction_um is predicted wear in micrometres.
+  source wear_um / target VB_mean_um are the corresponding reference values.
+  RMSE_um, MAE_um and regret_um use micrometres; R2, C1 and q are dimensionless.
+  X,Y,Z,XY,XZ,YZ,XYZ indicate selected force-channel combinations.
+  reference_wear.csv contains the wear-reference series used by secondary checks.
+
+08_sampling_5k: alternate-rate analysis of the same measured histories.
+09_controlled_replay to 17_history_robustness
+  protocol.json: settings and file references for that branch.
+  case_id/repeat/scenario/budget: repeated experimental conditions within the
+  declared parent history. These identifiers do not count independent tools.
+  candidates.csv: per-candidate scores and outcome metrics.
+  decisions.csv: selected configurations, selected_RMSE_um and oracle/regret values.
+  Multiple choices separated by | are exact ties retained by the decision rule.
+  status=unaudited_fallback indicates the recorded common unavailable-q fallback.
+  14_signal_mechanism/raw/*.h5: measured force_N plus cut identifiers; dimensions
+  and fs_Hz/force_unit attributes are stored inside each file.
+  history available_source.csv: retained or quantized source feature records.
+  Model .pt files store neural parameters and scaling; .joblib files store fitted
+  classical predictors. Load only files whose hashes match this trusted archive.
+
+同信息专家对照/ (sibling of 当前目标数据)
+  expert_id: coded participant E1-E7 or N01-N07.
+  Capability scale: integers 1-7, higher means better perceived capability.
+  Confidence scale: integers 1-5, higher means greater stated confidence.
+  Decision code mapping: A=M3b, B=M1, C=M4, D=M3, E=M2.
+  Fixed criterion weights: capability 0.40; cost/deployment/interpretability 0.20 each.
+  inputs/confirmed_costs.csv: cost_cny is a VAT-inclusive whole-system quotation.
+  评估记录/: coded N01-N07 ratings, selections, reasons and alternatives.
+
+公开三机床对照/ (sibling folder)
+  inputs/phase11_features.csv retains public machine/tool/run and filename keys.
+  results/ and checkpoints/ contain derived predictions, decision tables and fits.
+
+diagnostics_r10/ (release root)
+  inputs/: frozen original 18-cell decision inputs and original scoring routine.
+  expected/: r10_original18_diagnostics.csv and r10_criterion_validation.csv.
+  analysis/: recomputed tables and numerical verification report.
+  Loss/tie/win cells are all retained; diagnostic criteria are conditional.
+
+original/ contains the initial public-benchmark analyses and component studies.
+v33_attribution/ contains fixed-pilot contribution calculations and expected CSVs.
+figures/data/ contains the numerical values plotted in figures/pdf/.

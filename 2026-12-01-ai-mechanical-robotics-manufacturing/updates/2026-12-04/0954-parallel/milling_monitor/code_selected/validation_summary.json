@@ -1,0 +1,11 @@
+{
+  "target_metric_rows": 420,
+  "decision_rows": 120,
+  "independent_oracle_rows": 480,
+  "stress_test_rows": 18,
+  "target_labels_used_for_training_or_model_selection": 0,
+  "target_tool_trajectories": 3,
+  "scenario_repeats_are_independent": false,
+  "full_audit_is_retrospective": true,
+  "prefix25_decisions_use_no_future_audit_predictions": true
+}

@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "device": "cuda",
+  "stage23_checkpoints": 315,
+  "current_checkpoints": 252,
+  "current_prediction_groups": 140,
+  "current_neural_comparison": "Replay each of three saved seeds and compare their average with the archived ensemble",
+  "current_max_abs_difference_um": 1.1368683772161603e-12,
+  "stage23_max_abs_difference_um": 0.0,
+  "comparison_tolerance_um": 0.001,
+  "retraining": false
+}

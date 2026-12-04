@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "candidate_rows": 5040,
+  "decisions_replayed": 720,
+  "max_error_difference_um": 0.0,
+  "wear_used_only_after_selection_scores": true
+}

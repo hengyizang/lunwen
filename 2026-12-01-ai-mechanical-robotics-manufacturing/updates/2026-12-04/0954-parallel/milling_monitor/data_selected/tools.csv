@@ -1,0 +1,5 @@
+﻿tool_id,cuts,measurement_points_including_initial,initial_VB_um,final_VB_um,cumulative_cutting_min,flutes,diameter_mm
+T01,968,15,3.54625,151.90375,60.8040201,4,8
+T02,1100,17,4.58875,152.44,69.09547739,4,8
+T03,1276,20,2.9575,156.335,80.15075377,4,8
+P01,3,2,2.67375,3.4075,0.1884422111,4,8

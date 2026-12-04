@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "changed_table_values_checked": 21,
+  "table_value_changes": 0,
+  "python_sources_parse": true,
+  "model_and_waveform_bytes": "checked against the prior manifest during packaging"
+}

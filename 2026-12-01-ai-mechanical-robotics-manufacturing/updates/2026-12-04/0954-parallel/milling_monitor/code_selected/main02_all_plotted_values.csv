@@ -1,0 +1,17 @@
+﻿panel,family,regime,tool,C1_RMSE_um,C1q_RMSE_um,C1_choice,C1q_choice
+a,mono_soft,full,T01,68.808201773,68.808201773,XYZ,XYZ
+a,mono_soft,full,T02,44.0841298388,17.3027512531,XYZ,YZ
+a,mono_soft,full,T03,47.5795191917,20.2213875862,XYZ,Y
+c,mono_soft,full,mean_of_3_tools,53.4906169345,35.4441135374,,
+c,data_only,full,mean_of_3_tools,54.5819176325,35.8538313178,,
+c,ridge,full,mean_of_3_tools,53.5851209677,43.54000104,,
+c,extra_trees,full,mean_of_3_tools,28.8892168683,26.6894157024,,
+c,random_forest,full,mean_of_3_tools,16.5085338022,18.2703854063,,
+b,mono_soft,prefix25,T01,84.5885816086,84.5885816086,XYZ,XYZ
+b,mono_soft,prefix25,T02,49.2774785076,49.2774785076,XYZ,XYZ
+b,mono_soft,prefix25,T03,37.5789076772,32.4595694125,XYZ,YZ
+d,mono_soft,prefix25,mean_of_3_tools,57.1483225978,55.4418765096,,
+d,data_only,prefix25,mean_of_3_tools,58.2367706154,56.4124038292,,
+d,ridge,prefix25,mean_of_3_tools,56.1921211128,62.4102683609,,
+d,extra_trees,prefix25,mean_of_3_tools,18.1692913974,25.3981002532,,
+d,random_forest,prefix25,mean_of_3_tools,13.396629185,16.2451793188,,

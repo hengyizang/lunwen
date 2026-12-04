@@ -1,0 +1,23 @@
+{
+    "mach": 0.84,
+    "alpha": 3.0,
+    "altitude": 11430.0,
+    "upper_cst_0": 0.172359,
+    "upper_cst_1": 0.02644498,
+    "upper_cst_2": 0.24516568,
+    "upper_cst_3": 0.0402977,
+    "upper_cst_4": 0.17742377,
+    "upper_cst_5": 0.11308387,
+    "lower_cst_0": -0.172359,
+    "lower_cst_1": -0.02644498,
+    "lower_cst_2": -0.24516568,
+    "lower_cst_3": -0.0402977,
+    "lower_cst_4": -0.17742377,
+    "lower_cst_5": -0.11308387,
+    "span": 15.5,
+    "sweep": 30.0,
+    "dihedral": 0.0,
+    "twist": 0.0,
+    "tip_chord": 2.81,
+    "load_factor": 1.0
+}

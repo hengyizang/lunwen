@@ -1,0 +1,91 @@
+{
+  "raw_files": [
+    {
+      "file": "SunnySky_X2216_V3_KV950_11_X_4_5_Run001.csv",
+      "bytes": 398034,
+      "rows": 4941,
+      "sha256": "ea33fa02356a0c7597fb2e01a49e7b8111ab5f0d8877d4902c32179bf5d0eddf"
+    },
+    {
+      "file": "SunnySky_X2216_V3_KV950_11_X_7_Run001.csv",
+      "bytes": 397264,
+      "rows": 4933,
+      "sha256": "f8d2615ddd96c520c1ff5fd4023ea84e1e29d1cd165922632d6528313557d864"
+    },
+    {
+      "file": "SunnySky_X2216_V3_KV950_12_X_4_5_Run001.csv",
+      "bytes": 283368,
+      "rows": 3497,
+      "sha256": "aeb0980b3f223d48e654ed13e3d491d649759581c32e87a951bb33c445cc3b23"
+    },
+    {
+      "file": "SunnySky_X2216_V3_KV950_12_X_6_Run001.csv",
+      "bytes": 279819,
+      "rows": 3549,
+      "sha256": "13c302b9a755eff515c1dca34b19450551780b36e92cf597d41fbaeee8a0899b"
+    },
+    {
+      "file": "SunnySky_X2216_V3_KV950_12_X_8_Run001.csv",
+      "bytes": 290706,
+      "rows": 3704,
+      "sha256": "395653c31d51643faefbf65e870fc1a9b07dc6ae27363cb3bc0f901179840270"
+    },
+    {
+      "file": "SunnySky_X2216_V3_KV950_8_X_6_Run001.csv",
+      "bytes": 389812,
+      "rows": 4926,
+      "sha256": "2f7c32bdbc554e1d3a29e10b7895e32c87d581f7a2de1baa9ba939bfcf2e866a"
+    },
+    {
+      "file": "SunnySky_X2216_V3_KV950_8_x_4_Run001.csv",
+      "bytes": 388719,
+      "rows": 4917,
+      "sha256": "dee05fe9fd775e153a5465a608e7a01fe526e989c46988f2c99bd9ec1e439956"
+    },
+    {
+      "file": "SunnySky_X2216_V3_KV950_9_X_4_5_Run001.csv",
+      "bytes": 391283,
+      "rows": 4920,
+      "sha256": "5eaf41dcc82c06c91134c8dc8640ee1e4c75f76e94c06a88de8b5ac49f4e9803"
+    },
+    {
+      "file": "SunnySky_X2216_V3_KV950_9_X_6_Run001.csv",
+      "bytes": 392698,
+      "rows": 4922,
+      "sha256": "2f56da803dd6d697c0fcaa7a4cc491aac4331fc88f24894030989ab26eb244b1"
+    }
+  ],
+  "raw_rows_total": 40309,
+  "metric_rows": 18,
+  "prediction_rows": 630,
+  "best": {
+    "interior_PWM_power_w": {
+      "model": "GPR",
+      "n": "27",
+      "MAE": "5.02614840778124",
+      "RMSE": "7.00226086598907",
+      "R2": "0.981341893262769"
+    },
+    "interior_PWM_thrust_gf": {
+      "model": "GPR",
+      "n": "27",
+      "MAE": "19.9791627158099",
+      "RMSE": "24.3692860124843",
+      "R2": "0.991106741951446"
+    },
+    "LOPO_power_w": {
+      "model": "ExtraTrees",
+      "n": "45",
+      "MAE": "11.8488384777777",
+      "RMSE": "18.7825814992114",
+      "R2": "0.933102533573337"
+    },
+    "LOPO_thrust_gf": {
+      "model": "ExtraTrees",
+      "n": "45",
+      "MAE": "44.0964327777779",
+      "RMSE": "61.4590873908611",
+      "R2": "0.96901480633572"
+    }
+  }
+}

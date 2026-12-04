@@ -1,0 +1,11 @@
+candidate,domain_zh,decision,reason,official_url
+HVI biphasic composite,机械,include D176/P170,"12,002 full tensors and actual 3D-CNN test; preserve paper/code/H5 mismatch",https://doi.org/10.1038/s41467-026-76632-y
+Transonic Wing Aerostructural,机械,include D177/P171,"2471+3 cases; quantitative IID results, qualitative-only OOD",https://arxiv.org/abs/2610.36442
+PINO wall thermal v1.2,机械,include D178/P172,old paper plus substantive new package; small-N normalization fairness caveat,https://doi.org/10.5281/zenodo.23100380
+TiROD v3,机器人,include D179/P173,formal benchmark and full annotations; severe temporal-neighbor dependence documented,https://doi.org/10.1007/s10846-026-02430-9
+DCASE 2026 Task2,智能制造,include D180/P174,three official records and final blind challenge paper/results,https://dcase.community/challenge2026/task-first-shot-unsupervised-anomalous-sound-detection-for-machine-condition-monitoring-results
+Milling monitoring scheme,智能制造,include D181/P175 research artifact,real force/wear data and saved model evidence; no formal paper claimed,https://doi.org/10.17632/tczdvdhtvh.1
+KV950,机电一体化,correct D01,complete official package replaces earlier download-failure limitation,https://doi.org/10.17632/bp74p26g7w.1
+Synthetic furnace fusion,智能制造,defer,fully reproducible but entirely simulated and no published/accepted manuscript,https://doi.org/10.17632/9tm7c833vw.1
+DARRL / DC-servo / NMI benchmark,mixed,defer,public data but no qualifying paired actual AI benchmark found for this batch,
+RoboPRO,机器人,defer,papered scripted demonstrations and released Aloha teleoperation artifact still lack safe identity match,https://arxiv.org/abs/2611.26971

@@ -1,0 +1,11 @@
+task,train,val,test,eval,eval_adjacent_train_n,eval_adjacent_train_pct,eval_within2_train_n,eval_within2_train_pct,median_nearest_train_frame_gap,max_gap
+Domain1/High,731,91,92,183,176,96.175,183,100.0,1,2
+Domain1/Low,544,68,68,136,127,93.382,135,99.265,1.0,3
+Domain2/High,544,68,69,137,132,96.35,137,100.0,1,2
+Domain2/Low,500,62,64,126,121,96.032,126,100.0,1.0,2
+Domain3/High,639,79,81,160,156,97.5,160,100.0,1.0,2
+Domain3/Low,575,71,73,144,139,96.528,144,100.0,1.0,2
+Domain4/High,539,67,68,135,128,94.815,134,99.259,1,3
+Domain4/Low,513,64,65,129,126,97.674,128,99.225,1,3
+Domain5/High,412,51,52,103,97,94.175,102,99.029,1,3
+Domain5/Low,331,41,42,83,81,97.59,83,100.0,1,2

@@ -1,0 +1,41 @@
+Public datasets: links and download instructions
+Links checked on 2026-11-16. Public raw files are not redistributed in this release.
+The reproduce.py verify/quick/models/history commands use included derived tables.
+
+Three-machine milling dataset (Tobias Stiehl)
+  Official record: https://data.mendeley.com/datasets/zpxs87bjt8/3
+  DOI: https://doi.org/10.17632/zpxs87bjt8.3
+  Version: 3; published 2023-11-05; source license: CC BY 4.0.
+  Download Part1.zip, Part2.zip and Part3.zip from the record when rebuilding
+  source features or checking raw signals. Retain the ZIP files and filenames.
+  Part1 supplies M1/T1-T3, Part2 M2/T4-T6, and Part3 M3/T7-T9.
+  Source force channels: x/y/z, 25 kHz. The public cross-machine branch also
+  uses the documented common control channels.
+  Set MILLING_SOURCE_DIR to the directory containing these three ZIP files for
+  the target-processing scripts that accept external raw archives.
+  Associated article: https://doi.org/10.1016/j.dib.2023.109574
+
+HMoTP2024
+  Official record: https://data.mendeley.com/datasets/6j9gdnfffj/1
+  DOI: https://doi.org/10.17632/6j9gdnfffj.1
+  Version: 1; published 2024-02-16; source license: CC BY 4.0.
+  Contributors: Runqiong Wang, Qinghua Song, Yezhen Peng, Jing Qin,
+  Zhanqiang Liu and Zhaojun Liu.
+  Use the cutting-signal folders and corresponding tool-wear CSV files, retaining
+  the source structure CuttingSignalsT*/ and ToolWearT*.csv.
+  The included feature extractor expects force Fx/Fy/Fz, moment Mz, and three
+  vibration channels at 5 kHz. Set HMOTP2024_DATA_ROOT to the extracted root.
+  Associated article: https://doi.org/10.1016/j.rcim.2024.102723
+
+PHM Society 2010 milling challenge
+  Official page:
+  https://phmsociety.org/phm_competition/2010-phm-society-conference-data-challenge/
+  Download the labelled cutter sets c1, c4 and c6 using that page's source links.
+  Retain each cN/ directory, its cutting-signal CSV files and cN_wear.csv.
+  Input channels: Fx, Fy, Fz, vibration X/Y/Z and AE-RMS; 50 kHz.
+  Set PHM2010_DATA_ROOT to the directory containing c1/, c4/ and c6/.
+  Use the terms stated by the original provider. No CC license is inferred here.
+
+Cite the original dataset record and associated study when using its data.
+The feature extraction and transformation code, source record IDs and derived
+results in this archive document how those sources entered the analyses.

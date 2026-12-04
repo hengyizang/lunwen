@@ -1,0 +1,154 @@
+{
+  "preprocessing": {
+    "descriptors_per_channel": 18,
+    "window": "one entire cutting signal file",
+    "centering": "raw mean retained; statistics and FFT use centred signal",
+    "spectral_bands_Hz": [
+      [
+        0,
+        50
+      ],
+      [
+        50,
+        100
+      ],
+      [
+        100,
+        200
+      ],
+      [
+        200,
+        500
+      ],
+      [
+        500,
+        1000
+      ],
+      [
+        1000,
+        2000
+      ],
+      [
+        2000,
+        2500
+      ]
+    ],
+    "HMoTP_label": "supplied Mean column",
+    "PHM_label": "mean of three flute readings"
+  },
+  "predictor": {
+    "hidden": [
+      96,
+      96
+    ],
+    "activation": "SiLU",
+    "layer_normalization": true,
+    "dropout": 0.05,
+    "skip": "training-side RidgeCV, 17 log-spaced alphas from 1e-4 to 1e4"
+  },
+  "learned_rate": {
+    "input": [
+      "standardised x",
+      "t=cut_idx/100",
+      "standardised u"
+    ],
+    "excluded_input": "du/dt",
+    "hidden": [
+      32,
+      32
+    ],
+    "activation": "tanh",
+    "residual": "partial u / partial t - Gamma(x,t,u), holding x fixed",
+    "loss": "mean squared residual",
+    "rate_weights": [
+      0.5,
+      1.0
+    ],
+    "mono_weights": [
+      0.005,
+      0.02,
+      0.05
+    ],
+    "force_weight_ratio": 0.05
+  },
+  "fitting": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.0008,
+    "weight_decay": 0.001,
+    "gradient_clip": 5,
+    "max_epochs": 1800,
+    "warmup_epochs": 250,
+    "validation_every_epochs": 20,
+    "patience_epochs": 220,
+    "min_delta": 1e-06,
+    "seeds": [
+      20260709,
+      20260710,
+      20260711
+    ],
+    "historical_selection": "lowest validation MSE over candidates and seeds",
+    "component_selection": "source-selected coefficients fixed; report all seeds"
+  },
+  "validation": {
+    "split": "cut_idx mod 5 = 0",
+    "HMoTP_fit": 160,
+    "HMoTP_validation": 40,
+    "HMoTP_heldout": 100,
+    "loss_exclusion": "validation predictions and labels are absent from fitting losses and trajectory-pair construction",
+    "historical_auxiliary_statistics": "force_proxy standardisation uses all 200 source rows; post-fit PDE source residual scale also uses all source rows without labels",
+    "component_auxiliary_statistics": "fit-only force-proxy standardisation, threshold and label/feature scaling"
+  },
+  "pde_diagnostic": {
+    "source_scale": "median absolute source residual + 1e-12, original float32 residual",
+    "q": "1 / (1 + median absolute held-out residual / source scale)",
+    "tolerance_gate": "both mean and worst-tool R2 >= index-soft-control R2 - 0.02",
+    "predictive_margin": "mean or worst-tool gain >= 0.05, reported as separate flags",
+    "gate_interpretation": "descriptive thresholds; not a statistical non-inferiority test"
+  },
+  "replay": {
+    "hash": {
+      "status": "passed",
+      "files": 1207,
+      "bytes": 1027374190
+    },
+    "metrics": {
+      "status": "passed",
+      "fold_metrics_recomputed": 573,
+      "by_dataset": {
+        "German_source": 105,
+        "HMoTP_TaskA": 30,
+        "HMoTP_TaskA2": 45,
+        "HMoTP_classical": 54,
+        "PHM": 24,
+        "Stage23": 315
+      },
+      "max_RMSE_difference_um": 1.0658141036401503e-14,
+      "pde_gates_recomputed": 5,
+      "pde_tolerance_pass": 5,
+      "pde_predictive_margin_pass": 0,
+      "pde_residual_q_records_recomputed": 15,
+      "stage23_split_groups_checked": 15
+    },
+    "models": {
+      "status": "passed",
+      "device": "cuda",
+      "stage23_checkpoints": 315,
+      "current_checkpoints": 252,
+      "current_prediction_groups": 140,
+      "current_neural_comparison": "Replay each of three saved seeds and compare their average with the archived ensemble",
+      "current_max_abs_difference_um": 1.1368683772161603e-12,
+      "stage23_max_abs_difference_um": 0.0,
+      "comparison_tolerance_um": 0.001,
+      "retraining": false
+    },
+    "audit": {
+      "status": "passed",
+      "candidate_rows": 5040,
+      "decisions_replayed": 720,
+      "max_error_difference_um": 0.0,
+      "wear_used_only_after_selection_scores": true
+    },
+    "status": "passed",
+    "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:05:56) [MSC v.1942 64 bit (AMD64)]"
+  }
+}

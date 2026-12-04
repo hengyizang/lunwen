@@ -1,0 +1,11 @@
+﻿setting,regime,window,policy,mean_RMSE_um
+"Full audit, w = 5",full,5,C1q,35.4441135374
+"Full audit, w = 5",prefix25,5,C1q,55.4418765096
+"No smoothing, w = 1",full,1,C1q,36.9123203412
+"No smoothing, w = 1",prefix25,1,C1q,46.0694433969
+Remove local-drop term,full,5,remove_drop_fixed_weight,46.882785063
+Remove local-drop term,prefix25,5,remove_drop_fixed_weight,55.4418765096
+Remove rank-trend term,full,5,remove_rank_fixed_weight,35.4441135374
+Remove rank-trend term,prefix25,5,remove_rank_fixed_weight,55.4418765096
+Capability only,full,5,C1,53.4906169345
+Capability only,prefix25,5,C1,57.1483225978

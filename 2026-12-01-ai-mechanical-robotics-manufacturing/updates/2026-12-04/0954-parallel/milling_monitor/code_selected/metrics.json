@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "fold_metrics_recomputed": 573,
+  "by_dataset": {
+    "German_source": 105,
+    "HMoTP_TaskA": 30,
+    "HMoTP_TaskA2": 45,
+    "HMoTP_classical": 54,
+    "PHM": 24,
+    "Stage23": 315
+  },
+  "max_RMSE_difference_um": 1.0658141036401503e-14,
+  "pde_gates_recomputed": 5,
+  "pde_tolerance_pass": 5,
+  "pde_predictive_margin_pass": 0,
+  "pde_residual_q_records_recomputed": 15,
+  "stage23_split_groups_checked": 15
+}

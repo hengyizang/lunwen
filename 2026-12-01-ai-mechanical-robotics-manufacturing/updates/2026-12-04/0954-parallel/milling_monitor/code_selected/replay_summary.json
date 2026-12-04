@@ -1,0 +1,187 @@
+{
+  "quick": {
+    "mode": "quick",
+    "status": "passed",
+    "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:05:56) [MSC v.1942 64 bit (AMD64)]",
+    "jobs": [
+      {
+        "name": "original_metrics",
+        "exit_code": 0,
+        "seconds": 2.388
+      },
+      {
+        "name": "audit_components",
+        "exit_code": 0,
+        "seconds": 5.828
+      },
+      {
+        "name": "fixed_152",
+        "exit_code": 0,
+        "seconds": 10.117
+      },
+      {
+        "name": "expert_and_cost",
+        "exit_code": 0,
+        "seconds": 3.247
+      },
+      {
+        "name": "r10_diagnostics",
+        "exit_code": 0,
+        "seconds": 1.629
+      },
+      {
+        "name": "attribution",
+        "exit_code": 0,
+        "seconds": 1.036
+      },
+      {
+        "name": "controlled_replay",
+        "exit_code": 0,
+        "seconds": 30.841
+      },
+      {
+        "name": "public_cross_machine",
+        "exit_code": 0,
+        "seconds": 12.658
+      }
+    ],
+    "full_retraining": false,
+    "raw_public_data_required": false,
+    "tables_compared_to_archive": [
+      "diagnostics_r10\\expected\\r10_criterion_validation.csv",
+      "diagnostics_r10\\expected\\r10_original18_diagnostics.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\candidate_future_outcomes.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\confirmed_cny_outcomes_fixed_choices.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\confirmed_cny_summary.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\confirmed_cny_tool_summary.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\confirmed_cost_common_additions.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\confirmed_cost_global_inputs.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\confirmed_cost_grid.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\confirmed_cost_grid_summary.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\confirmed_cost_nominal.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\confirmed_cost_reranking.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\confirmed_cost_subsets.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\confirmed_cost_subset_summary.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\decisions_and_outcomes.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\descriptive_summary.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\individual_choice_summary.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\leave_one_out_summary.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\new_panel_profiles.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\new_panel_ratings.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\paired_tool_contrasts.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\panel_agreement.csv",
+      "workspace\\03_数据与复现\\同信息专家对照\\results\\tool_level_outcomes.csv",
+      "original\\workspace\\06_分析代码与阶段证据\\阶段32_复审问题修正与固定试采集_20261112\\results\\fixed_pilot_candidate_scores.csv",
+      "original\\workspace\\06_分析代码与阶段证据\\阶段32_复审问题修正与固定试采集_20261112\\results\\fixed_pilot_decisions.csv",
+      "original\\workspace\\06_分析代码与阶段证据\\阶段32_复审问题修正与固定试采集_20261112\\results\\fixed_pilot_ensemble_scores.csv",
+      "original\\workspace\\06_分析代码与阶段证据\\阶段32_复审问题修正与固定试采集_20261112\\results\\fixed_pilot_model_replay.csv",
+      "original\\workspace\\06_分析代码与阶段证据\\阶段32_复审问题修正与固定试采集_20261112\\results\\fixed_pilot_outcome_errors.csv",
+      "original\\workspace\\06_分析代码与阶段证据\\阶段32_复审问题修正与固定试采集_20261112\\results\\fixed_pilot_policy_scores.csv",
+      "original\\workspace\\06_分析代码与阶段证据\\阶段32_复审问题修正与固定试采集_20261112\\results\\fixed_pilot_summary.csv",
+      "original\\workspace\\06_分析代码与阶段证据\\阶段32_复审问题修正与固定试采集_20261112\\results\\fixed_pilot_tool_effects.csv"
+    ]
+  },
+  "models": {
+    "mode": "models",
+    "status": "passed",
+    "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:05:56) [MSC v.1942 64 bit (AMD64)]",
+    "jobs": [
+      {
+        "name": "saved_models",
+        "exit_code": 0,
+        "seconds": 46.727
+      }
+    ],
+    "full_retraining": false,
+    "raw_public_data_required": false
+  },
+  "history": {
+    "mode": "history",
+    "status": "passed",
+    "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:05:56) [MSC v.1942 64 bit (AMD64)]",
+    "jobs": [
+      {
+        "name": "coverage_complete",
+        "exit_code": 0,
+        "seconds": 51.628
+      },
+      {
+        "name": "coverage_uniform_half",
+        "exit_code": 0,
+        "seconds": 49.614
+      },
+      {
+        "name": "coverage_early_half",
+        "exit_code": 0,
+        "seconds": 49.452
+      },
+      {
+        "name": "robustness_complete",
+        "exit_code": 0,
+        "seconds": 34.706
+      },
+      {
+        "name": "robustness_r25_s1",
+        "exit_code": 0,
+        "seconds": 35.844
+      },
+      {
+        "name": "robustness_r50_s1",
+        "exit_code": 0,
+        "seconds": 36.254
+      },
+      {
+        "name": "robustness_r75_s1",
+        "exit_code": 0,
+        "seconds": 36.194
+      },
+      {
+        "name": "robustness_r25_s2",
+        "exit_code": 0,
+        "seconds": 35.857
+      },
+      {
+        "name": "robustness_r50_s2",
+        "exit_code": 0,
+        "seconds": 29.678
+      },
+      {
+        "name": "robustness_r75_s2",
+        "exit_code": 0,
+        "seconds": 38.057
+      },
+      {
+        "name": "robustness_r25_s3",
+        "exit_code": 0,
+        "seconds": 36.036
+      },
+      {
+        "name": "robustness_r50_s3",
+        "exit_code": 0,
+        "seconds": 35.832
+      },
+      {
+        "name": "robustness_r75_s3",
+        "exit_code": 0,
+        "seconds": 38.132
+      },
+      {
+        "name": "robustness_quant_1N",
+        "exit_code": 0,
+        "seconds": 36.388
+      },
+      {
+        "name": "robustness_quant_5N",
+        "exit_code": 0,
+        "seconds": 35.774
+      },
+      {
+        "name": "robustness_quant_10N",
+        "exit_code": 0,
+        "seconds": 34.936
+      }
+    ],
+    "full_retraining": false,
+    "raw_public_data_required": false
+  }
+}

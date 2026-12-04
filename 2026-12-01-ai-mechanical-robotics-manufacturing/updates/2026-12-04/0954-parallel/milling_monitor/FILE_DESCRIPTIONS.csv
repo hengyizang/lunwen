@@ -1,0 +1,24 @@
+﻿filename,bytes,description
+01_Data.zip.001,500000000,Byte volume 1 of 13 of 01_Data.zip. Keep all volumes of this archive together and restore with MERGE_PARTS.ps1 before extracting the ZIP. Internal file descriptions are included in the restored archive.
+01_Data.zip.002,500000000,Byte volume 2 of 13 of 01_Data.zip. Keep all volumes of this archive together and restore with MERGE_PARTS.ps1 before extracting the ZIP. Internal file descriptions are included in the restored archive.
+01_Data.zip.003,500000000,Byte volume 3 of 13 of 01_Data.zip. Keep all volumes of this archive together and restore with MERGE_PARTS.ps1 before extracting the ZIP. Internal file descriptions are included in the restored archive.
+01_Data.zip.004,500000000,Byte volume 4 of 13 of 01_Data.zip. Keep all volumes of this archive together and restore with MERGE_PARTS.ps1 before extracting the ZIP. Internal file descriptions are included in the restored archive.
+01_Data.zip.005,500000000,Byte volume 5 of 13 of 01_Data.zip. Keep all volumes of this archive together and restore with MERGE_PARTS.ps1 before extracting the ZIP. Internal file descriptions are included in the restored archive.
+01_Data.zip.006,500000000,Byte volume 6 of 13 of 01_Data.zip. Keep all volumes of this archive together and restore with MERGE_PARTS.ps1 before extracting the ZIP. Internal file descriptions are included in the restored archive.
+01_Data.zip.007,500000000,Byte volume 7 of 13 of 01_Data.zip. Keep all volumes of this archive together and restore with MERGE_PARTS.ps1 before extracting the ZIP. Internal file descriptions are included in the restored archive.
+01_Data.zip.008,500000000,Byte volume 8 of 13 of 01_Data.zip. Keep all volumes of this archive together and restore with MERGE_PARTS.ps1 before extracting the ZIP. Internal file descriptions are included in the restored archive.
+01_Data.zip.009,500000000,Byte volume 9 of 13 of 01_Data.zip. Keep all volumes of this archive together and restore with MERGE_PARTS.ps1 before extracting the ZIP. Internal file descriptions are included in the restored archive.
+01_Data.zip.010,500000000,Byte volume 10 of 13 of 01_Data.zip. Keep all volumes of this archive together and restore with MERGE_PARTS.ps1 before extracting the ZIP. Internal file descriptions are included in the restored archive.
+01_Data.zip.011,500000000,Byte volume 11 of 13 of 01_Data.zip. Keep all volumes of this archive together and restore with MERGE_PARTS.ps1 before extracting the ZIP. Internal file descriptions are included in the restored archive.
+01_Data.zip.012,500000000,Byte volume 12 of 13 of 01_Data.zip. Keep all volumes of this archive together and restore with MERGE_PARTS.ps1 before extracting the ZIP. Internal file descriptions are included in the restored archive.
+01_Data.zip.013,40594869,Byte volume 13 of 13 of 01_Data.zip. Keep all volumes of this archive together and restore with MERGE_PARTS.ps1 before extracting the ZIP. Internal file descriptions are included in the restored archive.
+02_Code_and_results.zip.001,500000000,Byte volume 1 of 3 of 02_Code_and_results.zip. Keep all volumes of this archive together and restore with MERGE_PARTS.ps1 before extracting the ZIP. Internal file descriptions are included in the restored archive.
+02_Code_and_results.zip.002,500000000,Byte volume 2 of 3 of 02_Code_and_results.zip. Keep all volumes of this archive together and restore with MERGE_PARTS.ps1 before extracting the ZIP. Internal file descriptions are included in the restored archive.
+02_Code_and_results.zip.003,329449257,Byte volume 3 of 3 of 02_Code_and_results.zip. Keep all volumes of this archive together and restore with MERGE_PARTS.ps1 before extracting the ZIP. Internal file descriptions are included in the restored archive.
+parts_manifest.json,3767,"Volume order, byte sizes and SHA-256 checksums for every volume and the two original ZIP archives."
+MERGE_PARTS.ps1,3691,"Windows PowerShell utility that verifies all volumes, restores the two original ZIPs and checks the restored archive hashes."
+Merge_Windows.cmd,186,Windows launcher for MERGE_PARTS.ps1; restored ZIPs are written to the RESTORED subdirectory.
+PUBLIC_DATA_LINKS.txt,2424,Original public-dataset links and versions.
+README_SPLIT.txt,2073,Instructions for transferring and restoring the byte-split archives.
+FILE_DESCRIPTIONS.csv,4504,Descriptions and sizes of the files in this transfer set.
+SHA256SUMS.txt,1881,SHA-256 checksums of every other file in this directory.

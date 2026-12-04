@@ -1,0 +1,4 @@
+﻿channel,unit,fs_Hz,sensor_reference,file_column,time_axis
+Fx,N,25000,Kistler 9257B,0,t_s
+Fy,N,25000,Kistler 9257B,1,t_s
+Fz,N,25000,Kistler 9257B,2,t_s
