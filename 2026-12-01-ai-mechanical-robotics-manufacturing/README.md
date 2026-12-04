@@ -1,8 +1,10 @@
 # AI × 机械、机器人、机电一体化与智能制造
 
-**核心清单含 192 个数据集，文献表含 191 条研究记录。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
+**核心清单含 198 个数据集，文献表含 194 条研究记录。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
 
-最新增量：[12 月 4 日 13:39 五项并行增量、Humanoid执行性、ORNL WAAM、LaplaceDiag、SeeingTouch与螺旋桨代理](updates/2026-12-04/1339-parallel/)。
+最新增量：[12 月 4 日 14:58 六项数据、BWB v3实质纠错、RPM-GPT、TacFiLM与L-PBF独立试件评估](updates/2026-12-04/1458-parallel/)。
+
+上一轮：[12 月 4 日 13:39 五项并行增量、Humanoid执行性、ORNL WAAM、LaplaceDiag、SeeingTouch与螺旋桨代理](updates/2026-12-04/1339-parallel/)。
 
 上一轮：[12 月 4 日 12:19 六项并行增量、轴承迁移、BLDC、ShapeGen3DCP、RedPhys、cryo-FIB与WET-OP](updates/2026-12-04/1219-parallel/)。
 
@@ -52,10 +54,10 @@
 
 | 方向 | 核心数据集 | 示例及所测问题 |
 |---|---:|---|
-| AI × 机械 | 41 | [OLBC](updates/2026-12-04/0524-parallel/olbc/) 固定18个复杂边界FEM数据集和156,672个完整realization；RIGNO learned extension平均误差30.6%→11.0%，但跨几何结果含目标域微调。 |
-| AI × 机器人 | 66 | [RCT](updates/2026-12-04/0557-parallel/rct/) 的frame-random触觉检索80.01%在sequence-disjoint下只有62.33%，K=20未见材料为25.13±6.14%；独立单位是press/material。 |
-| AI × 机电一体化 | 36 | [DUDU-BLDC 1.5](updates/2026-12-03/2006-parallel/dudu_bldc_15/) 按recording分组约0.76 BAcc，但motor-held-out降至0.500/0.554；电气故障和电机身份混杂没有隐藏。 |
-| AI × 智能制造 | 44 | [InspecSafe‑V1](updates/2026-12-04/0557-parallel/inspecsafe/) 覆盖41台真实巡检机器人；15个VLM在1,250帧上评测，但point/robot/site级train-test互斥未证实。 |
+| AI × 机械 | 46 | [BWB v3](updates/2026-12-04/1458-parallel/bwb_equal_budget/) 以111个run比较八策略；TuRBO领先AL-R 5.3km，但RANS只复核五个事后冠军，且没有飞行实验。 |
+| AI × 机器人 | 69 | [TacFiLM](updates/2026-12-04/1458-parallel/tacfilm/) 固定348 episodes；论文1020次实机rollout可核，但公开val不是部署test且论文训练口径仍写320 demos。 |
+| AI × 机电一体化 | 37 | [DUDU-BLDC 1.5](updates/2026-12-03/2006-parallel/dudu_bldc_15/) 按recording分组约0.76 BAcc，但motor-held-out降至0.500/0.554；电气故障和电机身份混杂没有隐藏。 |
+| AI × 智能制造 | 46 | [L-PBF NoCTUS](updates/2026-12-04/1458-parallel/lpbf_noctus/) 的开发val有相邻层相关性，但最终1590层来自12个独立物理试件。 |
 
 **如何使用。** 在主清单筛选 `domain_zh`，按 `data_origin_zh` 区分实测与仿真。最后四列说明模型、实验证据、证据类型与出处。`included_directory` 指向已归档表格；对只收录索引或论文评测结果的条目，完整图像、视频和信号从发布方获取。公开访问条件和许可逐项列出。数据及文章沿用各自的引用要求。
 

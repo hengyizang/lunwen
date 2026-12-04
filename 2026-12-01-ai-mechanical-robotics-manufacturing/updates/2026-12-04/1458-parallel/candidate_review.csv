@@ -1,0 +1,11 @@
+candidate,direction,decision,reason,official_entry
+FINEST,机器人,defer,7500轨迹与仿真/实机实验完整，但作者项目页Dataset仍为Coming soon；无下载、许可、版本和固定split,https://arxiv.org/abs/2612.04960v1
+RoboChrono,机器人,defer,公开答案且无隐藏test；下一动作视觉消融仅降0.7pp，动作顺序先验明显，媒体本体也缺逐文件哈希,https://arxiv.org/abs/2609.36605v1
+EgoProof,机器人,defer,约75.7GB已开放但HF元数据无数据许可，三源视频再分发权未说明；公开答案还带污染风险,https://arxiv.org/abs/2612.04816v1
+CADAgentBench,机械,defer,200任务/11 agents但项目页Paper/Code/Tasks均Coming soon，无数据版本和许可,https://arxiv.org/abs/2612.06015v1
+Wind2Damage,机械,defer,event-held-out设计较好，但H3-L7 joined table和处理代码未公开，代码仅upon request,https://arxiv.org/abs/2612.06178v1
+Neural energy pumping-damping,机电一体化,defer,只有代码入口，无官方数据许可、冻结模型和硬件实验数据,https://arxiv.org/abs/2612.03669v1
+TDL bearing diagnosis,机电一体化,exclude,20 recordings切成18720重叠窗口并在同recording内做时间拆分；原始数据不可下载,https://doi.org/10.3390/asi9120262
+AnoPrune,智能制造,defer,有MMAD实测但代码未开放、MMAD未钉版本且多源许可异质,https://arxiv.org/abs/2612.05432v1
+OWA-LAD,智能制造,defer,代码只承诺开放；VID-AD视频帧未说明对象/会话隔离，近重复泄漏风险,https://arxiv.org/abs/2612.04956v1
+MAPF warehouse artifact v1.0.0,智能制造,defer,清单哈希通过但重复key成本/plan冲突；未逐条验解，缺.map/.scen和冻结BKS，上游要求等v1.1.0,https://doi.org/10.5281/zenodo.24815737

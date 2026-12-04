@@ -1136,3 +1136,27 @@ v3实验包公开59条MCC5-THU source recordings、32条Ottawa target recordings
 Mendeley v1包含18个实体设计、43几何、稳态/瞬态CFD和POD/Gaussian-process冻结结果。38-case稳态与10-case瞬态LOGO可核；六个实体对照B2误差为2.7%、10.0%、12.2%、−1.4%、−1.4%、−11.8%，仅3/6落在2U95。case004只对冻结瞬态目标盲开，同几何稳态输入已见；case037–040虽标test也参加稳态LOGO。根README还与官方manifest的大小/哈希不一致。当前无公开支撑论文或DOI，故只新增数据工件。
 
 数据v1 2026-12-01 · [数据](https://doi.org/10.17632/txmgvhbxhs.1) · [代表原件](../updates/2026-12-04/1339-parallel/propeller_arm_surrogate/)
+
+## P192/D200 · BWB v3：受控实验推翻旧版三项过强主张
+
+八策略共享9,800设计pool后各有287次预算；独立比较单位是run/seed。TuRBO为396.8±4.4km（20 runs），AL-R为391.5±6.6km，差5.3km、bootstrap 95% CI [2.2,8.8]；原主动学习385.0±10.4与无代理adaptive local 386.1±6.3不可区分。v3因此明确撤回旧版关于surrogate独立贡献、clamp效果和交叉求解器“验证”的表述。3.5mm Euler用20设计拟合、12设计留出，五个RANS冠军排序相同；但RANS仍是事后选择的一致性检查，没有飞行/实物验证。
+
+数据v1 2026-09-22、v2 11-17、v3 12-04 · [记录](https://doi.org/10.5281/zenodo.24769863) · [代表数据](../updates/2026-12-04/1458-parallel/bwb_equal_budget/)
+
+## P193/D201–D203 · RPM-GPT：显式方程可读，但三种泛化不能混为一谈
+
+78个训练corpus内程序×135配置×5次初始化得到664/675首名结构，这不是未见program family。34条频响曲线的约60:20:20划分发生在同curve/specimen内；模量四组优于训练中位数，extensional loss却四组都更差。现场实验在CCS1/CCS2拟合和选择，VW1/VW2完全留出；上部P波gamma-ray proxy使跨训练井R² .055→.594，下部S波test-well相关.943/.930，但middle-zone S波R²约−1.17至−1.07。独立现场重复只有2口测试井，不是7,750个相关深度点；论文未给代码/权重。
+
+旧数据2022–2024、新论文2026-12-03 · [论文](https://arxiv.org/abs/2612.05964v1) · [实验数据](https://doi.org/10.5281/zenodo.14182650) · [清洗原件](../updates/2026-12-04/1458-parallel/rpm_gpt/)
+
+## P194/D204 · TacFiLM：实机收益明确，公开数据不是论文test
+
+1020次真实机器人rollout中，TacFiLM的ID平均成功率86.67%，对比OpenVLA-OFT/TactileConcat/Cross-Attn为58.10/64.76/48.00%；OOD为86.67%，对比54.67/73.33/49.33%。2026-12-03 UTC固定数据快照为四任务348 episodes（279/69），而终稿写每任务80示范、合计320；无法证明当前包与训练集逐条相同。公开val共享硬件、场景和固定指令，也不是480 ID/300 OOD/240 ablation部署轨迹。
+
+论文2026-09-11、数据2026-12-03 UTC · [论文](https://doi.org/10.1007/978-3-032-37092-1_2) · [数据](https://huggingface.co/datasets/cmori7/TacFiLM-dataset/tree/d2c3c630818e96f5a63d4120814348cf74ec8208) · [固定库存](../updates/2026-12-04/1458-parallel/tacfilm/)
+
+## D205 · L-PBF：相邻层开发泄漏与独立试件终评同时成立
+
+NoCTUS CNN、SVM和RF工件含已执行notebook、冻结模型、预测和校准。开发集6个试件/690层按层80:20拆分，相邻层跨分区会使val乐观；最终1,590层来自另12个物理试件，独立性显著更强。CNN-BCE最终accuracy 99.47%、balanced accuracy 87.71%、macro-F1 91.38%、mIoU 85.22%、ROC-AUC 99.23%，a90/95为432.9µm。Zenodo未给可核关联文章DOI，故只建数据/软件记录。
+
+数据2026-12-04 · [官方工件](https://doi.org/10.5281/zenodo.24811619) · [审计](../updates/2026-12-04/1458-parallel/lpbf_noctus/)

@@ -1,0 +1,2138 @@
+[
+  {
+    "type": "directory",
+    "oid": "d0c7e5bf8fbd232be81f840e9fd90447ce3ec2aa",
+    "size": 0,
+    "path": "circle_l_peg_insert",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "e0bbdf2c760f1b4ec563679ff34345cf41fcdcc9",
+    "size": 0,
+    "path": "circle_l_peg_insert/1.0.0",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "2fe4d7ebb249829412b7b24a05028b5595934a7a",
+    "size": 0,
+    "path": "circle_m_peg_insert",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "d6aedf9ce6465089914e3600401207645d96de98",
+    "size": 0,
+    "path": "circle_m_peg_insert/1.0.0",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "a10047aa275c3571c99e4a9c11f9a40e5d5bac2a",
+    "size": 0,
+    "path": "open_drawer",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "58dad4ab14c4cfea14e3332b107287d21b15a998",
+    "size": 0,
+    "path": "open_drawer/1.0.0",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "95d686b693a180cb8ce44380b1dd786b3ce42adf",
+    "size": 0,
+    "path": "usb_cable_plug",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    }
+  },
+  {
+    "type": "directory",
+    "oid": "b3a8d5d295efa329e05f577064d243a4cdbc5262",
+    "size": 0,
+    "path": "usb_cable_plug/1.0.0",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "523404ae14a631cc84b3e37f88429e267e231d33",
+    "size": 12604,
+    "path": ".gitattributes",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "eb277b9717e81c3c028887ba6f4bcbcd195b627a",
+    "size": 5394,
+    "path": "README.md",
+    "lastCommit": {
+      "id": "d2c3c630818e96f5a63d4120814348cf74ec8208",
+      "title": "Update pretty_name to TacFiLM Dataset",
+      "date": "2026-12-03T20:50:27.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "475cc91661b0fcde0194b4d3c9217d124b168b86",
+    "size": 127669292,
+    "lfs": {
+      "oid": "e564b47c7fdd7657e45daca1ff40d675b2b5d57b9a4cd9fbbab1f9f657b48395",
+      "size": 127669292,
+      "pointerSize": 134
+    },
+    "xetHash": "e2abe41ce51b2d98e58f20adcdb62e4ae2b6049075451b0435bcb8bf83c0946d",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-train.tfrecord-00000-of-00016",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "1edcb1eb628b6b32024121faf4a907bda5bdeff9",
+    "size": 128005612,
+    "lfs": {
+      "oid": "63e664fbc112fb299efd13ab68779a930e1f84c8fe6d01e097bfc5c817a279b2",
+      "size": 128005612,
+      "pointerSize": 134
+    },
+    "xetHash": "79a03b9b4bc1d7a2c237ec9bd8ad873a8eaf516722bda0933f8db72c98f6269f",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-train.tfrecord-00001-of-00016",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "c8d65a4ff5546dc74b6c23a697bae0384e7e1f9b",
+    "size": 127740703,
+    "lfs": {
+      "oid": "56b10b25febd3dc8f73e119be134267f814d63bcc64939d0b8d6610a99ed5e5c",
+      "size": 127740703,
+      "pointerSize": 134
+    },
+    "xetHash": "4c7c67e5bd7176eb14f9747ef86a0ba3c4b383c2b6a5d486a3563b912db442a0",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-train.tfrecord-00002-of-00016",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "781d36dfc9d40c9c8885f877ed65685460dd9e0c",
+    "size": 137841558,
+    "lfs": {
+      "oid": "594bcad789c49791c1c5a851314b7c905d27b216eb7e61ba8ff799424d30dcb6",
+      "size": 137841558,
+      "pointerSize": 134
+    },
+    "xetHash": "bb78205e870c9e49bfa711fdd0db47494cd20e38271e27195cbf471b02eb3912",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-train.tfrecord-00003-of-00016",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "9270897829b25e3e06bcf7ecc913a9c5a4643607",
+    "size": 127381551,
+    "lfs": {
+      "oid": "ce1c2873a8f34b10bbbedf4c3dca7dda05bdd0b4e5859ad9137aae51e7f4a2b5",
+      "size": 127381551,
+      "pointerSize": 134
+    },
+    "xetHash": "89b2800f385121158a116b5f9acf52db3c9233e3a132246be9da1f86e4313ef4",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-train.tfrecord-00004-of-00016",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "393b60bd5f531d37ee1b60cec9332b93564406f5",
+    "size": 130554013,
+    "lfs": {
+      "oid": "1cecefc20e92205ffee59e8d45a1ce7d10ed7c44329e5922530d53f514b3ea9a",
+      "size": 130554013,
+      "pointerSize": 134
+    },
+    "xetHash": "5206ec1162cf77b64fb740ada827b5326efb5f5732e21aa291d5c84b35e5018a",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-train.tfrecord-00005-of-00016",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "50469762f51b9ae4566580ae28b7e0f6f276fe69",
+    "size": 128778841,
+    "lfs": {
+      "oid": "1bec4569318bf1abe9a0f2f83c4d49b20bfb4a632224a44ff355184aa2895481",
+      "size": 128778841,
+      "pointerSize": 134
+    },
+    "xetHash": "85e043204f989a741df129bd1a643180027e8a1c0058f9f185c2ecad45c87a9f",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-train.tfrecord-00006-of-00016",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "3e83eb812190a7f2353eeb662fdfbda9ecb26ab3",
+    "size": 126788929,
+    "lfs": {
+      "oid": "8cf3337dc552779091b9663d922f41567a096ca5596e24efaf1209dffa277040",
+      "size": 126788929,
+      "pointerSize": 134
+    },
+    "xetHash": "8fa564202d30049a1fcd13e2a9e068884c04ed9e83aae9700b3418eaf1a7495c",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-train.tfrecord-00007-of-00016",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "2c3738679203f0060b438f8923d9c6f37c5ad14c",
+    "size": 154731714,
+    "lfs": {
+      "oid": "143d45cec4742a915737870a83ea5f2e3a7066f5b62f63a47bca24f936991806",
+      "size": 154731714,
+      "pointerSize": 134
+    },
+    "xetHash": "8206aa9b8633431b0413389307a9131d4cac37649856e3032c366d6c8ab3e4be",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-train.tfrecord-00008-of-00016",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "ff7567471ba3cff00f77c3f778335450a0dc18d8",
+    "size": 134738007,
+    "lfs": {
+      "oid": "235895b6d1cb32e72ce1313162a067d5941d6cc2385c35e854b83092486a51c1",
+      "size": 134738007,
+      "pointerSize": 134
+    },
+    "xetHash": "3b9fbf6960dc6abbcd15cdc8005bdf012f59ec5efcceffa65489ccd21e057575",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-train.tfrecord-00009-of-00016",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "0dc21833e1ec7d7fb9f161dad906d4ac1379ff7d",
+    "size": 130901793,
+    "lfs": {
+      "oid": "455e404572ef5c28c48f951ffd64a1fbdcd8dc98a064ca262ccd2357478002b1",
+      "size": 130901793,
+      "pointerSize": 134
+    },
+    "xetHash": "58d24c25c92dbbad9a703cbd0a7417e6155168cbf7a83c0c3996e127afb16557",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-train.tfrecord-00010-of-00016",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "d4c9bccf07692f93b05787875f20ed9eb333a0d0",
+    "size": 136125841,
+    "lfs": {
+      "oid": "bea3f72249ddcf032c2ba57d736ecd3843f869ab12a03dad79fbf890d18e5943",
+      "size": 136125841,
+      "pointerSize": 134
+    },
+    "xetHash": "28b21333bed37780784dba2c6b4d018ec37d65afd157eb6bf104838c1ea6c2e9",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-train.tfrecord-00011-of-00016",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "d98d8b5e76dca932be2cde4d6b5f1672ec414cf1",
+    "size": 129836149,
+    "lfs": {
+      "oid": "388e6b3ffd49ee4ed6a9541b1f85cc41898b15b21b5ac498daab0fcf52da4539",
+      "size": 129836149,
+      "pointerSize": 134
+    },
+    "xetHash": "831106364711a7f4a8815f2c6ec40a3558bebbe004c8b8f96b1ceac70a1e7bfa",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-train.tfrecord-00012-of-00016",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "e859cca355cd1bdcf0de67b061cd1261cff0528d",
+    "size": 132729146,
+    "lfs": {
+      "oid": "1fbd6478d3801caa6b8e65ac4ee6d89ce7770a266c764958b499a0cdc3114197",
+      "size": 132729146,
+      "pointerSize": 134
+    },
+    "xetHash": "f917519b7c0aa8e10b6b467a6e61c52e3ece0eca284ef60e9190cd3a53868ef8",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-train.tfrecord-00013-of-00016",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "a47fe84e1447d86fc06a0143806e27ac0920a667",
+    "size": 132916248,
+    "lfs": {
+      "oid": "8fd27e252f55102e308a8edde8a6156e6e597fb0e29d0e19e7dd2314ec08e2a7",
+      "size": 132916248,
+      "pointerSize": 134
+    },
+    "xetHash": "2351d37eb3bf41d40d5ef5985a92369362082c6d0d77dcf7d1a3f3567b180221",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-train.tfrecord-00014-of-00016",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "f4a732b51a9ff50aa06d5c9afb013e136ed34a90",
+    "size": 122147647,
+    "lfs": {
+      "oid": "ab1ce96628be691e309aec49e9fbf1d86744d464560ca095ad40787fc101df65",
+      "size": 122147647,
+      "pointerSize": 134
+    },
+    "xetHash": "387c1d20fc22152bb5c4261343b9f9458ff7fd559172384310ed3284f78d42b8",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-train.tfrecord-00015-of-00016",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "1562b04e9eb8e027c64695627199f609e879a3ec",
+    "size": 118257581,
+    "lfs": {
+      "oid": "c00f1f1c2ed32c71afaee52e911f169b4af8ee5ed0aafab8d0cd15fe982e8be5",
+      "size": 118257581,
+      "pointerSize": 134
+    },
+    "xetHash": "d0b253f5a01b97d0095bc2c6c5d7d90fc4493cfff596db5174f7428424645c59",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-val.tfrecord-00000-of-00004",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "ec679b03887addd334cb6e00001f027dfe598430",
+    "size": 118855272,
+    "lfs": {
+      "oid": "54b2394df8cf632c50909e2ee4396565b86344d352f3b8ab2982595afd56e1f1",
+      "size": 118855272,
+      "pointerSize": 134
+    },
+    "xetHash": "e62515ced9bd59ebef1ca0855a79bada7626d3d83aecd1f9f728e5e80b48b74c",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-val.tfrecord-00001-of-00004",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "bbf1944f2b765bf3de4fd314e4f87d536115b2e4",
+    "size": 148496892,
+    "lfs": {
+      "oid": "4b35682cc1383ea62bdbc7101327657abb47e609361d80912843c72f2e81936f",
+      "size": 148496892,
+      "pointerSize": 134
+    },
+    "xetHash": "579d7a561710aa2713f4b8398dc72998462f88356d74e8ec22203d8d16824eab",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-val.tfrecord-00002-of-00004",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "5ccb0e7281f0cf3d1bf62af155b6d4bb6fdf35b1",
+    "size": 126928662,
+    "lfs": {
+      "oid": "a1c87832d8bbdec701979dc35276527411e0cfdfb8b2ba1c49fdafee1ec21b52",
+      "size": 126928662,
+      "pointerSize": 134
+    },
+    "xetHash": "fa865ed7850265513dd43f8d0b8a8a051c7c5adfef711c031abf0cd8ea1332ee",
+    "path": "circle_l_peg_insert/1.0.0/circle_l_peg_insert-val.tfrecord-00003-of-00004",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "d3847ea17aed26b7888183c97ec39bd35aa6825d",
+    "size": 1152,
+    "path": "circle_l_peg_insert/1.0.0/dataset_info.json",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "2d5056cc022040a37a633c755a37dca961d6ceaf",
+    "size": 10297,
+    "path": "circle_l_peg_insert/1.0.0/features.json",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "80fcba2e417bcf3b3f4e481cf2cc10715005ec84",
+    "size": 64420745,
+    "lfs": {
+      "oid": "f7d708e8e78275dd777edfa4a12b6d6bb25e9772bd1b4550b7808840396f8929",
+      "size": 64420745,
+      "pointerSize": 133
+    },
+    "xetHash": "d771dac0c737d230178d363adda9d63ca490b1630c43fbb27aea296c3efb2543",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-train.tfrecord-00000-of-00016",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "769e97e95f69f5ed4b9429f05151fd0bec22ccd4",
+    "size": 71168936,
+    "lfs": {
+      "oid": "0e39c66f1668c390dd9f0978fd1255721c2e94e2f07a8d3b91fbbb0e7079802d",
+      "size": 71168936,
+      "pointerSize": 133
+    },
+    "xetHash": "9391e1ab8a3ffcaa93cb96d4e794f6b6e0847c07d5da30bb91bd60de164370ce",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-train.tfrecord-00001-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "c55d97f526dc92f2d465b3d62012803f641f214e",
+    "size": 89309186,
+    "lfs": {
+      "oid": "6c093f90a4df8eecb952433cf8d2943bd0e6afaed7ac882469edc30c16b0c929",
+      "size": 89309186,
+      "pointerSize": 133
+    },
+    "xetHash": "31f05fba9db4f0980dba0c276a51239a29fe506407c2a7f8638d3fa143a6f085",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-train.tfrecord-00002-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "a079513a8ee105776c854c8046df866f90d04542",
+    "size": 68057974,
+    "lfs": {
+      "oid": "9072c82875ae3bb8d177b608c60c9140063b8da82921e584ef6c543c053b89ae",
+      "size": 68057974,
+      "pointerSize": 133
+    },
+    "xetHash": "c5deb70099fa130d37286779181b07b151f5fc17d6b0de30212e16fb89045b02",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-train.tfrecord-00003-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "f89501d156887fdaa28ecbec733924e1bac1e574",
+    "size": 57274715,
+    "lfs": {
+      "oid": "efe4b3043d5a2c32a6cb3a7375c859cd3fbff69cb555aa08002fc4ec89d88808",
+      "size": 57274715,
+      "pointerSize": 133
+    },
+    "xetHash": "1d8a10d6ea3a4630fe664d92001fe2bb147b8325317a3bac492f09381dae6fbc",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-train.tfrecord-00004-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "066437e3c3c37dbbc7e7415f6387b283d6cb801d",
+    "size": 79381667,
+    "lfs": {
+      "oid": "eb871c83c8c302c2d7d8822b426cc2eaf8335cfe6715e476f98440b8d08f5ff4",
+      "size": 79381667,
+      "pointerSize": 133
+    },
+    "xetHash": "f61b76a93340fcd79d3ca48457b98c9ef4e69f74051c35e982a8e10322ecbd8b",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-train.tfrecord-00005-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "49d96c89a6d6942932565ae5978ac168a03993bd",
+    "size": 74722019,
+    "lfs": {
+      "oid": "25c90a6b4927f3b6d5293f00e587088e84a815b1c15b28fa0c0d7899d527d6fa",
+      "size": 74722019,
+      "pointerSize": 133
+    },
+    "xetHash": "0c0ce10c6c06c5282dc34b9cf5304d200c0d4d90003debd3de0e6ca8b5cc0d26",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-train.tfrecord-00006-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "aae9cc6e0d70860e7e95480b6f3e1f08904a411c",
+    "size": 82154902,
+    "lfs": {
+      "oid": "1b96a377a7e1eb1719bf20a1cb0e46edee929c2ec70f61092e805938e2b8756c",
+      "size": 82154902,
+      "pointerSize": 133
+    },
+    "xetHash": "e8b7c2175f50c0aa1af98b9b47772380e95a12e4c3c10ff2969c2bbae72588e5",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-train.tfrecord-00007-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "3030166ff414f36f0fd9be4eb01d30c5e0b457b3",
+    "size": 73377938,
+    "lfs": {
+      "oid": "b52c3bc11ffc03f1f313fe393ff56b6b236a4abd76e8e2c2038d903618ed6948",
+      "size": 73377938,
+      "pointerSize": 133
+    },
+    "xetHash": "d22ef9732cd9dc984a89c5e0acd906839e2072bd995533e7c734c238e4aa3ff6",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-train.tfrecord-00008-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "167b06365086870b2d1703822a4405c12a5eb6b9",
+    "size": 71880360,
+    "lfs": {
+      "oid": "aa9db15caaf3d37477c32b2ed03d9bfa09b250544aa410ef20a9d919d20efc60",
+      "size": 71880360,
+      "pointerSize": 133
+    },
+    "xetHash": "8319f4f3ec1d1e306acb214f691bae763a1535dfeb138ee001a08d23a06ccd7d",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-train.tfrecord-00009-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "416370e3add98a92b06f835028bf008b0fa19625",
+    "size": 69326816,
+    "lfs": {
+      "oid": "7197f75595e7eb8843ce257b04e5c57b247b1d699238e7a2f53fe3e6097e0b49",
+      "size": 69326816,
+      "pointerSize": 133
+    },
+    "xetHash": "c93bdbce21d570d4628382a5137c1a2cb85b7261f0b1e6ad45ef0409de9fdfd0",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-train.tfrecord-00010-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "c4541bea2c918f0429490f77278269a0c6d793d0",
+    "size": 64613399,
+    "lfs": {
+      "oid": "67286f73f22b22332f87d36acfcbfd75bc3da8f4abf40cf11e1864ab07da39a5",
+      "size": 64613399,
+      "pointerSize": 133
+    },
+    "xetHash": "806874dd120104f9ab61bfb2856286ae6bb19b1361b4ab1b22503319d852f3c0",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-train.tfrecord-00011-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "c13cbc80901d926cb520d73d02199a94e769ae76",
+    "size": 76615174,
+    "lfs": {
+      "oid": "bbaafaf1bb1d162bd4c310ba22444929bd319fc7bbbd9c9f1662ad60a5a7717f",
+      "size": 76615174,
+      "pointerSize": 133
+    },
+    "xetHash": "31abab8793cb30fe0b091738c9081be954928d5942fee4ffe658f65982cb04d8",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-train.tfrecord-00012-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "456fbf614e823199b492288e0b3ddb8cfb047016",
+    "size": 103445398,
+    "lfs": {
+      "oid": "d4d2aff0ebb1f009fbc2297c288bd974063c378953b161c61b6d9f9cf4258809",
+      "size": 103445398,
+      "pointerSize": 134
+    },
+    "xetHash": "a9b55dddef3ad78d828930929846f51e395bcd9a40cf2e5b17af5f639dc7add6",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-train.tfrecord-00013-of-00016",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "e671680f70e6572e3d33c408305d000e18b21c6a",
+    "size": 74512466,
+    "lfs": {
+      "oid": "ad94b594fb1c283def79358b6e0d5550ffea13e9ee5287ed857e367134b215a7",
+      "size": 74512466,
+      "pointerSize": 133
+    },
+    "xetHash": "e8d3ea45c4e03123364712d3fe427b2c328d3a542162be65891ae98dffdcf692",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-train.tfrecord-00014-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "c65cf88f70959623148802434fc3fbc590a92037",
+    "size": 76782398,
+    "lfs": {
+      "oid": "d9e97f5e346fb9bdf8bccadc98da14f5fe4d67e12ca5f7bc63e4feb78708c2ff",
+      "size": 76782398,
+      "pointerSize": 133
+    },
+    "xetHash": "bb17ab0bd2e787c08a9c73ae1fbe5aa44f643dbad79c90f144e88627607abaff",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-train.tfrecord-00015-of-00016",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "dc4b05a39186187f62a303c009c5c61966ce2e90",
+    "size": 118247208,
+    "lfs": {
+      "oid": "4b8c076691e2332341872ebf412c165168f6c0eccca784a03a37425840e8a573",
+      "size": 118247208,
+      "pointerSize": 134
+    },
+    "xetHash": "cdfc65ec96940babbf4ce9360bb7095c94b006a0095a4d3492d5b4c038c735b5",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-val.tfrecord-00000-of-00002",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "598ebfdd9f7bd93554cdfd1ea651e24a16ed59e9",
+    "size": 125236981,
+    "lfs": {
+      "oid": "48817f749c3d60356dbf6ce621748bf0eb1c6ddbecf9a8e8fb9478939cfe16e6",
+      "size": 125236981,
+      "pointerSize": 134
+    },
+    "xetHash": "bc49a5b398c9b1cb82b8ef71b5afd5c112968b0dfec9a0cf67ccd08058fe0756",
+    "path": "circle_m_peg_insert/1.0.0/circle_m_peg_insert-val.tfrecord-00001-of-00002",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "2ebde0a2aa3a5fb40359cbec8eddd4f678008ce8",
+    "size": 1126,
+    "path": "circle_m_peg_insert/1.0.0/dataset_info.json",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "2d5056cc022040a37a633c755a37dca961d6ceaf",
+    "size": 10297,
+    "path": "circle_m_peg_insert/1.0.0/features.json",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "6483b96560fb3597bcbea8274e219de774e5b343",
+    "size": 1388,
+    "path": "open_drawer/1.0.0/dataset_info.json",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "2d5056cc022040a37a633c755a37dca961d6ceaf",
+    "size": 10297,
+    "path": "open_drawer/1.0.0/features.json",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "31b5c342259fe075e8a99b1bbbb6ac0dae2cdd32",
+    "size": 80440818,
+    "lfs": {
+      "oid": "c5a5cd5bf2aafb30e3caf31fc4e5589dc71a00a56237e355134ed9cc25715672",
+      "size": 80440818,
+      "pointerSize": 133
+    },
+    "xetHash": "1b19c1e9eaec860eb21aa3538de34c7d509d4b6b3a39e28a39f5394b4fedda56",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00000-of-00032",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "b576599e4f48744a116c90cd4f6685c3febf882b",
+    "size": 72973401,
+    "lfs": {
+      "oid": "90c947184855eeb869572b87dcd08b5f52bc05409921a79c516cb6e334336e65",
+      "size": 72973401,
+      "pointerSize": 133
+    },
+    "xetHash": "04f6e75a3244cffe584c761eb0b5f3aa89e489663f4c1bb75998a7838ee603fd",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00001-of-00032",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "f7debdfaa1a00f7a391a9e72bf089bee806a0bea",
+    "size": 104601239,
+    "lfs": {
+      "oid": "f00787ee6d6e214ce104fd8cc37ab8af51b54176f0c12e90c010c127dcd60e68",
+      "size": 104601239,
+      "pointerSize": 134
+    },
+    "xetHash": "c573f72a5a20d89bb38570091c7f18fabf712f099975439ae6e1ae76d8937fb7",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00002-of-00032",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "b1a2bc3a1661f799e6ad2bc5d930fb5d32c0cc2e",
+    "size": 89758996,
+    "lfs": {
+      "oid": "92094c93534beb0d11d3b2a2a0570eeaaa33ad81525a185e0d7f6a4c6bae104c",
+      "size": 89758996,
+      "pointerSize": 133
+    },
+    "xetHash": "e80646e2cd976ad84075a02f834cb8f625bb0dc0374084b724bde0fbb9afc22f",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00003-of-00032",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "4c924ebfbd8dcf935ded1d3778c2ebf5aacc772c",
+    "size": 92797011,
+    "lfs": {
+      "oid": "0df920d63ac2aa9a767ebd6d89109d5cc383c50b64edc88d7e312d6907893ea7",
+      "size": 92797011,
+      "pointerSize": 133
+    },
+    "xetHash": "4766619deb0fd9a6db291cc6917984afa9dc51439f89fc494169ec6ea09fabcb",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00004-of-00032",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "2e69cb62ac31c974f7dbe32eac8ce04c3b7ad9eb",
+    "size": 106231344,
+    "lfs": {
+      "oid": "fc30d87ea1e086048fa2def3b97a5a8ce25163032960fa4e5938e2a67a90c5bd",
+      "size": 106231344,
+      "pointerSize": 134
+    },
+    "xetHash": "887ddc4969da1d28ff52253d518db82fbe58a764b05cd65a813b8f5d42858aec",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00005-of-00032",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "ca2bedfce4b6035e72e20c60abd5af816d8c5542",
+    "size": 75835853,
+    "lfs": {
+      "oid": "984b528e3cc853f5c7b91afc3d1d86fbee8841a3f068be5afbec85df5796faf0",
+      "size": 75835853,
+      "pointerSize": 133
+    },
+    "xetHash": "c0b94eacf8877a5c91a31b4fb8228d780df85ca0cda6422ead4b76ed721d936c",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00006-of-00032",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "fe82f36332cdc1e411d986200559ee455a0b821d",
+    "size": 85004090,
+    "lfs": {
+      "oid": "c94f5c46b7597b8699ab6fa99778255957c47d8a6ccb41ac84beadd746dace64",
+      "size": 85004090,
+      "pointerSize": 133
+    },
+    "xetHash": "1b87fd028fb58fc8fd6c768c8d7b1c9716a6f0bb02610586c276bfcb086a1d3e",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00007-of-00032",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "26c3effc6279d7067cb8be60b51fa1e1a7eb49fa",
+    "size": 114760120,
+    "lfs": {
+      "oid": "b06cadab1de26ea121a8a2799795f121f85e6a7db37eea4702df9fc52c72d218",
+      "size": 114760120,
+      "pointerSize": 134
+    },
+    "xetHash": "799430d1423d8f6e4ca614ae94f502ba08efab170e7a1643938eed518652076e",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00008-of-00032",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "7b1237a5a7491c86aa9604036df278b739069775",
+    "size": 79539610,
+    "lfs": {
+      "oid": "a060e3ae7443f515c8db93093e4494c338870cd3c6d2dedd6ad5bfff7793bbbf",
+      "size": 79539610,
+      "pointerSize": 133
+    },
+    "xetHash": "f3b10bff07aa0f08d1ab5e238fa078316831c69bc7a610287d35f7ecf7a83441",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00009-of-00032",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "190fe7461a4b7d7e8784709bb308ef760b045d55",
+    "size": 68159808,
+    "lfs": {
+      "oid": "167f45bdd546398e5b929611f682dbe39c5eb3f8e3760e58fb090e95463941db",
+      "size": 68159808,
+      "pointerSize": 133
+    },
+    "xetHash": "70092eb025b46432b3c26da2659afde12e0267ebc9193b3ffb87bef3bd3aa055",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00010-of-00032",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "6a64b0e68fe7ed7e61e26164efb2d6ce65b14efd",
+    "size": 83739169,
+    "lfs": {
+      "oid": "8cfe29f349f98801f8fb4e7b4fa5dfcc53bff3a53d2d345e3ac6b25bf0ab3774",
+      "size": 83739169,
+      "pointerSize": 133
+    },
+    "xetHash": "092d819d2c4a99b60956ae5b10c13815c98440fe9d72cd84f2c91c5e8154c456",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00011-of-00032",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "3647d9ea9fd7b27758f22b68adb8caca50e492e2",
+    "size": 89935332,
+    "lfs": {
+      "oid": "8eb9e6d30058ac910f4a907200586a13681f277c40cf7ca4a07cba5686857230",
+      "size": 89935332,
+      "pointerSize": 133
+    },
+    "xetHash": "ae7f3a3323b3e141db69708085f94f9a538a2699dc02d9fd50777413e26bd28d",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00012-of-00032",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "8d14c4baaf115f3c1ea39b086ac65d612b607ec9",
+    "size": 74455114,
+    "lfs": {
+      "oid": "2286e0c0c3f4548d724445eefd256be307737cfa7264b80ab1fc2b660f7b678c",
+      "size": 74455114,
+      "pointerSize": 133
+    },
+    "xetHash": "9f91b110b03e0fa19083ac15cef43e7bb08460d145bdae1beaf657c57e9f46b2",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00013-of-00032",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "0fe1111afc9748ae25eb6ee91bf9ee7012d00095",
+    "size": 81621189,
+    "lfs": {
+      "oid": "c6b5869c0447b3e4af21b5fe534d497eae76aca255ae03f9830b1e1f0a2c4c5f",
+      "size": 81621189,
+      "pointerSize": 133
+    },
+    "xetHash": "c801d55a21bf6d06228f9274d3fa0d15ca954e32d14c2926002beac331059cf8",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00014-of-00032",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "7b1bdbb7495d935e4dbdc7ff16f12a1a7b3111d5",
+    "size": 85808448,
+    "lfs": {
+      "oid": "d44f27435bd8f63090a22e3a2c1616975ee2bc90440b755e91db4e35d5f157ba",
+      "size": 85808448,
+      "pointerSize": 133
+    },
+    "xetHash": "ac901401b263df1a781b51cd79ac2ad4be6f3f296faaaacc5cdf6edef9ea3ed9",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00015-of-00032",
+    "lastCommit": {
+      "id": "f65f19ba7a7e4e2b2454cd21e42f53e0a14547d4",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:35:54.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "7e8a13b21f57878b129cfb75f7e89d0fd24ea022",
+    "size": 84162899,
+    "lfs": {
+      "oid": "530263f35373ededdedf45a2f7b63a86e574df78cf50b8ea9ddf08bb218c617a",
+      "size": 84162899,
+      "pointerSize": 133
+    },
+    "xetHash": "d0f1a895b8074c055452d03b4a8c894e435f0c2327e9a8c38154552dd345f3e1",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00016-of-00032",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "8339e01bfe637c6129de934358a510cca5ee03d1",
+    "size": 79940490,
+    "lfs": {
+      "oid": "293436d99caa99bc0eeb0932112ee97575ab90e10b2a7a88ed7adedb0e06d8fb",
+      "size": 79940490,
+      "pointerSize": 133
+    },
+    "xetHash": "39b15338521aa6eabe45ccf1bbb2d6756f23256ec31f2a6f5f564b32e7bf7b8b",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00017-of-00032",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "82baebb69916264b182cecaf93fb3c527416478f",
+    "size": 85602992,
+    "lfs": {
+      "oid": "7613ecbf85a475dc20c3d92f8ccb5c399fe005f72f508717d04581b2a7e0156e",
+      "size": 85602992,
+      "pointerSize": 133
+    },
+    "xetHash": "5f98fbf7677cde66307543d2366691e8d35fd64db81bf633d5bff5bbb535a149",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00018-of-00032",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "541f8a5bd4d636799650c957407773f9b632ba8a",
+    "size": 85325729,
+    "lfs": {
+      "oid": "7aed2cd1584002dfafdf906e937dd868f65c76decc958b9246ae362f77cdcc8a",
+      "size": 85325729,
+      "pointerSize": 133
+    },
+    "xetHash": "564aedbfe91559c7dc8c45b0fb0e38f294bcfd40f0e04e67ae4535eaaeaa134a",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00019-of-00032",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "050e22a38386e495a07c138c40c33a11169fe8bd",
+    "size": 90713124,
+    "lfs": {
+      "oid": "587bb73ac2ccc0dac733843d6d5e063120f647538dbb62685422bef73acce653",
+      "size": 90713124,
+      "pointerSize": 133
+    },
+    "xetHash": "b670c809b314ae057ec3bd5b02cd49f2f835ef02c97efa2f3dfb366d997f6117",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00020-of-00032",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "74343bdf4552d22b0e69ed5a6bad284a2b2c0745",
+    "size": 87906312,
+    "lfs": {
+      "oid": "9f5dd3c01192bb814b1418251bda7c27493a70c292c600f358fb19818f1e2832",
+      "size": 87906312,
+      "pointerSize": 133
+    },
+    "xetHash": "608a7d99c67d84d660746a6ca2ffa40655163db1987f8a78554e5c6aa03c9013",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00021-of-00032",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "f214f883e8bd2948bdd878484830762d3de51f34",
+    "size": 82170611,
+    "lfs": {
+      "oid": "42880e233d9c8dcfc5486cadc68c20457402b35cf06147c655157c49c4931024",
+      "size": 82170611,
+      "pointerSize": 133
+    },
+    "xetHash": "cb8735c30d2bbbce37a64aace434f4ecd5cf4442ab1f3a72bba1008a23d27500",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00022-of-00032",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "bbafe3f5140c8fe30a99ff4d70824a9d9bf625a1",
+    "size": 120680936,
+    "lfs": {
+      "oid": "57600ad61fa909a44170f872033626a0d910640af99df05347a1b09fc9ffd276",
+      "size": 120680936,
+      "pointerSize": 134
+    },
+    "xetHash": "febc5f938364d19fc01024493b77a7d96425260aea8275e52dc992bfa7be019a",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00023-of-00032",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "ef41230d4e522c84457e7688f17257785c5237ce",
+    "size": 100090806,
+    "lfs": {
+      "oid": "abbce687e2bd8ca6be0bdd41ac884bc556c14c210d4d63338c40834c07fd1023",
+      "size": 100090806,
+      "pointerSize": 134
+    },
+    "xetHash": "0e43102614ee0f2ada0e5e7dfe0cad7a1b90b0eae6de457a0a6a89ee440752c7",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00024-of-00032",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "ba6eb28d4fbca6e0349e15ff7a9040eb230bf9d6",
+    "size": 81417681,
+    "lfs": {
+      "oid": "83e52126bca3c144cf6bb9199fc338ae39c78cd17773e60366ba66cf257adb86",
+      "size": 81417681,
+      "pointerSize": 133
+    },
+    "xetHash": "1c624e04bf816a4cc0d1168e055feba1523a8363a7d4a8c7a52629b5132f3331",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00025-of-00032",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "008b8675413028875cb460e26bd6e71401d52cb7",
+    "size": 88028482,
+    "lfs": {
+      "oid": "4944959f21028e8ef7d6831aa8c73e34b882c4a0235ca13707277af586e2058f",
+      "size": 88028482,
+      "pointerSize": 133
+    },
+    "xetHash": "a98612a12ccc448ee8c5d1f53ae0a481b2777baf0ddb8165b8c430bd8226f860",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00026-of-00032",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "50d4b42a571918a812aa4e37f2efa94c9efc33bf",
+    "size": 97760200,
+    "lfs": {
+      "oid": "a69ececf8c82b774a85f8060bcd7f4cf03d94e4aa72d516a5b2dbcf70c803f4f",
+      "size": 97760200,
+      "pointerSize": 133
+    },
+    "xetHash": "21179b351a5abce99d4f88f9100df04fdb7d53dc0c674ed4b9c6ca60d4b1a0b8",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00027-of-00032",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "aa05f4c4de57f6512814979430c7148d19bd7fa8",
+    "size": 110086776,
+    "lfs": {
+      "oid": "292e1bfc1fe6114a5e755d201f4fafee80f73c1e39d6a35f511844617609ef89",
+      "size": 110086776,
+      "pointerSize": 134
+    },
+    "xetHash": "3ec81e620fdf08d69a0708736fba0a9a178d7802420e63db26a1e2df2ddf76c1",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00028-of-00032",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "e66557e41e29908c3e9fa1920a043453c1067079",
+    "size": 91495670,
+    "lfs": {
+      "oid": "f05914da33333ed93d80e77ee2d9d18ef61f7e87c86262879b43b040c7bea57a",
+      "size": 91495670,
+      "pointerSize": 133
+    },
+    "xetHash": "bcdd5b44ba56cde231ad7da5a51cb917c01bbe6f552c17a5b0fea8673c00c3b3",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00029-of-00032",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "42c6211957f4c31576975707bb20977f1f5f6f6b",
+    "size": 100687354,
+    "lfs": {
+      "oid": "9486cec577a923ca74a622718cbd67ebe82c76f60ebd4c02a252ec19390ac2ad",
+      "size": 100687354,
+      "pointerSize": 134
+    },
+    "xetHash": "5d7fc973982ecc0178d6cf07efaf6b00ec95d422ec2f7f6a1ec3671fc3c569ca",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00030-of-00032",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "7b05e4badcde56e532e400c1edf860d835131b66",
+    "size": 91249598,
+    "lfs": {
+      "oid": "863f5a9cb21a08244f48e1be8eeb98d7fb672f1409f4a69fa138aee21026bdf9",
+      "size": 91249598,
+      "pointerSize": 133
+    },
+    "xetHash": "486202ad930c20c9eb8ec261b2a8287930c6390fe19a7a62b99d0ba871a01e00",
+    "path": "open_drawer/1.0.0/open_drawer-train.tfrecord-00031-of-00032",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "03c37c079a7452b552b454ed3b41e406c9cfa0cb",
+    "size": 68411280,
+    "lfs": {
+      "oid": "04225efc7c4a2e703aa01acbbf94f0f09e9bd5d646a3706b33613e5fdfc01650",
+      "size": 68411280,
+      "pointerSize": 133
+    },
+    "xetHash": "ca48b26fd7fb5c8249311636c432629373160ced5be4f0f1e92ea4be311bdceb",
+    "path": "open_drawer/1.0.0/open_drawer-val.tfrecord-00000-of-00008",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "ce71d7c4a30322bae8b9c13f64f4394ba586bb66",
+    "size": 80432575,
+    "lfs": {
+      "oid": "6e27eb54e61fe6246451187bc5cc0fb1e9a72e9a9a4813d59f874c061ed5d6d3",
+      "size": 80432575,
+      "pointerSize": 133
+    },
+    "xetHash": "d0a1e6a2c843df04d1a0493bb95900440c66a32fbb802cb5db46a48b9fad2163",
+    "path": "open_drawer/1.0.0/open_drawer-val.tfrecord-00001-of-00008",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "602a040cc09d334fa0550d8b0dc2958f2a27abfb",
+    "size": 67110299,
+    "lfs": {
+      "oid": "5218c783575e48cba2db3e51cd23909b0959e886e2d45d1200e37823a0381b87",
+      "size": 67110299,
+      "pointerSize": 133
+    },
+    "xetHash": "57c6231c11ec1e428ded7b2147ee5f4476f11af8ce7a7d1ba43d68cc3521d926",
+    "path": "open_drawer/1.0.0/open_drawer-val.tfrecord-00002-of-00008",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "9edcf1b52de68b687107982dcf0c54d8214e21a5",
+    "size": 73179299,
+    "lfs": {
+      "oid": "a4f76690bb7c14ac2eedbc60babaf451a907e7eea14d9669c77e8974a07b4cd2",
+      "size": 73179299,
+      "pointerSize": 133
+    },
+    "xetHash": "e5057dfa41658498a9b1293469907a7993a59fe47fdb98d7f4c8abe4bb4eb3c6",
+    "path": "open_drawer/1.0.0/open_drawer-val.tfrecord-00003-of-00008",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "0fee31b776a56f40ccfcdd5149c5c257d3a0f674",
+    "size": 71432121,
+    "lfs": {
+      "oid": "45821a494544d05548a34cae4374842ecbaed00da1482d3bb0202928bfd7a03d",
+      "size": 71432121,
+      "pointerSize": 133
+    },
+    "xetHash": "2b71b3973d83c04afed391adac0f86eb3080d4b7cf324aab1cebeeb10559fdd5",
+    "path": "open_drawer/1.0.0/open_drawer-val.tfrecord-00004-of-00008",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "99fb904e079df4ae7d6fc242de09b910710aba05",
+    "size": 61229208,
+    "lfs": {
+      "oid": "2df99fed80c43a60122f12fe34b88a5a4f6e70b358396e3cd5c501642666d6fc",
+      "size": 61229208,
+      "pointerSize": 133
+    },
+    "xetHash": "e6a87f47bb569397e99c8c50b94e0affcb32cdc09fe11e83abfd47b1141682d1",
+    "path": "open_drawer/1.0.0/open_drawer-val.tfrecord-00005-of-00008",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "d2b01a671d51674ee1f3021e40bd41b13c73315d",
+    "size": 73804974,
+    "lfs": {
+      "oid": "a8415e368e94bac62502a1c79a38b19f22a8cbc4da893159449f428457912240",
+      "size": 73804974,
+      "pointerSize": 133
+    },
+    "xetHash": "762c9c6b5b14fee5f60f28aeda7981183b8a1bc1d0f2d5c94da9e32d0f67dd2f",
+    "path": "open_drawer/1.0.0/open_drawer-val.tfrecord-00006-of-00008",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "72d27b01a177ffaa02dbb53cfaddb653d66dc758",
+    "size": 62387843,
+    "lfs": {
+      "oid": "3d1991fe22c07ef2c52d4ac019f1bd1ad692be95d6c13f1619a8d4aafeda3f10",
+      "size": 62387843,
+      "pointerSize": 133
+    },
+    "xetHash": "cc9dc3624f1aad94a54fb4cd9ed080a135932f0aa2a5aeb391c6074109566fd6",
+    "path": "open_drawer/1.0.0/open_drawer-val.tfrecord-00007-of-00008",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "4ec4b508aca7b91c519fce981a1c82cdd50cf249",
+    "size": 1137,
+    "path": "usb_cable_plug/1.0.0/dataset_info.json",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "2d5056cc022040a37a633c755a37dca961d6ceaf",
+    "size": 10297,
+    "path": "usb_cable_plug/1.0.0/features.json",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "19e00c9c1765b2b086a0489b4393e69194e1d652",
+    "size": 117894631,
+    "lfs": {
+      "oid": "5d51654a4f0d72fe950a8612ea778e56a5a777b5453bf8b1d37d7fe136e0c6e3",
+      "size": 117894631,
+      "pointerSize": 134
+    },
+    "xetHash": "8ab506b3cfaf7d99aaf471d4e3e24e762fe21d0dae9d497eb15053e46eb93a39",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-train.tfrecord-00000-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "7b4eaef83ccabc82a861991a4f1f4e13e355be7b",
+    "size": 104619756,
+    "lfs": {
+      "oid": "17091b02aeb1ac596501480ae794e23e8ab55f3f91a39b6c2ca0b87c337d0552",
+      "size": 104619756,
+      "pointerSize": 134
+    },
+    "xetHash": "e7b243dc687144c12adb9c861521431706d284a3a7879c1ef1acad1b024b56fb",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-train.tfrecord-00001-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "35872d6f3bb89888c1e34f394438626daac2507c",
+    "size": 123808345,
+    "lfs": {
+      "oid": "f363b75fc94dbcd55e640431f8bc33bd9abfdc793185a7f35e632dc569066916",
+      "size": 123808345,
+      "pointerSize": 134
+    },
+    "xetHash": "8f579b5db87ad6806d8eba7f3790a7a39519f4b846255d3278438886a7fae6d9",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-train.tfrecord-00002-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "88e7481fbfcc0af1db1243e447641127f0ec873e",
+    "size": 115884800,
+    "lfs": {
+      "oid": "73ca30f7bb092b247f97dd5ff253b3bba6c620cd3b7f5d9a3fceed2a2f62b816",
+      "size": 115884800,
+      "pointerSize": 134
+    },
+    "xetHash": "c422311c9d33e01ba44905f25393849e47e1f0720862f8fc144b50d6ffeba50a",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-train.tfrecord-00003-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    }
+  },
+  {
+    "type": "file",
+    "oid": "43d512a90a8daf7410af25f7787bb8caf2d16a75",
+    "size": 117639388,
+    "lfs": {
+      "oid": "bd7014ee0c6490004a22fd848ad39cccd399fce50e9df2e5fc6f8fa75dc596b6",
+      "size": 117639388,
+      "pointerSize": 134
+    },
+    "xetHash": "2c1bc6ecd0df540d06bdb1b738939481243e76b7957092a6632957a835e146e0",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-train.tfrecord-00004-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    },
+    "securityFileStatus": {
+      "status": "unscanned",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "unscanned"
+      },
+      "pickleImportScan": {
+        "status": "unscanned"
+      },
+      "virusTotalScan": {
+        "status": "unscanned",
+        "message": "File not scanned in VirusTotal",
+        "reportLink": "https://www.virustotal.com/gui/file/bd7014ee0c6490004a22fd848ad39cccd399fce50e9df2e5fc6f8fa75dc596b6?utm_source=huggingface"
+      }
+    }
+  },
+  {
+    "type": "file",
+    "oid": "bcb12d1d676779d5ab1c3758269746cb5e9f9c45",
+    "size": 111158009,
+    "lfs": {
+      "oid": "f8a6b397cbe6f19e70db3651366f459c2c6c15fe2e1a68004b353fe2744917e8",
+      "size": 111158009,
+      "pointerSize": 134
+    },
+    "xetHash": "22792eacaef315dc723006d875234ec3f6e53a27dbd87e1c5748f8ad56f002b2",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-train.tfrecord-00005-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    },
+    "securityFileStatus": {
+      "status": "unscanned",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "unscanned"
+      },
+      "pickleImportScan": {
+        "status": "unscanned"
+      },
+      "virusTotalScan": {
+        "status": "unscanned",
+        "message": "File not scanned in VirusTotal",
+        "reportLink": "https://www.virustotal.com/gui/file/f8a6b397cbe6f19e70db3651366f459c2c6c15fe2e1a68004b353fe2744917e8?utm_source=huggingface"
+      }
+    }
+  },
+  {
+    "type": "file",
+    "oid": "951d0012ba99441ca3e6ec639ec40dac554fe25a",
+    "size": 114969900,
+    "lfs": {
+      "oid": "093c0d16c5ecd0a8e82608e9dacd799928083a7fe49dd0fe249fd9c70fd03cfc",
+      "size": 114969900,
+      "pointerSize": 134
+    },
+    "xetHash": "22dceecad68a87dabe75218161a8267d1e791ff7afd1578a0e84614849e63581",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-train.tfrecord-00006-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    },
+    "securityFileStatus": {
+      "status": "unscanned",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "unscanned"
+      },
+      "pickleImportScan": {
+        "status": "unscanned"
+      },
+      "virusTotalScan": {
+        "status": "unscanned",
+        "message": "File not scanned in VirusTotal",
+        "reportLink": "https://www.virustotal.com/gui/file/093c0d16c5ecd0a8e82608e9dacd799928083a7fe49dd0fe249fd9c70fd03cfc?utm_source=huggingface"
+      }
+    }
+  },
+  {
+    "type": "file",
+    "oid": "358e405569ea0f5cfc517b39a0cf793c180ca54b",
+    "size": 125351934,
+    "lfs": {
+      "oid": "1d1b931d2505b77694563132ac953443047007ba6d1c3d5aa124f5d7b28ba797",
+      "size": 125351934,
+      "pointerSize": 134
+    },
+    "xetHash": "fbe38e34f194d40d219a90afb74dc33dae06451a97dcad77c91ad9f65e964fe3",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-train.tfrecord-00007-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    },
+    "securityFileStatus": {
+      "status": "unscanned",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "unscanned"
+      },
+      "pickleImportScan": {
+        "status": "unscanned"
+      },
+      "virusTotalScan": {
+        "status": "unscanned",
+        "message": "File not scanned in VirusTotal",
+        "reportLink": "https://www.virustotal.com/gui/file/1d1b931d2505b77694563132ac953443047007ba6d1c3d5aa124f5d7b28ba797?utm_source=huggingface"
+      }
+    }
+  },
+  {
+    "type": "file",
+    "oid": "0e754da7a238e3e15b4b736054c0d44583043ec9",
+    "size": 129328743,
+    "lfs": {
+      "oid": "66fb789262cde092b6b2c6bb89b2df0d32c332c2fa57819ed76e63a942df17c9",
+      "size": 129328743,
+      "pointerSize": 134
+    },
+    "xetHash": "56a57edc1382e6af21ef390f1808215fe232e8224dce871bab29e147be822ef3",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-train.tfrecord-00008-of-00016",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    },
+    "securityFileStatus": {
+      "status": "unscanned",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "unscanned"
+      },
+      "pickleImportScan": {
+        "status": "unscanned"
+      },
+      "virusTotalScan": {
+        "status": "unscanned",
+        "message": "File not scanned in VirusTotal",
+        "reportLink": "https://www.virustotal.com/gui/file/66fb789262cde092b6b2c6bb89b2df0d32c332c2fa57819ed76e63a942df17c9?utm_source=huggingface"
+      }
+    }
+  },
+  {
+    "type": "file",
+    "oid": "2b118140424659a7c32826b5987de354f996e97e",
+    "size": 111225626,
+    "lfs": {
+      "oid": "76d7bda3e27b6cf60d54e51b24c9701c604f2ae26d9c525cab138a105f5c842d",
+      "size": 111225626,
+      "pointerSize": 134
+    },
+    "xetHash": "f330e5322fb1ae808de1a9d466299ff8da0acc8d4b6cbc669f0b1396f6d20315",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-train.tfrecord-00009-of-00016",
+    "lastCommit": {
+      "id": "60e033b65bffc0c9283d8071799534b697c33707",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:37:14.000Z"
+    },
+    "securityFileStatus": {
+      "status": "unscanned",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "unscanned"
+      },
+      "pickleImportScan": {
+        "status": "unscanned"
+      },
+      "virusTotalScan": {
+        "status": "unscanned",
+        "message": "File not scanned in VirusTotal",
+        "reportLink": "https://www.virustotal.com/gui/file/76d7bda3e27b6cf60d54e51b24c9701c604f2ae26d9c525cab138a105f5c842d?utm_source=huggingface"
+      }
+    }
+  },
+  {
+    "type": "file",
+    "oid": "edf8ba40892529af3416d8ae20646ac9365ce0da",
+    "size": 109531868,
+    "lfs": {
+      "oid": "807d53de525c1d6692bb9bf15b591fc89239def762ec49b57b8e1f2c4c03955c",
+      "size": 109531868,
+      "pointerSize": 134
+    },
+    "xetHash": "a0689afa62b31bc68d7a9a11477981fd4fb3547924bc6f14bd8f1fcb3a22e199",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-train.tfrecord-00010-of-00016",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    },
+    "securityFileStatus": {
+      "status": "unscanned",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "unscanned"
+      },
+      "pickleImportScan": {
+        "status": "unscanned"
+      },
+      "virusTotalScan": {
+        "status": "unscanned",
+        "message": "File not scanned in VirusTotal",
+        "reportLink": "https://www.virustotal.com/gui/file/807d53de525c1d6692bb9bf15b591fc89239def762ec49b57b8e1f2c4c03955c?utm_source=huggingface"
+      }
+    }
+  },
+  {
+    "type": "file",
+    "oid": "1e284c85a25d204b7d3b5eb36b9e89407d42b8f8",
+    "size": 109347157,
+    "lfs": {
+      "oid": "8aef4d1267c4470c095d4aa37e9d4231cdb223a8f035b714a748d2338b9b9241",
+      "size": 109347157,
+      "pointerSize": 134
+    },
+    "xetHash": "0737e976b18d6eeed58ca5a26933da3d017e8ba501443343615cfed624b2b1a0",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-train.tfrecord-00011-of-00016",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    },
+    "securityFileStatus": {
+      "status": "unscanned",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "unscanned"
+      },
+      "pickleImportScan": {
+        "status": "unscanned"
+      },
+      "virusTotalScan": {
+        "status": "unscanned",
+        "message": "File not scanned in VirusTotal",
+        "reportLink": "https://www.virustotal.com/gui/file/8aef4d1267c4470c095d4aa37e9d4231cdb223a8f035b714a748d2338b9b9241?utm_source=huggingface"
+      }
+    }
+  },
+  {
+    "type": "file",
+    "oid": "b814abfff61ee8fdde2a8d32347f5ac88316d7fa",
+    "size": 122817909,
+    "lfs": {
+      "oid": "1d7000cf593c343850ea195a4e91d28b99e6729580b27e1836ed867458433247",
+      "size": 122817909,
+      "pointerSize": 134
+    },
+    "xetHash": "eecfd4e4b71f3eb15461c1c73f964a1a8f307d9c72af05e94858392a02c8c69b",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-train.tfrecord-00012-of-00016",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    },
+    "securityFileStatus": {
+      "status": "unscanned",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "unscanned"
+      },
+      "pickleImportScan": {
+        "status": "unscanned"
+      },
+      "virusTotalScan": {
+        "status": "unscanned",
+        "message": "File not scanned in VirusTotal",
+        "reportLink": "https://www.virustotal.com/gui/file/1d7000cf593c343850ea195a4e91d28b99e6729580b27e1836ed867458433247?utm_source=huggingface"
+      }
+    }
+  },
+  {
+    "type": "file",
+    "oid": "58bbcb3d50a7298b97f300f4f8d262d3b06f9639",
+    "size": 129529825,
+    "lfs": {
+      "oid": "297af9ab3b570bd573e4b525fa8a19f6fb00761e64e7e1c22787663df21b84c0",
+      "size": 129529825,
+      "pointerSize": 134
+    },
+    "xetHash": "4b7dde1af349142920569b1374d2eb5895ab5f7c6486b72f71309bedcde2917a",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-train.tfrecord-00013-of-00016",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    },
+    "securityFileStatus": {
+      "status": "unscanned",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "unscanned"
+      },
+      "pickleImportScan": {
+        "status": "unscanned"
+      },
+      "virusTotalScan": {
+        "status": "unscanned",
+        "message": "File not scanned in VirusTotal",
+        "reportLink": "https://www.virustotal.com/gui/file/297af9ab3b570bd573e4b525fa8a19f6fb00761e64e7e1c22787663df21b84c0?utm_source=huggingface"
+      }
+    }
+  },
+  {
+    "type": "file",
+    "oid": "66ff189e3df4a627f036853a5fb93373c4628eac",
+    "size": 128451758,
+    "lfs": {
+      "oid": "18222db0e20ef83b8e587fcbb18e233b80025dbc51e14dc6751c966184b59f44",
+      "size": 128451758,
+      "pointerSize": 134
+    },
+    "xetHash": "406fbb5604670ea70c244e3ea70548be9ea110a1bd7b792d5b4859f13fb3aea9",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-train.tfrecord-00014-of-00016",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    },
+    "securityFileStatus": {
+      "status": "unscanned",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "unscanned"
+      },
+      "pickleImportScan": {
+        "status": "unscanned"
+      },
+      "virusTotalScan": {
+        "status": "unscanned",
+        "message": "File not scanned in VirusTotal",
+        "reportLink": "https://www.virustotal.com/gui/file/18222db0e20ef83b8e587fcbb18e233b80025dbc51e14dc6751c966184b59f44?utm_source=huggingface"
+      }
+    }
+  },
+  {
+    "type": "file",
+    "oid": "9574db85fa85290c6e5a298cd5e86621dda10d63",
+    "size": 102130199,
+    "lfs": {
+      "oid": "7ad563e8c38dece9836aaddbc0af7bd270899af0ee3e47175a4e81666bd5c86a",
+      "size": 102130199,
+      "pointerSize": 134
+    },
+    "xetHash": "dd61ed2960925d306b048c917d62f215d664935c5d2aa2de201153629adb693c",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-train.tfrecord-00015-of-00016",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    },
+    "securityFileStatus": {
+      "status": "unscanned",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "unscanned"
+      },
+      "pickleImportScan": {
+        "status": "unscanned"
+      },
+      "virusTotalScan": {
+        "status": "unscanned",
+        "message": "File not scanned in VirusTotal",
+        "reportLink": "https://www.virustotal.com/gui/file/7ad563e8c38dece9836aaddbc0af7bd270899af0ee3e47175a4e81666bd5c86a?utm_source=huggingface"
+      }
+    }
+  },
+  {
+    "type": "file",
+    "oid": "4ebf5199d84979e467aedf01b863ad822f52f1dc",
+    "size": 101500499,
+    "lfs": {
+      "oid": "98487b790ecd6aa938403c118c1e6563efa73bd504bee7feabf959f3bb40c9c8",
+      "size": 101500499,
+      "pointerSize": 134
+    },
+    "xetHash": "498871b2c12d0c53f6e374ed1edaa4e246f405296ed34b72b674ed85ff743efd",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-val.tfrecord-00000-of-00004",
+    "lastCommit": {
+      "id": "f35b89ad52ddf53f66b53aa79ef7a05ce90da4b0",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:46:33.000Z"
+    },
+    "securityFileStatus": {
+      "status": "unscanned",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "unscanned"
+      },
+      "pickleImportScan": {
+        "status": "unscanned"
+      },
+      "virusTotalScan": {
+        "status": "unscanned",
+        "message": "File not scanned in VirusTotal",
+        "reportLink": "https://www.virustotal.com/gui/file/98487b790ecd6aa938403c118c1e6563efa73bd504bee7feabf959f3bb40c9c8?utm_source=huggingface"
+      }
+    }
+  },
+  {
+    "type": "file",
+    "oid": "f61f479d9788c03d35e935ba8414119caf062dcd",
+    "size": 101179351,
+    "lfs": {
+      "oid": "73b7cffee8200d6813bdf8816d4b5c5bcf462c9182898ab261ed4b99e3508f3b",
+      "size": 101179351,
+      "pointerSize": 134
+    },
+    "xetHash": "7ee140c18253faa0117a9412bc08bc51402e40b0e593a7ae0f015abb680fe6e2",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-val.tfrecord-00001-of-00004",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    },
+    "securityFileStatus": {
+      "status": "unscanned",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "unscanned"
+      },
+      "pickleImportScan": {
+        "status": "unscanned"
+      },
+      "virusTotalScan": {
+        "status": "unscanned",
+        "message": "File not scanned in VirusTotal",
+        "reportLink": "https://www.virustotal.com/gui/file/73b7cffee8200d6813bdf8816d4b5c5bcf462c9182898ab261ed4b99e3508f3b?utm_source=huggingface"
+      }
+    }
+  },
+  {
+    "type": "file",
+    "oid": "b93c73c04e811d8380a3d70b37d688b6234e770b",
+    "size": 126557195,
+    "lfs": {
+      "oid": "02bc6a22ac0dbe93e6ff5670a6ffbb99392f0de4bab4480fc00f95c11b04daec",
+      "size": 126557195,
+      "pointerSize": 134
+    },
+    "xetHash": "c200671c31f76dda5ff5fd3f35055380d31f4d0eccdb2b9bf16233cdee4cf168",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-val.tfrecord-00002-of-00004",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    },
+    "securityFileStatus": {
+      "status": "unscanned",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "unscanned"
+      },
+      "pickleImportScan": {
+        "status": "unscanned"
+      },
+      "virusTotalScan": {
+        "status": "unscanned",
+        "message": "File not scanned in VirusTotal",
+        "reportLink": "https://www.virustotal.com/gui/file/02bc6a22ac0dbe93e6ff5670a6ffbb99392f0de4bab4480fc00f95c11b04daec?utm_source=huggingface"
+      }
+    }
+  },
+  {
+    "type": "file",
+    "oid": "14f12d3496892414e68ef7f9cac1e8755f6d4f0d",
+    "size": 109469426,
+    "lfs": {
+      "oid": "56610a36672cb3386a7cd739905869fce211f454f37b3d9e88d5b5f62096401d",
+      "size": 109469426,
+      "pointerSize": 134
+    },
+    "xetHash": "39ea19eed8a64d7b3033f7890e46da42c4d68a9969f451fa22c8dc8ad1ce40e3",
+    "path": "usb_cable_plug/1.0.0/usb_cable_plug-val.tfrecord-00003-of-00004",
+    "lastCommit": {
+      "id": "c9bd689ce454a6bfd875715aa65f4f1400b2b9ed",
+      "title": "Add files using upload-large-folder tool",
+      "date": "2026-12-03T19:36:23.000Z"
+    },
+    "securityFileStatus": {
+      "status": "unscanned",
+      "protectAiScan": {
+        "status": "unscanned"
+      },
+      "avScan": {
+        "status": "unscanned"
+      },
+      "pickleImportScan": {
+        "status": "unscanned"
+      },
+      "virusTotalScan": {
+        "status": "unscanned",
+        "message": "File not scanned in VirusTotal",
+        "reportLink": "https://www.virustotal.com/gui/file/56610a36672cb3386a7cd739905869fce211f454f37b3d9e88d5b5f62096401d?utm_source=huggingface"
+      }
+    }
+  }
+]
