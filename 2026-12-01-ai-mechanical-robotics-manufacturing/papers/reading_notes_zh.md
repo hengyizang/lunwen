@@ -1199,3 +1199,24 @@ NoCTUS CNN、SVM和RF工件含已执行notebook、冻结模型、预测和校准
 2026-11-29 · arXiv v1 first submission · [入口](https://arxiv.org/abs/2611.40080v1) · 数据 `D53`
 
 以条件VAE和图消息传递模型补全部分扫描缺陷场，闭环选择连续laser sweep并校准停止。 仅T30ID30的299个合成mesh；每test mesh两个起始角，50 inspection约25独立mesh/类。无反射/配准误差、无实机、无代码。
+
+
+## 2026-12-04 16:31 上海增量
+
+### P201/D211 · 触觉压缩表示：trial隔离不等于新材料泛化
+
+2023年的固定原始数据包含3,600次探索；2026论文只使用30 mm/s的1,200 trials。四个seed均按trial做五折，scaler/PCA/ICA只拟合训练折，避免了同trial segment直接跨折；但配置选择与报告使用同一CV，且材料、装置与轨迹全部已见。9秒36-feature PCA-RF的99.99%因此不能解释为跨装置、跨速度或新材料性能。作者还说明3/6/9秒由3000 stored rows/s近似换算，不是经时间戳验证的物理时长。
+
+数据2023-08-15、论文2026-11-07 · [论文](https://doi.org/10.3390/s26217044) · [数据](https://doi.org/10.17632/n666tk4mw9.1) · [固定manifest](../updates/2026-12-04/1631-parallel/compact_tactile/)
+
+### P202/D212 · 船舶短路：fresh模拟确认比原target更强，但仍不是实船证据
+
+source 440条按record id模4做四折，原352条target曾参与配置比较。锁定12个checkpoint后再生成2,200条fresh records，ECA-CE/KD的Macro-F1为89.12/88.98%，SE-CE为87.00%；这比重复使用开发target更可信。四fold对同一record的预测相关，六个grid处理也复用352个base records；bootstrap只量化固定模型与固定模拟器内的不确定性。所有波形均来自简化等效电路，没有实船、实验室或HIL外推证据。
+
+论文/正式补充包2026-12-02 · [论文](https://doi.org/10.3390/app162312000) · [可复算代表工件](../updates/2026-12-04/1631-parallel/shipboard_short_circuit/)
+
+### D06/D07/P06 · RoboTrack修正
+
+Bench更新到固定revision `bc0dc38…`。307 clips中有33组同步双视角，且DROID还存在同源长视频切段，因此clip数不是完全独立interaction数。RoboTracker-Warp相对原CoWTracker的表面增益为2.1 AJ，但额外Kubric训练本身已把控制提升到64.8；加入15M后的66.0对应约1.2 AJ净增。20个真实布局每方法只执行一次，17/20没有重复或置信区间。
+
+[论文v2](https://arxiv.org/abs/2611.35306v2) · [修正证据](../updates/2026-12-04/1631-parallel/robotrack/)

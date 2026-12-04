@@ -1,0 +1,131 @@
+{
+  "title": "Source-trained shipboard short-circuit diagnosis under simulated domain shifts using EWT and efficient channel attention",
+  "classes": [
+    "No_Fault",
+    "AG",
+    "BG",
+    "CG",
+    "AB",
+    "AC",
+    "BC",
+    "ABG",
+    "ACG",
+    "BCG",
+    "ABCG"
+  ],
+  "domains": [
+    "resistance_target",
+    "operating_target",
+    "measurement_target",
+    "composite_target"
+  ],
+  "models": [
+    "native_se",
+    "eca_ce",
+    "eca_kd"
+  ],
+  "folds": "Four fixed source folds, indexed 0-3; predictions for the same target record across folds are repeated model evaluations, not independent records.",
+  "source_and_original_target_counts": {
+    "source_records": 440,
+    "original_target_records": 352,
+    "original_records_per_domain": 88
+  },
+  "fresh_confirmation_counts": {
+    "records": 2200,
+    "records_per_domain": 550,
+    "records_per_class_domain": 50
+  },
+  "signal_sampling": {
+    "sampling_rate_hz": 10000,
+    "duration_s": 0.2,
+    "samples_per_phase": 2000,
+    "channels": [
+      "Ia",
+      "Ib",
+      "Ic"
+    ]
+  },
+  "fresh_grid": {
+    "lines": [
+      "Line1",
+      "Line2",
+      "Line3",
+      "Line4"
+    ],
+    "frequencies_hz": [
+      59.7,
+      60.0,
+      60.3
+    ],
+    "phase_offsets_deg": [
+      15,
+      75,
+      135
+    ],
+    "note": "Each class/domain cell covers the 36 line-frequency-phase combinations, plus 14 marginal-balancing combinations."
+  },
+  "metric_definitions": {
+    "accuracy": "correct classifications / records within the named cell",
+    "macro_f1": "unweighted mean of the eleven one-vs-rest class F1 scores within the named cell",
+    "domain_balanced": "arithmetic mean of the four domain-level metrics; each fold is first scored separately",
+    "fresh_bootstrap": "2000 paired percentile resamples, seed 2026102301; samples base records within each domain and class and shares resamples across models/folds; conditional on fixed models and simulator"
+  },
+  "noise_conditions_db": [
+    null,
+    30,
+    27,
+    25
+  ],
+  "frequency_angle_conditions": {
+    "frequencies_hz": [
+      59.85,
+      60.15
+    ],
+    "phase_offsets_deg": [
+      45,
+      105,
+      165
+    ],
+    "base_records": 352,
+    "paired_treatments": 2112,
+    "note": "Six treatments reuse each of the 352 base-record identities."
+  },
+  "data_scope": "Synthetic signal data only. Raw three-phase currents are included for2200 fresh records and the EWT figure anchor. Predictions cover original/fresh clean,AWGN,grid,and aligned control. Supporting screen confusion matrices,complexity,timing,all11figure sources included. Full model training/checkpoints remain available on request.",
+  "software_for_summary_recalculation": "Python3.10+,NumPy,pandas,scikit-learn; verification used Python3.12.2,NumPy2.4.1,scikit-learn1.8.0",
+  "revision": "Round1 revision preview,2026-11-21",
+  "manuscript_id": "applsci-4681564",
+  "analysis_entry_point": "code/recompute_revision.py",
+  "historical_helper": "code/recompute_results.py retained for original-only analyses",
+  "revision_additions": [
+    "Corrected condition-specific grid source data",
+    "AWGN paired intervals",
+    "Aligned SE/ECA control on two existing cohorts",
+    "BN/interval/replay provenance"
+  ],
+  "aligned_control": {
+    "models": [
+      "se_aligned",
+      "eca_aligned"
+    ],
+    "folds": 4,
+    "existing_cohorts": [
+      352,
+      2200
+    ],
+    "prediction_rows": 20416,
+    "bootstrap_repeats": 5000,
+    "bootstrap_seed": 2026112001,
+    "status": "revision-stage supplementary comparison; targets already inspected; not a new independent confirmation"
+  },
+  "grid_aggregation": {
+    "condition": "score each fold/domain/condition, average folds/domains",
+    "combined": "pool six conditions within fold/domain, score, average folds/domains",
+    "warning": "Macro-F1 of pooled predictions is not the mean of per-condition Macro-F1."
+  },
+  "awgn_paired_uncertainty": {
+    "contrast": "KDminusCE",
+    "resamples": 10000,
+    "seed": 2026111901,
+    "sampling_unit": "base record within domain/class; one shared draw across models/folds/SNRs"
+  }
+}

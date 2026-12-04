@@ -1,0 +1,13 @@
+candidate,domain,status,reason,official_evidence
+VABAR,机器人,defer,"有6任务×2难度、每条件N=30和真实agent基线，但未从非GitHub一手数据发布页核到固定数据版本及许可；不满足主清单许可门槛",https://arxiv.org/abs/2611.06881
+Rosetta Touch,机器人,defer,"约3TB当前数据仍需向作者申请；完整数据、校准、pairing工具及encoder计划未来按CC BY 4.0发布，当前不是可直接访问固定版本",https://arxiv.org/abs/2611.41552
+Mechanical Engineering Skills,机械,defer material contradiction,"论文固定commit 46cfac2仍在prompt展示test_ood并允许按test_ood筛选；真正修复在后续cfae41f，固定版本与已修复描述冲突；复跑也只是固定骨架拟合而非受控agent有无skill实验",https://arxiv.org/abs/2611.05758
+AI-Based Bearing Fault Classification v3,机械,duplicate already delivered,"2026-12-03 v3已开放且有完整代码/预测/分组划分，但已作为D189/P183交付；无正式论文另已明确标注",https://zenodo.org/records/24503848
+Phononic crystal v2,机械,duplicate already delivered,"v2大规模标签纠错和旧论文不可迁移边界已作为D76/P71交付，不重复",https://zenodo.org/records/24400464
+LangFabric,智能制造,duplicate already delivered,"v2与2026论文、545/590命名映射冲突和代表数据已作为D29/P23交付",https://doi.org/10.1038/s41597-026-08651-9
+RoboInF-4K,机器人,duplicate already delivered,"数据/论文和115场景独立单位风险已作为D66/P65交付",https://sjtu-deepvisionlab.github.io/RoboInF/
+PCB-EDL-9350,智能制造,exclude,"2026-12-03论文虽报告70/15/15、Acc95.8/ECE.029/OOD AUROC97.0，但正式Data Availability称datasets/code upon reasonable request；无公开版本和许可",https://doi.org/10.1007/s42452-026-09983-2
+TFT-LCD OMVE,智能制造,defer,"真实工业主数据专有；NEU/DAGM仅旧外部集，本轮未核到配套数据固定版本和再许可",https://doi.org/10.1016/j.rineng.2026.113476
+PCBA Semi-DETR,智能制造,defer,"4196图/39371框和多模型实验可核，但没有作者/机构正式数据发布页、版本或许可",https://doi.org/10.1016/j.compeleceng.2026.111493
+cryo-FIB lamella hackathon v1,机械,exclude,"2026-12-03 CC BY 4.0数据公开，但只有挑战描述，没有已报告定量AI实验",https://zenodo.org/records/24786597
+FFF infrared thermography,智能制造,exclude,"256 prints/335GB数据完整，但Data Descriptor没有实际AI模型评估",https://doi.org/10.1038/s41597-026-08207-x

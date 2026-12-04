@@ -1,0 +1,6 @@
+target,old_value,new_value,reason,evidence
+D06 revision,e2553502951f3844a05e11bc217843844fc3d5ed,bc0dc38cafc0737505c42592401efa342c3f4fa5,"Bench当前固定revision已更新；841 files/921148948 bytes",https://huggingface.co/api/datasets/allenai/RoboTrack-Bench/revision/bc0dc38cafc0737505c42592401efa342c3f4fa5
+D06 independent unit,307 clips,"33组同步双视角；只去配对后约274 interactions上限，DROID同源切段还可能更低",clip不是完全独立实验单位,https://arxiv.org/html/2611.35306v2
+D07 controlled gain,"CoWTracker 63.87→RoboTracker-Warp 65.98（+2.11 AJ）","额外Kubric训练控制64.8→加入RoboTrack-15M 66.0，数据净增约+1.2 AJ",把训练预算贡献与新数据贡献分开,https://arxiv.org/html/2611.35306v2
+P06 version,arXiv v1 2026-11-25,arXiv v2 2026-12-01；DOI 10.48550/arXiv.2611.35306,记录实质修订与DataCite arXiv DOI,https://arxiv.org/abs/2611.35306
+P06 wet experiment,20 trials,"20 layouts×每方法每layout一次；17/20，无重复/seed/CI",避免把布局数误当重复统计,https://arxiv.org/html/2611.35306v2
