@@ -1241,3 +1241,27 @@ Bench更新到固定revision `bc0dc38…`。307 clips中有33组同步双视角�
 12月3日才首次公开的25K原始包已经扩到26,472 trials：23,996 Open-track和2,476 Fine-tune，记录延伸到12月1日。它不是论文5699配对的同一冻结快照，新增行不能自动继承论文排名。官方卡还明确Open-track的策略action space/control rate不同，Fine-tune各用官方recipe；分数是单评审主观判断，重复场景、站点和评审会形成相关性。公开结果适合失败挖掘，但未来模型若看过这些标签，就不能再把它当隐藏test。
 
 论文2026-11-02、数据首次公开2026-12-03 · [论文](https://arxiv.org/abs/2611.02497v1) · [固定数据](https://huggingface.co/datasets/RoboColosseum/RoboColosseum-25K/tree/92ce78c1e34068547a8a7759736671081373316b) · [证据包](../updates/2026-12-04/1914-parallel/robocolosseum25k/)
+
+## 2026-12-04 19:38 上海增量
+
+### P205/D217 · VLA-REPLICA v2：跨站复现增强，但公开测试和501/500差异需单列
+
+v2统一比较ACT、两个DiT、SmolVLA、X-VLA、pi0、pi0.5、MolmoAct2与GR00T N1.7；每策略150个ID和120个OOD实体trial。pi0.5在ID为0.53±0.05，MolmoAct2在OOD为0.47±0.05。第二站点对四策略重跑10个ID与8个OOD任务，共360 rollouts，pi0.5的ID/OOD为0.54/0.38，与原站0.53/0.39接近。
+
+这仍不是多训练seed复现：误差条只有三轮实体执行，作者也明确三轮不足以证明策略间显著差异；跨站每scene仅一次。论文名义训练集为10×50=500 demonstrations，但固定公开包实读501 episodes、266,240 frames，pepper任务单独有51条。90张参考测试场景和结果均公开，后续围绕它们调参不能再称隐藏测试。
+
+论文v1 2026-05-20、v2 2026-12-03；数据创建2026-04-19、固定revision最后修改2026-05-07 · [论文](https://arxiv.org/abs/2605.20774v2) · [数据](https://huggingface.co/datasets/HenryZhang/VLAReplica_SFT_data/tree/479d4565a6f21bfb8813ad97354227be1aab63f2) · [证据包](../updates/2026-12-04/1938-parallel/vla_replica/)
+
+### D218 · EV牵引故障：RF在工况分组下稳定，但只证明单模拟器内泛化
+
+382个Simulink场景覆盖健康和六故障类。独立冻结脚本在官方268/114划分上得到双信号macro-F1：RF500为0.9590、RBF-SVC为0.8801；按`ReferenceSpeed×WindSpeed×RoadSlope`完整工况做五折后为0.9593±0.0445和0.8897±0.0277。
+
+官方test的114行中有82行、19个unique工况组合在train出现；分组复核没有显示RF明显虚高，但数据仍来自同一Simulink模型。完整Simulink源、原500 kHz全长信号、实车与跨模拟器验证均缺失。
+
+[官方数据](https://doi.org/10.17632/vhb4xptmhw.1) · [特征原件与复算](../updates/2026-12-04/1938-parallel/ev_traction/)
+
+### P79/D88 · Bi3问卷同意范围警报
+
+官方README与论文称问卷只来自57名同意参与者，共285份；ZIP中央目录及37个CSV的实际行数为370，即74人×5控制器，多出的85行恰对应另17名UM参与者。作者澄清前，不能把全部问卷视为可再分发。当前主分支已撤下先前提取的10行UM16问卷，只保留非问卷轨迹、ROS元数据和文件级计数；历史提交中的旧对象也不应继续使用或传播。
+
+[官方数据](https://doi.org/10.5281/zenodo.24715011) · [本轮合规审计](../updates/2026-12-04/1938-parallel/bi3_consent_audit.md)

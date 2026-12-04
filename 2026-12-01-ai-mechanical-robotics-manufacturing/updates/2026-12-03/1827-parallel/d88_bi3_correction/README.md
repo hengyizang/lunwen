@@ -43,7 +43,7 @@ The 41.664-GB ZIP was not downloaded wholesale. Its ZIP64 central directory was 
 Three complete, legally redistributable CC BY-SA representative files from official **test experiment `um16`** were extracted by exact byte range and verified against central-directory CRC32:
 
 - `um16_cv.json.gz.part-*`: connector-safe chunks of a lossless gzip of the complete 18,034,754-byte `um16_cv.json`; concatenating the parts in lexical order restores the gzip stream. It contains 9,065 records spanning 181.3657 s; uncompressed CRC32 `ed6be3b5`.
-- `um16_survey.csv`: 1,589 bytes; 10 rows (two people × five controllers); CRC32 `62625afb`.
+- 问卷代表文件已于2026-12-04从当前主分支撤下。官方README/论文称285份问卷来自57名同意参与者，但ZIP实际含37个CSV、370行，即74人×5控制器；在作者澄清额外85行的同意范围前，不再分发任何问卷原始行。历史提交仍可能保留旧对象，使用者不应提取或传播。
 - `um16_cv_metadata.yaml`: 1,417 bytes; ROS2 metadata for 44,368 messages over 181.3592 s; CRC32 `841e0312`.
 
 Run `python scripts/audit_bi3.py` to reproduce the structural and CRC audit.

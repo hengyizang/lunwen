@@ -1,0 +1,28 @@
+task,episodes,frames,min_frames,max_frames,mean_frames,duration_s
+Clean the whiteboard with the whiteboard eraser.,50,27599,475,662,551.980000,919.966667
+Collect all the blocks into the pencil box.,50,46157,639,1197,923.140000,1538.566667
+Fold the pink towel in half.,25,10249,344,486,409.960000,341.633333
+Fold the yellow towel in half.,25,9626,330,452,385.040000,320.866667
+Lift the blue bowl one time.,10,4602,392,522,460.200000,153.400000
+Lift the blue bowl three times.,10,6365,549,898,636.500000,212.166667
+Lift the green bowl one time.,10,4982,454,553,498.200000,166.066667
+Lift the green bowl three times.,10,6606,583,700,660.600000,220.200000
+Lift the red bowl one time.,10,4583,389,593,458.300000,152.766667
+Open the oven.,50,12779,185,395,255.580000,425.966667
+Pour one shake of pepper on the plate.,20,13004,558,733,650.200000,433.466667
+Pour three shakes of pepper on the plate.,15,10970,659,810,731.333333,365.666667
+Pour two shakes of pepper on the plate.,16,10957,625,719,684.812500,365.233333
+Press the button one time.,25,6679,224,405,267.160000,222.633333
+Press the button three times.,25,11327,366,524,453.080000,377.566667
+Put the blue bowl on the green coaster.,10,4235,333,550,423.500000,141.166667
+Put the blue bowl on the orange coaster.,10,4280,381,524,428.000000,142.666667
+Put the bread on the blue plate.,25,11233,380,607,449.320000,374.433333
+Put the bread on the red plate.,25,10960,321,626,438.400000,365.333333
+Put the red bowl on the green coaster.,10,4489,373,576,448.900000,149.633333
+Put the red bowl on the purple coaster.,10,4169,348,506,416.900000,138.966667
+Put the yellow bowl on the purple coaster.,10,4193,310,495,419.300000,139.766667
+Stack the blue block on the red block.,10,7656,559,897,765.600000,255.200000
+Stack the blue block on the yellow block.,10,7978,611,898,797.800000,265.933333
+Stack the red block on the blue block.,10,7227,609,865,722.700000,240.900000
+Stack the red block on the yellow block.,10,6490,594,735,649.000000,216.333333
+Stack the yellow block on the blue block.,10,6845,561,837,684.500000,228.166667

@@ -1,0 +1,8 @@
+FaultClass,Total,Train,Test
+Healthy,143,100,43
+ITSC,48,33,15
+MotorPhaseLoss,21,15,6
+OpenSwitch,21,15,6
+SwitchStuckOn,21,15,6
+CurrentSensorFault,64,45,19
+SpeedSensorFault,64,45,19

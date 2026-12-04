@@ -21,14 +21,6 @@
     "ros2_db3_files": 85
   },
   "representative_files": {
-    "um16_survey.csv": {
-      "bytes": 1589,
-      "crc32": "62625afb",
-      "sha256": "df9374e82d8f56acce2fee1e5e6ec5181d7b163e01d403a0235e92b225decdef",
-      "expected_bytes": 1589,
-      "expected_crc32": "62625afb",
-      "verified": true
-    },
     "um16_cv_metadata.yaml": {
       "bytes": 1417,
       "crc32": "841e0312",
@@ -64,19 +56,9 @@
       "logits"
     ]
   },
-  "um16_survey": {
-    "rows": 10,
-    "participants": [
-      "0",
-      "1"
-    ],
-    "algorithms": {
-      "CV": 2,
-      "CoHAN": 2,
-      "Blind": 2,
-      "Static": 2,
-      "HST": 2
-    }
+  "survey_withheld": {
+    "reason": "Official documentation says 285 responses from 57 consenting participants, but the archive contains 370 rows from all 74 participants; consent scope is unresolved.",
+    "raw_rows_redistributed": 0
   },
   "all_representatives_verified": true
 }

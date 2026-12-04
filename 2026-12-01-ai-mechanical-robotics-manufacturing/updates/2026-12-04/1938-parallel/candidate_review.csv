@@ -1,0 +1,14 @@
+candidate,direction,decision,reason,official_url
+VLA-REPLICA v2,机器人,include,"12-03实质修订；9策略、270实体trial/策略、跨站360 rollouts；固定CC BY数据revision；论文500 demos与包501 episodes分开记录",https://arxiv.org/abs/2605.20774v2
+Milling-entry force and vibration,机械,deduplicate,"DOI与官方ZIP哈希核对后确认已于12-03作为D81完整交付；不重复编号、不重复上传",https://data.mendeley.com/datasets/y93db8mvhm/1
+EV traction current faults,机电一体化,include,"382仿真场景、CC BY特征与信号；独立RF/SVC固定及工况分组基线；仅同模拟器且原500kHz全长信号缺失",https://data.mendeley.com/datasets/vhb4xptmhw/1
+CADAgentBench,机械,defer,"论文有200 public tasks与11智能体实验，但作者页Tasks仍coming soon，当前无可访问原始任务包",https://cadagentbench.github.io/
+Clay4D,机械/智能制造,defer,"165序列和完整AI基线合格，但全文明确upon acceptance才发布标注，当前不满足可访问数据门槛",https://arxiv.org/abs/2612.06274v1
+EDM spark-state classifier,智能制造,defer,"实验和recording-block划分充分，但公开资产不含原始波形或版本化数据",https://doi.org/10.3390/machines14121435
+LayerWatch,智能制造,defer-corrected,"补正式论文DOI 10.1109/ETFA68377.2026.11725015与Dataverse v2；仍待核正式结果表",https://doi.org/10.7910/DVN/AWWBAZ
+Bi3 social navigation,机器人,defer-corrected,"已是D88/P79；README/论文称57人285份问卷，ZIP实际74人×5=370行，额外85行同意范围不明；撤下已提取问卷代表文件，禁止再分发",https://doi.org/10.5281/zenodo.24715011
+Quench-hardness prediction dataset,机械,defer,"页面宣称23原始+93增强及Python代码，实际唯一xlsx为88行/40唯一输入且无代码",https://data.mendeley.com/datasets/76gyw5fkrt/1
+316L sintering physics-guided ML,智能制造,defer,"Zenodo记录已创建但官方API当前files=[]，没有可访问原始数据",https://doi.org/10.5281/zenodo.24800414
+SCAPS-1D PV fault ML,机电一体化,defer,"Zenodo记录已创建但官方API当前files=[]，没有可访问原始数据",https://doi.org/10.5281/zenodo.24826044
+Bosch production-line reproduction package,智能制造,defer,"复现包与严格时序测试完整，但Bosch原始数据受Kaggle竞赛规则限制且关联稿尚无正式公开出版页",https://doi.org/10.5281/zenodo.24797998
+

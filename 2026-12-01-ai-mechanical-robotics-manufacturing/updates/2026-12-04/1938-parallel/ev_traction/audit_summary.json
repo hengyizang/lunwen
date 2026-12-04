@@ -1,0 +1,20 @@
+{
+  "rows": 382,
+  "classes": {
+    "Healthy": 143,
+    "ITSC": 48,
+    "CurrentSensorBias": 48,
+    "SpeedSensorDrift": 48,
+    "MotorPhaseLoss": 21,
+    "ShortCircuit": 21,
+    "OpenSwitch": 21,
+    "CurrentSensorFailure": 16,
+    "SpeedSensorFailure": 16
+  },
+  "unique_operating_groups": 143,
+  "fixed_train": 268,
+  "fixed_test": 114,
+  "fixed_test_rows_with_group_seen_train": 82,
+  "fixed_unique_test_groups": 51,
+  "fixed_unique_test_groups_seen_train": 19
+}

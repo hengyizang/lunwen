@@ -17,7 +17,6 @@ INVENTORY = ROOT / "derived" / "zip_inventory.csv"
 REPRESENTATIVE = ROOT / "raw" / "representative"
 
 EXPECTED = {
-    "um16_survey.csv": {"bytes": 1589, "crc32": "62625afb"},
     "um16_cv_metadata.yaml": {"bytes": 1417, "crc32": "841e0312"},
 }
 
@@ -64,9 +63,6 @@ def main() -> None:
     cv_actual["verified"] = cv_actual["bytes"] == 18034754 and cv_actual["crc32"] == "ed6be3b5"
     representative["um16_cv.json.gz.parts"] = cv_actual
     trajectory = json.loads(cv_data)
-    with (REPRESENTATIVE / "um16_survey.csv").open(newline="", encoding="utf-8") as handle:
-        survey = list(csv.DictReader(handle))
-
     result = {
         "zip_inventory": {
             "entries_including_directories": len(rows),
@@ -89,10 +85,9 @@ def main() -> None:
             ) / (len(trajectory) - 1),
             "record_keys": list(trajectory[0]),
         },
-        "um16_survey": {
-            "rows": len(survey),
-            "participants": sorted({row["human_index"] for row in survey}),
-            "algorithms": dict(Counter(row["algorithm"] for row in survey)),
+        "survey_withheld": {
+            "reason": "Official documentation says 285 responses from 57 consenting participants, but the archive contains 370 rows from all 74 participants; consent scope is unresolved.",
+            "raw_rows_redistributed": 0,
         },
         "all_representatives_verified": all(
             item["verified"] for item in representative.values()
