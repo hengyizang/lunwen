@@ -1,4 +1,4 @@
-最新增量：[12 月 9 日 04:46 RPX（D246/P234）：100个真实场景、133,121帧、70物体、六任务65项模型评测；CC BY 4.0。场景阶段分层防泄漏，工具包按task/tier manifest复现；完整238GB不镜像。同期FINEST虽有7,500示范与五策略实验，但Dataset Coming soon，暂不纳入；RoboMetriX同样待开源。详见[审计](updates/2026-12-09/0446-rpx/audit.md)。
+最新文献增量：[12 月 9 日 06:29 3D-ADAM × RAD（D140/P235）：新增ICML 2026同行评审研究P235。RAD以多层正常特征记忆检索实现training-free MUAD，在3D-ADAM、MVTec-AD、VisA、Real-IAD标准与few-shot设置评测；PMLR摘要确认四基准SOTA，但未给3D-ADAM专属数值/精确split，未以MVTec分数代替。D140已存在，仅补关联论文与证据，不重复新增数据集。数据为CC BY-NC-SA 4.0，669GB，不镜像。详见[审计](updates/2026-12-09/0629-3dadam-rad/audit.md)。\n\n最新增量：[12 月 9 日 04:46 RPX（D246/P234）：100个真实场景、133,121帧、70物体、六任务65项模型评测；CC BY 4.0。场景阶段分层防泄漏，工具包按task/tier manifest复现；完整238GB不镜像。同期FINEST虽有7,500示范与五策略实验，但Dataset Coming soon，暂不纳入；RoboMetriX同样待开源。详见[审计](updates/2026-12-09/0446-rpx/audit.md)。
 
 
 
@@ -34,7 +34,7 @@
 最新增量：[12 月 8 日 08:27 ToolBook / HumanoidToolBench：3,094条仿真与真实G1工具使用示教、18条件/55工具基准](updates/2026-12-08/0827-humanoidtoolbook/)。数据许可CC BY-NC 4.0；L0为L1/L2源轨迹截断前缀，必须按source trajectory分组防泄漏。
 
 
-**核心清单含 238 个数据集记录，文献表含 233 条研究记录（按当前CSV实际数据行计数；历史README计数与CSV行数不一致，已按实数更正）。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
+**核心清单含 238 个数据集记录，文献表含 235 条研究记录（按当前CSV实际数据行计数；历史README计数与CSV行数不一致，已按实数更正）。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
 
 最新增量：[12 月 7 日 09:17 CADWorld 200项FreeCAD长流程基准与任务包](updates/2026-12-07/0917-cadworld/)。
 
