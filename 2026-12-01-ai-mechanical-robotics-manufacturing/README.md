@@ -1,3 +1,6 @@
+
+
+最新增量：[12 月 8 日 16:22 Spa-Bench：4,092条SO-101真实机器人空间语言评测episode、五种VLA策略与withheld-cell组合OOD](updates/2026-12-08/1622-spabench/)。训练1,200 episodes、评测2,892 rollouts；三种策略完成900-rollout完整协议，另两种为部分基线。数据卡标记Apache-2.0，按episode计数，勿把帧当独立样本。
 最新增量：[12 月 8 日 14:46 SoftVTBench 可变形物体视触觉与FEM安全评测（D239/P226）：论文口径4,000示教/40任务/50+资产；当前代码README明确公开1,628示教/33资产，HF卡又称4,000 videos，覆盖量存在冲突。Diffusion Policy、π0.5、FastWAM比较TSR/DSR，任务成功但超过变形阈值的轨迹在12个ID配置均出现；全部为仿真。HF当前卡Apache-2.0与历史归档卡许可保留要求冲突，未镜像数据。详见[审计](updates/2026-12-08/1446-softvtbench/audit.md)与[sources](updates/2026-12-08/1446-softvtbench/sources.md)。
 
 最新增量：[12 月 8 日 12:27 Minute-scale microrobot navigation（D238/P225）：Zenodo v1含14,753个去重人工血管通道几何，CC BY 4.0；PPO+TSR在>10,000并行环境中约190k transitions/s、训练<10分钟。该数据是仿真几何而非实测血管；无固定split，必须按通道ID留出。Zenodo文件表42.9MB与Data volume 1.8GB字段不一致；本轮DNS失败未下载/提取，未重算SHA-256。](updates/2026-12-08/1227-microrobot-navigation/)
@@ -24,7 +27,7 @@
 最新增量：[12 月 8 日 08:27 ToolBook / HumanoidToolBench：3,094条仿真与真实G1工具使用示教、18条件/55工具基准](updates/2026-12-08/0827-humanoidtoolbook/)。数据许可CC BY-NC 4.0；L0为L1/L2源轨迹截断前缀，必须按source trajectory分组防泄漏。
 
 
-**核心清单含 232 个数据集记录，文献表含 226 条研究记录（按当前CSV实际数据行计数；历史README计数与CSV行数不一致，已按实数更正）。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
+**核心清单含 240 个数据集记录，文献表含 227 条研究记录（按当前CSV实际数据行计数；历史README计数与CSV行数不一致，已按实数更正）。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
 
 最新增量：[12 月 7 日 09:17 CADWorld 200项FreeCAD长流程基准与任务包](updates/2026-12-07/0917-cadworld/)。
 
