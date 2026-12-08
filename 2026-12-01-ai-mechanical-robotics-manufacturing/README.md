@@ -32,7 +32,7 @@
 最新增量：[12 月 8 日 08:27 ToolBook / HumanoidToolBench：3,094条仿真与真实G1工具使用示教、18条件/55工具基准](updates/2026-12-08/0827-humanoidtoolbook/)。数据许可CC BY-NC 4.0；L0为L1/L2源轨迹截断前缀，必须按source trajectory分组防泄漏。
 
 
-**核心清单含 234 个数据集记录，文献表含 228 条研究记录（按当前CSV实际数据行计数；历史README计数与CSV行数不一致，已按实数更正）。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
+**核心清单含 237 个数据集记录，文献表含 232 条研究记录（按当前CSV实际数据行计数；历史README计数与CSV行数不一致，已按实数更正）。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
 
 最新增量：[12 月 7 日 09:17 CADWorld 200项FreeCAD长流程基准与任务包](updates/2026-12-07/0917-cadworld/)。
 
@@ -225,3 +225,6 @@ D227 于 2026-12-07 17:09 批次新增 CADFEM-Bench v1.9：217项active CAD-to-F
 **D242 / P229–P230（2026-12-08 19:07）：** 新增Paderborn University Bearing DataCenter官方原始基准索引D242，以及两篇2026年新研究。D242是长期公开的旧数据，不将新论文日期冒充数据发布日期：32个6203轴承（6健康、12人工损伤、14加速寿命真实损伤）、4工况、每轴承-工况名义20条4秒记录、64kHz同步电流/振动及工况元数据；官方许可CC BY-NC 4.0，仅非商业学术使用并署名。P229（2026-11-02，DOI 10.3390/en19215226）以三种实体轴承级split×3 seeds比较ART/AGED/MIX故障来源；CWT–EfficientNetB0的ART-only→AGED平衡准确率0.6618±0.1646，加入AGED训练样本后0.7490±0.2201，但MIX仅3个实体且效应随探针/划分变化。P230（2026-11-27，DOI 10.5755/j02.mech.45697）用2,560条官方振动记录比较bearing-disjoint、condition-held-out和严格H/I/O分配，模型排序随实体轴承分配改变；先按物理轴承分组再切窗。两篇均不证明跨设备部署泛化；P229原始数据许可与论文CC BY许可分开，P230论文CC BY 4.0但原始数据仍CC BY-NC 4.0。本轮未下载或再分发原始MAT文件。审计见[updates/2026-12-08/1907-paderborn-bearing-protocols/](updates/2026-12-08/1907-paderborn-bearing-protocols/)。
 
 **D243 / P231（2026-12-09 00:29）：** 新增XJTU-SY原始轴承全寿命数据索引及LLM RUL研究。P231（Applied Sciences，2026-11-02，DOI 10.3390/app162110864）使用DeepSeek-R1-0528-Qwen3-8B 4-bit QLoRA/SFT，比较token与regression-head RUL读出，并与ExtraTrees/GBDT/MLP/LSTM/GRU/TCN/Transformer对照。数据为15只LDK UER204轴承、3工况、9,216条一分钟观测、双通道25.6kHz；五折按轴承互斥，每折9/3/3，三工况均参与训练，故是跨轴承而非未见工况迁移。Seed42测试中LSTM pooled MAE 0.134，LLM token的bearing-equal MAE 0.174；单调时间投影降低危险过估比例，但LLM没有稳定胜过紧凑模型。RUL是归一化寿命比例，不是绝对分钟。原始作者页更新于2021-06-29，未标数据DOI或明确CC许可；公开供研究验证不等于允许再分发，本轮未下载/镜像。另登记其2026-11-10的Mendeley分析复算工件为关联证据，不当作原始信号或新AI基准。详见[审计](updates/2026-12-09/0029-xjtu-sy-llm-rul/audit.md)。
+
+
+**D244 / P232（2026-12-09 01:29）：** 新增RoboProcessBench / ProcessData过程理解QA基准。官方HF快照57,892 QA行（48,841 SFT、9,051 Eval）、12类问题、260个操作任务，源自GM-100、RH20T、REASSEMBLE、AIST-Bimanual；严格episode/recording/scene isolation。Robo2Process论文arXiv v1于2026-06-11首发、v4于2026-10-15修订，使用ProcessData-SFT改善Qwen2.5-VL-7B与InternVL-3-8B的局部状态、运动、进度和primitive-aware过程理解，并在RoboRewardBench评估OOD推理。CC BY 4.0仅覆盖作者原创QA、答案、基准组织及split/metadata；上游视频、轨迹和传感器仍按各自许可，不可借此再分发。本轮仅登记元数据，未下载原始包或计算SHA-256。Real-IAD Variety（198,950图像、160类）因HF无数据卡且数据集许可无法由一手页面确认，暂不纳入；HuGEM（33,365人形示教）尚未实际公开下载；GD-HDD尚缺绑定公开数据版本的原创AI基准实验。详见[审计](updates/2026-12-09/0129-roboprocessbench/audit.md)。
