@@ -1,5 +1,7 @@
 
 
+最新审计补充：[12月8日 18:25 DataForgeVLA-340 / P07 复核](updates/2026-12-08/1825-dataforgevla-audit/)：确认既有D08/P07，不新增编号。105条真实种子→170个重组条件帧×2生成340条合成轨迹；300接受/40拒绝；46D双侧与13D右侧策略导出不可混计，官方仅train split。GR00T N1.6合成策略Oreo单物体真机16/20，真实示教对照18/20；每策略仅20次且无生成消融，不能推断广泛泛化。补充了episode 0 state/action相同的标签风险及完整生成管线复现限制。详见[audit](updates/2026-12-08/1825-dataforgevla-audit/audit.md)。
+
 最新增量：[12 月 8 日 16:22 Spa-Bench：4,092条SO-101真实机器人空间语言评测episode、五种VLA策略与withheld-cell组合OOD](updates/2026-12-08/1622-spabench/)。训练1,200 episodes、评测2,892 rollouts；三种策略完成900-rollout完整协议，另两种为部分基线。数据卡标记Apache-2.0，按episode计数，勿把帧当独立样本。
 最新增量：[12 月 8 日 14:46 SoftVTBench 可变形物体视触觉与FEM安全评测（D239/P226）：论文口径4,000示教/40任务/50+资产；当前代码README明确公开1,628示教/33资产，HF卡又称4,000 videos，覆盖量存在冲突。Diffusion Policy、π0.5、FastWAM比较TSR/DSR，任务成功但超过变形阈值的轨迹在12个ID配置均出现；全部为仿真。HF当前卡Apache-2.0与历史归档卡许可保留要求冲突，未镜像数据。详见[审计](updates/2026-12-08/1446-softvtbench/audit.md)与[sources](updates/2026-12-08/1446-softvtbench/sources.md)。
 
