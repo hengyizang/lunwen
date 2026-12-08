@@ -212,3 +212,6 @@ D227 于 2026-12-07 17:09 批次新增 CADFEM-Bench v1.9：217项active CAD-to-F
 
 
 **D156/P150 实质评估修正（2026-12-08 13:46）：** [RCT作者项目页](https://faerber-lab.github.io/RCT/)现公开更完整的TVL/HCT split泄漏审计：279/279测试contact sequence均出现在训练集，raw-pixel最近邻无需训练即可98.3% top-1恢复序列；frame-random到固定encoder的sequence-disjoint测试下降17.7个百分点。K=20材料留出R@1为25.1±6.1%（三次抽样），d3传感器留出text/vision R@1为21.51/13.00%。已更新D156/P150，未重复新增数据或论文ID；原始数据、CC BY 4.0许可及29,279帧/1,832次press规模不变。完整审计与来源见[updates/2026-12-08/1346-rct-split-audit/](updates/2026-12-08/1346-rct-split-audit/)。
+
+
+**D241/P228（2026-12-08 16:36）：** 新增FineART双臂机器人数据与FineART-VLA论文。官方LeRobot v3.0数据卡：40,543 episodes、185,534,500 frames、1,718小时、533,913个人工子任务标签、151任务、四路RGB/30fps、14D状态动作、约1.86TB，数据CC BY 4.0。arXiv v1于2026-09-29首次公开。模型空间指令消歧成功率32.0→100.0%；未见长时程任务在逐步人工子任务引导下16.0→76.0%；YAM跨具身固定5k-step预算下约10倍数据效率。官方数据仅train split，无固定holdout，必须按episode/task/object分组，禁止随机frame切分；约77%时长为常规pick-and-place/sorting。模型权重继承Gemma条款，不等同于数据CC BY许可。本轮未下载1.86TB数据或提取子集。审计与来源见[updates/2026-12-08/1636-fineart/](updates/2026-12-08/1636-fineart/)。
