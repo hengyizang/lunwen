@@ -35,3 +35,6 @@ The evidence is methodological: avoiding leakage is necessary but does not make 
 - https://doi.org/10.5755/j02.mech.45697
 - https://mechanika.ktu.lt/index.php/Mech/article/view/45697
 - https://doi.org/10.3390/en19163884
+
+## Full-text verification supplement for P230 (PDF checked after initial index write)
+The publisher PDF identifies the four candidates precisely: A0 normalized waveform 1D-CNN (4,100 parameters); A1 log-magnitude one-sided rFFT 1D-CNN (2,980); A2 waveform+frequency concatenation (7,076); A3 learned-gate fusion (9,028). All use compact 1D convolutional branches, batch normalization, GELU and adaptive average pooling; AdamW lr 0.001, weight decay 1e-4, batch 64, max 10 epochs, patience 5, seeds 42/2025/3407. Windows are 2,048 samples, non-overlapping, at 64 kHz. Main P1 A2 Macro-F1=0.5770±0.0189; P2 A1 scores 0.3870±0.0449, 0.4097±0.0501, 0.4220±0.0678. Four alternative P1 allocations select A3, A3, A1, A2. Strict H/I/O A1 means are 0.386, 0.377, 0.374; paired bearing-cluster intervals versus runner-up all include zero. The combined-fault class has one bearing per primary P1 partition and all four models have zero mean recall for that class. These details are also now explicit in P230's papers.csv row.
