@@ -204,3 +204,6 @@ D227 于 2026-12-07 17:09 批次新增 CADFEM-Bench v1.9：217项active CAD-to-F
 
 
 最新增量：[12 月 8 日 09:52 TacMind-Bench 触觉操作基准与TacMind-0预测触觉策略（D236/P223）](updates/2026-12-08/0952-tacmind/)。28 Standard评估任务、100 Extra示教任务、287对象资产、11类接触行为、12种OOD扰动；MIT数据仓库许可。TacMind-0在仿真InD/OOD成功率34.1/20.2%，RealMan-ISF六项真机子任务平均77.5%（每方法每任务20次）。论文v1 2026-10-30、v2 2026-11-27；README于12-01更新leaderboard。跨任务对象资产可能重叠，外推评估应按object ID留出；本轮保留官方HDF5入口，未下载或镜像数据。审计与来源见updates/2026-12-08/0952-tacmind/。
+
+
+**D156/P150 实质评估修正（2026-12-08 13:46）：** [RCT作者项目页](https://faerber-lab.github.io/RCT/)现公开更完整的TVL/HCT split泄漏审计：279/279测试contact sequence均出现在训练集，raw-pixel最近邻无需训练即可98.3% top-1恢复序列；frame-random到固定encoder的sequence-disjoint测试下降17.7个百分点。K=20材料留出R@1为25.1±6.1%（三次抽样），d3传感器留出text/vision R@1为21.51/13.00%。已更新D156/P150，未重复新增数据或论文ID；原始数据、CC BY 4.0许可及29,279帧/1,832次press规模不变。完整审计与来源见[updates/2026-12-08/1346-rct-split-audit/](updates/2026-12-08/1346-rct-split-audit/)。
