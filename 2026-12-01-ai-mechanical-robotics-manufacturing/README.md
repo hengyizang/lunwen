@@ -24,6 +24,9 @@
 上一轮：[12 月 7 日 13:10 HandsOn灵巧操作基准18k轨迹、Newton/Wuji2新增10k轨迹及GigaWorld新实验](updates/2026-12-07/1310-handson-dexterous/)。
 
 最新增量：[12 月 7 日 11:39 REBOOT 双臂精密装配失败恢复基准（2,160条轨迹）](updates/2026-12-07/1139-reboot-assembly/)。
+
+最新审计：[12 月 8 日 23:42 PrimeBot X2W / UMI 当前快照与XR-2实验协议复核（既有D222/P208实质更新）](updates/2026-12-08/2342-primebot-xr2/audit.md)。HF页面当前报告101,562 rows、5.24TB总文件体积、上月883,966 downloads；这些是平台指标，不等于轨迹/episode数量。再次区分论文1,500h训练语料与官方分批开放数据，并明确validation的动作MSE/MAE不等于真机任务成功率。未镜像第三方UMI数据。
+
 # AI × 机械、机器人、机电一体化与智能制造
 
 最新增量：[12 月 8 日 08:27 ToolBook / HumanoidToolBench：3,094条仿真与真实G1工具使用示教、18条件/55工具基准](updates/2026-12-08/0827-humanoidtoolbook/)。数据许可CC BY-NC 4.0；L0为L1/L2源轨迹截断前缀，必须按source trajectory分组防泄漏。
