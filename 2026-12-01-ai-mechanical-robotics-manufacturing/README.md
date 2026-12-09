@@ -1,3 +1,5 @@
+**P112 / D55（2026-12-10 01:19）：** 对2026-12-01上线的MS-VibMambaNet完成全文与split深审，补充了D55原始数据许可和采集单位限制。Acc/F1/ROC-AUC/PR-AUC=0.981/0.982/0.997/0.997，但相对强CNN–BiLSTM–GRU基线仅有0.003/0.002绝对提升。20个文件是单台架健康/断齿×10负载，不等于20个独立设备；LOLO只测台架内负载迁移。缺source-indexed预测ledger、权重、完整分段/校准成员与阈值日志，窗口级统计未按记录聚类，不能宣称跨机器泛化。OEDI原始数据2018-06-02首发、2025-10-08元数据更新；Data.gov明确CC BY 4.0。官方35.05MB ZIP本轮下载失败，未提取/镜像/计算SHA-256。保留P112/D55，不新增编号。详见[审计](updates/2026-12-10/0119-vibmamba-reaudit/audit.md)。
+
 **P240（2026-12-09 23:19）：** 新增轴承故障诊断数据泄漏方法学研究。论文2026-08-15由Elsevier正式发表，DOI 10.1016/j.ymssp.2026.114640；在CWRU、Paderborn、UORED-VAFCLS、HUST四个既有公开数据集上比较WDCNN与浅层模型、时域/频域/包络谱，并以固定模型仅改变测试集构成的控制实验隔离泄漏。UORED-VAFCLS的Macro-AUROC：无泄漏87.25/90.21/87.34%，bearing-level泄漏90.23/94.15/93.79%，segmentation-level泄漏99.88/100/99.88%。建议按物理轴承互斥划分；随机重叠窗口拆分会造成严重虚高。没有新数据集、未复制任何原始数据；D242仅关联Paderborn，其他原始数据继续遵循上游许可。详见[审计](updates/2026-12-09/2319-bearing-wise-leakage/audit.md)与[来源](updates/2026-12-09/2319-bearing-wise-leakage/sources.md)。
 
 
