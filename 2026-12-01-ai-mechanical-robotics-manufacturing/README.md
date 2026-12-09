@@ -1,5 +1,9 @@
 
 
+**D249 / P238（2026-12-09 09:17）：** 新增UOEMD-VAFCVS v2与MFC²多模态电机故障诊断研究。数据是旧版升级：v1于2023-12-15发布，v2于2026-02-09发布，CC BY 4.0；8台D396三相电机、128个CSV/MAT记录文件、每文件10秒×42kHz=420,000点，三加速度计/麦克风/温度、8种健康/故障状态及恒速/变速、空载/负载条件。P238于2026-11-09首次在线发表，ResNet-18监督对比预训练+STFT图像级融合，测试准确率84.31%，优于直接监督融合80.33%；10次独立训练。按原始记录分配split，15/60Hz完整留出并对动态训练记录边界裁剪1秒；同记录两加速度计同split，降低窗口泄漏。但未按8台物理电机留出，窗口不是独立电机试验，不能宣称跨电机/现场泛化。本轮未下载或镜像CSV/MAT原始信号。详见[审计](updates/2026-12-09/0917-mfc2-motor-fault/audit.md)与[sources](updates/2026-12-09/0917-mfc2-motor-fault/sources.md)。
+
+
+
 **D248 / P237（2026-12-09 08:14）：** 新增Ai2 RoboTrack点跟踪套件。数据首发2026-11-23，论文arXiv v1首发2026-11-25。RoboTrack-Bench为307真实操作clips/2,522人工点轨迹；HF托管265行/921MB，42条Ego-Exo4D片段仅提供源take与时间戳，须从原站按其许可下载。RoboTrack-15M为300个ProcTHOR houses、1,500 episodes、3,000合成视频、15M point tracks，18.8GB，ODC-BY 1.0。AllTracker微调后Bench AJ 62.56→63.40；CoWTracker→RoboTracker-Warp为63.87→65.98，但与同recipe Kubric-only控制相比，RoboTrack-15M贡献约1.2 AJ，不能把发布模型2.1 AJ差值全归因于新数据。wet-lab移液点跟踪伺服17/20成功，flow/mask最多8/20。Bench标注ODC-BY，视频保留上游许可；DROID许可在HF卡中MIT与CC-BY-4.0两处冲突，保守不镜像视频。单test split、33组同步视角对及公开视频预训练污染是主要泄漏风险；按source take/scene/house/episode分组。15M无robot state/action，不是VLA训练集。本轮未成功下载二进制样本，未镜像或计算本地SHA-256。详见[审计](updates/2026-12-09/0814-robotrack/audit.md)与[sources](updates/2026-12-09/0814-robotrack/sources.md)。
 最新文献增量：[12 月 9 日 08:10 多轴疲劳寿命物理特征工程（D247/P236）](updates/2026-12-09/0810-multiaxial-fatigue/audit.md)。P236为2026-06-24 Springer正式在线论文，使用LSBoost/XGBoost/Deep Forest及36项疲劳力学特征；589条最终试验、25种材料，XGBoost测试R²=0.9357、RMSE=0.2351 log10 cycles。数据不是新采集：引用Chen等2024 Materials Cloud v2（1167条），当前归档v3为1195条，版本分开记录。80/20按材料×加载类型分层随机切分，非leave-one-material-out，不能宣称未见材料泛化；未按36篇来源论文分组，仍有同源相关性风险。runout是试验后信息，前瞻预测须去除。底层数据页未见明确CC许可证，保留官方入口、不镜像。详见[审计](updates/2026-12-09/0810-multiaxial-fatigue/audit.md)。
 
@@ -39,7 +43,7 @@
 最新增量：[12 月 8 日 08:27 ToolBook / HumanoidToolBench：3,094条仿真与真实G1工具使用示教、18条件/55工具基准](updates/2026-12-08/0827-humanoidtoolbook/)。数据许可CC BY-NC 4.0；L0为L1/L2源轨迹截断前缀，必须按source trajectory分组防泄漏。
 
 
-**核心清单含 243 个数据集记录，文献表含 239 条研究记录（按当前CSV实际数据行计数；历史README计数与CSV行数不一致，已按实数更正）。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
+**核心清单含 245 个数据集记录，文献表含 240 条研究记录（按当前CSV实际数据行计数；历史README计数与CSV行数不一致，已按实数更正）。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
 
 最新增量：[12 月 7 日 09:17 CADWorld 200项FreeCAD长流程基准与任务包](updates/2026-12-07/0917-cadworld/)。
 
