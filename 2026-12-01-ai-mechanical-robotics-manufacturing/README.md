@@ -1,3 +1,5 @@
+最新文献增量：[12 月 9 日 08:10 多轴疲劳寿命物理特征工程（D247/P236）](updates/2026-12-09/0810-multiaxial-fatigue/audit.md)。P236为2026-06-24 Springer正式在线论文，使用LSBoost/XGBoost/Deep Forest及36项疲劳力学特征；589条最终试验、25种材料，XGBoost测试R²=0.9357、RMSE=0.2351 log10 cycles。数据不是新采集：引用Chen等2024 Materials Cloud v2（1167条），当前归档v3为1195条，版本分开记录。80/20按材料×加载类型分层随机切分，非leave-one-material-out，不能宣称未见材料泛化；未按36篇来源论文分组，仍有同源相关性风险。runout是试验后信息，前瞻预测须去除。底层数据页未见明确CC许可证，保留官方入口、不镜像。详见[审计](updates/2026-12-09/0810-multiaxial-fatigue/audit.md)。
+
 最新文献增量：[12 月 9 日 06:29 3D-ADAM × RAD（D140/P235）：新增ICML 2026同行评审研究P235。RAD以多层正常特征记忆检索实现training-free MUAD，在3D-ADAM、MVTec-AD、VisA、Real-IAD标准与few-shot设置评测；PMLR摘要确认四基准SOTA，但未给3D-ADAM专属数值/精确split，未以MVTec分数代替。D140已存在，仅补关联论文与证据，不重复新增数据集。数据为CC BY-NC-SA 4.0，669GB，不镜像。详见[审计](updates/2026-12-09/0629-3dadam-rad/audit.md)。\n\n最新增量：[12 月 9 日 04:46 RPX（D246/P234）：100个真实场景、133,121帧、70物体、六任务65项模型评测；CC BY 4.0。场景阶段分层防泄漏，工具包按task/tier manifest复现；完整238GB不镜像。同期FINEST虽有7,500示范与五策略实验，但Dataset Coming soon，暂不纳入；RoboMetriX同样待开源。详见[审计](updates/2026-12-09/0446-rpx/audit.md)。
 
 
