@@ -268,3 +268,5 @@ D227 于 2026-12-07 17:09 批次新增 CADFEM-Bench v1.9：217项active CAD-to-F
 
 
 **P07复现材料版本补充（2026-12-10 17:19）：** DataForgeVLA配套Zenodo复现工件现可确认v3（DOI 10.5281/zenodo.24503848；2026-11-24创建、12-06修改），含source nested-group CV、record-level predictions、Ottawa target分数/校准、group bootstrap、checksums与环境复核说明；59 source/32 target recordings、11模型、5种配置、4决策规则。工件许可CC BY 4.0，但文件本身Restricted，不能据公开元数据声称已下载或独立复核；原始信号仍需从MCC5–THU/UOEMD官方源取得。此为P07既有研究的复现工件版本补充，不新增论文或数据集编号。详见[审计](updates/2026-12-10/1719-dataforgevla-repro-v3/audit.md)与[来源](updates/2026-12-10/1719-dataforgevla-repro-v3/sources.md)。
+
+**P247（2026-12-10 23:19）：** 新增工具增强LLM轴承故障诊断研究（Information，2026-11-23，DOI 10.3390/info17121197）。五智能体系统在360个冻结测试case、33只Paderborn/XJTU-SY轴承上位置准确率0.673，rules-only/peak matcher约0.664，同规则单智能体0.655；未显示明确多智能体诊断增益，主要贡献是组织工具分析和报告。79%报告仍有与工具输出矛盾陈述，自报置信度AUROC .53。按bearing分组，测试包含已见、未见速度、真实损伤及XJTU-SY另一台架。复现工件Zenodo v1.3 DOI 10.5281/zenodo.24069799；本轮未独立下载归档。Paderborn源数据CC BY-NC 4.0，XJTU-SY上游再分发许可未核实，不镜像原始数据。详见[审计](updates/2026-12-10/2319-tool-verified-bearing-agents/audit.md)与[来源](updates/2026-12-10/2319-tool-verified-bearing-agents/sources.md)。
