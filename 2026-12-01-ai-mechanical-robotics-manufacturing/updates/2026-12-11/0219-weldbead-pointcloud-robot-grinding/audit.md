@@ -1,0 +1,11 @@
+# P249 / D462 — Weld-bead point-cloud segmentation for robotic grinding
+
+Paper: Chung & Wu, “Weld bead recognition and robotic grinding path planning via deep learning point cloud segmentation,” Measurement 284 (2026), 122250. DOI https://doi.org/10.1016/j.measurement.2026.122250. NCKU institutional record states Published 2026-08-15.
+
+AI experiment: point-wise semantic segmentation of unordered RGB-D 3D point clouds using PointNet and PointCNN. Reported unseen-data recognition accuracy is 89.60% and 97.75%, respectively. Morphological operations and B-spline fitting generate grinding paths; surface normals/vector operations derive tool postures. Real robotic grinding validation reports residual height below 0.5 mm for tested weld types.
+
+Dataset: official Mendeley Data v1 https://data.mendeley.com/datasets/5ptjcc8fws/1; DOI 10.17632/5ptjcc8fws.1; published 2026-10-06; CC BY 4.0. Raw PLY point clouds from a REVOPOINT 3D Acusense RGB-D camera; XYZ in camera coordinates. Ten workpiece sample IDs A–J: A–E are training geometries, F–J unseen test geometries. Exact PLY scan count, points per scan and archive bytes are not disclosed in indexed official metadata, so they are left unknown. Captures retain optical noise, reflections and single-view occlusion. Attribution: Chunhui Chung / National Cheng Kung University. Dataset license is distinct from paper copyright.
+
+Split/leakage: the dataset card explicitly maps A–E to training and F–J to unseen-geometry testing. Workpiece geometry is the relevant held-out unit, not individual points. Verify scan membership and repeated captures of each physical specimen before treating scans as independent. Ten IDs do not imply ten independent factories or production batches.
+
+Reproducibility limits: architectures, headline metrics and raw-data entry are public, but this audit did not independently verify a frozen full training script, checkpoint, exact point sampling, seeds or scan-level split manifest. Laboratory robot validation is not long-run production reliability; point recognition accuracy is not end-to-end grinding success. Paper first-publication date (2026-08-15) and dataset release date (2026-10-06) are intentionally separate.
