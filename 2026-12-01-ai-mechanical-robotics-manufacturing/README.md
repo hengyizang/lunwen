@@ -252,3 +252,6 @@ D227 于 2026-12-07 17:09 批次新增 CADFEM-Bench v1.9：217项active CAD-to-F
 
 
 **D245 / P233（2026-12-09 04:28）：** 新增AIRoA MoMa 5k真实移动操作机器人数据及配套VLA论文。官方公开release为1,184,259个成功PA episodes、180,905,084帧、5,025.1小时@10Hz、425,518个由uuid重建SHT instances，来自44台HSR/5站点；LeRobot v3.0、约4.0TiB。数据公告2026-07-31/08-03，论文arXiv v1于2026-11-30首次提交，日期分开。论文π0.5 CPT使用15,952小时内部collection（不是公开5k）；微调后5项任务14个PA steps共70次真机trial成功60次（85.7%）。HF条款为airoa-public-dataset-terms而非CC/Apache：仅自身研究开发用途，禁止再分发原始/派生数据集和派生模型；公开集train-only、success-only。需按uuid/SHT、robot、site、task template分组holdout，避免PA/frame泄漏。未下载/镜像4TiB数据。BLDC_LSEC（Mendeley v1，2026-12-01，192 runs、7.61GB、CC BY 4.0）因未找到绑定版本的AI训练测试实验暂不新增；PCB-EDL-9350因原始数据下载与许可未核实不新增；RDDAC v2虽CC BY 4.0且约9,000真实DP600实验，当前关联论文未证实AI训练测试，暂缓。详见[审计](updates/2026-12-09/0428-airoa-moma-bldc/audit.md)。
+
+
+**P113复核补充（2026-12-10 12:19）：** 对QADST论文补齐按完整采集记录留出的实验协议、窗口/物理specimen层级、类别级伪标签覆盖及底层许可。Paderborn轴承子实验8状态/8 specimens、每类500窗口，64kHz→12.8kHz、1024点窗；70:30整记录留出，齿轮另留出三组速度-负载组合。5%标注下QADST轴承90.3±2.3%、齿轮37.6±3.6%，并非全面优于FixMatch/Mean Teacher；齿轮伪标签93.4%精度但仅3.9%覆盖，且C1/C2仅获5条。Paderborn官方原始数据CC BY-NC 4.0可下载；齿轮准备信号仅作者按请求提供。禁止将同specimen记录留出解释为跨bearing泛化。详见[审计](updates/2026-12-10/1219-qadst-record-split-audit/audit.md)与[来源](updates/2026-12-10/1219-qadst-record-split-audit/sources.md)。
