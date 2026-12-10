@@ -261,3 +261,6 @@ D227 于 2026-12-07 17:09 批次新增 CADFEM-Bench v1.9：217项active CAD-to-F
 
 
 **P113复核补充（2026-12-10 12:19）：** 对QADST论文补齐按完整采集记录留出的实验协议、窗口/物理specimen层级、类别级伪标签覆盖及底层许可。Paderborn轴承子实验8状态/8 specimens、每类500窗口，64kHz→12.8kHz、1024点窗；70:30整记录留出，齿轮另留出三组速度-负载组合。5%标注下QADST轴承90.3±2.3%、齿轮37.6±3.6%，并非全面优于FixMatch/Mean Teacher；齿轮伪标签93.4%精度但仅3.9%覆盖，且C1/C2仅获5条。Paderborn官方原始数据CC BY-NC 4.0可下载；齿轮准备信号仅作者按请求提供。禁止将同specimen记录留出解释为跨bearing泛化。详见[审计](updates/2026-12-10/1219-qadst-record-split-audit/audit.md)与[来源](updates/2026-12-10/1219-qadst-record-split-audit/sources.md)。
+
+
+**P07复现材料版本补充（2026-12-10 17:19）：** DataForgeVLA配套Zenodo复现工件现可确认v3（DOI 10.5281/zenodo.24503848；2026-11-24创建、12-06修改），含source nested-group CV、record-level predictions、Ottawa target分数/校准、group bootstrap、checksums与环境复核说明；59 source/32 target recordings、11模型、5种配置、4决策规则。工件许可CC BY 4.0，但文件本身Restricted，不能据公开元数据声称已下载或独立复核；原始信号仍需从MCC5–THU/UOEMD官方源取得。此为P07既有研究的复现工件版本补充，不新增论文或数据集编号。详见[审计](updates/2026-12-10/1719-dataforgevla-repro-v3/audit.md)与[来源](updates/2026-12-10/1719-dataforgevla-repro-v3/sources.md)。
