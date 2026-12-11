@@ -67,7 +67,7 @@
 
 最新审计：[12 月 10 日 06:19 FineART / FineART-VLA 官方3,400次真实评估与数据/模型许可边界补充（既有D241/P228，不重复编号）](updates/2026-12-10/0619-fineart-eval-audit/audit.md)。
 
-**核心清单含 245 个数据集记录，文献表含 239 条研究记录（按当前CSV实际数据行计数；历史README计数与CSV行数不一致，已按实数更正）。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
+**核心清单含 263 个数据集记录，文献表含 255 条研究记录（按当前CSV实际数据行计数；历史README计数与CSV行数不一致，已按实数更正）。** 本目录从上海时间 2026 年 12 月 1 日开始维护。每个核心数据集都列出具体模型、在数据上执行的任务与评测证据。论文首发、修订、数据版本和平台快照使用独立列。
 
 最新增量：[12 月 7 日 09:17 CADWorld 200项FreeCAD长流程基准与任务包](updates/2026-12-07/0917-cadworld/)。
 
@@ -283,3 +283,5 @@ D227 于 2026-12-07 17:09 批次新增 CADFEM-Bench v1.9：217项active CAD-to-F
 **P252 / D465–D468（2026-12-11 08:19）：** 新增TouchWAM跨本体触觉灵巧操作模型及四个许可独立的数据子集。arXiv:2612.09653 v1首次提交2026-12-06；8,048h统一训练语料，四项仿真基准HandsOn Core-50/Bench2Dex/UniVTAC/DexJoCo分别43.0/69.3/93.0/80.4%，10项真机任务60.1% vs 45.8%。公开四仓库固定commit快照合计约760.3GB：DexMulti CC BY 4.0、HumanoidEveryday Apache-2.0、SharpaDex CC BY-NC 4.0、RoCo CC BY 4.0；逐项见datasets.csv。论文总语料8,048h不等于公开数据量，首批发布约1,106h；4,500h人类egocentric视频的触觉由模型估计，不是实测触觉。未下载大数据、未镜像、未计算SHA-256。详见[审计](updates/2026-12-11/0819-touchwam-tacverse/audit.md)。
 
 **P253 / D469–D470（2026-12-11 09:19）：** 新增Scientific Reports论文 *Industrial anomaly detection via hierarchical distillation*，DOI 10.1038/s41598-026-81558-y，出版方首次在线2026-12-08（收到5/31、接受11/16，Article in Press）。非对称CNN teacher + Transformer student、层级解码和pixel-wise hard-negative mining；MVTec AD image/pixel AUROC均97.8%，BTAD摘要未给数值。D469为MVTec AD旧数据（2019，5,354图、15类、像素掩码，CC BY-NC-SA 4.0）；D470为BTAD旧数据（2021-04-20，2,830图、3类，像素掩码，作者关联页声明CC BY-SA，正式再分发前核验随包条款）。论文许可CC BY-NC-ND 4.0不覆盖数据。固定产品类别划分不代表跨工厂泛化；本轮未下载/镜像/计算SHA-256。详见[审计](updates/2026-12-11/0919-industrial-hierarchical-distillation/audit.md)与[一手来源](updates/2026-12-11/0919-industrial-hierarchical-distillation/sources.md)。
+
+**P254 / D471（2026-12-11 12:19）：** 新增PRISM工业接触式机器人操作数据集与真机模仿学习基准。论文arXiv v1首次公开2026-08-18，IROS 2026 DOI 10.1109/IROS61738.2026.11777370；ModelScope数据页Apache-2.0、53.02GB、页面updated 2026-09-29（非首发日，固定revision未确认）。25+工业任务、5,000+机器人轨迹、5,000+配对人类示范、45+h、约27M图像；Franka/Realman/LEJU，多视角RGB-D、6DoF F/T、部分episode视触觉。ACT、DP、π0在Realman双臂对插拔/卡尺包装/传送带分拣真机各20次评估；200条任务示范时成功率ACT 10/45/25%、DP 5/50/25%、π0 20/80/75%。论文表V预训练并非每项改善，正文“consistently”与表格不一致。未发布可核验固定episode split；需按episode/session/对象/操作者/场景分组，27M图像不是独立实验数。未证明跨本体策略泛化。本轮未下载53GB、未提取/清洗/计算SHA-256。详见[审计](updates/2026-12-11/1219-prism-industrial/audit.md)与[来源](updates/2026-12-11/1219-prism-industrial/sources.md)。
