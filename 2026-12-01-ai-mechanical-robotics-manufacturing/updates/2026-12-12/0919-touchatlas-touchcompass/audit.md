@@ -37,3 +37,10 @@ SIM+CRAC消融平均70.50（四项子任务均值），无SIM时边界跳变5.39
 - CNC论文“Intelligent sensor-based fault diagnosis and tool wear prediction…”虽有0.991 accuracy，但Springer正文Data availability写“No datasets were generated or analysed during the current study”，而方法使用Kaggle CNC Milling数据；且文中报告使用统计特征文件，数据源和实验可复核性存在矛盾，未列为新增主清单。
 - GD-HDD继续作为既有候选复核，不新增编号；本轮未完成可下载文件、版本和完整AI基准的重新核验。
 - TacClaw-Infinity规模超过10,000h/1M episodes/1B frames，论文报告π0.5与StarVLA跨Tianji/DM-Sparky/RealMan迁移，训练每任务1,600 episodes、每任务50 trials；但当前未核实原始数据正式下载入口、数据许可与冻结版本，不新增D编号。
+
+## 补充收录 P261 — 机械柔顺性作为零样本本体增强
+- You, Pan, Lee & Hughes, “Sim-to-real transfer for manipulation with zero-shot embodiment augmentation via mechanical compliance”, Frontiers in Robotics and AI 13 (2026), DOI 10.3389/frobt.2026.1942059；出版方首次发表2026-12-08，文章CC BY。
+- IsaacLab PPO privileged-state MLP teacher；冻结DINOv2 ViT-S/14三视角特征+MLP视觉student行为克隆；视觉domain randomization与performance-gated velocity curriculum。策略训练全程按刚性夹爪建模，部署才换被动柔顺夹爪，策略不变。
+- UR3+UMI真实机器人pick-and-lift。+6mm桌面偏移时柔顺夹爪lift 63.3%(19/30) vs刚性36.7%(11/30)，E-stop 16.7%(5/30) vs53.3%(16/30)。每个条件30个评估点覆盖25格；每policy-grid条件仅一次，不是固定条件重复测量。
+- +12mm偏移时两者均退化；柔顺会因手指扭转造成抬起后掉落。未见几何测试为small cube/octahedron/tetrapod/half-cylinder，训练只用nominal cube。
+- 出版方Data Availability称仿真训练/蒸馏代码、真机部署/评估代码和实验logs公开；未独立下载核验logs规模/许可/哈希。未创建D编号。论文CC BY不自动覆盖第三方资产许可。
