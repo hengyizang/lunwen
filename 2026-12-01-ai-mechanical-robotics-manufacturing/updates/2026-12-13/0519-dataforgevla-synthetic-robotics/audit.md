@@ -42,3 +42,8 @@ Admit P270 and D481. The dataset is small, accessible, MIT-licensed, and directl
 
 ## Download / redistribution
 No files were copied into this repository. Only official links and metadata are recorded. Any future sample extraction must retain MIT notice and attribution, record the exact source revision, file list, row/episode counts and computed SHA-256.
+
+## Post-write official archive metadata correction
+The official Hugging Face dataset page was opened after the audit file was drafted. It reports a complete archive size of 228 MB and publishes the archive SHA-256:
+`08519b93c44e19e085ae22a68e0d4074158a6bca8b70c2ad15b5cdc73ba90c3d`.
+This is a publisher-provided checksum, not a locally computed/verified checksum. The page states 13D export contains 32,000 state/action rows and 28,192 rows for the 300 accepted episodes. It also confirms the 46D and 13D representations are not interchangeable. The dataset viewer currently fails with a Parquet footer / split parsing error; this is a viewer ingestion issue, not proof that the downloadable archive is corrupt. Archive direct download was not completed in this run.
