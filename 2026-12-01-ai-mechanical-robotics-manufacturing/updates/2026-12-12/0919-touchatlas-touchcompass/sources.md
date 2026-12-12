@@ -12,3 +12,7 @@
 - 作者项目页：八项真机任务表、baseline、SIM/CRAC消融、预测指标、鲁棒性表。
 - HF卡：full released dataset hosted on ModelScope；HF当前只提供下载指针；需人工审批；ZIP每包最多50 episodes，每episode为独立Zarr store；manifest记录发布包与episode IDs。
 - 许可：HF页面未显示明确license字段；当前不把论文许可或代码许可推定为数据许可。
+
+7. Frontiers出版方全文（首发日期、实验方法、表4结果、统计限制、CC BY及数据声明）：https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1942059/full
+8. 作者仿真训练/蒸馏代码（出版方Data Availability指向）：https://github.com/jiwonyou0420/IsaacLab_CREATE/tree/CREATE
+9. 作者真机部署、评估代码及实验日志（出版方Data Availability指向）：https://github.com/jiwonyou0420/UR3_UMI
