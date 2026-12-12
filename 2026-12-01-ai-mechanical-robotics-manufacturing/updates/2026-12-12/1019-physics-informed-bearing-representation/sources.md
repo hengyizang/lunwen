@@ -9,5 +9,7 @@
 
 ## 既有研究避免重复
 - P247 已在主索引，DOI 10.3390/info17121197；其Zenodo复现归档v1.3 DOI 10.5281/zenodo.24069799此前已登记。本轮只做版本与内容交叉核对，不新增编号。
-- DC Servo Motor Mendeley Data v9：DOI 10.17632/g28trvywnx.9，页面发布日期2026-09-06、许可CC BY 4.0；页面描述四模态原始数据，但本轮未找到已绑定v9的AI训练/测试基准论文，因此不符合数据集主清单的AI实验配套门槛。
+- DC Servo Motor Mendeley Data：最新已核实为v13（2026-10-12，DOI 10.17632/g28trvywnx.13，CC BY 4.0）；385个measurement files、8种工况、98个工况×转速点，含四种传感器模态与官方SHA-256校验清单。未找到绑定v13的AI训练/测试基准论文，因此不符合数据集主清单的AI实验配套门槛。
 - TouchAtlas / arXiv:2612.13532：32,081轨迹、105任务、26接触行为；仍未确认数据包明确许可与不可变版本，不重复新增。
+
+7. Mendeley Data v13：https://data.mendeley.com/datasets/g28trvywnx/13
