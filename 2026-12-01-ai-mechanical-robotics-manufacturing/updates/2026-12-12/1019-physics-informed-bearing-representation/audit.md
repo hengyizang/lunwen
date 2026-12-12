@@ -39,3 +39,7 @@
 
 ## 收录决定
 P262进入论文主索引；D索引不变。P247（LLM规则验证轴承诊断）已存在且已记录Zenodo v1.3，不重复新增。Mendeley DC servo motor Dataset v9虽CC BY 4.0、2026-09-06发布，但目前没有绑定该版本的已验证AI训练/测试论文，暂不新增D编号。TouchAtlas仍未核实独立数据许可与ModelScope固定版本，继续保留候选。
+
+
+## 补充核验：DC Servo Motor 数据版本更正（2026-12-12 10:19）
+此前候选筛选曾看到v9页面，但进一步检索确认最新页面为 **v13**：DOI 10.17632/g28trvywnx.13，发布日期2026-10-12，CC BY 4.0。官方记录描述3PI12.06、四种传感器模态、8种条件、98个condition×speed operating points；每个点各传感器依次采集，并非同步，也不是独立重复。总计385个measurement files；质量目录提供SHA-256校验和与读取脚本。一个current文件不完整、7个低速spot测量文件缺失。官方页面：https://data.mendeley.com/datasets/g28trvywnx/13 。尽管数据可访问且CC BY 4.0，本轮仍未找到已绑定v13的实际AI训练/测试论文与评估指标，因此不新增D编号，不将Data Descriptor或用途建议冒充AI实验；未下载、未清洗、未重新计算哈希。
