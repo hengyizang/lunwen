@@ -32,7 +32,7 @@ The high recall is accompanied by a substantial alarm burden:
 - Decision-layer improvement over the raw weighted hybrid is only 207.13 to 197.79 false positives/day (about 4.5%).
 - Authors explicitly state that no plant-specific false-alarm tolerance was established and that the result is not a validated deployment claim.
 
-**Internal numerical inconsistency:** Table 5 gives TP=6,796, FP=6,980, TN=10,620, FN=747, which sum to all 25,143 modelling rows. Recomputing from those counts gives precision 0.493, recall 0.901 and F1 approximately 0.639—not the table's precision 0.6574 and F1 0.760. The paper also says the model is evaluated on a chronological test set, but does not provide the train/validation/test boundary timestamps or the test-set size that would reconcile the full-dataset confusion-matrix total. Do not quote the headline F1 as independently verified.
+**Internal numerical inconsistency:** Table 5 gives TP=6,796, FP=6,980, TN=10,620, FN=747, which sum to all 25,143 modelling rows. Recomputing from those counts gives precision 0.493, recall 0.901 and F1 approximately 0.638—not the table's precision 0.6574 and F1 0.760. The paper also says the model is evaluated on a chronological test set, but does not provide the train/validation/test boundary timestamps or the test-set size that would reconcile the full-dataset confusion-matrix total. Do not quote the headline F1 as independently verified.
 
 ## Split, leakage and generalisation audit
 
