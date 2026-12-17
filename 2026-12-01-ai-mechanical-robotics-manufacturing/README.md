@@ -334,3 +334,6 @@ D227 于 2026-12-07 17:09 批次新增 CADFEM-Bench v1.9：217项active CAD-to-F
 
 
 **P216 / D230 出版信息实质修正（2026-12-17）：** IMPACT已可由KIT机构记录确认其ACM MM '26正式论文书目信息：Di Wen et al., *IMPACT: A Dataset for Multi-Granularity Human Procedural Action Understanding in Industrial Assembly*, Proceedings of the 34th ACM International Conference on Multimedia, pp. 17004–17011，DOI 10.1145/3767308.3838649。KIT记录显示论文书目条目2026-11-10发布、在线自2026-11-09，并另列出版社版本于2026-12-16进入KIT机构库；因此不能把12-16误作论文首次发表日。原arXiv v1仍为2026-04-12。数据仍为既有D230，不新建编号：IMPACT v1.1于2026-07更新，112 trials/13 participants/39.5 video hours；CC BY-NC-SA 4.0数据许可、Apache-2.0基准代码许可。实验按trial分组，S1 IID、S2跨参与者、S3跨角磨机配置、S4 exo-to-ego；例如S1最佳TAS-S F1@50=71.52，而双手细粒度TAS-BL最佳F1@50仅27.97；MViTv2全局跨视角实例对齐R@1=1.40，显示跨视角实例对应仍是明显瓶颈。数据包约201GB，quick-start约2.8GiB，本轮未下载或再分发。详见[本轮出版信息修正审计](updates/2026-12-17/0819-impact-acm-publication/audit.md)。
+
+
+**候选筛选补记（2026-12-17）：** 新发现深拉深工艺外置MEMS振动传感器缺陷分类研究（Scientific Reports，DOI 10.1038/s41598-026-83898-1，2026-12-14首次在线）。真实伺服压力机40个冲次、5个振动传感器，比较LogR/kNN/DT/RF/MLP；随机80/20划分仅32 train/8 test，kNN最佳平均测试准确率83.33%，个别区域可达100%，W2最高75%。但作者明确原始数据仅可向通讯作者申请，且8个测试冲次、单一模具/压力机的随机冲次划分不能证明跨设备泛化，因此不进入主清单。另发现循环锂电池生产数字孪生数据描述符（DOI 10.1038/s41597-026-08539-8，2026-12-11，10,000个FlexSim场景），但论文没有实际AI训练/测试基准，且文章CC BY-NC-ND不等于数据许可，暂不收录。详见[候选审计](updates/2026-12-17/0819-impact-acm-publication/candidates.md)。
