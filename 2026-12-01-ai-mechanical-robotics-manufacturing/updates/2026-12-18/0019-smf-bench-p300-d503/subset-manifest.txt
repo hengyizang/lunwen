@@ -1,6 +1,8 @@
 dataset_id: D503
 paper_id: P300
 dataset: SMF-Bench v1.0
+first_release_date: 2026-11-03
+paper_first_public_date: 2026-12-15
 upstream: https://github.com/aiml-nu/SMF-Bench-dataset
 upstream_snapshot_commit: dc16ecf2a9361a487e4798941c6c4196d53b2d1e
 dataset_license: MIT
