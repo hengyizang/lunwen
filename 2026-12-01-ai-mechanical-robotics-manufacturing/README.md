@@ -336,7 +336,7 @@ D227 于 2026-12-07 17:09 批次新增 CADFEM-Bench v1.9：217项active CAD-to-F
 ## 2026-12-18 00:19 — P300 / D503：SMF-Bench v1.0
 
 - **P300**：Sadeghi et al., *SMF-Bench: Measuring and Closing the Knowledge Gaps of Large Language Models in Sheet Metal Forming*，arXiv v1，首次公开 2026-12-15，DOI 10.48550/arXiv.2612.23759。
-- **D503**：2,839道可追溯到来源页码的板料成形知识题；582份知识库文档、546份实际出题来源；v1.0，MIT。原始来源文档不随数据包再分发。
+- **D503**：2,839道可追溯到来源页码的板料成形知识题；582份知识库文档、546份实际出题来源；v1.0于2026-11-03首次发布（论文预印本另于2026-12-15首次公开），MIT。原始来源文档不随数据包再分发。
 - **实际AI实验**：10个专有/开放权重LLM；闭卷、RAG、OKF、Hybrid、CR-RAG；另有10个完整工艺规划案例。CR-RAG平均总分81.9%→89.3%，L4重大错误率34.7%→17.3%；工艺案例均分76.7%→80.5%，关键错误率23%→17%。
 - **限制**：无train/test split；每模型每条件单次；来源跨1949–2026存在预训练接触风险；judge对major-error一致性较弱；v1.0 ERRATA列出3道歧义L2题。它是工程知识基准，不是实体制造传感数据。
 - **代表子集**：6条JSONL（3 L1 + 3数值题），4,528 bytes，SHA-256 `ac60b760fbfa2f0330b1cdec2d817a61684d140664e43b6d0ffaa40bec512e6f`。
