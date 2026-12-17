@@ -3,7 +3,7 @@
 **As-of:** 2026-12-18 (Asia/Shanghai)  
 **Paper:** Zahra Sadeghi, Danish Tiro Galebotswe, Naichen Shi, Jian Cao, Ping Guo, “SMF-Bench: Measuring and Closing the Knowledge Gaps of Large Language Models in Sheet Metal Forming.”  
 **First public release:** arXiv v1, 2026-12-15. **Identifier:** arXiv:2612.23759; arXiv-issued DOI 10.48550/arXiv.2612.23759. No journal DOI or peer-reviewed publication verified in this pass.  
-**Dataset:** SMF-Bench v1.0, official author repository snapshot commit dc16ecf2a9361a487e4798941c6c4196d53b2d1e (2026-12-14 latest commit observed).
+**Dataset:** SMF-Bench v1.0 first released in the author repository on 2026-11-03 (initial dataset commit 89d887db24ed60f5a69f9e0c0f547d7aa56f42fe). The latest repository snapshot observed for this audit is commit dc16ecf2a9361a487e4798941c6c4196d53b2d1e (2026-12-14); the L1/L3a data files themselves were last committed in the initial v1.0 commit.
 
 ## Admission rationale
 This qualifies as a domain-specific AI benchmark: ten proprietary/open-weight LLMs were actually tested, with closed-book, RAG, structured Open Knowledge Format (OKF), hybrid and contextual-reranked RAG (CR-RAG) conditions. The paper also evaluates ten complete sheet-metal process-planning cases across seven forming processes. This is not a physical sensor dataset; it is a source-grounded engineering-knowledge benchmark.
