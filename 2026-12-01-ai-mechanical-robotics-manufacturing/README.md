@@ -331,3 +331,14 @@ D227 于 2026-12-07 17:09 批次新增 CADFEM-Bench v1.9：217项active CAD-to-F
 **P264（2026-12-12 16:19）：** 新增Liu等 *FACET: An Efficient Toolkit for Robotics Dataset Filtering and Multimodal Annotation*，arXiv:2612.08839 v1，首次提交2026-12-05（PDF首页日期12-08），DOI 10.48550/arXiv.2612.08839。FACET分离DFP过滤与DAP多模态标注，10种过滤/10种标注节点；在ABC-130K 3,586h/387.33M帧中过滤22.46%，6,400 episodes两级并行过滤16.8×（不含准备/排队/上传），AgiBotWorld CLIP 3.43×。Depth Anything 3、TransNormal-2、FreeFlow、DINOv2、CLIP、Qwen3-VL+SAM 3.1、FLORA等标注模块；Fast-WAM/RoboTwin单seed实验中光流辅助目标C2C 70.56→73.08%、C2R 4.24→5.32%，每变体仅一次训练，不能据此宣称稳健增益。主数据源ABC-130K已登记D459；AgiBotWorld/RoboTwin/ABC-Sim仍按上游版本与许可分别管理，本轮不新增D编号、不镜像数据。源episode的全部派生帧/标注必须继承同一split；全语料标注准确率未做独立人工真值抽样。详见[审计](updates/2026-12-12/1619-facet-robotics-data-pipeline/audit.md)与[一手来源](updates/2026-12-12/1619-facet-robotics-data-pipeline/sources.md)。
 
 **P265（2026-12-12 19:19）：** 新增Fahim & Lopes的智能制造预测性维护调度论文，Springer首次在线/Version of Record 2026-11-17，DOI 10.1007/s00170-026-19478-4。堆叠LSTM预测RUL，TOPSIS整合健康与维护优先级；LSTM/BiLSTM/GRU五seed消融，C-MAPSS FD001 LSTM RMSE 15.369±0.589 cycles、R² .863；TOPSIS AUPRC .9923、SER 3.70×，目标约27% fleet覆盖全部25台RUL≤30发动机。C-MAPSS train/test按100台发动机隔离；CWRU 178个测试窗口报告100%准确率，但论文未公开record-ID split manifest，50%重叠窗口与单工况使结果需谨慎；CNC仅18项实验，只作定性展示。三个TOPSIS运维指标来自合成分布，尚无现场部署。原始数据保留NASA/CWRU/University of Michigan官方入口及各自许可状态；NASA目录未明确部分数据license，故不镜像。Zenodo代码/分析工件10.5281/zenodo.23604927，v1、2026-10-23、1.4MB、CC BY 4.0。论文CC BY-NC-ND 4.0。未下载原始数据或工件、未提取子集、未计算SHA-256。详见[审计](updates/2026-12-12/1919-lstm-topsis-smart-maintenance/audit.md)与[一手来源](updates/2026-12-12/1919-lstm-topsis-smart-maintenance/sources.md)。
+
+
+## 2026-12-18 00:19 — P300 / D503：SMF-Bench v1.0
+
+- **P300**：Sadeghi et al., *SMF-Bench: Measuring and Closing the Knowledge Gaps of Large Language Models in Sheet Metal Forming*，arXiv v1，首次公开 2026-12-15，DOI 10.48550/arXiv.2612.23759。
+- **D503**：2,839道可追溯到来源页码的板料成形知识题；582份知识库文档、546份实际出题来源；v1.0于2026-11-03首次发布（论文预印本另于2026-12-15首次公开），MIT。原始来源文档不随数据包再分发。
+- **实际AI实验**：10个专有/开放权重LLM；闭卷、RAG、OKF、Hybrid、CR-RAG；另有10个完整工艺规划案例。CR-RAG平均总分81.9%→89.3%，L4重大错误率34.7%→17.3%；工艺案例均分76.7%→80.5%，关键错误率23%→17%。
+- **限制**：无train/test split；每模型每条件单次；来源跨1949–2026存在预训练接触风险；judge对major-error一致性较弱；v1.0 ERRATA列出3道歧义L2题。它是工程知识基准，不是实体制造传感数据。
+- **代表子集**：6条JSONL（3 L1 + 3数值题），4,528 bytes，SHA-256 `ac60b760fbfa2f0330b1cdec2d817a61684d140664e43b6d0ffaa40bec512e6f`。
+
+审计与来源：[`updates/2026-12-18/0019-smf-bench-p300-d503/audit.md`](updates/2026-12-18/0019-smf-bench-p300-d503/audit.md) · [sources](updates/2026-12-18/0019-smf-bench-p300-d503/sources.md) · [subset manifest](updates/2026-12-18/0019-smf-bench-p300-d503/subset-manifest.txt)

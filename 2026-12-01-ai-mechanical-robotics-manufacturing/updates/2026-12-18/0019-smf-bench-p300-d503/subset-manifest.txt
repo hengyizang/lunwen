@@ -1,0 +1,15 @@
+dataset_id: D503
+paper_id: P300
+dataset: SMF-Bench v1.0
+first_release_date: 2026-11-03
+paper_first_public_date: 2026-12-15
+upstream: https://github.com/aiml-nu/SMF-Bench-dataset
+upstream_snapshot_commit: dc16ecf2a9361a487e4798941c6c4196d53b2d1e
+dataset_license: MIT
+source_documents_redistributed: false
+curated_subset: smf-bench-v1.0-representative-6.jsonl
+records: 6
+bytes_utf8: 4528
+sha256: ac60b760fbfa2f0330b1cdec2d817a61684d140664e43b6d0ffaa40bec512e6f
+subset_composition: 3 L1 multiple-choice + 3 numeric L3 items
+normalization: compact UTF-8 JSONL; concise evidence/provenance notes retained; no source documents included
