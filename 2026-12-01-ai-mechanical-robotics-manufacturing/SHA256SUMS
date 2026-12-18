@@ -4704,3 +4704,13 @@ ebd97795312151ba867c53bc7c70e2bc8054cfa2d99ed138439cc497e39f4c17  updates/2026-1
 1caf8ddaa4510f8d13084d0f73b2f4d2b43bf5c723654a44600f873c82af3160  updates/2026-12-04/1938-parallel/vla_replica/task_profile.csv
 83394a924d14702ad564911869b44de46b039797cfacc58d598947fc744416cf  updates/2026-12-04/1938-parallel/vla_replica/tasks.parquet
 3bf7255e5712a111c9ec673b65dff5afae8e048aba9c2a5eec6f939e87b70199  verified_downloads.csv
+757fa0d37fc68d59ada8f5c0141a6c9f89c1150bb69e579c46d968ee0d882664  2026-12-01-ai-mechanical-robotics-manufacturing/README.md
+1ad2b90874b8880c383a1ca375b15d39f2b30eb4117296185c6d0e9bf510784c  2026-12-01-ai-mechanical-robotics-manufacturing/papers/papers.csv
+660f908f613c43abee3cb956e164f30eecb495e9055dbd742e2be3c566b09ffb  2026-12-01-ai-mechanical-robotics-manufacturing/datasets.csv
+92221bbfd570a4eb09555be67b67307b0213331cb1ac4e0b01c399828c2e2a29  2026-12-01-ai-mechanical-robotics-manufacturing/updates/2026-12-12/2219-miracle-cross-embodiment-imitation/audit.md
+f5100530633edb0ca4af1fc92b1474fbd46e5bf0e7483f677c3d53c657672387  2026-12-01-ai-mechanical-robotics-manufacturing/updates/2026-12-12/2219-miracle-cross-embodiment-imitation/sources.md
+5fa618fbe28655071cad4deeaa9569781e69a38015c6855d01789de7d5e64ec6  2026-12-01-ai-mechanical-robotics-manufacturing/README.md
+cc07293e36a1af969c7c92164483fd07091f7d7104c3b32f8b389e2a05943f5d  2026-12-01-ai-mechanical-robotics-manufacturing/papers/papers.csv
+9a9fdc352aca4c9922538962ff62bdb34b8310ed15e1d01aa8a4eed89dce4ca4  2026-12-01-ai-mechanical-robotics-manufacturing/datasets.csv
+6308645b1a9642b5e73f61204ed434f601a55e142fd24aa78d3fc2001e2a3931  2026-12-01-ai-mechanical-robotics-manufacturing/updates/2026-12-12/2219-miracle-cross-embodiment-imitation/audit.md
+fc9bfbfbeb6e1cbd3952213148c70340511ee46a57bcfb921162f80b5b7e5d26  2026-12-01-ai-mechanical-robotics-manufacturing/updates/2026-12-12/2219-miracle-cross-embodiment-imitation/sources.md
