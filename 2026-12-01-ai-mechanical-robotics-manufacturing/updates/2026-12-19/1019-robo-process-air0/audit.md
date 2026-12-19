@@ -1,6 +1,6 @@
 # 2026-12-19 机器人方向增量审计：RoboProcessBench 与 AIRoA-0/YUBI
 
-## P265 / D477 — Robo2Process / RoboProcessBench
+## P266 / D477 — Robo2Process / RoboProcessBench
 
 ### 日期与版本
 论文：Dayu Xia et al., “Robo2Process: Benchmarking and Learning Process-Aware Understanding in Vision-Language Robotic Manipulation”, arXiv:2606.13040。v1首次提交2026-06-11，v4于2026-10-15更新；NeurIPS 2026录用。论文不是本周新论文。本次实质增量是作者HF数据仓库于2026-12-18附近更新，公开完整SFT/Eval表、split manifests、源数据拆分统计、asset_licenses、重建说明、提示模板、LoRA adapter和预测结果。当前main为可变revision，记录观察日期2026-12-19，不伪称不可变版本。
@@ -26,7 +26,7 @@
 - QA row不是独立实验样本；置信区间应按源episode/recording聚类。
 - 不能将视觉QA准确率表述为真实机器人操作成功率。
 
-## P266 / D478 — AIRoA-0 / YUBI A0 16K
+## P267 / D478 — AIRoA-0 / YUBI A0 16K
 
 ### 日期与版本
 论文：Yueh-Hua Wu et al., “AIRoA-0: Long-Horizon, Precise, Cross-Embodiment Manipulation from Handheld Data”, arXiv:2611.03815 v1，首次提交2026-11-02；模型于2026-11-06发布，完整16,151小时YUBI数据于2026-12-14发布。
