@@ -38,3 +38,28 @@ PAMM把同一终态目标下的过程偏好分为Functional、Categorical、Gree
 - 仿真示教数据：https://huggingface.co/datasets/pamm-project/pamm-franka-simulation
 - 真实评测数据：https://huggingface.co/datasets/pamm-project/RealRobot_G1D_Evaluation
 - 作者代码入口：https://github.com/hcplab-sysu/PAMM
+
+
+## 2026-12-20 官方数据卡实质补证：编码转换、时间戳与原始训练兼容性
+
+本次补证不新增P/D编号，也不改变论文首发/数据发布日。它修正了此前“公开LeRobot v3.0数据可直接等同论文训练输入”的潜在误读。
+
+### D477 — Unitree G1D真实示教
+
+- 当前官方HF卡精确列出402 episodes、1,087,587 frame-steps、25.1 GB；四偏好episode数为Functional 100、Categorical 102、Greedy 100、Safety 100。每个时间步保留3路640×480 RGB流，因此1,087,587是时间步/行数口径，不是单张图像数；三路图像合计约3.26M帧图像，但不应与episode数相加。
+- 每个episode的timestamp由frame_index / 30生成，是名义时间戳而非硬件测得的采集时钟。source_frame_index与source_episode_id保留来源关联；episode_index仅在偏好目录内唯一。
+- 发布包LeRobot v3.0的AV1视频采用CRF 24、YUV420p，解码像素与原始JPEG不同；论文训练使用native JSON/JPEG及预处理NumPy索引，需适配器才能读v3.0。作者明确表示尚未评估压缩版与原训练图像的训练等价性。不能声称v3.0包逐像素复现论文训练。
+- 一条Categorical episode_0046的源JSON缺少末尾闭合符；发布卡说明保留byte-preserved原件及修复副本，修复只追加闭合符、不删除记录值/帧，并提供双校验和。复现者应使用注明的repaired archive并保留来源链。
+- 全402 episode均标train；没有公开episode级test split。论文中80次物理试验是独立评测记录，不是从402条示教切出的holdout。按episode、layout、operator/session分组，不能按frame拆分。
+
+### D478 — RoboCasa Franka仿真示教
+
+- 当前HF卡明确总计11,479,248 Parquet rows、81.2 GB；作者论文/项目页报告2,284轨迹。数据为四个偏好目录，每目录自包含LeRobot v3.0结构；viewer categorical子集3.16M rows不是总量。
+- 两路224×224 RGB在20Hz；state为20维、PandaOmron action为12维。train_mask=0帧应从动作损失排除；control_source区分autopilot/human/AI/other；problem、flag_*、collide、collide_mm是帧级质量/碰撞标记。
+- 原论文π训练使用LeRobot v2.1 + lossless PNG；当前公开v3.0使用AV1视频，v2.1-only loader不能直接读取，解码像素也可能与原PNG不同。复现必须说明是否使用当前AV1发布版、转换/解码后端与数据适配器，不能将其默认为原始训练字节级复现。
+- 当前HF split为train；论文另报告204条原始held-out演示来自8个完全保留厨房，且234项测试任务分为161 seen-scene与73 unseen-scene。公开2,284条训练集不能替代这204条held-out演示或测试场景目录。布局/厨房分组比随机帧划分更严格。
+- MIT仅适用于数据卡声明的示教数据；模拟资产按各自上游条款管理。
+
+### 版本与下载状态
+
+两数据卡仍是可变HF main页面，本轮没有取得不可变commit SHA/语义版本tag，也没有下载25.1GB或81.2GB包。故本补证记录的是当前页面快照统计，不宣称文件已冻结或本地SHA-256已核验。未镜像数据、未提取子集、未计算SHA-256。
