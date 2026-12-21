@@ -1,0 +1,3 @@
+# 2026-12-21 22:19 — Fracture-Bench
+
+本批新增 P266 / D477：Fracture-Bench 相场断裂机器学习代理模型基准。论文 arXiv:2611.03473 v1 首次公开于2026-11-02；两个底层JHU数据集均为2025年公开的旧数据，分别为Dataset 1 V2（DOI 10.7281/T1XFF19O，CC BY 4.0）和Dataset 2 V1（DOI 10.7281/T1RZFI3I，CC BY 4.0）。比较FNO、DeepONet、Latent DeepONet、UNet、cDDPM；Dataset 1为1,000个边界场模拟×44步×128×128，Dataset 2为4,000个裂纹/夹杂配置模拟×31步×128×256。Dataset 1 FNO/Latent DeepONet测试MSE量级约10^-6；Dataset 2 cDDPM MSE 0.45×10^-4，但推理约706秒/样本，UNet约5.9ms、MSE 2.93×10^-4。重要限制：论文模型选择使用test error，存在测试集参与调参风险；Dataset 2随机划分只支持配置内插值，不证明新配置泛化。底层数据是相场模拟，不是实物疲劳实验。未下载/镜像大型原始文件。详见 [audit.md](audit.md) 与 [sources.md](sources.md)。
