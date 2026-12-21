@@ -1,0 +1,3 @@
+# 2026-12-22 06:19 — AI × Robotics
+
+- P311 / D510: Temporal visuo-tactile learning for dexterous grasp stability. Real xArm7 + 16-DoF Tilburg Hand, 10,000 trials / 200 training objects, object-disjoint 5-fold CV, VideoMAEv2 temporal multimodal model; 83.55% vs 79.56% without touch. Online test on 20 unseen objects: 82.0% success among executed lifts vs 71.5% non-tactile, with abstention-aware episode rates 59.2% vs 54.8%. Dataset OPARA DOI 10.25532/OPARA-1588, deposited 2026-10-08, 19 ZIP files / 953.11 GB listed, CC BY-NC-ND 4.0. Raw data not redistributed. See [audit](audit.md) and [primary sources](sources.md).
