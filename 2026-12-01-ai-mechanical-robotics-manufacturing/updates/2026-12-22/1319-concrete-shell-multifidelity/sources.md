@@ -9,7 +9,7 @@
 3. Pollet et al., fast structural analysis paper, DOI 10.1016/j.compstruc.2025.108042: https://doi.org/10.1016/j.compstruc.2025.108042
    - University of Bath record with first-online date 2025-11-20 and issue date 2026-01-31: https://researchportal.bath.ac.uk/en/publications/fast-structural-analysis-of-concrete-thin-shells-using-deep-learn/
    - Official model/results/scripts archive DOI 10.15125/BATH-01504: https://researchdata.bath.ac.uk/1504/
-4. Bath record for the related geometric-imperfection thesis package (reviewed, not separately indexed in this batch): https://researchdata.bath.ac.uk/1532/ (DOI 10.15125/BATH-01532).
-5. Bath archive lists related 2026 thin-shell datasets and confirms the above independent record identities: https://researchdata.bath.ac.uk/view/subjects/CP0120.html
+4. Related geometric-imperfection thesis package (reviewed, not separately indexed): https://researchdata.bath.ac.uk/1532/ (DOI 10.15125/BATH-01532).
+5. Bath archive subject listing: https://researchdata.bath.ac.uk/view/subjects/CP0120.html
 
 No GitHub repository or local collection was used as a discovery or factual source. GitHub was used only for de-duplication and delivery.
