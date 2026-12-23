@@ -1,8 +1,8 @@
 # AI × 机电一体化：行星齿轮箱与跨设备轴承诊断（2026-12-23 08:19 上海）
 
-本批正式候选新增 P266 / D477；另记录 P267 的跨数据集诊断实验（其原始数据均为既有公开数据，不新增D编号）。
+本批正式候选新增 P267 / D478；另记录 P267 的跨数据集诊断实验（其原始数据均为既有公开数据，不新增D编号）。
 
-## P266 / D477 — SNU planetary gearbox
+## P267 / D478 — SNU planetary gearbox
 
 - 论文：Yoo et al., “A planetary gearbox dataset for fault diagnosis across multiple operating conditions, fault types, and severity levels”, *Scientific Data*，首次在线发表 2026-12-19；DOI: [10.1038/s41597-026-09117-8](https://doi.org/10.1038/s41597-026-09117-8)。
 - 数据：SNU Planetary Gearbox Dataset，Figshare V7，DOI [10.6084/m9.figshare.32025606.v7](https://doi.org/10.6084/m9.figshare.32025606.v7)，CC BY 4.0。
@@ -12,7 +12,7 @@
 - 复现：官方Figshare包内含MATLAB技术验证脚本和Python SVM reference benchmark；代码说明MATLAB R2025b及Signal Processing/Statistics and Machine Learning Toolboxes。论文声明独立研究者在另一台计算机验证图表复现。
 - 下载/镜像：本轮未下载15.41GB原始包或8.94GB代码包，未提取/清洗/镜像，也未计算SHA-256；保留官方Figshare入口。数据可再分发依据为该数据记录CC BY 4.0，仍须保留作者署名和来源。
 
-## P267 — 跨数据集轴承故障识别与决策阈值（不新增D编号）
+## P268 — 跨数据集轴承故障识别与决策阈值（不新增D编号）
 
 - 论文：Güngüneş, “AI-Based Bearing Fault Classification Using Vibration Sensor Data: Effects of Signal Representations and Decision Thresholds”, *Sensors* 26(24), 7947；首次发表 2026-12-16；DOI [10.3390/s26247947](https://doi.org/10.3390/s26247947)，论文CC BY。
 - 主实验：59条MCC5–THU V1源振动记录；16特征多通道spiking neural network（SNN），按运行工况分组的nested validation训练模型和阈值。源ROC-AUC 0.9504；对32条Ottawa UOEMD-VAFCVS V2原始记录，固定源模型ROC-AUC 0.7285；源阈值0.8766时正确25/32（默认0.5时21/32），16条故障记录全部检出。
