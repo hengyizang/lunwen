@@ -23,7 +23,7 @@
 - Caveats: wire feed/current correlation 0.98; wire feed/voltage correlation 0.99 due to synergic CMT control. With 50 runs, random split and full-data CV may be optimistic; no independent machine/material-lot holdout reported.
 - Extraction: Table 2 runs 1–50 transcribed into ss410_waam_50_bead_runs.csv. Column names normalized; numeric values retained as printed. No synthetic rows.
 - License: article full text CC BY 4.0 per authors' institutional portal. CSV is a factual transcription with attribution; this does not imply access to unreported raw sensor traces.
-- SHA-256: 778c8b2c18af8928ad238786a83385c3a2abf7ffced72fd595d8e01b22a5a6bb; size 1,967 bytes; 50 data rows + header.
+- SHA-256: f5c7f059bd9d17b8b50bc33a62fc4ab1efd41d40335bb02a090da3659329db20; size 1,916 bytes; 50 data rows + header.
 
 ## 3. AI-Hub Welding Robot Action Generation Data — access-limited candidate
 - Official entry: https://www.aihub.or.kr/aihubdata/data/view.do?aihubDataSe=data&dataSetSn=71939
