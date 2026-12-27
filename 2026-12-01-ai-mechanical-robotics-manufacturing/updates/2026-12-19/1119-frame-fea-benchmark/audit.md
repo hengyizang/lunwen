@@ -27,7 +27,7 @@ FRAME pairs FEA study context and result figures with two targets: (1) physical-
 - 4,363 structured datapoints; each keyed by normalized source-paper DOI. Input fields cover system/material, boundary conditions, objectives and constraints; outputs cover physical behaviour and optimization strategy.
 - Source corpus: authors report approximately 18,000 candidate records, approximately 12,000 ingested records, filtered down to 4,363 FE-relevant paper-level datapoints. These are literature-derived annotations, not 4,363 independent physical experiments.
 - Engineering domains include manufacturing (36.0%), automotive (30.1%), biomechanics (10.3%), civil/construction (9.9%), aerospace (8.9%) and geology (4.7%).
-- Held-out evaluation: 65 cases. The paper says the split is at source-paper level: each source paper, retained figures, extracted input keys and reference outputs are assigned wholly to train or test. This avoids same-paper visual/text leakage across train/test. Do not reinterpret the 65 cases as a random row split.
+- Held-out evaluation: 655 cases. The paper says the split is at source-paper level: each source paper, retained figures, extracted input keys and reference outputs are assigned wholly to train or test. This avoids same-paper visual/text leakage across train/test. Do not reinterpret the 65 cases as a random row split.
 - Data first public date: no independent dataset release date or semantic dataset version is stated. Record the paper's first-publication date separately; it is not asserted to be the dataset's first release date.
 
 ## License and redistribution
@@ -41,7 +41,7 @@ FRAME pairs FEA study context and result figures with two targets: (1) physical-
 - Training and inference scripts, prompts, image manifests, output results and metric pipeline are listed in the official README.
 - Exact per-file byte sizes and a separately versioned immutable dataset release were not independently verified in this run.
 - The benchmark references are extracted/structured from papers with LLM assistance and expert review on a sample; outputs should be checked against the cited source paper before treating them as engineering truth.
-- The held-out test has only 65 paper-level cases. Small domain classes (some fewer than 30 cases) have wide uncertainty.
+- The held-out test has 655 paper-level cases. Small domain classes (some fewer than 30 cases) have wide uncertainty.
 - Automatic metrics correlate imperfectly with expert ratings: significant association is strongest for completeness, not all correctness/faithfulness dimensions. Do not use judge scores alone as proof of safe engineering redesign.
 - FRAME interprets reported FEA results; it does not run a new solver or validate a proposed design.
 
@@ -49,3 +49,7 @@ FRAME pairs FEA study context and result figures with two targets: (1) physical-
 - PySWBench (arXiv:2611.40526, v1 2026-11-30): strong native-SolidWorks experiment on 150 parts plus 40 modification tasks; however, the paper does not identify an independently downloadable complete benchmark dataset with a separate license, and full SolidWorks-native assets depend on proprietary software. Keep as high-priority candidate, not a D record.
 - CADeau (arXiv:2612.10754, v1 2026-12-07): 136,132 rendered CAD instances and strong Qwen2.5-3B-Instruct results, but the paper explicitly says its newly rendered dataset and code will be released upon peer-reviewed publication. Not yet publicly downloadable as a complete dataset; do not register as an accessible dataset yet.
 - CADAgentBench is already present as P263/D475 and is not duplicated.
+
+
+## 2026-12-28 quantitative correction
+The publisher-hosted full-text PDF specifies `test_size=0.15` on unique source-paper identifiers and states that, after excluding problematic held-out cases, the evaluation partition contains **655 cases** (for each response mode), not 65. The earlier 65 figure was a transcription error and is corrected here and in the README/datasets.csv row. This is 655 benchmark prompts per output task; it does not mean 655 independent physical FEA experiments. Source: https://www.nature.com/articles/s41524-026-02387-1_reference.pdf (Data split section).
