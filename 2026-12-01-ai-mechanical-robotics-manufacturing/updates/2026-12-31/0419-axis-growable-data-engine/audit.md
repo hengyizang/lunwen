@@ -19,7 +19,7 @@ Status: new research record; dataset access is gated and redistribution prohibit
 ## Actual AI experiments
 - Main policy: π₀.₅ continual pretraining on AXIS-25% / 50% / 100%, followed by identical LIBERO fine-tuning and LIBERO-Plus evaluation.
 - Overall LIBERO-Plus success: vanilla π₀.₅ 83.9%; AXIS-25% 84.7%; AXIS-50% 85.7%; AXIS-100% 88.8%; volume-matched RoboCasa365 pretraining 57.5%.
-- Paper reports +5.8 percentage points for AXIS-100% vs vanilla and +31.3 points vs matched RoboCasa control (the abstract's “37.3%” is relative phrasing; the table difference is 31.3 percentage points).
+- Paper reports +5.8% relative improvement for AXIS-100% vs vanilla (88.8 vs 83.9, i.e. +4.9 percentage points) and +31.3 percentage points vs matched RoboCasa control (88.8 vs 57.5). The abstract's 5.8% is consistent with the relative gain, not a percentage-point gain.
 - Perturbation results for AXIS-100%: camera 83.8%, sensor noise 96.2%, layout 85.5%, robot pose 78.2%. Same LIBERO-Plus task/perturbation rollout protocol is used across conditions.
 - AXIS internal held-out task split is also used as a sanity check. The paper does not provide enough details in the surfaced text to certify every split at contributor/session level.
 
