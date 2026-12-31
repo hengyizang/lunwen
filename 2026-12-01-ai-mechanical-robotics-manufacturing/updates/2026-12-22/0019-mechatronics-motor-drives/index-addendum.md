@@ -1,0 +1,7 @@
+# Core-index addendum — 2026-12-22
+
+**Candidate (no P/D identifier assigned because concurrent open PRs contain overlapping P/D numbering):** Ertasgin & Yuksel, “Leakage-Free Evaluation of Machine Learning and Deep Learning Models for Fault Diagnosis of Inverter-Driven PMSM Drives,” *Electronics*, first published 2026-11-23, DOI 10.3390/electronics15235458; public Bacha et al. inverter-driven PMSM dataset, Zenodo DOI 10.5281/zenodo.14482932, CC BY 4.0, 10,892 rows, 8 raw channels, 15 derived features, 9 operating classes, 10 Hz. CatBoost 98.99±2.01% and five-Transformer ensemble 98.78±2.13% under blocked nested 5-fold evaluation. Random overlapping-window split inflated preliminary mean accuracy 94.95→99.49%; temperature/session-order confounding and no new-session transfer remain major limitations. Full audit: [audit.md](audit.md).
+
+**Pending rights verification:** Shestakov et al., *Machines* 14(11), 1381 (2026-11-19), DOI 10.3390/machines14111381; SUSU-IMMF Zenodo DOI 10.5281/zenodo.23046466, v1 published 2026-09-29. CNN/LSTM autoencoder ensemble reports 99.48±0.09% across ten model runs, with reference-motor swap accuracy 90.59% and 37.01% false alarms. Dataset-level licence and aggregate file size not independently confirmed; not promoted to main list.
+
+**Version update only:** Brushed DC Servo Motor Mendeley v14 (2026-12-14), DOI 10.17632/g28trvywnx.14, CC BY 4.0, 385 files. No qualifying AI benchmark located; do not assign a main-list ID.
