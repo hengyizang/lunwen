@@ -2,12 +2,12 @@
 
 ## Decisions
 
-- **Add D476 / P265: CLAMP** to the formal dataset index. The current official Hugging Face dataset card exposes a CC BY 4.0 dataset, full train/validation/test layout, baseline checkpoints and evaluation code. It is an unusually relevant mechanical-assembly/mechatronics perception benchmark.
+- **Add D477 / P265: CLAMP** to the formal dataset index. The current official Hugging Face dataset card exposes a CC BY 4.0 dataset, full train/validation/test layout, baseline checkpoints and evaluation code. It is an unusually relevant mechanical-assembly/mechatronics perception benchmark.
 - **Correct existing D230 / P216: IMPACT** bibliographic record. The dataset remains the already indexed IMPACT v1.1; this is not a duplicate dataset entry. The KIT institutional publication record now confirms the ACM Multimedia 2026 proceedings DOI and publisher-version date.
 - **Do not add a new ID for RoboBuilder precision assembly (arXiv:2611.41336)** yet. The paper reports strong actual model evaluation, but the paper says tasks/metrics will be released; the author project page/data package and license were not independently confirmed in this pass.
 - **Do not duplicate D101 RoboBuilder agentic co-design (arXiv:2611.23855)**. It is a different project and is already recorded as D101. The similar name is a collision, not a version relationship.
 
-## D476 / P265 — CLAMP
+## D477 / P265 — CLAMP
 
 **Title:** *CLAMP: A Sim-to-Real Benchmark for Closed-Loop Kinematic Pose Estimation and Assembly Reasoning*  
 **Authors:** Kevin Murray, Randolph Beauregard Robert III, Petar Z. Duric, Zoran Duric.  
