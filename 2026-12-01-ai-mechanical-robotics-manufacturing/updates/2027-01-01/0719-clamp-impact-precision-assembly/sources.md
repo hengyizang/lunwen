@@ -1,6 +1,6 @@
 # Sources — 2027-01-01 07:19 Asia/Shanghai
 
-## CLAMP (D476 / P265)
+## CLAMP (D477 / P265)
 1. Official dataset card, current Hugging Face page and CC BY 4.0 metadata: https://huggingface.co/datasets/clamp-benchmark/clamp-benchmark
 2. Dataset README / exact inventory, splits, baseline checkpoint names, sample contents, data-generation and license scope: https://huggingface.co/datasets/clamp-benchmark/clamp-benchmark/blob/main/README.md
 3. NeurIPS 2026 paper record: https://neurips.cc/virtual/2026/poster/139311 (official conference link surfaced by the NeurIPS 2026 paper listing)
