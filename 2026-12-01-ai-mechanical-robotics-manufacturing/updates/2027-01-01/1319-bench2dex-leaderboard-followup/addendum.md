@@ -38,3 +38,13 @@ The Tactile 2.0 ModelScope card remains a 397.96 GB Apache-2.0 listing updated 2
 
 ## Verification boundary
 No policy checkpoint, evaluation log bundle, or 397.96 GB dataset was downloaded in this check. No per-episode audit, checksum, or rerun was performed. The update is a source-based chronology and interpretation correction only.
+
+## Dec 28 DexA2P-0 result: useful benchmark update, not an AI policy result
+
+The official leaderboard's Dec 28 news item links to merged submission PR #29. Its README reports 128/200 stable successes (64.0%) on Task 73, Jigsaw Puzzle Assembly, using two IIWA7 arms and Sharpa hands. Four channels each contain 50 episodes: None 33/50, Equi 32/50, Inv 36/50, Full 27/50. The submission includes per-episode JSONL and summary logs in the public leaderboard log dataset, and reports that recomputed summaries match the sanitized records. A frozen controller SHA-256 is provided.
+
+However, the submitter explicitly states that this was a prewritten task-specific controller, with no weight training, no learned policy checkpoint, no DexS0 inference, and no online language-model call. It uses simplified RGB-D reconstructed from simulator privileged state and a PhysX fingertip contact-force proxy; it does not use native TacMap (usesTactile=false, usesPrivilegedInputs=true). A small pilot shared some puzzle layouts with evaluation, although the program was frozen before the 200-episode run. Therefore this is a transparent agent/controller benchmark submission, not evidence of a newly trained AI policy or of Tactile 2.0 benefit. The 64% is single-task only and carries no overall benchmark rank.
+
+The run pins Bench2Dex commit fd90dcc, uses the benchmark unseen split setting, 20 Hz policy queries, up to 1,213 queries / 3,639 physics steps per episode, 0.5 s terminal dwell, and seeds 107300000 / 207300000 by channel. This is a useful reproducibility improvement, but the privileged observation pathway and pilot-layout overlap must be retained in any comparison.
+
+Primary evidence: https://github.com/Bench2Dex/Bench2Dex-Leaderboard/pull/29/files (merged 2026-12-28), linked from the official leaderboard news.
